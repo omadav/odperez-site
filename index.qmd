@@ -30,7 +30,7 @@ Director, **Neuropolicy Lab**
 
 ::: {.profile-links}
 [Email](mailto:omar.perez.r@uchile.cl){.pill-link}
-[Google Scholar](https://scholar.google.com/citations?q=Omar+David+Perez){.pill-link}
+[Google Scholar](https://scholar.google.com/citations?user=862YBDwAAAAJ&hl=en){.pill-link}
 [GitHub](https://github.com/omadav){.pill-link}
 [X / Twitter](https://x.com/omadav){.pill-link}
 [CV (PDF)](assets/files/CV_Omar_D_Perez_EN.pdf){.pill-link}
@@ -78,10 +78,10 @@ Before joining the University of Chile, I was a Postdoctoral Fellow and Research
 
 ::: {.pub-item}
 [2025]{.pub-year-badge} [Journal Article]{.pub-type-badge}
-<div class="pub-title">In-Lab Versus Web-Based Eye-Tracking in Decision-Making: A Systematic Comparison on Multiple Devices using Discrete-Choice Experiments</div>
+<div class="pub-title">In-lab versus web-based eye-tracking in decision-making: A systematic comparison on multiple display-size conditions mimicking common electronic devices</div>
 <div class="pub-authors">Muñoz, S., Maksimenko, V., Henríquez-Jara, B., Bansal, P., &amp; <strong>Perez, O. D.</strong></div>
-<div class="pub-venue">Behavior Research Methods, 57(12), 305</div>
-<div class="pub-actions"><a class="pub-btn" href="https://link.springer.com/journal/13428" target="_blank">Journal</a></div>
+<div class="pub-venue">Behavior Research Methods, 57(12), 339</div>
+<div class="pub-actions"><a class="pub-btn" href="https://doi.org/10.3758/s13428-025-02867-0" target="_blank">DOI</a></div>
 :::
 
 ::: {.pub-item}
@@ -96,7 +96,7 @@ Before joining the University of Chile, I was a Postdoctoral Fellow and Research
 [2025]{.pub-year-badge} [Journal Article]{.pub-type-badge}
 <div class="pub-title">Habits and the subexploration of better transportation options: A dual-system approach</div>
 <div class="pub-authors">Henríquez-Jara, B., Guevara, C. A., Munizaga, M., &amp; <strong>Perez, O. D.</strong></div>
-<div class="pub-venue">Travel Behaviour and Society, 38, 100918</div>
+<div class="pub-venue">Travel Behaviour and Society, 38, 100877</div>
 <div class="pub-actions"><a class="pub-btn" href="https://doi.org/10.1016/j.tbs.2024.100877" target="_blank">DOI</a></div>
 :::
 
