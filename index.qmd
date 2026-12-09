@@ -51,9 +51,7 @@ I am an Assistant Professor in the Department of Industrial Engineering at the U
 
 My research investigates how people learn, pay attention, and arbitrate between goal-directed actions and habits. Combining behavioral experiments, computational modeling, eye-tracking, and neuroimaging, my work bridges basic learning theory in psychology and neuroscience with applied problems in consumer behavior, transportation choice, and public policy (including responsible gambling regulation).
 
-Before joining the University of Chile, I spent five years as a Postdoctoral Fellow and Research Associate in Neuroscience at the California Institute of Technology (Caltech) working with John O'Doherty. I hold a Ph.D. in Psychology from the University of Cambridge, supervised by Anthony Dickinson and Amy Milton, as well as an M.Sc. in Mathematics and a B.Sc. in Economics from the University of Santiago, Chile.
-
-I serve as Associate Editor at *Open Mind: Discoveries in Cognitive Science* (MIT Press), Editorial Board Member at *Psychological Science*, Guest Editor at the *Journal of Choice Modelling*, and Director of Project Monitoring (Economics and Administrative Sciences) at ANID.
+Before joining the University of Chile, I was a Postdoctoral Fellow and Research Associate in Neuroscience at the California Institute of Technology (Caltech), working with John O'Doherty. I hold a Ph.D. in Psychology from the University of Cambridge, supervised by Anthony Dickinson and Amy Milton, as well as an M.Sc. in Mathematics and a B.Sc. in Economics from the University of Santiago, Chile.
 :::
 
 ::: {.interest-tags}

@@ -1,6 +1,6 @@
 ---
 title: "Curriculum Vitae"
-subtitle: "Academic appointments, education, editorial roles, and downloadable PDF versions."
+subtitle: "Academic appointments, education, and downloadable PDF versions."
 ---
 
 ::: {.cv-bar}

@@ -1,5 +1,5 @@
 ---
-title: "Teaching & Academic Service"
+title: "Teaching"
 subtitle: "Courses in behavioral science, causal inference, and consumer neuroscience across undergraduate, graduate, and executive programs."
 ---
 
@@ -9,60 +9,55 @@ subtitle: "Courses in behavioral science, causal inference, and consumer neurosc
 
 ::: {.academic-card}
 [Undergraduate · Core]{.card-kicker}
+
 ### Data Analysis and Causal Inference (IN4143)
+
 *2023, 2024, 2026*  
 Advanced undergraduate course in Industrial Engineering introducing modern experimental and quasi-experimental methods for causal inference and data analysis.
 :::
 
 ::: {.academic-card}
 [Undergraduate · Elective]{.card-kicker}
+
 ### Consumer Neuroscience (IN5633)
+
 *2023, 2025, 2026*  
 Interdisciplinary elective connecting psychology, neuroscience, economics, and computational modeling to understand consumer behavior and real-world decision making.
 :::
 
 ::: {.academic-card}
 [Undergraduate · Interdisciplinary]{.card-kicker}
+
 ### Applications of Psychology & Neuroscience to Engineering (CD2201)
+
 *2023-2026*  
 Common-core engineering module (co-taught with Bastián Henríquez-Jara since 2024) showing how behavioral science and neuroscience inform problems in transport, computing, and industrial engineering.
 :::
 
 ::: {.academic-card}
 [MBA & Executive Education]{.card-kicker}
+
 ### Neuroscience for Business (IN7126 / EdeX)
+
 *2024-2026*  
 MBA and executive education course translating findings from behavioral economics and neuroscience to consumer strategy, organizational leadership, and decision biases.
 :::
 
 ::: {.academic-card}
 [Ph.D. in Psychology · FACSO]{.card-kicker}
+
 ### Quantitative Research Methods I (DOPS007)
+
 *2024*  
 Doctoral course in inferential statistics and computational analysis of behavioral experiments for Ph.D. students in the Faculty of Social Sciences.
 :::
 
 ::: {.academic-card}
 [Previous & External Teaching]{.card-kicker}
+
 ### Earlier Courses & Guest Lectures
+
 Behavioral Economics and Public Policy (USACH, 2022); Microeconomics, Macroeconomics, Statistics, and Econometrics (USACH, 2008-2012); Neuromarketing (SERCOTEC); Statistics and Learning Demonstrator & Supervisor (University of Cambridge, 2013-2017); Guest lectures at Caltech, University of Talca, and University of Chile.
 :::
 
 :::
-
-## Editorial & Scientific Service
-
-- **Associate Editor**, *Open Mind: Discoveries in Cognitive Science* (MIT Press, 2023-present)
-- **Editorial Board Member**, *Psychological Science* (Association for Psychological Science, 2024-present)
-- **Guest Editor**, *Journal of Choice Modelling* (2024-present)
-- **Director of Project Monitoring**, Economics and Administrative Sciences Study Group, ANID (2025-present)
-- **Study Group Member**, Economics and Administrative Sciences, ANID (2023-2024)
-- **Organizer**, International Choice Modelling Conference (ICMC 2024), Puerto Varas, Chile
-- **Ad Hoc Reviewer**: *Psychological Review*, *Psychological Science*, *PLOS Computational Biology*, *eLife*, *Behavior Research Methods*, *Psychonomic Bulletin & Review*, *Transportation Research Part B*, *Journal of Experimental Psychology: General / LMC / ALC*, *Learning & Memory*, *Biological Psychiatry: CNNI*, *Journal of Behavioral Addictions*, *Scientific Reports*, *PLOS One*, among others.
-
-## University Service
-
-- **Teaching Committee (ComDoc)**, Department of Industrial Engineering, University of Chile (2026-present)
-- **Graduate Faculty Member**: Ph.D. in Systems Engineering (FCFM), M.Sc. in Operations Management (FCFM), and Ph.D. in Psychology (FACSO), University of Chile
-- **Marketing Faculty Search Committee**, Department of Industrial Engineering (2022-present)
-- **Academic Committee**, Center for Organizational Engineering (CIO, 2023-present)
