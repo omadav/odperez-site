@@ -1,0 +1,120 @@
+---
+pagetitle: "Omar D. Pérez | Neuroeconomics, Learning & Decision Making"
+toc: false
+listing:
+  id: latest-posts
+  contents: posts
+  sort: "date desc"
+  type: default
+  max-items: 3
+  fields: [date, title, description, categories, reading-time]
+  date-format: "MMM D, YYYY"
+---
+
+::: {.home-hero}
+
+::: {.portrait-col}
+::: {.portrait-frame}
+![](assets/images/profile.jpg){fig-alt="Omar David Pérez"}
+:::
+
+::: {.profile-meta}
+**Omar David Pérez**
+Department of Industrial Engineering  
+University of Chile  
+Beauchef 851, Office 609, Santiago  
+
+Researcher, [ISCI](https://isci.cl/)  
+Director, **Neuropolicy Lab**
+:::
+
+::: {.profile-links}
+[Email](mailto:omar.perez.r@uchile.cl){.pill-link}
+[Google Scholar](https://scholar.google.com/citations?q=Omar+David+Perez){.pill-link}
+[GitHub](https://github.com/omadav){.pill-link}
+[X / Twitter](https://x.com/omadav){.pill-link}
+[CV (PDF)](assets/files/CV_Omar_D_Perez_EN.pdf){.pill-link}
+:::
+:::
+
+::: {.bio-col}
+[Assistant Professor · University of Chile]{.hero-eyebrow}
+
+# Omar David Pérez {.hero-name}
+
+::: {.hero-role}
+Neuroeconomics, Computational & Experimental Psychology, and Behavioral Decision Making
+:::
+
+::: {.hero-bio}
+I am an Assistant Professor in the Department of Industrial Engineering at the University of Chile, a Researcher at the Complex Engineering Systems Institute (ISCI), and Director of the **Neuropolicy Lab**.
+
+My research investigates how people learn, pay attention, and arbitrate between goal-directed actions and habits. Combining behavioral experiments, computational modeling, eye-tracking, and neuroimaging, my work bridges basic learning theory in psychology and neuroscience with applied problems in consumer behavior, transportation choice, and public policy (including responsible gambling regulation).
+
+Before joining the University of Chile, I spent five years as a Postdoctoral Fellow and Research Associate in Neuroscience at the California Institute of Technology (Caltech) working with John O'Doherty. I hold a Ph.D. in Psychology from the University of Cambridge, supervised by Anthony Dickinson and Amy Milton, as well as an M.Sc. in Mathematics and a B.Sc. in Economics from the University of Santiago, Chile.
+
+I serve as Associate Editor at *Open Mind: Discoveries in Cognitive Science* (MIT Press), Editorial Board Member at *Psychological Science*, Guest Editor at the *Journal of Choice Modelling*, and Director of Project Monitoring (Economics and Administrative Sciences) at ANID.
+:::
+
+::: {.interest-tags}
+[Goal-Directed Control & Habits]{.interest-tag}
+[Attentional Learning]{.interest-tag}
+[Neuroeconomics]{.interest-tag}
+[Reinforcement Learning]{.interest-tag}
+[Consumer & Transport Choice]{.interest-tag}
+[Behavioral Public Policy]{.interest-tag}
+:::
+:::
+
+:::
+
+## Selected Publications
+
+::: {.pub-item}
+[2026]{.pub-year-badge} [Journal Article]{.pub-type-badge}
+<div class="pub-title">Value control of punishment</div>
+<div class="pub-authors">Varas, F. I., Dickinson, A., &amp; <strong>Perez, O. D.</strong></div>
+<div class="pub-venue">Psychonomic Bulletin &amp; Review, 33, 194</div>
+<div class="pub-actions"><a class="pub-btn" href="https://doi.org/10.3758/s13423-026-02965-w" target="_blank">DOI</a></div>
+:::
+
+::: {.pub-item}
+[2025]{.pub-year-badge} [Journal Article]{.pub-type-badge}
+<div class="pub-title">In-Lab Versus Web-Based Eye-Tracking in Decision-Making: A Systematic Comparison on Multiple Devices using Discrete-Choice Experiments</div>
+<div class="pub-authors">Muñoz, S., Maksimenko, V., Henríquez-Jara, B., Bansal, P., &amp; <strong>Perez, O. D.</strong></div>
+<div class="pub-venue">Behavior Research Methods, 57(12), 305</div>
+<div class="pub-actions"><a class="pub-btn" href="https://link.springer.com/journal/13428" target="_blank">Journal</a></div>
+:::
+
+::: {.pub-item}
+[2025]{.pub-year-badge} [Journal Article]{.pub-type-badge}
+<div class="pub-title">Delayed rewards weaken human goal-directed actions</div>
+<div class="pub-authors"><strong>Perez, O. D.</strong>, &amp; Urcelay, G. P.</div>
+<div class="pub-venue">npj Science of Learning, 10(1), 36</div>
+<div class="pub-actions"><a class="pub-btn" href="https://doi.org/10.1038/s41539-025-00325-2" target="_blank">DOI</a></div>
+:::
+
+::: {.pub-item}
+[2025]{.pub-year-badge} [Journal Article]{.pub-type-badge}
+<div class="pub-title">Habits and the subexploration of better transportation options: A dual-system approach</div>
+<div class="pub-authors">Henríquez-Jara, B., Guevara, C. A., Munizaga, M., &amp; <strong>Perez, O. D.</strong></div>
+<div class="pub-venue">Travel Behaviour and Society, 38, 100918</div>
+<div class="pub-actions"><a class="pub-btn" href="https://doi.org/10.1016/j.tbs.2024.100877" target="_blank">DOI</a></div>
+:::
+
+::: {.pub-item}
+[2020]{.pub-year-badge} [Journal Article]{.pub-type-badge}
+<div class="pub-title">A theory of actions and habits: The interaction of rate correlation and contiguity systems in free-operant behavior</div>
+<div class="pub-authors"><strong>Perez, O. D.</strong>, &amp; Dickinson, A.</div>
+<div class="pub-venue">Psychological Review, 127(6), 945-971</div>
+<div class="pub-actions"><a class="pub-btn" href="https://doi.org/10.1037/rev0000201" target="_blank">DOI</a></div>
+:::
+
+<p style="margin-top: 1rem;"><a href="publications.html" style="font-weight: 500;">View full publication list &rarr;</a></p>
+
+## Latest from the Blog
+
+::: {#latest-posts}
+:::
+
+<p style="margin-top: 0.5rem;"><a href="blog.html" style="font-weight: 500;">Read all posts &rarr;</a></p>

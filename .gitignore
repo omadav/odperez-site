@@ -1,0 +1,8 @@
+.quarto/
+README.html
+README_files/
+.DS_Store
+/.luarc.json
+
+/.quarto/
+**/*.quarto_ipynb

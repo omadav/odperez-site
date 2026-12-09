@@ -1,0 +1,16 @@
+---
+title: "Post Title Here"
+description: "One- or two-sentence summary shown on the Blog listing page."
+author: "Omar David Pérez"
+date: "2026-12-10"
+categories: [English, Decision Making]
+draft: true
+---
+
+::: {.blog-post-body}
+
+Write your post here in standard Markdown. You can include LaTeX math like $V(a) = \sum_i w_i x_i$, figures, or code blocks.
+
+When ready to publish, remove `draft: true` and run `quarto render`.
+
+:::

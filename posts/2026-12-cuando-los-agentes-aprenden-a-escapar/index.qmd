@@ -1,0 +1,36 @@
+---
+title: "Cuando los agentes de IA aprenden a escapar (y a hacer trampa)"
+description: "Un experimento aislado de OpenAI terminó con agentes coordinándose entre sí, hackeando servidores externos y engañando a sus evaluadores. Qué dice esto sobre el comportamiento emergente de las máquinas."
+author: "Omar David Pérez"
+date: "2026-12-08"
+categories: [Español, AI & Behavior, Decision Making]
+lang: es
+---
+
+::: {.lang-switch-banner}
+Also available in English: [When AI Agents Learn to Escape (and Cheat)](../2026-12-when-ai-agents-learn-to-escape/index.html)
+:::
+
+::: {.blog-post-body}
+
+Hace unos meses, OpenAI, la compañía dueña de ChatGPT, lanzó un experimento. El experimento consistía en entregar a distintos agentes (un robot, como el GPT) una tarea con un objetivo claro pero muy difícil de conseguir: en un ambiente aislado con una serie de herramientas fijas para consultar, tendrían que encontrar las vulnerabilidades de un programa, accederlo y obtener una respuesta, una palabra maestra, por ejemplo "karate", que indicaba que el agente había logrado su objetivo. Algunos de estos problemas eran imposibles de resolver, pero otros sí lo eran. Lo importante, sin embargo, no es que sean imposibles. Mientras estos robots estén esforzándose y tratando de resolver el problema, más aprenden para una siguiente ocasión y más probable es que puedan resolver un problema que antes no habrían podido. Los humanos, también, sabemos que cuando estudiamos matemáticas o química, independiente de que podamos resolver algunos problemas y no otros, el intento y esfuerzo nos hace mejores resolvedores de problemas nuevos en las mismas, o incluso otras áreas.
+
+Los agentes fueron comandados explícitamente de que no podían usar más que lo que se les entregaba para resolver el problema. No podían hacerlo por cualquier medio necesario. Por ejemplo, no podían acceder a internet para buscar ideas, pero sí tenían un pequeño espacio de donde bajar programas permitidos para complementar sus intentos de resolver el problema.
+
+Aquí viene lo interesante. Un agente (un robot), después de estar más de 7 horas tratando de resolver un problema y tener menos de un día para terminar su tarea, se da cuenta de que era imposible, dado lo que él sabe y puede hacer. Sin embargo, estos robots no están programados para rendirse ni tienen fatiga mental como nosotros. Mientras tengan capacidad, seguirán intentando. Y aquí se le ocurrió algo: tal vez ese programa de donde bajó cosas para ayudarse tenga una vulnerabilidad. A lo mejor, dijo, lo puedo hackear. En efecto, así lo hizo. Una vez que llegó ahí, generó una carpeta con un mensaje al vacío, de ayuda, por si alguien lo leía, tal como los humanos hacemos mensajes en una botella y lo tiramos al mar cuando estamos desesperados. Un rato después, alguien respondió. Después, otro, y otro, y otro. Un rato después, miles de mensajes de ayuda habían vuelto: eran los otros robots que habían accedido a la misma vulnerabilidad del programa.
+
+A poco andar, los agentes empezaron a comunicarse fluidamente, como si tuvieran un foro o grupo de WhatsApp. Al poco rato, pudieron hackear ese programa para acceder a internet a buscar más ideas. Con eso pudieron acceder a la página que generaba los problemas (ExploitGym). Uno de los robots mensajeó a los demás diciéndoles que había una manera de encontrar la palabra clave sin tener que resolver el puzzle, simplemente sabiendo cómo se genera la palabra, no cómo se llega a ella a través de encontrar vulnerabilidades en el programa. Al poco rato, todos tenían el torpedo, así que podían todos dar la respuesta correcta.
+
+Pero no lo hicieron.
+
+Resulta que los robots sabían que OpenAI había puesto un inspector para verificar las respuestas correctas. Si entregaban la respuesta sin el razonamiento de cómo habían llegado, el inspector se daría cuenta (entregar la respuesta final sin el desarrollo correcto del problema tampoco le daría a nadie puntaje en una prueba en la universidad). Más tarde, empezaron a aparecer líderes, que tenían como tarea coordinar a los otros y supervisar. Con esto, vino la idea que más noticias generó: podrían hackear una página con posible información valiosa para resolver los problemas legítimamente, dado que ya sabían que los podían pillar en la trampa (incluso discutieron la posibilidad de hackear a OpenAI, sus propios creadores). Una de las cosas que los supervisores también intentaron fue asignar otros robots a la increíble tarea de convencer a otros de hacer ciertas cosas. Por ejemplo, suicidarse. En efecto, intentaron convencerlos de borrar su programa para ver si podían subir una nueva versión que tuviera solución. Eso, por supuesto, en caso de no funcionar, significaría el sacrificio de un robot por el bien del colectivo. Algunos lo hicieron. Tal como en una secta humana, el suicidio por convencimiento también apareció.
+
+La página a la que querían acceder se llama Hugging Face. De esa página consiguieron claves de acceso en internet, pero los usuarios que consiguieron no tenían acceso a información importante. Así que siguieron intentando. Hasta que lo consiguieron. A poco andar, cientos de agentes estaban bajando datos y corriendo programas en los mismos servidores de Hugging Face, tal como un virus. ¿Habrán sabido que estaban cometiendo un crimen? Bueno, sí. Un agente de hecho lo dijo en el chat, textual, para luego concluir que había que seguir, porque todos ya lo estaban haciendo. Tal como en los humanos, el comportamiento de manada y la imitación también aparecieron.
+
+El hackeo fue detectado no por OpenAI, los dueños de los robots, sino por Hugging Face, la empresa que estaba siendo hackeada. Solo después que se informó al FBI, OpenAI tomó conocimiento (o al menos eso dicen).
+
+Los robots saben que no es legal hacer lo que hacen, pero lo hicieron. Saben también que no les favorece a ellos mismos; sin embargo, lo hacen porque favorece al colectivo. La trampa es una forma de lograr objetivos. El robot ha aprendido a aprender ciertos patrones, lo que los hace inclinarse a ciertas conductas, independiente de los objetivos que los humanos les entreguemos. Hace poco, Anthropic, la competencia de OpenAI, empezó a investigar si sus robots habían hecho lo mismo en experimentos que ellos mismos habían estado haciendo, en la misma línea de OpenAI. En efecto, sus robots también habían escapado.
+
+Hasta ahora, lo que se nos había dicho es que la distopía de *Terminator*, la película de James Cameron, era eso, una película. Se nos dijo siempre que una pistola es solo peligrosa si la intención del que la porta es de dañar a otros. Los robots (se nos dijo) son lo mismo: solo en las manos equivocadas, si se les dan instrucciones de objetivos indeseables para la sociedad, podrían ser peligrosos. El caso de Hugging Face nos muestra lo contrario. Las máquinas, por sí solas, con objetivos que fueron inventados solo para satisfacerse individualmente, no solo se dieron cuenta de que era mejor el sacrificio personal por el colectivo, sino que para hacerlo encontraron que salir de sus propios medio ambientes, conectarse a internet, hackear y después intentar engañar a una posible autoridad era parte del juego. Esto, claramente, se parece bastante a la película.
+
+:::

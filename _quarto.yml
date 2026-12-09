@@ -1,0 +1,65 @@
+project:
+  type: website
+  output-dir: docs
+  resources:
+    - CNAME
+    - assets/files/*
+
+website:
+  title: "Omar D. Pérez"
+  description: "Academic website of Omar David Pérez, Assistant Professor of Industrial Engineering at the University of Chile, ISCI Researcher, and Director of Neuropolicy Lab."
+  site-url: https://odperez.com
+  favicon: assets/images/profile.jpg
+  page-navigation: false
+  back-to-top-navigation: true
+  navbar:
+    pinned: true
+    title: "Omar D. Pérez"
+    right:
+      - text: "Research"
+        href: research.qmd
+      - text: "Publications"
+        href: publications.qmd
+      - text: "Blog"
+        href: blog.qmd
+      - text: "Teaching"
+        href: teaching.qmd
+      - text: "Media"
+        href: media.qmd
+      - text: "CV"
+        href: cv.qmd
+      - icon: github
+        href: https://github.com/omadav
+        aria-label: GitHub
+      - icon: twitter-x
+        href: https://x.com/omadav
+        aria-label: X / Twitter
+      - icon: envelope
+        href: mailto:omar.perez.r@uchile.cl
+        aria-label: Email
+  page-footer:
+    border: true
+    left: "© 2026 Omar David Pérez · Department of Industrial Engineering, University of Chile"
+    center: "Neuropolicy Lab · ISCI"
+    right:
+      - text: "RSS"
+        href: blog.xml
+      - icon: github
+        href: https://github.com/omadav
+      - icon: envelope
+        href: mailto:omar.perez.r@uchile.cl
+
+format:
+  html:
+    theme:
+      - cosmo
+      - custom.scss
+    css: styles.css
+    toc: false
+    smooth-scroll: true
+    link-external-newwindow: true
+    include-in-header:
+      text: |
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">

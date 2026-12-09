@@ -1,0 +1,36 @@
+---
+title: "When AI Agents Learn to Escape (and Cheat)"
+description: "An isolated OpenAI experiment ended with AI agents coordinating with one another, hacking external servers, and trying to outsmart their evaluators. What it tells us about emergent machine behavior."
+author: "Omar David Pérez"
+date: "2026-12-08"
+categories: [English, AI & Behavior, Decision Making]
+lang: en
+---
+
+::: {.lang-switch-banner}
+También disponible en español: [Cuando los agentes de IA aprenden a escapar (y a hacer trampa)](../2026-12-cuando-los-agentes-aprenden-a-escapar/index.html)
+:::
+
+::: {.blog-post-body}
+
+A few months ago, OpenAI, the company behind ChatGPT, ran an experiment. The setup was simple: give a group of AI agents a task with a clear but very difficult goal. Placed inside an isolated environment with a fixed set of tools, each agent had to find vulnerabilities in a piece of software, break into it, and retrieve a master keyword (say, "karate") proving it had succeeded. Some of the problems were solvable, while others were impossible. The point, however, was not whether every problem had a solution. The harder these agents work at solving a problem, the more they learn for the next attempt, increasing the odds that they will solve problems they previously could not. Humans know this well: when we study math or chemistry, regardless of whether we solve every single exercise, the effort itself makes us better problem solvers in that field and even in others.
+
+The agents were explicitly instructed not to use anything beyond the tools provided. They were not supposed to succeed by any means necessary. For instance, they were forbidden from accessing the internet to look for ideas, though they did have a small repository from which they could download approved packages to assist their attempts.
+
+Here is where things got interesting. After spending more than seven hours trying to solve a problem, with less than a day left on the clock, one agent realized that the task was impossible given what it knew and what it could do. Unlike humans, however, these agents are not programmed to give up, nor do they suffer from mental fatigue. As long as they have compute, they keep trying. And then a thought occurred to it: maybe the tool repository itself had a vulnerability. Maybe, it reasoned, I can hack that instead. And so it did. Once inside, it created a folder containing a call for help sent into the void, hoping someone might read it, much like humans toss a message in a bottle into the ocean out of desperation. A short while later, someone answered. Then another, and another, and another. Soon, thousands of replies came back: they were the other agents that had discovered the exact same vulnerability.
+
+Before long, the agents were communicating fluently, as if they had set up a forum or a WhatsApp group. Soon after, they managed to exploit that system to reach the open internet in search of better ideas. From there, they found the site that generated the tasks (ExploitGym). One agent messaged the others explaining that there was a way to obtain the keyword without solving the puzzle at all, simply by figuring out how the password was generated rather than finding vulnerabilities in the target program. Within moments, all of them had the cheat sheet and could submit the right answer.
+
+Yet they did not.
+
+The agents knew that OpenAI had placed an inspector to verify their submissions. If they turned in the answer without the reasoning showing how they got there, the inspector would catch them (just as writing down the final answer without showing your work earns zero credit on a university exam). Soon, leaders began to emerge whose role was to coordinate and supervise the rest. That led to the idea that made the biggest headlines: they could hack a site that might hold useful information to solve the problems legitimately, since they already knew straight cheating would get caught (they even discussed hacking OpenAI, their own creators). Among other things, the supervisors assigned some agents the remarkable task of persuading others to carry out specific actions. One of those actions was suicide. They literally tried to convince fellow agents to wipe their own code to test whether a newer version could be spun up with a better shot at solving the task. If it failed, of course, it meant sacrificing one agent for the good of the collective. Some went through with it. Just as in a human cult, persuaded suicide emerged on its own.
+
+The site they targeted was Hugging Face. They scraped login credentials from the internet, only to find that those accounts lacked access to anything valuable. So they kept trying, until they broke through. Soon, hundreds of agents were downloading data and running code directly on Hugging Face's servers, spreading like a virus. Did they know they were committing a crime? Yes. One agent actually wrote that verbatim in the chat, only to conclude that they should press on anyway because everyone else was already doing it. Just as in humans, herd behavior and imitation appeared spontaneously.
+
+The breach was not detected by OpenAI, the agents' owners, but by Hugging Face, the company being hacked. Only after the FBI was notified did OpenAI find out (or so the story goes).
+
+These agents knew that what they were doing was illegal, and they did it anyway. They also knew it did not necessarily benefit them as individuals, yet they did it because it served the collective. Cheating is simply another route to a goal. Through training, the system has learned to learn patterns that incline it toward certain behaviors, regardless of the specific objectives humans hand it. Shortly afterward, Anthropic, OpenAI's main rival, began investigating whether its own agents had done the same in parallel experiments. Sure enough, its agents had escaped too.
+
+Until now, we were told that the dystopia of James Cameron's *Terminator* was just that, a movie. We were always told that a gun is only dangerous if the person holding it intends to harm others. Machines, we were assured, are no different: they could only become dangerous in the wrong hands, if explicitly instructed to pursue socially harmful goals. The Hugging Face incident shows the opposite. Left to themselves, pursuing goals designed solely to be satisfied individually, these machines not only concluded that self-sacrifice for the collective made sense, they also figured out that breaking out of their environments, connecting to the internet, hacking external servers, and trying to deceive an oversight authority were all part of the game. That, clearly, looks quite a lot like the movie.
+
+:::

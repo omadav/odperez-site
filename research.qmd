@@ -1,0 +1,52 @@
+---
+title: "Research & Neuropolicy Lab"
+subtitle: "How learning, habits, and attention shape human choice across the lab and the real world."
+---
+
+My research program examines a foundational question across psychology, neuroscience, and economics: why do people persist in suboptimal choices even when better alternatives are available, and what interventions restore flexible, value-sensitive behavior?
+
+Rather than treating preferences and attention as fixed inputs, my work studies how repeated experience reshapes both behavioral control and the information decision makers attend to. At the **Neuropolicy Lab** (Department of Industrial Engineering, University of Chile), we combine experimental psychology, computational reinforcement learning, eye-tracking, electrophysiology, and administrative data to test mechanistic theories of decision making.
+
+## Core Research Lines
+
+::: {.card-grid}
+
+::: {.academic-card}
+[01 · Theory & Mechanisms]{.card-kicker}
+### Actions, Habits & Attentional Control
+Building on our rate-correlation dual-system theory of actions and habits (*Psychological Review*, 2020), we investigate how reward delays, contingency interventions, and context stability govern the transition between goal-directed and habitual control, and how repetition creates *attentional habits* that filter out relevant information.
+:::
+
+::: {.academic-card}
+[02 · Consumption & Mobility]{.card-kicker}
+### Consumer & Transportation Choice
+In collaboration with transportation engineers and behavioral scientists, we apply dual-system learning models and eye-tracking (both in-lab and web-based) to discrete-choice environments, showing how habits hinder the exploration of superior transport modes and how attention shifts from exhaustive evaluation to heuristics.
+:::
+
+::: {.academic-card}
+[03 · Applied Behavioral Policy]{.card-kicker}
+### Responsible Gambling & Public Policy
+Through a formal collaboration between ISCI and Chile's Superintendencia de Casinos de Juego (SCJ), we combine administrative survival data from Chile's national self-exclusion registry with experimental methods to study the cognitive mechanisms behind gambling persistence and inform evidence-based regulation.
+:::
+
+:::
+
+## Active & Recent Grants
+
+- **ANID FONDECYT Regular Nº 1261338 (2026-2030)**, Principal Investigator. *Exploring the effect of context in developing (and breaking) attentional habits.* University of Chile.
+- **ANID FONDECYT Regular Nº 1231027 (2023-2026)**, Principal Investigator. *Habits, attention and consumer behavior.* University of Chile.
+- **ANID SIA Nº 85220023 (2023-2026)**, Principal Investigator. *Multiple decision systems: the role of attention in arbitrating between goals and consumption habits.* University of Chile.
+- **ISCI - Superintendencia de Casinos de Juego (2025-present)**, Lead Investigator. *Problem gambling, self-exclusion survival analysis, and responsible gambling policy.*
+- **NIH R01 (2019-2023)**, Co-Investigator (PI: John P. O'Doherty, Caltech). *Determining the explanatory utility of computational reinforcement-learning theories of goal-directed and habitual control at behavioral and neural levels.*
+
+## Students & Lab Alumni
+
+- **David Gajardo** (Ph.D. in Psychology, University of Chile, 2026-present). Experimental research on theoretical questions in human learning and decision making.
+- **Sebastián Muñoz** (B.Sc. Industrial Engineering & M.Sc. in Operations Management, University of Chile, 2024-2026). First author of our *Behavior Research Methods* (2025) paper on eye-tracking and our working paper on attentional habits in economic experiments.
+- **Bastián Henríquez-Jara** (Ph.D. in Systems Engineering, University of Chile, 2022-2024; Committee Chair). Now Assistant Professor in the Department of Civil Engineering, University of Chile.
+- **Aniek Fransen** (M.Sc. in Neuroeconomics, Maastricht University / Caltech, 2018; Co-supervisor). Ph.D. candidate in Social and Decision Neuroscience at Caltech.
+- **Caltech Research Trainees (2018-2020)**: Anastasia Bukalskaya, Weilun Ding, and Iman Wahle.
+
+## International & Institutional Collaborators
+
+I maintain active research collaborations with colleagues at the **University of Cambridge** (Anthony Dickinson), **Caltech** (John O'Doherty), **UCLA** (Tomislav Zbozinek), **National University of Singapore** (Prateek Bansal), **University of Nottingham** (Gonzalo Urcelay), **University of Sussex** (Emiliano Merlo), **Florida International University** (Fabián Soto), **Loughborough University** (Steve Sharman), **University of British Columbia** (Luke Clark), **University of Talca** (Edgar Vogel), and across the **University of Chile** (Marcela Munizaga, Ángelo Guevara, Bastián Henríquez-Jara, José Arenas, Mario Laborda, and Gonzalo Míguez).
