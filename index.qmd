@@ -11,48 +11,36 @@ listing:
   date-format: "MMM D, YYYY"
 ---
 
-::: {.home-hero}
+::: {.intro}
 
-::: {.portrait-col}
-::: {.portrait-frame}
-![](assets/images/profile.jpg){fig-alt="Omar David Pérez"}
-:::
+![](assets/images/profile.jpg){.avatar fig-alt="Omar David Pérez"}
 
-::: {.profile-meta}
-**Omar David Pérez**
-Department of Industrial Engineering  
-University of Chile  
-Beauchef 851, Office 609, Santiago  
-
-Researcher, [ISCI](https://isci.cl/)  
-Director, **Neuropolicy Lab**
-:::
-
-::: {.profile-links}
-[Email](mailto:omar.perez.r@uchile.cl){.pill-link}
-[Google Scholar](https://scholar.google.com/citations?user=862YBDwAAAAJ&hl=en){.pill-link}
-[GitHub](https://github.com/omadav){.pill-link}
-[X / Twitter](https://x.com/omadav){.pill-link}
-[CV (PDF)](assets/files/CV_Omar_D_Perez_EN.pdf){.pill-link}
-:::
-:::
-
-::: {.bio-col}
-[Assistant Professor · University of Chile]{.hero-eyebrow}
-
+::: {.intro-text}
 # Omar David Pérez {.hero-name}
 
-::: {.hero-role}
-Neuroeconomics, Computational & Experimental Psychology, and Behavioral Decision Making
+::: {.role}
+Assistant Professor, Department of Industrial Engineering, University of Chile  
+Researcher, Complex Engineering Systems Institute ([ISCI](https://isci.cl/)) · Director, Neuropolicy Lab
 :::
 
-::: {.hero-bio}
+::: {.links}
+[Email](mailto:omar.perez.r@uchile.cl)
+[Google Scholar](https://scholar.google.com/citations?user=862YBDwAAAAJ&hl=en)
+[GitHub](https://github.com/omadav)
+[X / Twitter](https://x.com/omadav)
+[CV (PDF)](assets/files/CV_Omar_D_Perez_EN.pdf)
+:::
+:::
+
+:::
+
+## About
+
 I am an Assistant Professor in the Department of Industrial Engineering at the University of Chile, a Researcher at the Complex Engineering Systems Institute (ISCI), and Director of the **Neuropolicy Lab**.
 
 My research investigates how people learn, pay attention, and arbitrate between goal-directed actions and habits. Combining behavioral experiments, computational modeling, eye-tracking, and neuroimaging, my work bridges basic learning theory in psychology and neuroscience with applied problems in consumer behavior, transportation choice, and public policy (including responsible gambling regulation).
 
 Before joining the University of Chile, I was a Postdoctoral Fellow and Research Associate in Neuroscience at the California Institute of Technology (Caltech), working with John O'Doherty. I hold a Ph.D. in Psychology from the University of Cambridge, supervised by Anthony Dickinson and Amy Milton, as well as an M.Sc. in Mathematics and a B.Sc. in Economics from the University of Santiago, Chile.
-:::
 
 ::: {.interest-tags}
 [Goal-Directed Control & Habits]{.interest-tag}
@@ -62,11 +50,12 @@ Before joining the University of Chile, I was a Postdoctoral Fellow and Research
 [Consumer & Transport Choice]{.interest-tag}
 [Behavioral Public Policy]{.interest-tag}
 :::
+
+::: {.contact-line}
+Beauchef 851, Office 609, Santiago, Chile
 :::
 
-:::
-
-## Selected Publications
+## Selected publications
 
 ::: {.pub-item}
 [2026]{.pub-year-badge} [Journal Article]{.pub-type-badge}
@@ -110,7 +99,7 @@ Before joining the University of Chile, I was a Postdoctoral Fellow and Research
 
 <p style="margin-top: 1rem;"><a href="publications.html" style="font-weight: 500;">View full publication list &rarr;</a></p>
 
-## Latest from the Blog
+## Latest from the blog
 
 ::: {#latest-posts}
 :::
