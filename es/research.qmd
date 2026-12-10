@@ -1,0 +1,43 @@
+---
+title: "Investigación y Neuropolicy Lab"
+subtitle: "Cómo el aprendizaje, los hábitos y la atención moldean la elección humana, en el laboratorio y en el mundo real."
+lang: es
+---
+
+Mi programa de investigación aborda una pregunta fundamental para la psicología, la neurociencia y la economía: ¿por qué las personas persisten en elecciones subóptimas incluso cuando hay mejores alternativas disponibles, y qué intervenciones restablecen una conducta flexible y sensible al valor?
+
+En lugar de tratar las preferencias y la atención como datos fijos, mi trabajo estudia cómo la experiencia repetida transforma tanto el control de la conducta como la información a la que atienden quienes toman decisiones. En el **Neuropolicy Lab** (Departamento de Ingeniería Industrial, Universidad de Chile) combinamos psicología experimental, aprendizaje por refuerzo computacional, eye-tracking, electrofisiología y datos administrativos para poner a prueba teorías mecanísticas de la toma de decisiones.
+
+## Líneas de investigación
+
+::: {.card-grid}
+
+::: {.academic-card}
+[01 · Teoría y mecanismos]{.card-kicker}
+
+### Acciones, hábitos y control atencional
+
+A partir de nuestra teoría de dos sistemas basada en la correlación de tasas ([*Psychological Review*, 2020](../posts/2026-12-nota-teoria-acciones-habitos/index.html)), investigamos cómo las demoras de la recompensa, las intervenciones sobre la contingencia y la estabilidad del contexto gobiernan la transición entre el control dirigido a metas y el habitual, y cómo la repetición crea *hábitos atencionales* que filtran información relevante.
+:::
+
+::: {.academic-card}
+[02 · Consumo y movilidad]{.card-kicker}
+
+### Elección de consumo y transporte
+
+Junto a ingenieros de transporte y científicos del comportamiento, aplicamos modelos de aprendizaje de dos sistemas y eye-tracking (en laboratorio y en línea) a entornos de elección discreta, mostrando cómo los hábitos dificultan la exploración de modos de transporte mejores y cómo la atención pasa de la evaluación exhaustiva a las heurísticas.
+:::
+
+::: {.academic-card}
+[03 · Políticas conductuales aplicadas]{.card-kicker}
+
+### Juego responsable y políticas públicas
+
+Mediante una colaboración formal entre el ISCI y la Superintendencia de Casinos de Juego (SCJ), combinamos datos administrativos de supervivencia del registro nacional de autoexclusión con métodos experimentales para estudiar los mecanismos cognitivos detrás de la persistencia en el juego e informar una regulación basada en evidencia.
+:::
+
+:::
+
+## Colaboradores
+
+Mantengo colaboraciones activas con colegas de la **University of Cambridge** ([Anthony Dickinson](https://en.wikipedia.org/wiki/Tony_Dickinson)), **Caltech** ([John O'Doherty](https://hss.caltech.edu/people/john-p-odoherty)), **UCLA** (Tomislav Zbozinek), **National University of Singapore** (Prateek Bansal), **University of Nottingham** (Gonzalo Urcelay), **University of Sussex** (Emiliano Merlo), **Florida International University** (Fabián Soto), **Loughborough University** (Steve Sharman), **University of British Columbia** (Luke Clark), la **Universidad de Talca** (Edgar Vogel) y la **Universidad de Chile** (Bastián Henríquez-Jara, Marcela Munizaga y Ángelo Guevara).

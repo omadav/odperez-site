@@ -1,0 +1,125 @@
+---
+title: "Una teoría de las acciones y los hábitos"
+description: "Nota sobre Pérez y Dickinson (2020), Psychological Review. Dos sistemas de aprendizaje, uno que pregunta si actuar más trae más recompensa y otro que simplemente fortalece las respuestas premiadas, trabajan juntos para producir la conducta."
+author: "Omar David Pérez"
+date: "2026-12-10"
+categories: [Español, Notas de artículos, Acciones y hábitos, Teoría]
+lang: es
+---
+
+::: {.lang-switch-banner}
+Also available in English: [A theory of actions and habits](../2026-12-paper-theory-actions-habits/index.html)
+:::
+
+::: {.paper-ref}
+**Pérez, O. D., & Dickinson, A. (2020).** A theory of actions and habits: The interaction of rate correlation and contiguity systems in free-operant behavior. *Psychological Review, 127*(6), 945-971. [doi.org/10.1037/rev0000201](https://doi.org/10.1037/rev0000201)
+:::
+
+::: {.blog-post-body}
+
+::: {.significance}
+**Por qué importa.** La psicología y la neurociencia coinciden en que la conducta está controlada por dos sistemas: uno dirigido a metas, que sabe a qué llevan nuestras acciones, y uno habitual, que repite lo que ha sido premiado. Pero ¿qué aprende exactamente cada sistema y cómo se reparten el control? Este artículo da una respuesta precisa y formal, y con un solo modelo explica un conjunto de hallazgos clásicos que las teorías anteriores solo podían explicar por partes.
+:::
+
+## Dos formas de aprender de las recompensas
+
+Piensa en revisar el celular. A veces lo haces porque esperas un mensaje: si supieras que nadie te escribió, no te molestarías. Eso es una **acción dirigida a metas**. Otras veces tomas el celular sin pensar, aunque sepas que no hay nada nuevo. Eso es un **hábito**.
+
+La mayoría de las teorías actuales acepta que existen ambos tipos de control. Nuestro aporte fue especificar qué calcula cada sistema.
+
+```{=html}
+<figure class="paper-figure">
+<svg viewBox="0 0 760 300" role="img" aria-label="Dos sistemas, correlación de tasas y contigüidad, se suman en una fuerza de respuesta total" xmlns="http://www.w3.org/2000/svg" font-family="Inter, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="arr3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5d636e"/></marker>
+  </defs>
+  <style>
+    .ph{font-size:12px;font-weight:600;letter-spacing:.05em}
+    .t{font-size:12.5px;fill:#1d1f23}
+    .m{font-size:11.5px;fill:#5d636e}
+    .q{font-size:13px;fill:#1d1f23;font-style:italic}
+    .box{fill:#ffffff;stroke:#e4e1da}
+    .ln{stroke:#5d636e;stroke-width:1.2;fill:none}
+  </style>
+  <!-- Goal-directed system -->
+  <rect class="box" x="4" y="10" width="330" height="130" rx="6" style="stroke:#1f5f8b"/>
+  <text class="ph" x="20" y="34" fill="#1f5f8b">SISTEMA DIRIGIDO A METAS · CORRELACIÓN DE TASAS</text>
+  <text class="q" x="20" y="62">"Si actúo más, ¿obtengo más?"</text>
+  <text class="m" x="20" y="88">Registra cómo la tasa de la acción y la tasa</text>
+  <text class="m" x="20" y="104">del resultado suben y bajan juntas en la</text>
+  <text class="m" x="20" y="120">experiencia reciente. Sabe qué causa la acción.</text>
+  <!-- Habit system -->
+  <rect class="box" x="4" y="160" width="330" height="130" rx="6" style="stroke:#b4532a"/>
+  <text class="ph" x="20" y="184" fill="#b4532a">SISTEMA DE HÁBITOS · CONTIGÜIDAD</text>
+  <text class="q" x="20" y="212">"A esa respuesta le siguió una recompensa."</text>
+  <text class="m" x="20" y="238">Fortalece una respuesta cada vez que una</text>
+  <text class="m" x="20" y="254">recompensa la sigue de cerca (error de predicción).</text>
+  <text class="m" x="20" y="270">No representa el resultado en sí.</text>
+  <!-- Sum -->
+  <line class="ln" x1="338" y1="75" x2="420" y2="140" marker-end="url(#arr3)"/>
+  <line class="ln" x1="338" y1="225" x2="420" y2="162" marker-end="url(#arr3)"/>
+  <circle cx="440" cy="150" r="20" fill="#e8f0f6" stroke="#1f5f8b"/>
+  <text x="440" y="157" text-anchor="middle" font-size="20" fill="#1f5f8b">+</text>
+  <line class="ln" x1="462" y1="150" x2="520" y2="150" marker-end="url(#arr3)"/>
+  <rect class="box" x="526" y="100" width="230" height="100" rx="6"/>
+  <text class="t" x="542" y="128" font-weight="600">Fuerza de respuesta total</text>
+  <text class="m" x="542" y="150">Ambos aportes se suman.</text>
+  <text class="m" x="542" y="166">Su balance determina cuán</text>
+  <text class="m" x="542" y="182">flexible es la conducta.</text>
+</svg>
+<figcaption>El modelo cooperativo de dos sistemas. Cada sistema aprende algo distinto de la misma experiencia, y sus aportes se suman.</figcaption>
+</figure>
+```
+
+- El **sistema dirigido a metas** registra la **correlación entre la tasa de una acción y la tasa de su resultado**. Si hacer más de algo trae de forma confiable más del resultado, el sistema aprende que la acción causa el resultado, y su aporte depende de cuánto se desea ese resultado en el momento.
+- El **sistema de hábitos** fortalece una respuesta cada vez que una recompensa la sigue de cerca en el tiempo (**contigüidad**), en proporción a cuán sorpresiva fue esa recompensa. No guarda registro de cuál fue la recompensa, y por eso los hábitos persisten cuando la recompensa pierde su valor.
+
+Los aportes de ambos sistemas **se suman** para producir la conducta. Por eso lo llamamos un modelo *cooperativo*: los sistemas no compiten por el control, contribuyen juntos.
+
+## Qué explica la teoría
+
+Uno de los hechos más conocidos sobre los hábitos es que dependen de *cómo* se programan las recompensas.
+
+```{=html}
+<figure class="paper-figure">
+<svg viewBox="0 0 760 220" role="img" aria-label="Programas de razón versus intervalo: tasa de recompensa en función de la tasa de respuesta" xmlns="http://www.w3.org/2000/svg" font-family="Inter, Helvetica, Arial, sans-serif">
+  <style>
+    .t{font-size:12.5px;fill:#1d1f23}
+    .m{font-size:11.5px;fill:#5d636e}
+    .ax{stroke:#5d636e;stroke-width:1.2}
+  </style>
+  <g transform="translate(60,20)">
+    <text class="t" x="0" y="0" font-weight="600">Programa de razón</text>
+    <text class="m" x="0" y="18">Cada respuesta tiene una probabilidad de premio</text>
+    <line class="ax" x1="0" y1="170" x2="260" y2="170"/><line class="ax" x1="0" y1="170" x2="0" y2="40"/>
+    <path d="M0,170 L240,50" stroke="#1f5f8b" stroke-width="2.5" fill="none"/>
+    <text class="m" x="130" y="192" text-anchor="middle">Tasa de respuesta</text>
+    <text class="m" x="-10" y="105" text-anchor="middle" transform="rotate(-90 -10 105)">Tasa de recompensa</text>
+    <text class="m" x="120" y="150">Correlación fuerte</text>
+  </g>
+  <g transform="translate(430,20)">
+    <text class="t" x="0" y="0" font-weight="600">Programa de intervalo</text>
+    <text class="m" x="0" y="18">El premio se habilita tras un tiempo</text>
+    <line class="ax" x1="0" y1="170" x2="260" y2="170"/><line class="ax" x1="0" y1="170" x2="0" y2="40"/>
+    <path d="M0,170 C25,90 60,78 240,74" stroke="#b4532a" stroke-width="2.5" fill="none"/>
+    <text class="m" x="130" y="192" text-anchor="middle">Tasa de respuesta</text>
+    <text class="m" x="-10" y="105" text-anchor="middle" transform="rotate(-90 -10 105)">Tasa de recompensa</text>
+    <text class="m" x="110" y="120">Correlación débil cuando</text>
+    <text class="m" x="110" y="136">la respuesta es moderada</text>
+  </g>
+</svg>
+<figcaption>Funciones de retroalimentación esquemáticas. En programas de razón, actuar más siempre trae más recompensa; en programas de intervalo no, así que el sistema dirigido a metas recibe una señal más débil y los hábitos toman el control con más facilidad.</figcaption>
+</figure>
+```
+
+Con un solo conjunto de supuestos, el modelo da cuenta de:
+
+- **Programas de razón versus intervalo.** Cuando cada respuesta tiene una probabilidad de ser premiada (programas de razón), responder más trae más recompensa, la correlación es fuerte y la conducta sigue dirigida a metas. Cuando las recompensas solo se habilitan después de cierto tiempo (programas de intervalo), responder más casi no cambia la tasa de recompensa, la correlación es débil y la conducta se vuelve habitual antes.
+- **Hábitos tras entrenamiento extenso.** A medida que avanza el entrenamiento y la respuesta se estabiliza en una tasa constante, hay menos variación de la que el sistema dirigido a metas pueda aprender, y el sistema de hábitos gana peso relativo.
+- **Cuándo persiste el control dirigido a metas.** El modelo también explica por qué el control dirigido a metas sobrevive al entrenamiento extenso cuando hay que elegir entre acciones, y por qué reaparece después de la extinción, entre otros fenómenos.
+
+## Por qué es importante
+
+Antes de este artículo, estos hallazgos se explicaban con ideas separadas, o no se explicaban. Un único modelo formal hace predicciones precisas y comprobables. Trabajos posteriores lo han puesto a prueba y extendido: por ejemplo, mostrando que la conducta humana es [sensible a la correlación entre la tasa de respuesta y la tasa de recompensa](https://doi.org/10.3758/s13423-020-01830-8), que [las recompensas demoradas debilitan las acciones dirigidas a metas](https://doi.org/10.1038/s41539-025-00325-2), y que la misma lógica se aplica al control aversivo, tanto a la [evitación](https://doi.org/10.1037/xan0000377) como al [castigo](../2026-12-nota-control-por-valor-del-castigo/index.html). Entender *qué* aprende cada sistema es también un primer paso para entender por qué algunas personas son más propensas a los hábitos que otras.
+
+:::

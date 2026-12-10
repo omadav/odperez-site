@@ -1,0 +1,120 @@
+---
+title: "¿Evitamos las acciones castigadas por lo que causan?"
+description: "Nota sobre Varas, Dickinson y Pérez (2026), Psychonomic Bulletin & Review. La conducta castigada depende de cuán malo es el castigo ahora, igual que la búsqueda de recompensas dirigida a metas."
+author: "Omar David Pérez"
+date: "2026-12-10"
+categories: [Español, Notas de artículos, Acciones y hábitos]
+lang: es
+---
+
+::: {.lang-switch-banner}
+Also available in English: [Do we avoid punished actions because of what they cause?](../2026-12-paper-value-control-of-punishment/index.html)
+:::
+
+::: {.paper-ref}
+**Varas, F. I., Dickinson, A., & Pérez, O. D. (2026).** Value control of punishment. *Psychonomic Bulletin & Review, 33*, 194. [doi.org/10.3758/s13423-026-02965-w](https://doi.org/10.3758/s13423-026-02965-w)
+:::
+
+::: {.blog-post-body}
+
+::: {.significance}
+**Por qué importa.** Toda forma de disuasión, desde el reto de un padre hasta una sanción legal, supone que dejamos de hacer algo porque sabemos a qué lleva esa acción y esa consecuencia nos desagrada. Sorprendentemente, no existía evidencia experimental directa de que la conducta castigada esté controlada por el valor *actual* del castigo. Este artículo entrega esa evidencia.
+:::
+
+## La pregunta, en simple
+
+Hay dos maneras muy distintas en que un castigo podría detener una acción.
+
+La primera es casi mecánica. La acción fue seguida en el pasado por algo desagradable, así que simplemente se inhibe, sin ningún registro de *qué* era eso desagradable. Igual que un hábito, este tipo de supresión se mantendría aunque la consecuencia dejara de ser desagradable.
+
+La segunda es dirigida a metas. El individuo sabe que "presionar esta palanca produce un shock" y decide si presionar preguntándose cuán malo es ese shock ahora. Si el shock se volviera menos desagradable, la acción debería reaparecer.
+
+En la investigación sobre recompensas, los psicólogos distinguen estas dos posibilidades con una prueba simple llamada **revaloración del resultado**. Después del aprendizaje se cambia el valor del resultado sin que la acción esté disponible, y luego se observa si la conducta lo sigue. Si lo hace, la acción estaba controlada por una representación de su resultado. Aplicamos esa misma lógica al castigo.
+
+## Qué hicimos
+
+```{=html}
+<figure class="paper-figure">
+<svg viewBox="0 0 760 300" role="img" aria-label="Cuatro fases del experimento: aprender, castigar, revalorar, prueba" xmlns="http://www.w3.org/2000/svg" font-family="Inter, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="arr1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5d636e"/></marker>
+    <symbol id="bolt" viewBox="0 0 20 30"><path d="M12 0 L2 17 H9 L6 30 L18 11 H11 Z" fill="#b4532a"/></symbol>
+  </defs>
+  <style>
+    .ph{font-size:12px;font-weight:600;fill:#1f5f8b;letter-spacing:.05em}
+    .t{font-size:12.5px;fill:#1d1f23}
+    .m{font-size:11.5px;fill:#5d636e}
+    .box{fill:#ffffff;stroke:#e4e1da}
+    .lev{fill:#e8f0f6;stroke:#1f5f8b;stroke-width:1.2}
+    .food{fill:#c9a227}
+    .ln{stroke:#5d636e;stroke-width:1.2;fill:none}
+  </style>
+
+  <!-- Panel 1 -->
+  <rect class="box" x="4" y="4" width="178" height="292" rx="6"/>
+  <text class="ph" x="18" y="28">1 · APRENDER</text>
+  <text class="m" x="18" y="46">Ambas palancas dan comida</text>
+  <rect class="lev" x="22" y="80" width="56" height="26" rx="4"/><text class="t" x="50" y="97" text-anchor="middle">A</text>
+  <line class="ln" x1="84" y1="93" x2="124" y2="93" marker-end="url(#arr1)"/>
+  <circle class="food" cx="140" cy="93" r="8"/>
+  <rect class="lev" x="22" y="150" width="56" height="26" rx="4"/><text class="t" x="50" y="167" text-anchor="middle">B</text>
+  <line class="ln" x1="84" y1="163" x2="124" y2="163" marker-end="url(#arr1)"/>
+  <circle class="food" cx="140" cy="163" r="8"/>
+  <text class="m" x="18" y="240">Las ratas aprenden a</text>
+  <text class="m" x="18" y="256">presionar ambas palancas.</text>
+
+  <!-- Panel 2 -->
+  <rect class="box" x="194" y="4" width="178" height="292" rx="6"/>
+  <text class="ph" x="208" y="28">2 · CASTIGAR</text>
+  <text class="m" x="208" y="46">La palanca A también da un shock</text>
+  <rect class="lev" x="212" y="80" width="56" height="26" rx="4"/><text class="t" x="240" y="97" text-anchor="middle">A</text>
+  <line class="ln" x1="274" y1="93" x2="304" y2="93" marker-end="url(#arr1)"/>
+  <circle class="food" cx="318" cy="93" r="8"/>
+  <use href="#bolt" x="332" y="80" width="18" height="27"/>
+  <rect class="lev" x="212" y="150" width="56" height="26" rx="4"/><text class="t" x="240" y="167" text-anchor="middle">B</text>
+  <line class="ln" x1="274" y1="163" x2="304" y2="163" marker-end="url(#arr1)"/>
+  <circle class="food" cx="318" cy="163" r="8"/>
+  <text class="m" x="208" y="240">Se suprime la respuesta</text>
+  <text class="m" x="208" y="256">en la palanca A.</text>
+
+  <!-- Panel 3 -->
+  <rect class="box" x="384" y="4" width="178" height="292" rx="6"/>
+  <text class="ph" x="398" y="28">3 · REVALORAR</text>
+  <text class="m" x="398" y="46">Sin palancas</text>
+  <use href="#bolt" x="420" y="112" width="22" height="33"/>
+  <text class="t" x="455" y="136">+</text>
+  <circle class="food" cx="484" cy="130" r="9"/>
+  <text class="m" x="398" y="210">El shock se asocia con comida,</text>
+  <text class="m" x="398" y="226">y se vuelve menos</text>
+  <text class="m" x="398" y="242">aversivo.</text>
+
+  <!-- Panel 4 -->
+  <rect class="box" x="574" y="4" width="182" height="292" rx="6" style="stroke:#1f5f8b"/>
+  <text class="ph" x="588" y="28">4 · PRUEBA</text>
+  <text class="m" x="588" y="46">Sin shock ni comida</text>
+  <rect class="lev" x="592" y="80" width="56" height="26" rx="4"/><text class="t" x="620" y="97" text-anchor="middle">A</text>
+  <text class="t" x="660" y="91">La respuesta</text>
+  <text class="t" x="660" y="106" font-weight="600">se recupera</text>
+  <rect class="lev" x="592" y="150" width="56" height="26" rx="4"/><text class="t" x="620" y="167" text-anchor="middle">B</text>
+  <text class="t" x="660" y="168">Sin cambios</text>
+  <text class="m" x="588" y="224">La supresión dependía del</text>
+  <text class="m" x="588" y="240">valor actual del shock,</text>
+  <text class="m" x="588" y="256">no de su historia.</text>
+</svg>
+<figcaption>Esquema del diseño (no son datos). Revalorar el shock en la fase 3, sin palancas presentes, eliminó la supresión de la palanca castigada en la fase 4.</figcaption>
+</figure>
+```
+
+Primero, las ratas aprendieron a presionar dos palancas para obtener comida. Luego, presionar una de las palancas producía además un shock leve en las patas, mientras la otra palanca seguía sin castigo. Después, sin palancas presentes, hicimos el shock menos aversivo asociándolo con comida. Finalmente, les devolvimos ambas palancas en una prueba sin shocks y sin comida, de modo que cualquier cambio en la conducta solo podía venir de lo que los animales habían aprendido sobre las consecuencias de cada acción.
+
+## Qué encontramos
+
+Revalorar el shock **eliminó selectivamente la supresión de la palanca castigada**. El castigo no era una respuesta fija instalada por los shocks pasados. Dependía de cuán aversivo era el shock al momento de la prueba.
+
+## Por qué es importante
+
+Casi todo lo que sabemos sobre la conducta dirigida a metas viene de la búsqueda de recompensas. Este estudio muestra que evitar acciones castigadas puede organizarse de la misma forma: mediante una representación de lo que la acción causa, ponderada por cuán mala es hoy esa consecuencia. Esto conecta el castigo con la teoría de dos sistemas de acciones y hábitos que hemos desarrollado en otros trabajos ([Pérez y Dickinson, 2020](../2026-12-nota-teoria-acciones-habitos/index.html)), y entrega una herramienta experimental concreta para preguntarse cuándo el castigo es dirigido a metas y cuándo se vuelve habitual.
+
+Para la disuasión cotidiana, el resultado respalda la idea común de que las personas se abstienen de acciones castigadas por lo que esas acciones causan. También implica un corolario menos obvio: si la consecuencia deja de percibirse como costosa, su efecto disuasivo puede desaparecer, aunque la acción haya sido castigada muchas veces antes.
+
+:::

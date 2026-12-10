@@ -3,6 +3,8 @@ title: "Blog"
 subtitle: "Essays and notes on behavioral science, AI, habits, decision making, and public policy (in English and Spanish)."
 listing:
   contents: posts
+  exclude:
+    categories: "Español"
   sort: "date desc"
   type: default
   categories: true

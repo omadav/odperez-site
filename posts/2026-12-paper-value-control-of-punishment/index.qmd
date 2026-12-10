@@ -7,6 +7,10 @@ categories: [English, Paper notes, Actions & Habits]
 lang: en
 ---
 
+::: {.lang-switch-banner}
+También disponible en español: [¿Evitamos las acciones castigadas por lo que causan?](../2026-12-nota-control-por-valor-del-castigo/index.html)
+:::
+
 ::: {.paper-ref}
 **Varas, F. I., Dickinson, A., & Pérez, O. D. (2026).** Value control of punishment. *Psychonomic Bulletin & Review, 33*, 194. [doi.org/10.3758/s13423-026-02965-w](https://doi.org/10.3758/s13423-026-02965-w)
 :::
@@ -109,7 +113,7 @@ Revaluing the shock **selectively abolished the suppression of the punished leve
 
 ## Why this is important
 
-Most of what we know about goal-directed behavior comes from reward seeking. This study shows that avoiding punished actions can be structured in the same way: through a representation of what the action causes, weighed by how bad that consequence currently is. This connects punishment to the dual-system view of actions and habits that we have developed elsewhere ([Pérez & Dickinson, 2020](https://doi.org/10.1037/rev0000201)), and it gives a concrete experimental tool for asking when punishment is goal-directed and when it becomes habitual.
+Most of what we know about goal-directed behavior comes from reward seeking. This study shows that avoiding punished actions can be structured in the same way: through a representation of what the action causes, weighed by how bad that consequence currently is. This connects punishment to the dual-system view of actions and habits that we have developed elsewhere ([Pérez & Dickinson, 2020](../2026-12-paper-theory-actions-habits/index.html)), and it gives a concrete experimental tool for asking when punishment is goal-directed and when it becomes habitual.
 
 For everyday deterrence, the result supports the common assumption that people refrain from punished actions because of what those actions cause. It also implies a less obvious corollary: if the consequence stops being seen as costly, its deterrent effect can disappear, even though the action itself was punished many times before.
 

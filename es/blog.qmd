@@ -1,0 +1,16 @@
+---
+title: "Blog"
+subtitle: "Ensayos, notas sobre mis artículos y reflexiones sobre ciencias del comportamiento, IA, hábitos, toma de decisiones y políticas públicas."
+lang: es
+listing:
+  contents: "../posts/*/index.qmd"
+  include:
+    categories: "Español"
+  sort: "date desc"
+  type: default
+  categories: true
+  sort-ui: false
+  filter-ui: true
+  fields: [date, title, description, categories, reading-time]
+  date-format: "D MMM YYYY"
+---

@@ -16,7 +16,7 @@ Rather than treating preferences and attention as fixed inputs, my work studies 
 
 ### Actions, Habits & Attentional Control
 
-Building on our rate-correlation dual-system theory of actions and habits (*Psychological Review*, 2020), we investigate how reward delays, contingency interventions, and context stability govern the transition between goal-directed and habitual control, and how repetition creates *attentional habits* that filter out relevant information.
+Building on our rate-correlation dual-system theory of actions and habits ([*Psychological Review*, 2020](posts/2026-12-paper-theory-actions-habits/index.html)), we investigate how reward delays, contingency interventions, and context stability govern the transition between goal-directed and habitual control, and how repetition creates *attentional habits* that filter out relevant information.
 :::
 
 ::: {.academic-card}

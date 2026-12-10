@@ -1,0 +1,125 @@
+---
+title: "A theory of actions and habits"
+description: "Paper note on Pérez & Dickinson (2020), Psychological Review. Two learning systems, one asking whether acting more brings more reward and one simply strengthening rewarded responses, work together to produce behavior."
+author: "Omar David Pérez"
+date: "2026-12-10"
+categories: [English, Paper notes, Actions & Habits, Theory]
+lang: en
+---
+
+::: {.lang-switch-banner}
+También disponible en español: [Una teoría de las acciones y los hábitos](../2026-12-nota-teoria-acciones-habitos/index.html)
+:::
+
+::: {.paper-ref}
+**Pérez, O. D., & Dickinson, A. (2020).** A theory of actions and habits: The interaction of rate correlation and contiguity systems in free-operant behavior. *Psychological Review, 127*(6), 945-971. [doi.org/10.1037/rev0000201](https://doi.org/10.1037/rev0000201)
+:::
+
+::: {.blog-post-body}
+
+::: {.significance}
+**Why it matters.** Psychology and neuroscience agree that behavior is controlled by two systems: a goal-directed one that knows what our actions lead to, and a habitual one that repeats what has been rewarded. But what exactly does each system learn, and how do they share control? This paper gives a precise, formal answer, and with a single model it explains a set of classic findings that previous theories could only explain piecemeal.
+:::
+
+## Two ways of learning from rewards
+
+Think of checking your phone. Sometimes you do it because you expect a message: if you knew nobody had written, you would not bother. That is a **goal-directed action**. At other times you pick up the phone without thinking, even when you know there is nothing new. That is a **habit**.
+
+Most current theories accept that both kinds of control exist. Our contribution was to specify what each system computes.
+
+```{=html}
+<figure class="paper-figure">
+<svg viewBox="0 0 760 300" role="img" aria-label="Two systems, rate correlation and contiguity, summate into a total response strength" xmlns="http://www.w3.org/2000/svg" font-family="Inter, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="arr3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5d636e"/></marker>
+  </defs>
+  <style>
+    .ph{font-size:12px;font-weight:600;letter-spacing:.05em}
+    .t{font-size:12.5px;fill:#1d1f23}
+    .m{font-size:11.5px;fill:#5d636e}
+    .q{font-size:13px;fill:#1d1f23;font-style:italic}
+    .box{fill:#ffffff;stroke:#e4e1da}
+    .ln{stroke:#5d636e;stroke-width:1.2;fill:none}
+  </style>
+  <!-- Goal-directed system -->
+  <rect class="box" x="4" y="10" width="330" height="130" rx="6" style="stroke:#1f5f8b"/>
+  <text class="ph" x="20" y="34" fill="#1f5f8b">GOAL-DIRECTED SYSTEM · RATE CORRELATION</text>
+  <text class="q" x="20" y="62">"When I act more, do I get more?"</text>
+  <text class="m" x="20" y="88">Tracks how the rate of the action and the rate</text>
+  <text class="m" x="20" y="104">of the outcome go up and down together over</text>
+  <text class="m" x="20" y="120">recent experience. Knows what the action causes.</text>
+  <!-- Habit system -->
+  <rect class="box" x="4" y="160" width="330" height="130" rx="6" style="stroke:#b4532a"/>
+  <text class="ph" x="20" y="184" fill="#b4532a">HABIT SYSTEM · CONTIGUITY</text>
+  <text class="q" x="20" y="212">"That response was just followed by a reward."</text>
+  <text class="m" x="20" y="238">Strengthens a response each time a reward</text>
+  <text class="m" x="20" y="254">follows it closely, driven by prediction errors.</text>
+  <text class="m" x="20" y="270">Does not represent the outcome itself.</text>
+  <!-- Sum -->
+  <line class="ln" x1="338" y1="75" x2="420" y2="140" marker-end="url(#arr3)"/>
+  <line class="ln" x1="338" y1="225" x2="420" y2="162" marker-end="url(#arr3)"/>
+  <circle cx="440" cy="150" r="20" fill="#e8f0f6" stroke="#1f5f8b"/>
+  <text x="440" y="157" text-anchor="middle" font-size="20" fill="#1f5f8b">+</text>
+  <line class="ln" x1="462" y1="150" x2="520" y2="150" marker-end="url(#arr3)"/>
+  <rect class="box" x="526" y="100" width="230" height="100" rx="6"/>
+  <text class="t" x="542" y="128" font-weight="600">Total response strength</text>
+  <text class="m" x="542" y="150">The two outputs add up.</text>
+  <text class="m" x="542" y="166">Their balance determines how</text>
+  <text class="m" x="542" y="182">flexible behavior is.</text>
+</svg>
+<figcaption>The cooperative dual-system model. Each system learns something different from the same experience, and their outputs summate.</figcaption>
+</figure>
+```
+
+- The **goal-directed system** tracks the **correlation between the rate of an action and the rate of its outcome**. If doing more of something reliably brings more of the outcome, the system learns that the action causes the outcome, and its contribution depends on how much the outcome is currently wanted.
+- The **habit system** strengthens a response whenever a reward follows it closely in time (**contiguity**), in proportion to how surprising that reward was. It does not keep a record of what the reward was, which is why habits persist when the reward loses its value.
+
+The outputs of the two systems **add up** to produce behavior. This is why we call it a *cooperative* model: the systems do not compete for control, they contribute together.
+
+## What the theory explains
+
+One of the best-known facts about habits is that they depend on *how* rewards are scheduled.
+
+```{=html}
+<figure class="paper-figure">
+<svg viewBox="0 0 760 220" role="img" aria-label="Ratio versus interval schedules: reward rate as a function of response rate" xmlns="http://www.w3.org/2000/svg" font-family="Inter, Helvetica, Arial, sans-serif">
+  <style>
+    .t{font-size:12.5px;fill:#1d1f23}
+    .m{font-size:11.5px;fill:#5d636e}
+    .ax{stroke:#5d636e;stroke-width:1.2}
+  </style>
+  <g transform="translate(60,20)">
+    <text class="t" x="0" y="0" font-weight="600">Ratio schedule</text>
+    <text class="m" x="0" y="18">Each response has a chance of reward</text>
+    <line class="ax" x1="0" y1="170" x2="260" y2="170"/><line class="ax" x1="0" y1="170" x2="0" y2="40"/>
+    <path d="M0,170 L240,50" stroke="#1f5f8b" stroke-width="2.5" fill="none"/>
+    <text class="m" x="130" y="192" text-anchor="middle">Response rate</text>
+    <text class="m" x="-10" y="105" text-anchor="middle" transform="rotate(-90 -10 105)">Reward rate</text>
+    <text class="m" x="120" y="150">Strong correlation</text>
+  </g>
+  <g transform="translate(430,20)">
+    <text class="t" x="0" y="0" font-weight="600">Interval schedule</text>
+    <text class="m" x="0" y="18">A reward becomes available after a time</text>
+    <line class="ax" x1="0" y1="170" x2="260" y2="170"/><line class="ax" x1="0" y1="170" x2="0" y2="40"/>
+    <path d="M0,170 C25,90 60,78 240,74" stroke="#b4532a" stroke-width="2.5" fill="none"/>
+    <text class="m" x="130" y="192" text-anchor="middle">Response rate</text>
+    <text class="m" x="-10" y="105" text-anchor="middle" transform="rotate(-90 -10 105)">Reward rate</text>
+    <text class="m" x="110" y="120">Weak correlation once</text>
+    <text class="m" x="110" y="136">responding is moderate</text>
+  </g>
+</svg>
+<figcaption>Schematic feedback functions. On ratio schedules, acting more always brings more reward; on interval schedules it does not, so the goal-directed system receives a weaker signal and habits take over more easily.</figcaption>
+</figure>
+```
+
+With a single set of assumptions, the model accounts for:
+
+- **Ratio versus interval schedules.** When each response has a chance of being rewarded (ratio schedules), responding more brings more reward, so the correlation is strong and behavior stays goal-directed. When rewards become available only after some time has passed (interval schedules), responding more barely changes the reward rate, the correlation is weak, and behavior becomes habitual sooner.
+- **Habits after extended training.** As training goes on and responding settles into a steady rate, there is less variation for the goal-directed system to learn from, and the habit system gains relative weight.
+- **When goal-directed control persists.** The model also explains why goal-directed control survives extended training when there is a choice between actions, and why it is seen again after extinction, among other phenomena.
+
+## Why this is important
+
+Before this paper, these findings were explained by separate ideas, or not at all. A single formal model makes precise, testable predictions. Later work has tested and extended it: for example, showing that human behavior is [sensitive to the correlation between response rate and reward rate](https://doi.org/10.3758/s13423-020-01830-8), that [reward delays weaken goal-directed actions](https://doi.org/10.1038/s41539-025-00325-2), and that the same logic applies to aversive control, both [avoidance](https://doi.org/10.1037/xan0000377) and [punishment](../2026-12-paper-value-control-of-punishment/index.html). Understanding *what* each system learns is also a first step towards understanding why some people are more prone to habits than others.
+
+:::

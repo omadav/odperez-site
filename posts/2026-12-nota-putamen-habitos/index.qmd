@@ -1,0 +1,139 @@
+---
+title: "Detectar un hábito en el cerebro antes de que aparezca en la conducta"
+description: "Nota sobre Johri et al. (2026), Current Biology. En una tarea con fichas en vez de comida, con el mismo entrenamiento algunas personas se volvieron habituales y otras siguieron dirigidas a metas. La actividad del putamen posterior izquierdo durante el aprendizaje predice quién es quién."
+author: "Omar David Pérez"
+date: "2026-12-10"
+categories: [Español, Notas de artículos, Acciones y hábitos, Neurociencia]
+lang: es
+---
+
+::: {.lang-switch-banner}
+Also available in English: [Spotting a habit in the brain before it shows in behavior](../2026-12-paper-putamen-habits/index.html)
+:::
+
+::: {.paper-ref}
+**Johri, A., Kluen, L., Gera, R., Man, V., Pérez, O. D., Simon, J. P., Ding, W., Fransen, A., & O'Doherty, J. P. (2026).** Distributed activity in the human posterior putamen distinguishes goal-directed from habitual control. *Current Biology*. [doi.org/10.1016/j.cub.2026.10.076](https://doi.org/10.1016/j.cub.2026.10.076) · [Preprint de acceso libre](https://doi.org/10.1101/2025.11.26.690863)
+:::
+
+::: {.blog-post-body}
+
+::: {.significance}
+**Por qué importa.** ¿Por qué algunas personas caen rápidamente en hábitos mientras otras siguen actuando con flexibilidad, incluso después de exactamente la misma experiencia? Diseñamos una tarea en que las personas ganaban **fichas en lugar de recompensas primarias** como la comida, y aun así encontramos personas claramente habituales y claramente dirigidas a metas. Con neuroimagen en 199 personas, mostramos que los patrones de actividad en una región pequeña, el putamen posterior izquierdo, registrados mientras las personas todavía están aprendiendo, predicen quién se comportará después de manera habitual. La predicción se mantuvo en un segundo grupo independiente que incluía pacientes psiquiátricos, lo que convierte a esta región en un marcador candidato de la tendencia de una persona a formar hábitos.
+:::
+
+## Metas versus hábitos
+
+Gran parte de lo que hacemos está **dirigido a metas**: actuamos porque queremos el resultado, y dejamos de hacerlo cuando ya no lo queremos. Otras acciones son **hábitos**: las gatilla la situación y continúan aunque el resultado haya perdido su atractivo.
+
+La forma estándar de distinguirlas es una **prueba de devaluación del resultado**. Primero las personas aprenden a realizar acciones que entregan distintas recompensas. Luego una de las recompensas se vuelve menos deseable. Clásicamente, las recompensas son reforzadores primarios, como un snack que luego las personas comen hasta que ya no lo quieren. Una persona dirigida a metas deja de trabajar por la recompensa devaluada. Una persona habitual sigue respondiendo igual que antes.
+
+## El desafío
+
+Estudiar hábitos en humanos ha sido sorprendentemente difícil. En muchos experimentos las personas siguen dirigidas a metas incluso después de mucho entrenamiento, así que es difícil diseñar una tarea en que los hábitos aparezcan de forma confiable. Además, la mayoría de los estudios en humanos ha usado reforzadores primarios como la comida, que son difíciles de entregar y devaluar dentro de un resonador, y cuyo valor depende de cuánta hambre tenga cada persona.
+
+Nuestra tarea **no usó reforzadores primarios**: los participantes trabajaban por **fichas**, y la devaluación se aplicaba a las fichas. Aun así, **con una cantidad fija de entrenamiento, las personas se dividieron en dos subgrupos**: algunas muy dirigidas a metas y otras muy habituales. Esto muestra que los hábitos se pueden estudiar con recompensas abstractas o secundarias, mucho más cercanas al dinero, los puntos y las notificaciones que mueven la conducta cotidiana. En lugar de intentar forzar hábitos con más entrenamiento, aprovechamos estas diferencias naturales entre personas.
+
+## Qué hicimos
+
+```{=html}
+<figure class="paper-figure">
+<svg viewBox="0 0 760 330" role="img" aria-label="Etapas del estudio: aprendizaje en el resonador, prueba de devaluación y un clasificador entrenado con la actividad del putamen posterior" xmlns="http://www.w3.org/2000/svg" font-family="Inter, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="arr2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5d636e"/></marker>
+  </defs>
+  <style>
+    .ph{font-size:12px;font-weight:600;fill:#1f5f8b;letter-spacing:.05em}
+    .t{font-size:12.5px;fill:#1d1f23}
+    .m{font-size:11.5px;fill:#5d636e}
+    .box{fill:#ffffff;stroke:#e4e1da}
+    .ln{stroke:#5d636e;stroke-width:1.2;fill:none}
+    .gd{fill:#1f5f8b}
+    .hb{fill:#b4532a}
+  </style>
+
+  <!-- Panel 1: learning in scanner -->
+  <rect class="box" x="4" y="4" width="236" height="322" rx="6"/>
+  <text class="ph" x="18" y="28">1 · APRENDER (fMRI)</text>
+  <text class="m" x="18" y="46">Las acciones ganan fichas, no comida</text>
+  <!-- schematic brain, axial view -->
+  <g transform="translate(122,150)">
+    <ellipse cx="0" cy="0" rx="78" ry="92" fill="#f4f2ec" stroke="#c9c4b8"/>
+    <line x1="0" y1="-90" x2="0" y2="90" stroke="#d8d3c7"/>
+    <ellipse cx="-30" cy="0" rx="13" ry="30" fill="#e8f0f6" stroke="#9db7cc"/>
+    <ellipse cx="30" cy="0" rx="13" ry="30" fill="#e8f0f6" stroke="#9db7cc"/>
+    <ellipse cx="-30" cy="17" rx="11" ry="12" fill="#1f5f8b" opacity="0.85"/>
+    <text class="m" x="0" y="-70" text-anchor="middle">frente</text>
+    <text class="m" x="0" y="82" text-anchor="middle">atrás</text>
+  </g>
+  <line class="ln" x1="80" y1="250" x2="88" y2="172"/>
+  <text class="t" x="18" y="270" font-weight="600">Putamen posterior izquierdo</text>
+  <text class="m" x="18" y="288">Asociado a hábitos en la versión</text>
+  <text class="m" x="18" y="304">original de esta tarea (2009).</text>
+
+  <!-- Panel 2: devaluation test -->
+  <rect class="box" x="262" y="4" width="236" height="322" rx="6"/>
+  <text class="ph" x="276" y="28">2 · PRUEBA DE DEVALUACIÓN</text>
+  <text class="m" x="276" y="46">Un tipo de ficha se devalúa</text>
+  <text class="t" x="276" y="92" font-weight="600">Dirigido a metas</text>
+  <text class="m" x="276" y="110">Deja de trabajar por la</text>
+  <text class="m" x="276" y="126">ficha devaluada</text>
+  <g transform="translate(412,78)">
+    <rect x="0" y="40" width="22" height="10" class="gd" opacity="0.35"/>
+    <rect x="30" y="8" width="22" height="42" class="gd"/>
+    <line x1="-4" y1="50" x2="58" y2="50" stroke="#c9c4b8"/>
+  </g>
+  <text class="t" x="276" y="196" font-weight="600">Habitual</text>
+  <text class="m" x="276" y="214">Sigue respondiendo</text>
+  <text class="m" x="276" y="230">igual que antes</text>
+  <g transform="translate(412,182)">
+    <rect x="0" y="12" width="22" height="38" class="hb" opacity="0.35"/>
+    <rect x="30" y="10" width="22" height="40" class="hb"/>
+    <line x1="-4" y1="50" x2="58" y2="50" stroke="#c9c4b8"/>
+  </g>
+  <text class="m" x="404" y="246">devaluada</text>
+  <text class="m" x="404" y="262">vs. valorada</text>
+  <text class="m" x="276" y="300">Esquema, no son datos.</text>
+
+  <!-- Panel 3: classifier -->
+  <rect class="box" x="520" y="4" width="236" height="322" rx="6" style="stroke:#1f5f8b"/>
+  <text class="ph" x="534" y="28">3 · PREDECIR</text>
+  <text class="m" x="534" y="46">Clasificador de machine learning</text>
+  <g transform="translate(546,70)">
+    <g fill="#1f5f8b">
+      <rect x="0" y="0" width="12" height="12" opacity=".9"/><rect x="14" y="0" width="12" height="12" opacity=".3"/><rect x="28" y="0" width="12" height="12" opacity=".6"/><rect x="42" y="0" width="12" height="12" opacity=".2"/>
+      <rect x="0" y="14" width="12" height="12" opacity=".4"/><rect x="14" y="14" width="12" height="12" opacity=".8"/><rect x="28" y="14" width="12" height="12" opacity=".25"/><rect x="42" y="14" width="12" height="12" opacity=".7"/>
+      <rect x="0" y="28" width="12" height="12" opacity=".6"/><rect x="14" y="28" width="12" height="12" opacity=".2"/><rect x="28" y="28" width="12" height="12" opacity=".9"/><rect x="42" y="28" width="12" height="12" opacity=".5"/>
+    </g>
+  </g>
+  <text class="m" x="612" y="82">Patrón de actividad</text>
+  <text class="m" x="612" y="98">durante el aprendizaje</text>
+  <line class="ln" x1="574" y1="120" x2="574" y2="150" marker-end="url(#arr2)"/>
+  <rect x="534" y="156" width="208" height="34" rx="4" fill="#e8f0f6"/>
+  <text class="t" x="638" y="178" text-anchor="middle">¿Dirigido a metas o habitual?</text>
+  <line class="ln" x1="574" y1="196" x2="574" y2="222" marker-end="url(#arr2)"/>
+  <text class="t" x="534" y="244" font-weight="600">Probado en personas nuevas</text>
+  <text class="m" x="534" y="262">Un grupo independiente de adultos</text>
+  <text class="m" x="534" y="278">sanos y pacientes psiquiátricos.</text>
+  <text class="m" x="534" y="300">La predicción llega antes de</text>
+  <text class="m" x="534" y="316">que se exprese la conducta.</text>
+</svg>
+<figcaption>Esquema del estudio. El cerebro y las barras son solo ilustrativos.</figcaption>
+</figure>
+```
+
+Los participantes aprendieron a realizar acciones que entregaban fichas mientras registrábamos su actividad cerebral con resonancia magnética funcional. Todos recibieron la misma cantidad de entrenamiento y luego hicieron una prueba de devaluación. Su conducta en esa prueba nos dijo quién era dirigido a metas y quién era habitual.
+
+Luego entrenamos un clasificador de machine learning con los patrones de actividad del **putamen posterior**, una región que la versión original de este experimento ([Tricomi, Balleine y O'Doherty, 2009](https://doi.org/10.1111/j.1460-9568.2009.06796.x)) ya había asociado a los hábitos. La pregunta era si esos patrones, registrados *durante el aprendizaje*, podían distinguir a ambos tipos de personas. Finalmente, probamos el clasificador en personas que nunca había visto: un grupo distinto de adultos sanos y de pacientes con diversos diagnósticos psiquiátricos.
+
+## Qué encontramos
+
+- Los patrones de actividad en el **putamen posterior izquierdo** durante el aprendizaje inicial predijeron la estrategia de cada persona en la prueba de devaluación posterior.
+- La predicción **se generalizó a un grupo nuevo**, que incluía pacientes psiquiátricos.
+- Fue **específica del putamen posterior**: otras regiones no contenían la misma información.
+- La señal estaba presente **antes** de que la estrategia apareciera en la conducta, lo que la convierte en un marcador prospectivo y no solo descriptivo.
+
+## Por qué es importante
+
+Se piensa que las diferencias en la facilidad con que las personas forman hábitos son relevantes para condiciones como las adicciones y los trastornos compulsivos. Un marcador cerebral que se puede medir durante el aprendizaje, y que funciona en personas con las que no fue entrenado, abre la puerta a estudiar quién es propenso a los hábitos y por qué, y eventualmente a evaluar si este marcador tiene valor clínico.
+
+:::

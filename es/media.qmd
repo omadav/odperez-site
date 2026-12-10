@@ -1,0 +1,122 @@
+---
+title: "Medios, divulgación y charlas"
+subtitle: "Columnas, entrevistas en radio y televisión, y presentaciones en congresos sobre ciencias del comportamiento, hábitos y toma de decisiones."
+lang: es
+---
+
+## Entrevistas en radio, televisión y podcasts
+
+::: {.media-item}
+[oct 2026]{.media-date}
+<div>
+<span class="media-outlet">Radio Concierto</span>
+<div class="media-title"><a href="https://www.concierto.cl/2026/10/por-que-es-imposible-resistirse-al-cyber-monday-2026-un-neurocientifico-explica-la-trampa-del-cerebro-ante-las-ofertas/" target="_blank">¿Por qué es imposible resistirse al Cyber Monday 2026? Un neurocientífico explica la trampa del cerebro ante las ofertas</a></div>
+</div>
+:::
+
+::: {.media-item}
+[sep 2026]{.media-date}
+<div>
+<span class="media-outlet">Rock &amp; Pop FM</span>
+<div class="media-title"><a href="https://www.youtube.com/live/pfihXuzZkCw?t=5999s" target="_blank">Safari Rock &amp; Pop: Entrevista sobre neurociencia, hábitos y toma de decisiones</a></div>
+</div>
+:::
+
+::: {.media-item}
+[2026]{.media-date}
+<div>
+<span class="media-outlet">Radio Agricultura · Agricultura TV</span>
+<div class="media-title"><a href="https://www.youtube.com/live/mwRhKLLBzbo?si=RQGagoH45wQXdrxO" target="_blank">Llegó la hora: Entrevista en Agricultura TV</a></div>
+</div>
+:::
+
+::: {.media-item}
+[mar 2025]{.media-date}
+<div>
+<span class="media-outlet">La Metro TV</span>
+<div class="media-title"><a href="https://www.youtube.com/live/7cfBl-GL6ys?t=4067s" target="_blank">Desayuno de Campeones: 5 hábitos diarios que la ciencia recomienda para una vida feliz</a></div>
+</div>
+:::
+
+::: {.media-item}
+[2025]{.media-date}
+<div>
+<span class="media-outlet">Universidad de Chile Podcast</span>
+<div class="media-title"><a href="https://open.spotify.com/episode/6f2TygEf0fbJKW9ZVoox8V" target="_blank">Efecto de las redes sociales en los hábitos de consumo</a></div>
+</div>
+:::
+
+::: {.media-item}
+[ene 2025]{.media-date}
+<div>
+<span class="media-outlet">Cooperativa Ciencia</span>
+<div class="media-title"><a href="https://www.youtube.com/watch?v=uxZ_G5y9SHg" target="_blank">¿Qué es la Economía del Comportamiento?</a></div>
+</div>
+:::
+
+## Columnas y artículos de prensa
+
+::: {.media-item}
+[mar 2025]{.media-date}
+<div>
+<span class="media-outlet">El Mostrador · BioBioChile · UChile</span>
+<div class="media-title"><a href="https://www.elmostrador.cl/agenda-pais/agenda-social/2025/03/20/cinco-habitos-diarios-que-la-ciencia-recomienda-para-una-vida-mas-feliz/" target="_blank">Cinco hábitos diarios que la ciencia recomienda para una vida más feliz</a></div>
+</div>
+:::
+
+::: {.media-item}
+[mar 2025]{.media-date}
+<div>
+<span class="media-outlet">El Mostrador</span>
+<div class="media-title"><a href="https://www.elmostrador.cl/noticias/opinion/columnas/2025/03/13/relajate-o-haras-las-cosas-mal/" target="_blank">¡Relájate! (O harás las cosas mal)</a></div>
+</div>
+:::
+
+::: {.media-item}
+[2025]{.media-date}
+<div>
+<span class="media-outlet">Diario Estrategia</span>
+<div class="media-title"><a href="https://www.diarioestrategia.cl/texto-diario/mostrar/5223291/mente-apostadores" target="_blank">En la mente de los apostadores</a></div>
+</div>
+:::
+
+::: {.media-item}
+[sep 2024]{.media-date}
+<div>
+<span class="media-outlet">La Segunda</span>
+<div class="media-title"><a href="https://www.dii.uchile.cl/wp-content/uploads/2024/09/29-LA-SEGUNDA-Sesgos-en-decisiones-financieras.pdf" target="_blank">Sesgos en decisiones financieras</a></div>
+</div>
+:::
+
+::: {.media-item}
+[sep 2024]{.media-date}
+<div>
+<span class="media-outlet">El Mostrador</span>
+<div class="media-title"><a href="https://www.elmostrador.cl/noticias/opinion/columnas/2024/09/21/por-que-seguimos-haciendo-lo-mismo-el-papel-de-los-habitos-en-nuestras-decisiones/" target="_blank">¿Por qué seguimos haciendo lo mismo? El papel de los hábitos en nuestras decisiones</a></div>
+</div>
+:::
+
+::: {.media-item}
+[jun 2024]{.media-date}
+<div>
+<span class="media-outlet">América Retail</span>
+<div class="media-title"><a href="https://americaretail-malls.com/secciones/marketing/neuroeconomia-descubriendo-los-secretos-de-la-toma-de-decisiones/" target="_blank">Neuroeconomía: Descubriendo los Secretos de la Toma de Decisiones</a></div>
+</div>
+:::
+
+::: {.media-item}
+[may 2024]{.media-date}
+<div>
+<span class="media-outlet">Diario Financiero</span>
+<div class="media-title"><a href="https://www.dii.uchile.cl/wp-content/uploads/2024/05/07-DIARIO-FINANCIERO-Nuestros-datos-cerebrales-al-mercado.pdf" target="_blank">Nuestros datos cerebrales al mercado</a></div>
+</div>
+:::
+
+## Presentaciones en congresos
+
+- **2025** · *Attentional Habits: How repetition shifts attention from rational to heuristic* (con S. Muñoz y B. Henríquez-Jara). IMEBESS, European University of Valencia, Spain; Workshop in Management Science, Santa Cruz, Chile.
+- **2025** · *Attention Decay and Manipulation in a Large Transport Mode Choice Experiment* (con S. Muñoz y B. Henríquez-Jara). Sociedad Chilena de Transporte (SOCHITRAN), Santiago, Chile.
+- **2024** · *Habits hinder exploration in transportation behavior* (con M. Munizaga, A. Guevara y B. Henríquez-Jara). Associative Learning Symposium, Cardiff University, Wales; Workshop in Management Science, Puerto Varas; SOCHITRAN, Valparaíso.
+- **2023** · *Habits hinder exploration of new and better alternatives: an experimental study on transportation behavior*. Subjective Probability, Utility and Decision Making (SPUDM), Vienna, Austria.
+- **2020** · *Habitual behavior in humans can be experimentally induced by varying the length of training*. Society for Neuroeconomics Conference.
+- **2020** · *Sub-sampling of cues in associative learning*. Expectation, Perception and Cognition Workshop, UNSW, Sydney, Australia.

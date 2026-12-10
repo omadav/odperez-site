@@ -15,6 +15,60 @@ toc: false
   <input id="pub-search" class="pub-search" type="search" placeholder="Filter by title, author, journal, year..." aria-label="Search publications" />
 </div>
 
+<section class="pub-section pub-selected" data-section="selected">
+<h2>Selected publications</h2>
+<p class="pub-section-note">Key papers, each with a short note explaining why it matters.</p>
+<div class="pub-item" data-cat="selected" data-search="2026 distributed activity in the human posterior putamen distinguishes goal-directed from habitual control johri, anisha and kluen, lisa and gera, rani and man, vincent and perez, omar and simon, jonathan p and ding, weilun and fransen, aniek and o&#x27;doherty, john p current biology journal article">
+  <span class="pub-year-badge">2026</span>
+  <span class="pub-type-badge">Journal Article</span>
+  <div class="pub-title">Distributed activity in the human posterior putamen distinguishes goal-directed from habitual control</div>
+  <div class="pub-authors">Johri, A., Kluen, L., Gera, R., Man, V., <strong>Perez, O.</strong>, Simon, J. P., Ding, W., Fransen, A., &amp; O&#x27;Doherty, J. P.</div>
+  <div class="pub-venue">Current Biology</div>
+  <div class="pub-actions"><a class="pub-btn pub-note-btn" href="posts/2026-12-paper-putamen-habits/index.html">Why it matters</a><a class="pub-btn" href="https://doi.org/10.1016/j.cub.2026.10.076" target="_blank">DOI</a><button class="pub-btn" type="button" onclick="toggleBib('sel-bib-23')">BibTeX</button></div>
+  <pre id="sel-bib-23" class="pub-bibtex">@article{johri2026putamen,
+  title={Distributed activity in the human posterior putamen distinguishes goal-directed from habitual control},
+  author={Johri, Anisha and Kluen, Lisa and Gera, Rani and Man, Vincent and Perez, Omar and Simon, Jonathan P and Ding, Weilun and Fransen, Aniek and O&#x27;Doherty, John P},
+  journal={Current Biology},
+  year={2026},
+  doi={10.1016/j.cub.2026.10.076}
+}</pre>
+</div><div class="pub-item" data-cat="selected" data-search="2026 value control of punishment varas, felipe i. and dickinson, anthony and perez, omar d psychonomic bulletin &amp; review, 33, 194 journal article">
+  <span class="pub-year-badge">2026</span>
+  <span class="pub-type-badge">Journal Article</span>
+  <div class="pub-title">Value control of punishment</div>
+  <div class="pub-authors">Varas, F. I., Dickinson, A., &amp; <strong>Perez, O. D.</strong></div>
+  <div class="pub-venue">Psychonomic Bulletin &amp; Review, 33, 194</div>
+  <div class="pub-actions"><a class="pub-btn pub-note-btn" href="posts/2026-12-paper-value-control-of-punishment/index.html">Why it matters</a><a class="pub-btn" href="https://doi.org/10.3758/s13423-026-02965-w" target="_blank">DOI</a><button class="pub-btn" type="button" onclick="toggleBib('sel-bib-2')">BibTeX</button></div>
+  <pre id="sel-bib-2" class="pub-bibtex">@article{varas2026punishment,
+  title={Value control of punishment},
+  author={Varas, Felipe I. and Dickinson, Anthony and Perez, Omar D},
+  journal={Psychonomic Bulletin \&amp; Review},
+  volume={33},
+  pages={194},
+  year={2026},
+  doi={10.3758/s13423-026-02965-w}
+}</pre>
+</div><div class="pub-item" data-cat="selected" data-search="2020 a theory of actions and habits: the interaction of rate correlation and contiguity systems in free-operant behavior. perez, omar d and dickinson, anthony psychological review, 127(6), 945 journal article">
+  <span class="pub-year-badge">2020</span>
+  <span class="pub-type-badge">Journal Article</span>
+  <div class="pub-title">A theory of actions and habits: The interaction of rate correlation and contiguity systems in free-operant behavior</div>
+  <div class="pub-authors"><strong>Perez, O. D.</strong> &amp; Dickinson, A.</div>
+  <div class="pub-venue">Psychological Review, 127(6), 945-971</div>
+  <div class="pub-actions"><a class="pub-btn pub-note-btn" href="posts/2026-12-paper-theory-actions-habits/index.html">Why it matters</a><a class="pub-btn" href="https://doi.org/10.1037/rev0000201" target="_blank">DOI</a><button class="pub-btn" type="button" onclick="toggleBib('sel-bib-15')">BibTeX</button></div>
+  <pre id="sel-bib-15" class="pub-bibtex">@article{perez2020theory,
+  title={A theory of actions and habits: The interaction of rate correlation and contiguity systems in free-operant behavior.},
+  author={Perez, Omar D and Dickinson, Anthony},
+  journal={Psychological review},
+  volume={127},
+  number={6},
+  pages={945},
+  year={2020},
+  publisher={American Psychological Association},
+  doi={10.1037/rev0000201}
+}</pre>
+</div>
+</section>
+<h2 class="pub-full-list">Full list</h2>
 <section class="pub-section" data-section="journal">
 <h2>Peer-Reviewed Journal Articles</h2>
 <div class="pub-item" data-cat="journal" data-search="2026 distributed activity in the human posterior putamen distinguishes goal-directed from habitual control johri, anisha and kluen, lisa and gera, rani and man, vincent and perez, omar and simon, jonathan p and ding, weilun and fransen, aniek and o&#x27;doherty, john p current biology journal article">
@@ -129,14 +183,17 @@ toc: false
   <span class="pub-type-badge">Journal Article</span>
   <div class="pub-title">Dual-system free-operant avoidance: extension of a theory</div>
   <div class="pub-authors"><strong>Perez, O. D.</strong> &amp; Dickinson, A.</div>
-  <div class="pub-venue">Journal of Experimental Psychology: Animal Learning and Cognition</div>
-  <div class="pub-actions"><a class="pub-btn" href="https://doi.org/10.1101/2023.05.24.542134" target="_blank">DOI</a><button class="pub-btn" type="button" onclick="toggleBib('bib-8')">BibTeX</button></div>
+  <div class="pub-venue">Journal of Experimental Psychology: Animal Learning and Cognition, 50(3), 225-234</div>
+  <div class="pub-actions"><a class="pub-btn" href="https://doi.org/10.1037/xan0000377" target="_blank">DOI</a><button class="pub-btn" type="button" onclick="toggleBib('bib-8')">BibTeX</button></div>
   <pre id="bib-8" class="pub-bibtex">@article{perezdickinson,
   title={Dual-system free-operant avoidance: extension of a theory},
   author={Perez, Omar D and Dickinson, Anthony},
   year={2024},
   journal={Journal of Experimental Psychology: Animal Learning and Cognition},
-  doi={10.1101/2023.05.24.542134}
+  volume={50},
+  number={3},
+  pages={225--234},
+  doi={10.1037/xan0000377}
 }</pre>
 </div><div class="pub-item" data-cat="journal" data-search="2023 why is the rescorla-wagner model so influential? soto, fabian a and vogel, edgar h and uribe-bahamonde, y and perez, omar d neurobiology of learning and memory, 204, 107794 journal article">
   <span class="pub-year-badge">2023</span>
@@ -237,8 +294,8 @@ toc: false
   <span class="pub-type-badge">Journal Article</span>
   <div class="pub-title">A theory of actions and habits: The interaction of rate correlation and contiguity systems in free-operant behavior</div>
   <div class="pub-authors"><strong>Perez, O. D.</strong> &amp; Dickinson, A.</div>
-  <div class="pub-venue">Psychological review, 127(6), 945</div>
-  <div class="pub-actions"><a class="pub-btn" href="https://doi.org/10.1037/rev0000201" target="_blank">DOI</a><button class="pub-btn" type="button" onclick="toggleBib('bib-15')">BibTeX</button></div>
+  <div class="pub-venue">Psychological Review, 127(6), 945-971</div>
+  <div class="pub-actions"><a class="pub-btn pub-note-btn" href="posts/2026-12-paper-theory-actions-habits/index.html">Why it matters</a><a class="pub-btn" href="https://doi.org/10.1037/rev0000201" target="_blank">DOI</a><button class="pub-btn" type="button" onclick="toggleBib('bib-15')">BibTeX</button></div>
   <pre id="bib-15" class="pub-bibtex">@article{perez2020theory,
   title={A theory of actions and habits: The interaction of rate correlation and contiguity systems in free-operant behavior.},
   author={Perez, Omar D and Dickinson, Anthony},

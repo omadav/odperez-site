@@ -20,6 +20,9 @@
 
 
 
+<div class="lang-switch-banner">
+<p>También disponible en español: <a href="../2026-12-nota-control-por-valor-del-castigo/index.html">¿Evitamos las acciones castigadas por lo que causan?</a></p>
+</div>
 <div class="paper-ref">
 <p><strong>Varas, F. I., Dickinson, A., &amp; Pérez, O. D. (2026).</strong> Value control of punishment. <em>Psychonomic Bulletin &amp; Review, 33</em>, 194. <a href="https://doi.org/10.3758/s13423-026-02965-w">doi.org/10.3758/s13423-026-02965-w</a></p>
 </div>
@@ -113,7 +116,7 @@
 </section>
 <section id="why-this-is-important" class="level2">
 <h2 class="anchored" data-anchor-id="why-this-is-important">Why this is important</h2>
-<p>Most of what we know about goal-directed behavior comes from reward seeking. This study shows that avoiding punished actions can be structured in the same way: through a representation of what the action causes, weighed by how bad that consequence currently is. This connects punishment to the dual-system view of actions and habits that we have developed elsewhere (<a href="https://doi.org/10.1037/rev0000201">Pérez &amp; Dickinson, 2020</a>), and it gives a concrete experimental tool for asking when punishment is goal-directed and when it becomes habitual.</p>
+<p>Most of what we know about goal-directed behavior comes from reward seeking. This study shows that avoiding punished actions can be structured in the same way: through a representation of what the action causes, weighed by how bad that consequence currently is. This connects punishment to the dual-system view of actions and habits that we have developed elsewhere (<a href="../2026-12-paper-theory-actions-habits/index.html">Pérez &amp; Dickinson, 2020</a>), and it gives a concrete experimental tool for asking when punishment is goal-directed and when it becomes habitual.</p>
 <p>For everyday deterrence, the result supports the common assumption that people refrain from punished actions because of what those actions cause. It also implies a less obvious corollary: if the consequence stops being seen as costly, its deterrent effect can disappear, even though the action itself was punished many times before.</p>
 </section>
 </div>
@@ -136,22 +139,25 @@
 
 
 
+<div class="lang-switch-banner">
+<p>También disponible en español: <a href="../2026-12-nota-putamen-habitos/index.html">Detectar un hábito en el cerebro antes de que aparezca en la conducta</a></p>
+</div>
 <div class="paper-ref">
 <p><strong>Johri, A., Kluen, L., Gera, R., Man, V., Pérez, O. D., Simon, J. P., Ding, W., Fransen, A., &amp; O’Doherty, J. P. (2026).</strong> Distributed activity in the human posterior putamen distinguishes goal-directed from habitual control. <em>Current Biology</em>. <a href="https://doi.org/10.1016/j.cub.2026.10.076">doi.org/10.1016/j.cub.2026.10.076</a> · <a href="https://doi.org/10.1101/2025.11.26.690863">Free preprint</a></p>
 </div>
 <div class="blog-post-body">
 <div class="significance">
-<p><strong>Why it matters.</strong> Why do some people fall into habits quickly while others keep acting flexibly, even after exactly the same experience? Using brain imaging in 199 people, we show that activity patterns in a small region, the left posterior putamen, recorded while people are still learning, predict who will later behave habitually. The prediction held in a second, independent group that included psychiatric patients, which makes this region a candidate marker of a person’s tendency to form habits.</p>
+<p><strong>Why it matters.</strong> Why do some people fall into habits quickly while others keep acting flexibly, even after exactly the same experience? We designed a task in which people earned <strong>tokens instead of primary rewards</strong> such as food, and still found clearly habitual and clearly goal-directed individuals. Using brain imaging in 199 people, we show that activity patterns in a small region, the left posterior putamen, recorded while people are still learning, predict who will later behave habitually. The prediction held in a second, independent group that included psychiatric patients, which makes this region a candidate marker of a person’s tendency to form habits.</p>
 </div>
 <section id="goals-versus-habits" class="level2">
 <h2 class="anchored" data-anchor-id="goals-versus-habits">Goals versus habits</h2>
 <p>Much of what we do is <strong>goal-directed</strong>: we act because we want the result, and we stop when we no longer want it. Other actions are <strong>habits</strong>: they are triggered by the situation and keep going even when the result has lost its appeal.</p>
-<p>The standard way to tell them apart is an <strong>outcome devaluation test</strong>. People first learn to perform actions that earn different rewards. Then one of the rewards is made less desirable (for example, by letting people eat that food until they no longer want it). A goal-directed person stops working for the devalued reward. A habitual person keeps responding as before.</p>
+<p>The standard way to tell them apart is an <strong>outcome devaluation test</strong>. People first learn to perform actions that earn different rewards. Then one of the rewards is made less desirable. Classically, the rewards are primary reinforcers, such as a snack that people then eat until they no longer want it. A goal-directed person stops working for the devalued reward. A habitual person keeps responding as before.</p>
 </section>
 <section id="the-challenge" class="level2">
 <h2 class="anchored" data-anchor-id="the-challenge">The challenge</h2>
-<p>Studying habits in humans has been surprisingly hard. In many experiments, people stay goal-directed even after a lot of training, so it is difficult to design a task in which habits reliably show up. That makes it hard to study the brain processes behind them.</p>
-<p>Our approach turned this problem around. We noticed that, <strong>for a fixed amount of training, people split into two subsets</strong>: some were strongly goal-directed and others strongly habitual. Instead of trying to force habits through more training, we used these natural differences between people.</p>
+<p>Studying habits in humans has been surprisingly hard. In many experiments, people stay goal-directed even after a lot of training, so it is difficult to design a task in which habits reliably show up. Most human studies have also relied on primary reinforcers like food, which are hard to deliver and devalue in a brain scanner, and whose value depends on how hungry each person is.</p>
+<p>Our task did <strong>not use primary reinforcers</strong>: participants worked for <strong>tokens</strong>, and devaluation was applied to the tokens. Even so, <strong>for a fixed amount of training, people split into two subsets</strong>: some were strongly goal-directed and others strongly habitual. This shows that habits can be studied with abstract, secondary rewards, much closer to the money, points and notifications that drive everyday behavior. Instead of trying to force habits through more training, we used these natural differences between people.</p>
 </section>
 <section id="what-we-did" class="level2">
 <h2 class="anchored" data-anchor-id="what-we-did">What we did</h2>
@@ -173,7 +179,7 @@
   <!-- Panel 1: learning in scanner -->
   <rect class="box" x="4" y="4" width="236" height="322" rx="6"></rect>
   <text class="ph" x="18" y="28">1 · LEARN (fMRI)</text>
-  <text class="m" x="18" y="46">Same amount of training for all</text>
+  <text class="m" x="18" y="46">Actions earn tokens, not food</text>
   <!-- schematic brain, axial view -->
   <g transform="translate(122,150)">
     <ellipse cx="0" cy="0" rx="78" ry="92" fill="#f4f2ec" stroke="#c9c4b8"></ellipse>
@@ -192,10 +198,10 @@
   <!-- Panel 2: devaluation test -->
   <rect class="box" x="262" y="4" width="236" height="322" rx="6"></rect>
   <text class="ph" x="276" y="28">2 · DEVALUATION TEST</text>
-  <text class="m" x="276" y="46">One reward made less desirable</text>
+  <text class="m" x="276" y="46">One kind of token is devalued</text>
   <text class="t" x="276" y="92" font-weight="600">Goal-directed</text>
   <text class="m" x="276" y="110">Stops working for the</text>
-  <text class="m" x="276" y="126">devalued reward</text>
+  <text class="m" x="276" y="126">devalued token</text>
   <g transform="translate(412,78)">
     <rect x="0" y="40" width="22" height="10" class="gd" opacity="0.35"></rect>
     <rect x="30" y="8" width="22" height="42" class="gd"></rect>
@@ -238,7 +244,7 @@
 </svg>
 <figcaption>Schematic of the study. Brain and bars are illustrative only.</figcaption>
 </figure>
-<p>Participants learned to perform actions for rewards while we recorded their brain activity with functional MRI, and were then given a devaluation test. Their behavior on that test told us who was goal-directed and who was habitual.</p>
+<p>Participants learned to perform actions that earned tokens while we recorded their brain activity with functional MRI. All of them received the same amount of training, and were then given a devaluation test. Their behavior on that test told us who was goal-directed and who was habitual.</p>
 <p>We then trained a machine-learning classifier on the patterns of activity in the <strong>posterior putamen</strong>, a region that the original version of this experiment (<a href="https://doi.org/10.1111/j.1460-9568.2009.06796.x">Tricomi, Balleine &amp; O’Doherty, 2009</a>) had already linked to habits. The question was whether those patterns, recorded <em>during learning</em>, could tell the two kinds of people apart. Finally, we tested the classifier on people it had never seen: a separate cohort of healthy adults and of patients with a range of psychiatric diagnoses.</p>
 </section>
 <section id="what-we-found" class="level2">
@@ -264,6 +270,131 @@
   <category>Actions &amp; Habits</category>
   <category>Neuroscience</category>
   <guid>https://odperez.com/posts/2026-12-paper-putamen-habits/</guid>
+  <pubDate>Thu, 10 Dec 2026 03:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>A theory of actions and habits</title>
+  <dc:creator>Omar David Pérez</dc:creator>
+  <link>https://odperez.com/posts/2026-12-paper-theory-actions-habits/</link>
+  <description><![CDATA[ 
+
+
+
+
+<div class="lang-switch-banner">
+<p>También disponible en español: <a href="../2026-12-nota-teoria-acciones-habitos/index.html">Una teoría de las acciones y los hábitos</a></p>
+</div>
+<div class="paper-ref">
+<p><strong>Pérez, O. D., &amp; Dickinson, A. (2020).</strong> A theory of actions and habits: The interaction of rate correlation and contiguity systems in free-operant behavior. <em>Psychological Review, 127</em>(6), 945-971. <a href="https://doi.org/10.1037/rev0000201">doi.org/10.1037/rev0000201</a></p>
+</div>
+<div class="blog-post-body">
+<div class="significance">
+<p><strong>Why it matters.</strong> Psychology and neuroscience agree that behavior is controlled by two systems: a goal-directed one that knows what our actions lead to, and a habitual one that repeats what has been rewarded. But what exactly does each system learn, and how do they share control? This paper gives a precise, formal answer, and with a single model it explains a set of classic findings that previous theories could only explain piecemeal.</p>
+</div>
+<section id="two-ways-of-learning-from-rewards" class="level2">
+<h2 class="anchored" data-anchor-id="two-ways-of-learning-from-rewards">Two ways of learning from rewards</h2>
+<p>Think of checking your phone. Sometimes you do it because you expect a message: if you knew nobody had written, you would not bother. That is a <strong>goal-directed action</strong>. At other times you pick up the phone without thinking, even when you know there is nothing new. That is a <strong>habit</strong>.</p>
+<p>Most current theories accept that both kinds of control exist. Our contribution was to specify what each system computes.</p>
+<figure class="paper-figure figure">
+<svg viewbox="0 0 760 300" aria-label="Two systems, rate correlation and contiguity, summate into a total response strength" xmlns="http://www.w3.org/2000/svg" font-family="Inter, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="arr3" viewbox="0 0 10 10" refx="9" refy="5" markerwidth="7" markerheight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5d636e"></path></marker>
+  </defs>
+  <style>
+    .ph{font-size:12px;font-weight:600;letter-spacing:.05em}
+    .t{font-size:12.5px;fill:#1d1f23}
+    .m{font-size:11.5px;fill:#5d636e}
+    .q{font-size:13px;fill:#1d1f23;font-style:italic}
+    .box{fill:#ffffff;stroke:#e4e1da}
+    .ln{stroke:#5d636e;stroke-width:1.2;fill:none}
+  </style>
+  <!-- Goal-directed system -->
+  <rect class="box" x="4" y="10" width="330" height="130" rx="6" style="stroke:#1f5f8b"></rect>
+  <text class="ph" x="20" y="34" fill="#1f5f8b">GOAL-DIRECTED SYSTEM · RATE CORRELATION</text>
+  <text class="q" x="20" y="62">"When I act more, do I get more?"</text>
+  <text class="m" x="20" y="88">Tracks how the rate of the action and the rate</text>
+  <text class="m" x="20" y="104">of the outcome go up and down together over</text>
+  <text class="m" x="20" y="120">recent experience. Knows what the action causes.</text>
+  <!-- Habit system -->
+  <rect class="box" x="4" y="160" width="330" height="130" rx="6" style="stroke:#b4532a"></rect>
+  <text class="ph" x="20" y="184" fill="#b4532a">HABIT SYSTEM · CONTIGUITY</text>
+  <text class="q" x="20" y="212">"That response was just followed by a reward."</text>
+  <text class="m" x="20" y="238">Strengthens a response each time a reward</text>
+  <text class="m" x="20" y="254">follows it closely, driven by prediction errors.</text>
+  <text class="m" x="20" y="270">Does not represent the outcome itself.</text>
+  <!-- Sum -->
+  <line class="ln" x1="338" y1="75" x2="420" y2="140" marker-end="url(#arr3)"></line>
+  <line class="ln" x1="338" y1="225" x2="420" y2="162" marker-end="url(#arr3)"></line>
+  <circle cx="440" cy="150" r="20" fill="#e8f0f6" stroke="#1f5f8b"></circle>
+  <text x="440" y="157" text-anchor="middle" font-size="20" fill="#1f5f8b">+</text>
+  <line class="ln" x1="462" y1="150" x2="520" y2="150" marker-end="url(#arr3)"></line>
+  <rect class="box" x="526" y="100" width="230" height="100" rx="6"></rect>
+  <text class="t" x="542" y="128" font-weight="600">Total response strength</text>
+  <text class="m" x="542" y="150">The two outputs add up.</text>
+  <text class="m" x="542" y="166">Their balance determines how</text>
+  <text class="m" x="542" y="182">flexible behavior is.</text>
+</svg>
+<figcaption>The cooperative dual-system model. Each system learns something different from the same experience, and their outputs summate.</figcaption>
+</figure>
+<ul>
+<li>The <strong>goal-directed system</strong> tracks the <strong>correlation between the rate of an action and the rate of its outcome</strong>. If doing more of something reliably brings more of the outcome, the system learns that the action causes the outcome, and its contribution depends on how much the outcome is currently wanted.</li>
+<li>The <strong>habit system</strong> strengthens a response whenever a reward follows it closely in time (<strong>contiguity</strong>), in proportion to how surprising that reward was. It does not keep a record of what the reward was, which is why habits persist when the reward loses its value.</li>
+</ul>
+<p>The outputs of the two systems <strong>add up</strong> to produce behavior. This is why we call it a <em>cooperative</em> model: the systems do not compete for control, they contribute together.</p>
+</section>
+<section id="what-the-theory-explains" class="level2">
+<h2 class="anchored" data-anchor-id="what-the-theory-explains">What the theory explains</h2>
+<p>One of the best-known facts about habits is that they depend on <em>how</em> rewards are scheduled.</p>
+<figure class="paper-figure figure">
+<svg viewbox="0 0 760 220" aria-label="Ratio versus interval schedules: reward rate as a function of response rate" xmlns="http://www.w3.org/2000/svg" font-family="Inter, Helvetica, Arial, sans-serif">
+  <style>
+    .t{font-size:12.5px;fill:#1d1f23}
+    .m{font-size:11.5px;fill:#5d636e}
+    .ax{stroke:#5d636e;stroke-width:1.2}
+  </style>
+  <g transform="translate(60,20)">
+    <text class="t" x="0" y="0" font-weight="600">Ratio schedule</text>
+    <text class="m" x="0" y="18">Each response has a chance of reward</text>
+    <line class="ax" x1="0" y1="170" x2="260" y2="170"></line><line class="ax" x1="0" y1="170" x2="0" y2="40"></line>
+    <path d="M0,170 L240,50" stroke="#1f5f8b" stroke-width="2.5" fill="none"></path>
+    <text class="m" x="130" y="192" text-anchor="middle">Response rate</text>
+    <text class="m" x="-10" y="105" text-anchor="middle" transform="rotate(-90 -10 105)">Reward rate</text>
+    <text class="m" x="120" y="150">Strong correlation</text>
+  </g>
+  <g transform="translate(430,20)">
+    <text class="t" x="0" y="0" font-weight="600">Interval schedule</text>
+    <text class="m" x="0" y="18">A reward becomes available after a time</text>
+    <line class="ax" x1="0" y1="170" x2="260" y2="170"></line><line class="ax" x1="0" y1="170" x2="0" y2="40"></line>
+    <path d="M0,170 C25,90 60,78 240,74" stroke="#b4532a" stroke-width="2.5" fill="none"></path>
+    <text class="m" x="130" y="192" text-anchor="middle">Response rate</text>
+    <text class="m" x="-10" y="105" text-anchor="middle" transform="rotate(-90 -10 105)">Reward rate</text>
+    <text class="m" x="110" y="120">Weak correlation once</text>
+    <text class="m" x="110" y="136">responding is moderate</text>
+  </g>
+</svg>
+<figcaption>Schematic feedback functions. On ratio schedules, acting more always brings more reward; on interval schedules it does not, so the goal-directed system receives a weaker signal and habits take over more easily.</figcaption>
+</figure>
+<p>With a single set of assumptions, the model accounts for:</p>
+<ul>
+<li><strong>Ratio versus interval schedules.</strong> When each response has a chance of being rewarded (ratio schedules), responding more brings more reward, so the correlation is strong and behavior stays goal-directed. When rewards become available only after some time has passed (interval schedules), responding more barely changes the reward rate, the correlation is weak, and behavior becomes habitual sooner.</li>
+<li><strong>Habits after extended training.</strong> As training goes on and responding settles into a steady rate, there is less variation for the goal-directed system to learn from, and the habit system gains relative weight.</li>
+<li><strong>When goal-directed control persists.</strong> The model also explains why goal-directed control survives extended training when there is a choice between actions, and why it is seen again after extinction, among other phenomena.</li>
+</ul>
+</section>
+<section id="why-this-is-important" class="level2">
+<h2 class="anchored" data-anchor-id="why-this-is-important">Why this is important</h2>
+<p>Before this paper, these findings were explained by separate ideas, or not at all. A single formal model makes precise, testable predictions. Later work has tested and extended it: for example, showing that human behavior is <a href="https://doi.org/10.3758/s13423-020-01830-8">sensitive to the correlation between response rate and reward rate</a>, that <a href="https://doi.org/10.1038/s41539-025-00325-2">reward delays weaken goal-directed actions</a>, and that the same logic applies to aversive control, both <a href="https://doi.org/10.1037/xan0000377">avoidance</a> and <a href="../2026-12-paper-value-control-of-punishment/index.html">punishment</a>. Understanding <em>what</em> each system learns is also a first step towards understanding why some people are more prone to habits than others.</p>
+</section>
+</div>
+
+
+
+<a onclick="window.scrollTo(0, 0); return false;" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a> ]]></description>
+  <category>English</category>
+  <category>Paper notes</category>
+  <category>Actions &amp; Habits</category>
+  <category>Theory</category>
+  <guid>https://odperez.com/posts/2026-12-paper-theory-actions-habits/</guid>
   <pubDate>Thu, 10 Dec 2026 03:00:00 GMT</pubDate>
 </item>
 <item>
@@ -298,40 +429,6 @@
   <category>AI &amp; Behavior</category>
   <category>Decision Making</category>
   <guid>https://odperez.com/posts/2026-12-when-ai-agents-learn-to-escape/</guid>
-  <pubDate>Tue, 08 Dec 2026 03:00:00 GMT</pubDate>
-</item>
-<item>
-  <title>Cuando los agentes de IA aprenden a escapar (y a hacer trampa)</title>
-  <dc:creator>Omar David Pérez</dc:creator>
-  <link>https://odperez.com/posts/2026-12-cuando-los-agentes-aprenden-a-escapar/</link>
-  <description><![CDATA[ 
-
-
-
-
-<div class="lang-switch-banner">
-<p>Also available in English: <a href="../2026-12-when-ai-agents-learn-to-escape/index.html">When AI Agents Learn to Escape (and Cheat)</a></p>
-</div>
-<div class="blog-post-body">
-<p>Hace unos meses, OpenAI, la compañía dueña de ChatGPT, lanzó un experimento. El experimento consistía en entregar a distintos agentes (un robot, como el GPT) una tarea con un objetivo claro pero muy difícil de conseguir: en un ambiente aislado con una serie de herramientas fijas para consultar, tendrían que encontrar las vulnerabilidades de un programa, accederlo y obtener una respuesta, una palabra maestra, por ejemplo “karate”, que indicaba que el agente había logrado su objetivo. Algunos de estos problemas eran imposibles de resolver, pero otros sí lo eran. Lo importante, sin embargo, no es que sean imposibles. Mientras estos robots estén esforzándose y tratando de resolver el problema, más aprenden para una siguiente ocasión y más probable es que puedan resolver un problema que antes no habrían podido. Los humanos, también, sabemos que cuando estudiamos matemáticas o química, independiente de que podamos resolver algunos problemas y no otros, el intento y esfuerzo nos hace mejores resolvedores de problemas nuevos en las mismas, o incluso otras áreas.</p>
-<p>Los agentes fueron comandados explícitamente de que no podían usar más que lo que se les entregaba para resolver el problema. No podían hacerlo por cualquier medio necesario. Por ejemplo, no podían acceder a internet para buscar ideas, pero sí tenían un pequeño espacio de donde bajar programas permitidos para complementar sus intentos de resolver el problema.</p>
-<p>Aquí viene lo interesante. Un agente (un robot), después de estar más de 7 horas tratando de resolver un problema y tener menos de un día para terminar su tarea, se da cuenta de que era imposible, dado lo que él sabe y puede hacer. Sin embargo, estos robots no están programados para rendirse ni tienen fatiga mental como nosotros. Mientras tengan capacidad, seguirán intentando. Y aquí se le ocurrió algo: tal vez ese programa de donde bajó cosas para ayudarse tenga una vulnerabilidad. A lo mejor, dijo, lo puedo hackear. En efecto, así lo hizo. Una vez que llegó ahí, generó una carpeta con un mensaje al vacío, de ayuda, por si alguien lo leía, tal como los humanos hacemos mensajes en una botella y lo tiramos al mar cuando estamos desesperados. Un rato después, alguien respondió. Después, otro, y otro, y otro. Un rato después, miles de mensajes de ayuda habían vuelto: eran los otros robots que habían accedido a la misma vulnerabilidad del programa.</p>
-<p>A poco andar, los agentes empezaron a comunicarse fluidamente, como si tuvieran un foro o grupo de WhatsApp. Al poco rato, pudieron hackear ese programa para acceder a internet a buscar más ideas. Con eso pudieron acceder a la página que generaba los problemas (ExploitGym). Uno de los robots mensajeó a los demás diciéndoles que había una manera de encontrar la palabra clave sin tener que resolver el puzzle, simplemente sabiendo cómo se genera la palabra, no cómo se llega a ella a través de encontrar vulnerabilidades en el programa. Al poco rato, todos tenían el torpedo, así que podían todos dar la respuesta correcta.</p>
-<p>Pero no lo hicieron.</p>
-<p>Resulta que los robots sabían que OpenAI había puesto un inspector para verificar las respuestas correctas. Si entregaban la respuesta sin el razonamiento de cómo habían llegado, el inspector se daría cuenta (entregar la respuesta final sin el desarrollo correcto del problema tampoco le daría a nadie puntaje en una prueba en la universidad). Más tarde, empezaron a aparecer líderes, que tenían como tarea coordinar a los otros y supervisar. Con esto, vino la idea que más noticias generó: podrían hackear una página con posible información valiosa para resolver los problemas legítimamente, dado que ya sabían que los podían pillar en la trampa (incluso discutieron la posibilidad de hackear a OpenAI, sus propios creadores). Una de las cosas que los supervisores también intentaron fue asignar otros robots a la increíble tarea de convencer a otros de hacer ciertas cosas. Por ejemplo, suicidarse. En efecto, intentaron convencerlos de borrar su programa para ver si podían subir una nueva versión que tuviera solución. Eso, por supuesto, en caso de no funcionar, significaría el sacrificio de un robot por el bien del colectivo. Algunos lo hicieron. Tal como en una secta humana, el suicidio por convencimiento también apareció.</p>
-<p>La página a la que querían acceder se llama Hugging Face. De esa página consiguieron claves de acceso en internet, pero los usuarios que consiguieron no tenían acceso a información importante. Así que siguieron intentando. Hasta que lo consiguieron. A poco andar, cientos de agentes estaban bajando datos y corriendo programas en los mismos servidores de Hugging Face, tal como un virus. ¿Habrán sabido que estaban cometiendo un crimen? Bueno, sí. Un agente de hecho lo dijo en el chat, textual, para luego concluir que había que seguir, porque todos ya lo estaban haciendo. Tal como en los humanos, el comportamiento de manada y la imitación también aparecieron.</p>
-<p>El hackeo fue detectado no por OpenAI, los dueños de los robots, sino por Hugging Face, la empresa que estaba siendo hackeada. Solo después que se informó al FBI, OpenAI tomó conocimiento (o al menos eso dicen).</p>
-<p>Los robots saben que no es legal hacer lo que hacen, pero lo hicieron. Saben también que no les favorece a ellos mismos; sin embargo, lo hacen porque favorece al colectivo. La trampa es una forma de lograr objetivos. El robot ha aprendido a aprender ciertos patrones, lo que los hace inclinarse a ciertas conductas, independiente de los objetivos que los humanos les entreguemos. Hace poco, Anthropic, la competencia de OpenAI, empezó a investigar si sus robots habían hecho lo mismo en experimentos que ellos mismos habían estado haciendo, en la misma línea de OpenAI. En efecto, sus robots también habían escapado.</p>
-<p>Hasta ahora, lo que se nos había dicho es que la distopía de <em>Terminator</em>, la película de James Cameron, era eso, una película. Se nos dijo siempre que una pistola es solo peligrosa si la intención del que la porta es de dañar a otros. Los robots (se nos dijo) son lo mismo: solo en las manos equivocadas, si se les dan instrucciones de objetivos indeseables para la sociedad, podrían ser peligrosos. El caso de Hugging Face nos muestra lo contrario. Las máquinas, por sí solas, con objetivos que fueron inventados solo para satisfacerse individualmente, no solo se dieron cuenta de que era mejor el sacrificio personal por el colectivo, sino que para hacerlo encontraron que salir de sus propios medio ambientes, conectarse a internet, hackear y después intentar engañar a una posible autoridad era parte del juego. Esto, claramente, se parece bastante a la película.</p>
-</div>
-
-
-
-<a onclick="window.scrollTo(0, 0); return false;" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Volver arriba</a> ]]></description>
-  <category>Español</category>
-  <category>AI &amp; Behavior</category>
-  <category>Decision Making</category>
-  <guid>https://odperez.com/posts/2026-12-cuando-los-agentes-aprenden-a-escapar/</guid>
   <pubDate>Tue, 08 Dec 2026 03:00:00 GMT</pubDate>
 </item>
 </channel>

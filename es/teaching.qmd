@@ -1,0 +1,64 @@
+---
+title: "Docencia"
+subtitle: "Cursos de ciencias del comportamiento, inferencia causal y neurociencia del consumidor en programas de pregrado, postgrado y educación ejecutiva."
+lang: es
+---
+
+## Cursos en la Universidad de Chile
+
+::: {.card-grid}
+
+::: {.academic-card}
+[Pregrado · Obligatorio]{.card-kicker}
+
+### Análisis de Datos e Inferencia Causal (IN4143)
+
+*2023, 2024, 2026*  
+Curso avanzado de Ingeniería Industrial que introduce métodos experimentales y cuasiexperimentales modernos para la inferencia causal y el análisis de datos.
+:::
+
+::: {.academic-card}
+[Pregrado · Electivo]{.card-kicker}
+
+### Neurociencia del Consumidor (IN5633)
+
+*2023, 2025, 2026*  
+Electivo interdisciplinario que conecta psicología, neurociencia, economía y modelamiento computacional para entender el comportamiento del consumidor y la toma de decisiones en el mundo real.
+:::
+
+::: {.academic-card}
+[Pregrado · Interdisciplinario]{.card-kicker}
+
+### Aplicaciones de la Psicología y la Neurociencia a la Ingeniería (CD2201)
+
+*2023-2026*  
+Módulo del plan común de ingeniería (dictado junto a Bastián Henríquez-Jara desde 2024) que muestra cómo las ciencias del comportamiento y la neurociencia aportan a problemas de transporte, computación e ingeniería industrial.
+:::
+
+::: {.academic-card}
+[MBA y educación ejecutiva]{.card-kicker}
+
+### Neurociencia para los Negocios (IN7126 / EdeX)
+
+*2024-2026*  
+Curso de MBA y educación ejecutiva que traslada hallazgos de la economía del comportamiento y la neurociencia a la estrategia de consumo, el liderazgo organizacional y los sesgos en la toma de decisiones.
+:::
+
+::: {.academic-card}
+[Doctorado en Psicología · FACSO]{.card-kicker}
+
+### Métodos de Investigación Cuantitativa I (DOPS007)
+
+*2024*  
+Curso de doctorado en estadística inferencial y análisis computacional de experimentos conductuales para estudiantes de doctorado de la Facultad de Ciencias Sociales.
+:::
+
+::: {.academic-card}
+[Docencia anterior y externa]{.card-kicker}
+
+### Cursos anteriores y clases invitadas
+
+Economía del Comportamiento y Políticas Públicas (USACH, 2022); Microeconomía, Macroeconomía, Estadística y Econometría (USACH, 2008-2012); Neuromarketing (SERCOTEC); Demostrador y supervisor de Estadística y Aprendizaje (University of Cambridge, 2013-2017); clases invitadas en Caltech, la Universidad de Talca y la Universidad de Chile.
+:::
+
+:::

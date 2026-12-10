@@ -1,0 +1,29 @@
+---
+title: "Currículum"
+subtitle: "Cargos académicos, formación y versiones descargables en PDF."
+lang: es
+---
+
+::: {.cv-bar}
+[Descargar CV (PDF en español)](../assets/files/CV_Omar_D_Perez_ES.pdf){.btn-primary-academic target="_blank"}
+[Download CV (English PDF)](../assets/files/CV_Omar_D_Perez_EN.pdf){.btn-secondary-academic target="_blank"}
+:::
+
+## Cargos académicos
+
+- **2022-presente** · **Profesor Asistente**, Departamento de Ingeniería Industrial, Universidad de Chile, Santiago, Chile
+- **2022-presente** · **Investigador**, Instituto Sistemas Complejos de Ingeniería (ISCI), Santiago, Chile
+- **2020-2022** · **Postdoctoral Scholar Research Associate in Neuroscience**, California Institute of Technology (Caltech), Pasadena, CA, EE. UU.
+- **2017-2020** · **Postdoctoral Scholar in Neuroscience**, California Institute of Technology (Caltech), Pasadena, CA, EE. UU.
+- **2016-2022** · **Profesor Instructor (jornada parcial)**, Universidad de Santiago de Chile
+- **2016-2021** · **Investigador afiliado**, Nuffield College CESS-USACH, Santiago, Chile
+
+## Formación
+
+- **2013-2017** · **Doctorado en Psicología** (línea computacional y experimental), University of Cambridge, Reino Unido
+- **2009-2012** · **Magíster en Matemáticas**, Universidad de Santiago de Chile
+- **2005-2008** · **Ingeniería Comercial en Economía**, Universidad de Santiago de Chile
+
+## Vista previa del CV
+
+<iframe src="../assets/files/CV_Omar_D_Perez_ES.pdf" width="100%" height="780px" style="border: 1px solid #E6E2D8; border-radius: 8px;"></iframe>

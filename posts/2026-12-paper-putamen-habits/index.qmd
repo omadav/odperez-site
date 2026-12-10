@@ -1,11 +1,15 @@
 ---
 title: "Spotting a habit in the brain before it shows in behavior"
-description: "Paper note on Johri et al. (2026), Current Biology. With the same amount of training, some people become habitual and others stay goal-directed. Activity in the left posterior putamen during learning predicts which is which."
+description: "Paper note on Johri et al. (2026), Current Biology. In a task that used tokens instead of food, some people became habitual and others stayed goal-directed after the same training. Activity in the left posterior putamen during learning predicts which is which."
 author: "Omar David Pérez"
 date: "2026-12-10"
 categories: [English, Paper notes, Actions & Habits, Neuroscience]
 lang: en
 ---
+
+::: {.lang-switch-banner}
+También disponible en español: [Detectar un hábito en el cerebro antes de que aparezca en la conducta](../2026-12-nota-putamen-habitos/index.html)
+:::
 
 ::: {.paper-ref}
 **Johri, A., Kluen, L., Gera, R., Man, V., Pérez, O. D., Simon, J. P., Ding, W., Fransen, A., & O'Doherty, J. P. (2026).** Distributed activity in the human posterior putamen distinguishes goal-directed from habitual control. *Current Biology*. [doi.org/10.1016/j.cub.2026.10.076](https://doi.org/10.1016/j.cub.2026.10.076) · [Free preprint](https://doi.org/10.1101/2025.11.26.690863)
@@ -14,20 +18,20 @@ lang: en
 ::: {.blog-post-body}
 
 ::: {.significance}
-**Why it matters.** Why do some people fall into habits quickly while others keep acting flexibly, even after exactly the same experience? Using brain imaging in 199 people, we show that activity patterns in a small region, the left posterior putamen, recorded while people are still learning, predict who will later behave habitually. The prediction held in a second, independent group that included psychiatric patients, which makes this region a candidate marker of a person's tendency to form habits.
+**Why it matters.** Why do some people fall into habits quickly while others keep acting flexibly, even after exactly the same experience? We designed a task in which people earned **tokens instead of primary rewards** such as food, and still found clearly habitual and clearly goal-directed individuals. Using brain imaging in 199 people, we show that activity patterns in a small region, the left posterior putamen, recorded while people are still learning, predict who will later behave habitually. The prediction held in a second, independent group that included psychiatric patients, which makes this region a candidate marker of a person's tendency to form habits.
 :::
 
 ## Goals versus habits
 
 Much of what we do is **goal-directed**: we act because we want the result, and we stop when we no longer want it. Other actions are **habits**: they are triggered by the situation and keep going even when the result has lost its appeal.
 
-The standard way to tell them apart is an **outcome devaluation test**. People first learn to perform actions that earn different rewards. Then one of the rewards is made less desirable (for example, by letting people eat that food until they no longer want it). A goal-directed person stops working for the devalued reward. A habitual person keeps responding as before.
+The standard way to tell them apart is an **outcome devaluation test**. People first learn to perform actions that earn different rewards. Then one of the rewards is made less desirable. Classically, the rewards are primary reinforcers, such as a snack that people then eat until they no longer want it. A goal-directed person stops working for the devalued reward. A habitual person keeps responding as before.
 
 ## The challenge
 
-Studying habits in humans has been surprisingly hard. In many experiments, people stay goal-directed even after a lot of training, so it is difficult to design a task in which habits reliably show up. That makes it hard to study the brain processes behind them.
+Studying habits in humans has been surprisingly hard. In many experiments, people stay goal-directed even after a lot of training, so it is difficult to design a task in which habits reliably show up. Most human studies have also relied on primary reinforcers like food, which are hard to deliver and devalue in a brain scanner, and whose value depends on how hungry each person is.
 
-Our approach turned this problem around. We noticed that, **for a fixed amount of training, people split into two subsets**: some were strongly goal-directed and others strongly habitual. Instead of trying to force habits through more training, we used these natural differences between people.
+Our task did **not use primary reinforcers**: participants worked for **tokens**, and devaluation was applied to the tokens. Even so, **for a fixed amount of training, people split into two subsets**: some were strongly goal-directed and others strongly habitual. This shows that habits can be studied with abstract, secondary rewards, much closer to the money, points and notifications that drive everyday behavior. Instead of trying to force habits through more training, we used these natural differences between people.
 
 ## What we did
 
@@ -50,7 +54,7 @@ Our approach turned this problem around. We noticed that, **for a fixed amount o
   <!-- Panel 1: learning in scanner -->
   <rect class="box" x="4" y="4" width="236" height="322" rx="6"/>
   <text class="ph" x="18" y="28">1 · LEARN (fMRI)</text>
-  <text class="m" x="18" y="46">Same amount of training for all</text>
+  <text class="m" x="18" y="46">Actions earn tokens, not food</text>
   <!-- schematic brain, axial view -->
   <g transform="translate(122,150)">
     <ellipse cx="0" cy="0" rx="78" ry="92" fill="#f4f2ec" stroke="#c9c4b8"/>
@@ -69,10 +73,10 @@ Our approach turned this problem around. We noticed that, **for a fixed amount o
   <!-- Panel 2: devaluation test -->
   <rect class="box" x="262" y="4" width="236" height="322" rx="6"/>
   <text class="ph" x="276" y="28">2 · DEVALUATION TEST</text>
-  <text class="m" x="276" y="46">One reward made less desirable</text>
+  <text class="m" x="276" y="46">One kind of token is devalued</text>
   <text class="t" x="276" y="92" font-weight="600">Goal-directed</text>
   <text class="m" x="276" y="110">Stops working for the</text>
-  <text class="m" x="276" y="126">devalued reward</text>
+  <text class="m" x="276" y="126">devalued token</text>
   <g transform="translate(412,78)">
     <rect x="0" y="40" width="22" height="10" class="gd" opacity="0.35"/>
     <rect x="30" y="8" width="22" height="42" class="gd"/>
@@ -117,7 +121,7 @@ Our approach turned this problem around. We noticed that, **for a fixed amount o
 </figure>
 ```
 
-Participants learned to perform actions for rewards while we recorded their brain activity with functional MRI, and were then given a devaluation test. Their behavior on that test told us who was goal-directed and who was habitual.
+Participants learned to perform actions that earned tokens while we recorded their brain activity with functional MRI. All of them received the same amount of training, and were then given a devaluation test. Their behavior on that test told us who was goal-directed and who was habitual.
 
 We then trained a machine-learning classifier on the patterns of activity in the **posterior putamen**, a region that the original version of this experiment ([Tricomi, Balleine & O'Doherty, 2009](https://doi.org/10.1111/j.1460-9568.2009.06796.x)) had already linked to habits. The question was whether those patterns, recorded *during learning*, could tell the two kinds of people apart. Finally, we tested the classifier on people it had never seen: a separate cohort of healthy adults and of patients with a range of psychiatric diagnoses.
 

@@ -2,46 +2,90 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://odperez.com/blog.html</loc>
-    <lastmod>2026-12-08T22:18:50.607Z</lastmod>
+    <lastmod>2026-12-10T22:38:00.759Z</lastmod>
   </url>
   <url>
-    <loc>https://odperez.com/publications.html</loc>
-    <lastmod>2026-12-10T21:02:36.931Z</lastmod>
+    <loc>https://odperez.com/es/cv.html</loc>
+    <lastmod>2026-12-10T22:33:55.240Z</lastmod>
   </url>
   <url>
-    <loc>https://odperez.com/index.html</loc>
-    <lastmod>2026-12-10T21:02:44.758Z</lastmod>
+    <loc>https://odperez.com/es/media.html</loc>
+    <lastmod>2026-12-10T23:10:59.095Z</lastmod>
   </url>
   <url>
-    <loc>https://odperez.com/posts/2026-12-when-ai-agents-learn-to-escape/index.html</loc>
-    <lastmod>2026-12-08T22:19:28.030Z</lastmod>
+    <loc>https://odperez.com/es/research.html</loc>
+    <lastmod>2026-12-10T22:33:55.234Z</lastmod>
   </url>
   <url>
-    <loc>https://odperez.com/posts/2026-12-paper-value-control-of-punishment/index.html</loc>
-    <lastmod>2026-12-10T21:03:10.494Z</lastmod>
-  </url>
-  <url>
-    <loc>https://odperez.com/teaching.html</loc>
-    <lastmod>2026-12-09T20:16:38.062Z</lastmod>
-  </url>
-  <url>
-    <loc>https://odperez.com/research.html</loc>
-    <lastmod>2026-12-10T21:00:55.347Z</lastmod>
-  </url>
-  <url>
-    <loc>https://odperez.com/posts/2026-12-paper-putamen-habits/index.html</loc>
-    <lastmod>2026-12-10T21:02:28.651Z</lastmod>
-  </url>
-  <url>
-    <loc>https://odperez.com/posts/2026-12-cuando-los-agentes-aprenden-a-escapar/index.html</loc>
-    <lastmod>2026-12-08T22:19:28.021Z</lastmod>
+    <loc>https://odperez.com/cv.html</loc>
+    <lastmod>2026-12-10T21:00:55.346Z</lastmod>
   </url>
   <url>
     <loc>https://odperez.com/media.html</loc>
     <lastmod>2026-12-08T22:18:50.590Z</lastmod>
   </url>
   <url>
-    <loc>https://odperez.com/cv.html</loc>
-    <lastmod>2026-12-10T21:00:55.346Z</lastmod>
+    <loc>https://odperez.com/posts/2026-12-nota-putamen-habitos/index.html</loc>
+    <lastmod>2026-12-10T21:23:45.892Z</lastmod>
+  </url>
+  <url>
+    <loc>https://odperez.com/posts/2026-12-cuando-los-agentes-aprenden-a-escapar/index.html</loc>
+    <lastmod>2026-12-08T22:19:28.021Z</lastmod>
+  </url>
+  <url>
+    <loc>https://odperez.com/posts/2026-12-when-ai-agents-learn-to-escape/index.html</loc>
+    <lastmod>2026-12-08T22:19:28.030Z</lastmod>
+  </url>
+  <url>
+    <loc>https://odperez.com/posts/2026-12-paper-putamen-habits/index.html</loc>
+    <lastmod>2026-12-10T21:22:34.733Z</lastmod>
+  </url>
+  <url>
+    <loc>https://odperez.com/research.html</loc>
+    <lastmod>2026-12-10T22:38:00.759Z</lastmod>
+  </url>
+  <url>
+    <loc>https://odperez.com/teaching.html</loc>
+    <lastmod>2026-12-09T20:16:38.062Z</lastmod>
+  </url>
+  <url>
+    <loc>https://odperez.com/posts/2026-12-paper-value-control-of-punishment/index.html</loc>
+    <lastmod>2026-12-10T22:38:00.759Z</lastmod>
+  </url>
+  <url>
+    <loc>https://odperez.com/posts/2026-12-paper-theory-actions-habits/index.html</loc>
+    <lastmod>2026-12-10T21:22:15.661Z</lastmod>
+  </url>
+  <url>
+    <loc>https://odperez.com/posts/2026-12-nota-control-por-valor-del-castigo/index.html</loc>
+    <lastmod>2026-12-10T21:23:45.892Z</lastmod>
+  </url>
+  <url>
+    <loc>https://odperez.com/posts/2026-12-nota-teoria-acciones-habitos/index.html</loc>
+    <lastmod>2026-12-10T21:23:45.893Z</lastmod>
+  </url>
+  <url>
+    <loc>https://odperez.com/index.html</loc>
+    <lastmod>2026-12-10T22:38:00.758Z</lastmod>
+  </url>
+  <url>
+    <loc>https://odperez.com/publications.html</loc>
+    <lastmod>2026-12-10T23:10:58.920Z</lastmod>
+  </url>
+  <url>
+    <loc>https://odperez.com/es/teaching.html</loc>
+    <lastmod>2026-12-10T22:33:55.238Z</lastmod>
+  </url>
+  <url>
+    <loc>https://odperez.com/es/index.html</loc>
+    <lastmod>2026-12-10T22:30:26.272Z</lastmod>
+  </url>
+  <url>
+    <loc>https://odperez.com/es/publications.html</loc>
+    <lastmod>2026-12-10T23:10:59.095Z</lastmod>
+  </url>
+  <url>
+    <loc>https://odperez.com/es/blog.html</loc>
+    <lastmod>2026-12-10T22:33:55.242Z</lastmod>
   </url>
 </urlset>
