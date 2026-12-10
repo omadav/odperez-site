@@ -1,0 +1,116 @@
+---
+title: "Do we avoid punished actions because of what they cause?"
+description: "Paper note on Varas, Dickinson & Pérez (2026), Psychonomic Bulletin & Review. Punished behavior turns out to depend on how bad the punisher is right now, just like goal-directed reward seeking."
+author: "Omar David Pérez"
+date: "2026-12-10"
+categories: [English, Paper notes, Actions & Habits]
+lang: en
+---
+
+::: {.paper-ref}
+**Varas, F. I., Dickinson, A., & Pérez, O. D. (2026).** Value control of punishment. *Psychonomic Bulletin & Review, 33*, 194. [doi.org/10.3758/s13423-026-02965-w](https://doi.org/10.3758/s13423-026-02965-w)
+:::
+
+::: {.blog-post-body}
+
+::: {.significance}
+**Why it matters.** Every form of deterrence, from a parent's reprimand to a legal sanction, assumes that people stop doing something because they know what the action leads to and they dislike that consequence. Surprisingly, there was no direct experimental evidence that punished behavior is controlled by the *current* value of the punisher. This paper provides that evidence.
+:::
+
+## The question, in plain words
+
+There are two very different ways in which punishment could stop an action.
+
+The first is almost mechanical. The action has been followed by something unpleasant in the past, so it is simply inhibited, without any record of *what* the unpleasant thing was. Like a habit, this kind of suppression would stay in place even if the consequence stopped being unpleasant.
+
+The second is goal-directed. The individual knows that "pressing this lever produces a shock", and decides whether to press by asking how bad that shock is now. If the shock became less unpleasant, the action should come back.
+
+In research on rewards, psychologists tell these two possibilities apart with a simple test called **outcome revaluation**. After learning, the value of the outcome is changed while the action is not available, and then we see whether behavior follows. If it does, the action must have been controlled by a representation of its outcome. We applied the same logic to punishment.
+
+## What we did
+
+```{=html}
+<figure class="paper-figure">
+<svg viewBox="0 0 760 300" role="img" aria-label="Four phases of the experiment: learn, punish, revalue, test" xmlns="http://www.w3.org/2000/svg" font-family="Inter, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="arr1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5d636e"/></marker>
+    <symbol id="bolt" viewBox="0 0 20 30"><path d="M12 0 L2 17 H9 L6 30 L18 11 H11 Z" fill="#b4532a"/></symbol>
+  </defs>
+  <style>
+    .ph{font-size:12px;font-weight:600;fill:#1f5f8b;letter-spacing:.05em}
+    .t{font-size:12.5px;fill:#1d1f23}
+    .m{font-size:11.5px;fill:#5d636e}
+    .box{fill:#ffffff;stroke:#e4e1da}
+    .lev{fill:#e8f0f6;stroke:#1f5f8b;stroke-width:1.2}
+    .food{fill:#c9a227}
+    .ln{stroke:#5d636e;stroke-width:1.2;fill:none}
+  </style>
+
+  <!-- Panel 1 -->
+  <rect class="box" x="4" y="4" width="178" height="292" rx="6"/>
+  <text class="ph" x="18" y="28">1 · LEARN</text>
+  <text class="m" x="18" y="46">Both levers earn food</text>
+  <rect class="lev" x="22" y="80" width="56" height="26" rx="4"/><text class="t" x="50" y="97" text-anchor="middle">A</text>
+  <line class="ln" x1="84" y1="93" x2="124" y2="93" marker-end="url(#arr1)"/>
+  <circle class="food" cx="140" cy="93" r="8"/>
+  <rect class="lev" x="22" y="150" width="56" height="26" rx="4"/><text class="t" x="50" y="167" text-anchor="middle">B</text>
+  <line class="ln" x1="84" y1="163" x2="124" y2="163" marker-end="url(#arr1)"/>
+  <circle class="food" cx="140" cy="163" r="8"/>
+  <text class="m" x="18" y="240">Rats learn to press</text>
+  <text class="m" x="18" y="256">both levers.</text>
+
+  <!-- Panel 2 -->
+  <rect class="box" x="194" y="4" width="178" height="292" rx="6"/>
+  <text class="ph" x="208" y="28">2 · PUNISH</text>
+  <text class="m" x="208" y="46">Lever A also gives a shock</text>
+  <rect class="lev" x="212" y="80" width="56" height="26" rx="4"/><text class="t" x="240" y="97" text-anchor="middle">A</text>
+  <line class="ln" x1="274" y1="93" x2="304" y2="93" marker-end="url(#arr1)"/>
+  <circle class="food" cx="318" cy="93" r="8"/>
+  <use href="#bolt" x="332" y="80" width="18" height="27"/>
+  <rect class="lev" x="212" y="150" width="56" height="26" rx="4"/><text class="t" x="240" y="167" text-anchor="middle">B</text>
+  <line class="ln" x1="274" y1="163" x2="304" y2="163" marker-end="url(#arr1)"/>
+  <circle class="food" cx="318" cy="163" r="8"/>
+  <text class="m" x="208" y="240">Pressing on lever A</text>
+  <text class="m" x="208" y="256">is suppressed.</text>
+
+  <!-- Panel 3 -->
+  <rect class="box" x="384" y="4" width="178" height="292" rx="6"/>
+  <text class="ph" x="398" y="28">3 · REVALUE</text>
+  <text class="m" x="398" y="46">No levers present</text>
+  <use href="#bolt" x="420" y="112" width="22" height="33"/>
+  <text class="t" x="455" y="136">+</text>
+  <circle class="food" cx="484" cy="130" r="9"/>
+  <text class="m" x="398" y="210">Shock is paired with food,</text>
+  <text class="m" x="398" y="226">so it becomes less</text>
+  <text class="m" x="398" y="242">aversive.</text>
+
+  <!-- Panel 4 -->
+  <rect class="box" x="574" y="4" width="182" height="292" rx="6" style="stroke:#1f5f8b"/>
+  <text class="ph" x="588" y="28">4 · TEST</text>
+  <text class="m" x="588" y="46">No shock, no food</text>
+  <rect class="lev" x="592" y="80" width="56" height="26" rx="4"/><text class="t" x="620" y="97" text-anchor="middle">A</text>
+  <text class="t" x="660" y="91">Pressing</text>
+  <text class="t" x="660" y="106" font-weight="600">comes back</text>
+  <rect class="lev" x="592" y="150" width="56" height="26" rx="4"/><text class="t" x="620" y="167" text-anchor="middle">B</text>
+  <text class="t" x="660" y="168">Unchanged</text>
+  <text class="m" x="588" y="224">Suppression tracked the</text>
+  <text class="m" x="588" y="240">shock's current value,</text>
+  <text class="m" x="588" y="256">not its past.</text>
+</svg>
+<figcaption>Schematic of the design (not data). Revaluing the shock in phase 3, when the levers were absent, removed the suppression of the punished lever in phase 4.</figcaption>
+</figure>
+```
+
+Rats first learned to press two levers for food. Then, pressing one of the levers also produced a mild footshock, while the other lever stayed unpunished. Next, with the levers removed, we made the shock less aversive by pairing it with food. Finally, we gave the rats both levers again in a test with no shocks and no food, so that any change in behavior could only come from what the animals had learned about the consequences of each action.
+
+## What we found
+
+Revaluing the shock **selectively abolished the suppression of the punished lever**. Punishment was not a fixed response laid down by past shocks. It depended on how aversive the shock was at the time of the test.
+
+## Why this is important
+
+Most of what we know about goal-directed behavior comes from reward seeking. This study shows that avoiding punished actions can be structured in the same way: through a representation of what the action causes, weighed by how bad that consequence currently is. This connects punishment to the dual-system view of actions and habits that we have developed elsewhere ([Pérez & Dickinson, 2020](https://doi.org/10.1037/rev0000201)), and it gives a concrete experimental tool for asking when punishment is goal-directed and when it becomes habitual.
+
+For everyday deterrence, the result supports the common assumption that people refrain from punished actions because of what those actions cause. It also implies a less obvious corollary: if the consequence stops being seen as costly, its deterrent effect can disappear, even though the action itself was punished many times before.
+
+:::

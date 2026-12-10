@@ -1,0 +1,763 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.9.38">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="author" content="Omar David Pérez">
+<meta name="dcterms.date" content="2026-12-10">
+<meta name="description" content="Paper note on Johri et al.&nbsp;(2026), Current Biology. With the same amount of training, some people become habitual and others stay goal-directed. Activity in the left posterior putamen during learning predicts which is which.">
+
+<title>Spotting a habit in the brain before it shows in behavior – Omar D. Pérez</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../../">
+<link href="../../assets/images/profile.jpg" rel="icon" type="image/jpeg">
+<script src="../../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../../site_libs/quarto-html/popper.min.js"></script>
+<script src="../../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../../site_libs/bootstrap/bootstrap-4add33eed92d117cdfd27a79b9ce303d.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<style>html{ scroll-behavior: smooth; }</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&amp;display=swap" rel="stylesheet">
+
+
+<link rel="stylesheet" href="../../styles.css">
+</head>
+
+<body class="nav-fixed fullcontent quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="../../index.html">
+    <span class="navbar-title">Omar D. Pérez</span>
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Search"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../../research.html"> 
+<span class="menu-text">Research</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../publications.html"> 
+<span class="menu-text">Publications</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../blog.html"> 
+<span class="menu-text">Blog</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../teaching.html"> 
+<span class="menu-text">Teaching</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../media.html"> 
+<span class="menu-text">Media</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../cv.html"> 
+<span class="menu-text">CV</span></a>
+  </li>  
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://github.com/omadav"> <i class="bi bi-github" role="img" aria-label="GitHub">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://x.com/omadav"> <i class="bi bi-twitter-x" role="img" aria-label="X / Twitter">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+  <li class="nav-item compact">
+    <a class="nav-link" href="mailto:omar.perez.r@uchile.cl"> <i class="bi bi-envelope" role="img" aria-label="Email">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Spotting a habit in the brain before it shows in behavior</h1>
+  <div class="quarto-categories">
+    <div class="quarto-category">English</div>
+    <div class="quarto-category">Paper notes</div>
+    <div class="quarto-category">Actions &amp; Habits</div>
+    <div class="quarto-category">Neuroscience</div>
+  </div>
+  </div>
+
+<div>
+  <div class="description">
+    Paper note on Johri et al.&nbsp;(2026), Current Biology. With the same amount of training, some people become habitual and others stay goal-directed. Activity in the left posterior putamen during learning predicts which is which.
+  </div>
+</div>
+
+
+<div class="quarto-title-meta">
+
+    <div>
+    <div class="quarto-title-meta-heading">Author</div>
+    <div class="quarto-title-meta-contents">
+             <p>Omar David Pérez </p>
+          </div>
+  </div>
+    
+    <div>
+    <div class="quarto-title-meta-heading">Published</div>
+    <div class="quarto-title-meta-contents">
+      <p class="date">December 10, 2026</p>
+    </div>
+  </div>
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<div class="paper-ref">
+<p><strong>Johri, A., Kluen, L., Gera, R., Man, V., Pérez, O. D., Simon, J. P., Ding, W., Fransen, A., &amp; O’Doherty, J. P. (2026).</strong> Distributed activity in the human posterior putamen distinguishes goal-directed from habitual control. <em>Current Biology</em>. <a href="https://doi.org/10.1016/j.cub.2026.10.076">doi.org/10.1016/j.cub.2026.10.076</a> · <a href="https://doi.org/10.1101/2025.11.26.690863">Free preprint</a></p>
+</div>
+<div class="blog-post-body">
+<div class="significance">
+<p><strong>Why it matters.</strong> Why do some people fall into habits quickly while others keep acting flexibly, even after exactly the same experience? Using brain imaging in 199 people, we show that activity patterns in a small region, the left posterior putamen, recorded while people are still learning, predict who will later behave habitually. The prediction held in a second, independent group that included psychiatric patients, which makes this region a candidate marker of a person’s tendency to form habits.</p>
+</div>
+<section id="goals-versus-habits" class="level2">
+<h2 class="anchored" data-anchor-id="goals-versus-habits">Goals versus habits</h2>
+<p>Much of what we do is <strong>goal-directed</strong>: we act because we want the result, and we stop when we no longer want it. Other actions are <strong>habits</strong>: they are triggered by the situation and keep going even when the result has lost its appeal.</p>
+<p>The standard way to tell them apart is an <strong>outcome devaluation test</strong>. People first learn to perform actions that earn different rewards. Then one of the rewards is made less desirable (for example, by letting people eat that food until they no longer want it). A goal-directed person stops working for the devalued reward. A habitual person keeps responding as before.</p>
+</section>
+<section id="the-challenge" class="level2">
+<h2 class="anchored" data-anchor-id="the-challenge">The challenge</h2>
+<p>Studying habits in humans has been surprisingly hard. In many experiments, people stay goal-directed even after a lot of training, so it is difficult to design a task in which habits reliably show up. That makes it hard to study the brain processes behind them.</p>
+<p>Our approach turned this problem around. We noticed that, <strong>for a fixed amount of training, people split into two subsets</strong>: some were strongly goal-directed and others strongly habitual. Instead of trying to force habits through more training, we used these natural differences between people.</p>
+</section>
+<section id="what-we-did" class="level2">
+<h2 class="anchored" data-anchor-id="what-we-did">What we did</h2>
+<figure class="paper-figure figure">
+<svg viewbox="0 0 760 330" role="img" aria-label="Study pipeline: learning in the scanner, devaluation test, and a classifier trained on posterior putamen activity" xmlns="http://www.w3.org/2000/svg" font-family="Inter, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="arr2" viewbox="0 0 10 10" refx="9" refy="5" markerwidth="7" markerheight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5d636e"></path></marker>
+  </defs>
+  <style>
+    .ph{font-size:12px;font-weight:600;fill:#1f5f8b;letter-spacing:.05em}
+    .t{font-size:12.5px;fill:#1d1f23}
+    .m{font-size:11.5px;fill:#5d636e}
+    .box{fill:#ffffff;stroke:#e4e1da}
+    .ln{stroke:#5d636e;stroke-width:1.2;fill:none}
+    .gd{fill:#1f5f8b}
+    .hb{fill:#b4532a}
+  </style>
+
+  <!-- Panel 1: learning in scanner -->
+  <rect class="box" x="4" y="4" width="236" height="322" rx="6"></rect>
+  <text class="ph" x="18" y="28">1 · LEARN (fMRI)</text>
+  <text class="m" x="18" y="46">Same amount of training for all</text>
+  <!-- schematic brain, axial view -->
+  <g transform="translate(122,150)">
+    <ellipse cx="0" cy="0" rx="78" ry="92" fill="#f4f2ec" stroke="#c9c4b8"></ellipse>
+    <line x1="0" y1="-90" x2="0" y2="90" stroke="#d8d3c7"></line>
+    <ellipse cx="-30" cy="0" rx="13" ry="30" fill="#e8f0f6" stroke="#9db7cc"></ellipse>
+    <ellipse cx="30" cy="0" rx="13" ry="30" fill="#e8f0f6" stroke="#9db7cc"></ellipse>
+    <ellipse cx="-30" cy="17" rx="11" ry="12" fill="#1f5f8b" opacity="0.85"></ellipse>
+    <text class="m" x="0" y="-70" text-anchor="middle">front</text>
+    <text class="m" x="0" y="82" text-anchor="middle">back</text>
+  </g>
+  <line class="ln" x1="80" y1="250" x2="88" y2="172"></line>
+  <text class="t" x="18" y="270" font-weight="600">Left posterior putamen</text>
+  <text class="m" x="18" y="288">Linked to habits in the original</text>
+  <text class="m" x="18" y="304">version of this task (2009).</text>
+
+  <!-- Panel 2: devaluation test -->
+  <rect class="box" x="262" y="4" width="236" height="322" rx="6"></rect>
+  <text class="ph" x="276" y="28">2 · DEVALUATION TEST</text>
+  <text class="m" x="276" y="46">One reward made less desirable</text>
+  <text class="t" x="276" y="92" font-weight="600">Goal-directed</text>
+  <text class="m" x="276" y="110">Stops working for the</text>
+  <text class="m" x="276" y="126">devalued reward</text>
+  <g transform="translate(412,78)">
+    <rect x="0" y="40" width="22" height="10" class="gd" opacity="0.35"></rect>
+    <rect x="30" y="8" width="22" height="42" class="gd"></rect>
+    <line x1="-4" y1="50" x2="58" y2="50" stroke="#c9c4b8"></line>
+  </g>
+  <text class="t" x="276" y="196" font-weight="600">Habitual</text>
+  <text class="m" x="276" y="214">Keeps responding</text>
+  <text class="m" x="276" y="230">as before</text>
+  <g transform="translate(412,182)">
+    <rect x="0" y="12" width="22" height="38" class="hb" opacity="0.35"></rect>
+    <rect x="30" y="10" width="22" height="40" class="hb"></rect>
+    <line x1="-4" y1="50" x2="58" y2="50" stroke="#c9c4b8"></line>
+  </g>
+  <text class="m" x="404" y="246">devalued</text>
+  <text class="m" x="404" y="262">vs. valued</text>
+  <text class="m" x="276" y="300">Schematic, not data.</text>
+
+  <!-- Panel 3: classifier -->
+  <rect class="box" x="520" y="4" width="236" height="322" rx="6" style="stroke:#1f5f8b"></rect>
+  <text class="ph" x="534" y="28">3 · PREDICT</text>
+  <text class="m" x="534" y="46">Machine-learning classifier</text>
+  <g transform="translate(546,70)">
+    <g fill="#1f5f8b">
+      <rect x="0" y="0" width="12" height="12" opacity=".9"></rect><rect x="14" y="0" width="12" height="12" opacity=".3"></rect><rect x="28" y="0" width="12" height="12" opacity=".6"></rect><rect x="42" y="0" width="12" height="12" opacity=".2"></rect>
+      <rect x="0" y="14" width="12" height="12" opacity=".4"></rect><rect x="14" y="14" width="12" height="12" opacity=".8"></rect><rect x="28" y="14" width="12" height="12" opacity=".25"></rect><rect x="42" y="14" width="12" height="12" opacity=".7"></rect>
+      <rect x="0" y="28" width="12" height="12" opacity=".6"></rect><rect x="14" y="28" width="12" height="12" opacity=".2"></rect><rect x="28" y="28" width="12" height="12" opacity=".9"></rect><rect x="42" y="28" width="12" height="12" opacity=".5"></rect>
+    </g>
+  </g>
+  <text class="m" x="612" y="82">Activity pattern</text>
+  <text class="m" x="612" y="98">during learning</text>
+  <line class="ln" x1="574" y1="120" x2="574" y2="150" marker-end="url(#arr2)"></line>
+  <rect x="534" y="156" width="208" height="34" rx="4" fill="#e8f0f6"></rect>
+  <text class="t" x="638" y="178" text-anchor="middle">Goal-directed or habitual?</text>
+  <line class="ln" x1="574" y1="196" x2="574" y2="222" marker-end="url(#arr2)"></line>
+  <text class="t" x="534" y="244" font-weight="600">Tested on new people</text>
+  <text class="m" x="534" y="262">A held-out group of healthy</text>
+  <text class="m" x="534" y="278">adults and psychiatric patients.</text>
+  <text class="m" x="534" y="300">Prediction comes before the</text>
+  <text class="m" x="534" y="316">behavior is expressed.</text>
+</svg>
+<figcaption>Schematic of the study. Brain and bars are illustrative only.</figcaption>
+</figure>
+<p>Participants learned to perform actions for rewards while we recorded their brain activity with functional MRI, and were then given a devaluation test. Their behavior on that test told us who was goal-directed and who was habitual.</p>
+<p>We then trained a machine-learning classifier on the patterns of activity in the <strong>posterior putamen</strong>, a region that the original version of this experiment (<a href="https://doi.org/10.1111/j.1460-9568.2009.06796.x">Tricomi, Balleine &amp; O’Doherty, 2009</a>) had already linked to habits. The question was whether those patterns, recorded <em>during learning</em>, could tell the two kinds of people apart. Finally, we tested the classifier on people it had never seen: a separate cohort of healthy adults and of patients with a range of psychiatric diagnoses.</p>
+</section>
+<section id="what-we-found" class="level2">
+<h2 class="anchored" data-anchor-id="what-we-found">What we found</h2>
+<ul>
+<li>Activity patterns in the <strong>left posterior putamen</strong> during initial learning predicted each person’s strategy on the later devaluation test.</li>
+<li>The prediction <strong>generalized to a new cohort</strong>, including psychiatric patients.</li>
+<li>It was <strong>specific to the posterior putamen</strong>: other regions did not carry the same information.</li>
+<li>The signal was present <strong>before</strong> the strategy showed up in behavior, which makes it a prospective, not merely descriptive, marker.</li>
+</ul>
+</section>
+<section id="why-this-is-important" class="level2">
+<h2 class="anchored" data-anchor-id="why-this-is-important">Why this is important</h2>
+<p>Differences in how easily people form habits are thought to matter for conditions such as addiction and compulsive disorders. A brain marker that can be measured during learning, and that works in people it was not trained on, opens the way to studying who is prone to habits and why, and eventually to testing whether this marker has clinical value.</p>
+</section>
+</div>
+
+
+
+<a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a></main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/odperez\.com");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>© 2026 Omar David Pérez · Department of Industrial Engineering, University of Chile</p>
+</div>   
+    <div class="nav-footer-center">
+<p>Neuropolicy Lab · ISCI</p>
+</div>
+    <div class="nav-footer-right">
+      <ul class="footer-items list-unstyled">
+    <li class="nav-item">
+    <a class="nav-link" href="../../blog.xml">
+<p>RSS</p>
+</a>
+  </li>  
+    <li class="nav-item compact">
+    <a class="nav-link" href="https://github.com/omadav">
+      <i class="bi bi-github" role="img">
+</i> 
+    </a>
+  </li>  
+    <li class="nav-item compact">
+    <a class="nav-link" href="mailto:omar.perez.r@uchile.cl">
+      <i class="bi bi-envelope" role="img">
+</i> 
+    </a>
+  </li>  
+</ul>
+    </div>
+  </div>
+</footer>
+
+
+
+
+<script src="../../site_libs/quarto-html/zenscroll-min.js"></script>
+</body></html>

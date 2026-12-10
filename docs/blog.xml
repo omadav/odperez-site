@@ -10,7 +10,262 @@
 <atom:link href="https://odperez.com/blog.xml" rel="self" type="application/rss+xml"/>
 <description>Academic website of Omar David Pérez, Assistant Professor of Industrial Engineering at the University of Chile, ISCI Researcher, and Director of Neuropolicy Lab.</description>
 <generator>quarto-1.9.38</generator>
-<lastBuildDate>Tue, 08 Dec 2026 03:00:00 GMT</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 03:00:00 GMT</lastBuildDate>
+<item>
+  <title>Do we avoid punished actions because of what they cause?</title>
+  <dc:creator>Omar David Pérez</dc:creator>
+  <link>https://odperez.com/posts/2026-12-paper-value-control-of-punishment/</link>
+  <description><![CDATA[ 
+
+
+
+
+<div class="paper-ref">
+<p><strong>Varas, F. I., Dickinson, A., &amp; Pérez, O. D. (2026).</strong> Value control of punishment. <em>Psychonomic Bulletin &amp; Review, 33</em>, 194. <a href="https://doi.org/10.3758/s13423-026-02965-w">doi.org/10.3758/s13423-026-02965-w</a></p>
+</div>
+<div class="blog-post-body">
+<div class="significance">
+<p><strong>Why it matters.</strong> Every form of deterrence, from a parent’s reprimand to a legal sanction, assumes that people stop doing something because they know what the action leads to and they dislike that consequence. Surprisingly, there was no direct experimental evidence that punished behavior is controlled by the <em>current</em> value of the punisher. This paper provides that evidence.</p>
+</div>
+<section id="the-question-in-plain-words" class="level2">
+<h2 class="anchored" data-anchor-id="the-question-in-plain-words">The question, in plain words</h2>
+<p>There are two very different ways in which punishment could stop an action.</p>
+<p>The first is almost mechanical. The action has been followed by something unpleasant in the past, so it is simply inhibited, without any record of <em>what</em> the unpleasant thing was. Like a habit, this kind of suppression would stay in place even if the consequence stopped being unpleasant.</p>
+<p>The second is goal-directed. The individual knows that “pressing this lever produces a shock”, and decides whether to press by asking how bad that shock is now. If the shock became less unpleasant, the action should come back.</p>
+<p>In research on rewards, psychologists tell these two possibilities apart with a simple test called <strong>outcome revaluation</strong>. After learning, the value of the outcome is changed while the action is not available, and then we see whether behavior follows. If it does, the action must have been controlled by a representation of its outcome. We applied the same logic to punishment.</p>
+</section>
+<section id="what-we-did" class="level2">
+<h2 class="anchored" data-anchor-id="what-we-did">What we did</h2>
+<figure class="paper-figure figure">
+<svg viewbox="0 0 760 300" aria-label="Four phases of the experiment: learn, punish, revalue, test" xmlns="http://www.w3.org/2000/svg" font-family="Inter, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="arr1" viewbox="0 0 10 10" refx="9" refy="5" markerwidth="7" markerheight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5d636e"></path></marker>
+    <symbol id="bolt" viewbox="0 0 20 30"><path d="M12 0 L2 17 H9 L6 30 L18 11 H11 Z" fill="#b4532a"></path></symbol>
+  </defs>
+  <style>
+    .ph{font-size:12px;font-weight:600;fill:#1f5f8b;letter-spacing:.05em}
+    .t{font-size:12.5px;fill:#1d1f23}
+    .m{font-size:11.5px;fill:#5d636e}
+    .box{fill:#ffffff;stroke:#e4e1da}
+    .lev{fill:#e8f0f6;stroke:#1f5f8b;stroke-width:1.2}
+    .food{fill:#c9a227}
+    .ln{stroke:#5d636e;stroke-width:1.2;fill:none}
+  </style>
+
+  <!-- Panel 1 -->
+  <rect class="box" x="4" y="4" width="178" height="292" rx="6"></rect>
+  <text class="ph" x="18" y="28">1 · LEARN</text>
+  <text class="m" x="18" y="46">Both levers earn food</text>
+  <rect class="lev" x="22" y="80" width="56" height="26" rx="4"></rect><text class="t" x="50" y="97" text-anchor="middle">A</text>
+  <line class="ln" x1="84" y1="93" x2="124" y2="93" marker-end="url(#arr1)"></line>
+  <circle class="food" cx="140" cy="93" r="8"></circle>
+  <rect class="lev" x="22" y="150" width="56" height="26" rx="4"></rect><text class="t" x="50" y="167" text-anchor="middle">B</text>
+  <line class="ln" x1="84" y1="163" x2="124" y2="163" marker-end="url(#arr1)"></line>
+  <circle class="food" cx="140" cy="163" r="8"></circle>
+  <text class="m" x="18" y="240">Rats learn to press</text>
+  <text class="m" x="18" y="256">both levers.</text>
+
+  <!-- Panel 2 -->
+  <rect class="box" x="194" y="4" width="178" height="292" rx="6"></rect>
+  <text class="ph" x="208" y="28">2 · PUNISH</text>
+  <text class="m" x="208" y="46">Lever A also gives a shock</text>
+  <rect class="lev" x="212" y="80" width="56" height="26" rx="4"></rect><text class="t" x="240" y="97" text-anchor="middle">A</text>
+  <line class="ln" x1="274" y1="93" x2="304" y2="93" marker-end="url(#arr1)"></line>
+  <circle class="food" cx="318" cy="93" r="8"></circle>
+  <use href="#bolt" x="332" y="80" width="18" height="27"></use>
+  <rect class="lev" x="212" y="150" width="56" height="26" rx="4"></rect><text class="t" x="240" y="167" text-anchor="middle">B</text>
+  <line class="ln" x1="274" y1="163" x2="304" y2="163" marker-end="url(#arr1)"></line>
+  <circle class="food" cx="318" cy="163" r="8"></circle>
+  <text class="m" x="208" y="240">Pressing on lever A</text>
+  <text class="m" x="208" y="256">is suppressed.</text>
+
+  <!-- Panel 3 -->
+  <rect class="box" x="384" y="4" width="178" height="292" rx="6"></rect>
+  <text class="ph" x="398" y="28">3 · REVALUE</text>
+  <text class="m" x="398" y="46">No levers present</text>
+  <use href="#bolt" x="420" y="112" width="22" height="33"></use>
+  <text class="t" x="455" y="136">+</text>
+  <circle class="food" cx="484" cy="130" r="9"></circle>
+  <text class="m" x="398" y="210">Shock is paired with food,</text>
+  <text class="m" x="398" y="226">so it becomes less</text>
+  <text class="m" x="398" y="242">aversive.</text>
+
+  <!-- Panel 4 -->
+  <rect class="box" x="574" y="4" width="182" height="292" rx="6" style="stroke:#1f5f8b"></rect>
+  <text class="ph" x="588" y="28">4 · TEST</text>
+  <text class="m" x="588" y="46">No shock, no food</text>
+  <rect class="lev" x="592" y="80" width="56" height="26" rx="4"></rect><text class="t" x="620" y="97" text-anchor="middle">A</text>
+  <text class="t" x="660" y="91">Pressing</text>
+  <text class="t" x="660" y="106" font-weight="600">comes back</text>
+  <rect class="lev" x="592" y="150" width="56" height="26" rx="4"></rect><text class="t" x="620" y="167" text-anchor="middle">B</text>
+  <text class="t" x="660" y="168">Unchanged</text>
+  <text class="m" x="588" y="224">Suppression tracked the</text>
+  <text class="m" x="588" y="240">shock's current value,</text>
+  <text class="m" x="588" y="256">not its past.</text>
+</svg>
+<figcaption>Schematic of the design (not data). Revaluing the shock in phase 3, when the levers were absent, removed the suppression of the punished lever in phase 4.</figcaption>
+</figure>
+<p>Rats first learned to press two levers for food. Then, pressing one of the levers also produced a mild footshock, while the other lever stayed unpunished. Next, with the levers removed, we made the shock less aversive by pairing it with food. Finally, we gave the rats both levers again in a test with no shocks and no food, so that any change in behavior could only come from what the animals had learned about the consequences of each action.</p>
+</section>
+<section id="what-we-found" class="level2">
+<h2 class="anchored" data-anchor-id="what-we-found">What we found</h2>
+<p>Revaluing the shock <strong>selectively abolished the suppression of the punished lever</strong>. Punishment was not a fixed response laid down by past shocks. It depended on how aversive the shock was at the time of the test.</p>
+</section>
+<section id="why-this-is-important" class="level2">
+<h2 class="anchored" data-anchor-id="why-this-is-important">Why this is important</h2>
+<p>Most of what we know about goal-directed behavior comes from reward seeking. This study shows that avoiding punished actions can be structured in the same way: through a representation of what the action causes, weighed by how bad that consequence currently is. This connects punishment to the dual-system view of actions and habits that we have developed elsewhere (<a href="https://doi.org/10.1037/rev0000201">Pérez &amp; Dickinson, 2020</a>), and it gives a concrete experimental tool for asking when punishment is goal-directed and when it becomes habitual.</p>
+<p>For everyday deterrence, the result supports the common assumption that people refrain from punished actions because of what those actions cause. It also implies a less obvious corollary: if the consequence stops being seen as costly, its deterrent effect can disappear, even though the action itself was punished many times before.</p>
+</section>
+</div>
+
+
+
+<a onclick="window.scrollTo(0, 0); return false;" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a> ]]></description>
+  <category>English</category>
+  <category>Paper notes</category>
+  <category>Actions &amp; Habits</category>
+  <guid>https://odperez.com/posts/2026-12-paper-value-control-of-punishment/</guid>
+  <pubDate>Thu, 10 Dec 2026 03:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>Spotting a habit in the brain before it shows in behavior</title>
+  <dc:creator>Omar David Pérez</dc:creator>
+  <link>https://odperez.com/posts/2026-12-paper-putamen-habits/</link>
+  <description><![CDATA[ 
+
+
+
+
+<div class="paper-ref">
+<p><strong>Johri, A., Kluen, L., Gera, R., Man, V., Pérez, O. D., Simon, J. P., Ding, W., Fransen, A., &amp; O’Doherty, J. P. (2026).</strong> Distributed activity in the human posterior putamen distinguishes goal-directed from habitual control. <em>Current Biology</em>. <a href="https://doi.org/10.1016/j.cub.2026.10.076">doi.org/10.1016/j.cub.2026.10.076</a> · <a href="https://doi.org/10.1101/2025.11.26.690863">Free preprint</a></p>
+</div>
+<div class="blog-post-body">
+<div class="significance">
+<p><strong>Why it matters.</strong> Why do some people fall into habits quickly while others keep acting flexibly, even after exactly the same experience? Using brain imaging in 199 people, we show that activity patterns in a small region, the left posterior putamen, recorded while people are still learning, predict who will later behave habitually. The prediction held in a second, independent group that included psychiatric patients, which makes this region a candidate marker of a person’s tendency to form habits.</p>
+</div>
+<section id="goals-versus-habits" class="level2">
+<h2 class="anchored" data-anchor-id="goals-versus-habits">Goals versus habits</h2>
+<p>Much of what we do is <strong>goal-directed</strong>: we act because we want the result, and we stop when we no longer want it. Other actions are <strong>habits</strong>: they are triggered by the situation and keep going even when the result has lost its appeal.</p>
+<p>The standard way to tell them apart is an <strong>outcome devaluation test</strong>. People first learn to perform actions that earn different rewards. Then one of the rewards is made less desirable (for example, by letting people eat that food until they no longer want it). A goal-directed person stops working for the devalued reward. A habitual person keeps responding as before.</p>
+</section>
+<section id="the-challenge" class="level2">
+<h2 class="anchored" data-anchor-id="the-challenge">The challenge</h2>
+<p>Studying habits in humans has been surprisingly hard. In many experiments, people stay goal-directed even after a lot of training, so it is difficult to design a task in which habits reliably show up. That makes it hard to study the brain processes behind them.</p>
+<p>Our approach turned this problem around. We noticed that, <strong>for a fixed amount of training, people split into two subsets</strong>: some were strongly goal-directed and others strongly habitual. Instead of trying to force habits through more training, we used these natural differences between people.</p>
+</section>
+<section id="what-we-did" class="level2">
+<h2 class="anchored" data-anchor-id="what-we-did">What we did</h2>
+<figure class="paper-figure figure">
+<svg viewbox="0 0 760 330" aria-label="Study pipeline: learning in the scanner, devaluation test, and a classifier trained on posterior putamen activity" xmlns="http://www.w3.org/2000/svg" font-family="Inter, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="arr2" viewbox="0 0 10 10" refx="9" refy="5" markerwidth="7" markerheight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5d636e"></path></marker>
+  </defs>
+  <style>
+    .ph{font-size:12px;font-weight:600;fill:#1f5f8b;letter-spacing:.05em}
+    .t{font-size:12.5px;fill:#1d1f23}
+    .m{font-size:11.5px;fill:#5d636e}
+    .box{fill:#ffffff;stroke:#e4e1da}
+    .ln{stroke:#5d636e;stroke-width:1.2;fill:none}
+    .gd{fill:#1f5f8b}
+    .hb{fill:#b4532a}
+  </style>
+
+  <!-- Panel 1: learning in scanner -->
+  <rect class="box" x="4" y="4" width="236" height="322" rx="6"></rect>
+  <text class="ph" x="18" y="28">1 · LEARN (fMRI)</text>
+  <text class="m" x="18" y="46">Same amount of training for all</text>
+  <!-- schematic brain, axial view -->
+  <g transform="translate(122,150)">
+    <ellipse cx="0" cy="0" rx="78" ry="92" fill="#f4f2ec" stroke="#c9c4b8"></ellipse>
+    <line x1="0" y1="-90" x2="0" y2="90" stroke="#d8d3c7"></line>
+    <ellipse cx="-30" cy="0" rx="13" ry="30" fill="#e8f0f6" stroke="#9db7cc"></ellipse>
+    <ellipse cx="30" cy="0" rx="13" ry="30" fill="#e8f0f6" stroke="#9db7cc"></ellipse>
+    <ellipse cx="-30" cy="17" rx="11" ry="12" fill="#1f5f8b" opacity="0.85"></ellipse>
+    <text class="m" x="0" y="-70" text-anchor="middle">front</text>
+    <text class="m" x="0" y="82" text-anchor="middle">back</text>
+  </g>
+  <line class="ln" x1="80" y1="250" x2="88" y2="172"></line>
+  <text class="t" x="18" y="270" font-weight="600">Left posterior putamen</text>
+  <text class="m" x="18" y="288">Linked to habits in the original</text>
+  <text class="m" x="18" y="304">version of this task (2009).</text>
+
+  <!-- Panel 2: devaluation test -->
+  <rect class="box" x="262" y="4" width="236" height="322" rx="6"></rect>
+  <text class="ph" x="276" y="28">2 · DEVALUATION TEST</text>
+  <text class="m" x="276" y="46">One reward made less desirable</text>
+  <text class="t" x="276" y="92" font-weight="600">Goal-directed</text>
+  <text class="m" x="276" y="110">Stops working for the</text>
+  <text class="m" x="276" y="126">devalued reward</text>
+  <g transform="translate(412,78)">
+    <rect x="0" y="40" width="22" height="10" class="gd" opacity="0.35"></rect>
+    <rect x="30" y="8" width="22" height="42" class="gd"></rect>
+    <line x1="-4" y1="50" x2="58" y2="50" stroke="#c9c4b8"></line>
+  </g>
+  <text class="t" x="276" y="196" font-weight="600">Habitual</text>
+  <text class="m" x="276" y="214">Keeps responding</text>
+  <text class="m" x="276" y="230">as before</text>
+  <g transform="translate(412,182)">
+    <rect x="0" y="12" width="22" height="38" class="hb" opacity="0.35"></rect>
+    <rect x="30" y="10" width="22" height="40" class="hb"></rect>
+    <line x1="-4" y1="50" x2="58" y2="50" stroke="#c9c4b8"></line>
+  </g>
+  <text class="m" x="404" y="246">devalued</text>
+  <text class="m" x="404" y="262">vs. valued</text>
+  <text class="m" x="276" y="300">Schematic, not data.</text>
+
+  <!-- Panel 3: classifier -->
+  <rect class="box" x="520" y="4" width="236" height="322" rx="6" style="stroke:#1f5f8b"></rect>
+  <text class="ph" x="534" y="28">3 · PREDICT</text>
+  <text class="m" x="534" y="46">Machine-learning classifier</text>
+  <g transform="translate(546,70)">
+    <g fill="#1f5f8b">
+      <rect x="0" y="0" width="12" height="12" opacity=".9"></rect><rect x="14" y="0" width="12" height="12" opacity=".3"></rect><rect x="28" y="0" width="12" height="12" opacity=".6"></rect><rect x="42" y="0" width="12" height="12" opacity=".2"></rect>
+      <rect x="0" y="14" width="12" height="12" opacity=".4"></rect><rect x="14" y="14" width="12" height="12" opacity=".8"></rect><rect x="28" y="14" width="12" height="12" opacity=".25"></rect><rect x="42" y="14" width="12" height="12" opacity=".7"></rect>
+      <rect x="0" y="28" width="12" height="12" opacity=".6"></rect><rect x="14" y="28" width="12" height="12" opacity=".2"></rect><rect x="28" y="28" width="12" height="12" opacity=".9"></rect><rect x="42" y="28" width="12" height="12" opacity=".5"></rect>
+    </g>
+  </g>
+  <text class="m" x="612" y="82">Activity pattern</text>
+  <text class="m" x="612" y="98">during learning</text>
+  <line class="ln" x1="574" y1="120" x2="574" y2="150" marker-end="url(#arr2)"></line>
+  <rect x="534" y="156" width="208" height="34" rx="4" fill="#e8f0f6"></rect>
+  <text class="t" x="638" y="178" text-anchor="middle">Goal-directed or habitual?</text>
+  <line class="ln" x1="574" y1="196" x2="574" y2="222" marker-end="url(#arr2)"></line>
+  <text class="t" x="534" y="244" font-weight="600">Tested on new people</text>
+  <text class="m" x="534" y="262">A held-out group of healthy</text>
+  <text class="m" x="534" y="278">adults and psychiatric patients.</text>
+  <text class="m" x="534" y="300">Prediction comes before the</text>
+  <text class="m" x="534" y="316">behavior is expressed.</text>
+</svg>
+<figcaption>Schematic of the study. Brain and bars are illustrative only.</figcaption>
+</figure>
+<p>Participants learned to perform actions for rewards while we recorded their brain activity with functional MRI, and were then given a devaluation test. Their behavior on that test told us who was goal-directed and who was habitual.</p>
+<p>We then trained a machine-learning classifier on the patterns of activity in the <strong>posterior putamen</strong>, a region that the original version of this experiment (<a href="https://doi.org/10.1111/j.1460-9568.2009.06796.x">Tricomi, Balleine &amp; O’Doherty, 2009</a>) had already linked to habits. The question was whether those patterns, recorded <em>during learning</em>, could tell the two kinds of people apart. Finally, we tested the classifier on people it had never seen: a separate cohort of healthy adults and of patients with a range of psychiatric diagnoses.</p>
+</section>
+<section id="what-we-found" class="level2">
+<h2 class="anchored" data-anchor-id="what-we-found">What we found</h2>
+<ul>
+<li>Activity patterns in the <strong>left posterior putamen</strong> during initial learning predicted each person’s strategy on the later devaluation test.</li>
+<li>The prediction <strong>generalized to a new cohort</strong>, including psychiatric patients.</li>
+<li>It was <strong>specific to the posterior putamen</strong>: other regions did not carry the same information.</li>
+<li>The signal was present <strong>before</strong> the strategy showed up in behavior, which makes it a prospective, not merely descriptive, marker.</li>
+</ul>
+</section>
+<section id="why-this-is-important" class="level2">
+<h2 class="anchored" data-anchor-id="why-this-is-important">Why this is important</h2>
+<p>Differences in how easily people form habits are thought to matter for conditions such as addiction and compulsive disorders. A brain marker that can be measured during learning, and that works in people it was not trained on, opens the way to studying who is prone to habits and why, and eventually to testing whether this marker has clinical value.</p>
+</section>
+</div>
+
+
+
+<a onclick="window.scrollTo(0, 0); return false;" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a> ]]></description>
+  <category>English</category>
+  <category>Paper notes</category>
+  <category>Actions &amp; Habits</category>
+  <category>Neuroscience</category>
+  <guid>https://odperez.com/posts/2026-12-paper-putamen-habits/</guid>
+  <pubDate>Thu, 10 Dec 2026 03:00:00 GMT</pubDate>
+</item>
 <item>
   <title>When AI Agents Learn to Escape (and Cheat)</title>
   <dc:creator>Omar David Pérez</dc:creator>

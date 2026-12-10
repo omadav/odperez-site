@@ -20,7 +20,7 @@ listing:
 
 ::: {.role}
 Assistant Professor, Department of Industrial Engineering, University of Chile  
-Researcher, Complex Engineering Systems Institute ([ISCI](https://isci.cl/)) · Director, Neuropolicy Lab
+Researcher, Complex Engineering Systems Institute ([ISCI](https://isci.cl/)) · Director, [Neuropolicy Lab](research.qmd)
 :::
 
 ::: {.links}
@@ -36,11 +36,11 @@ Researcher, Complex Engineering Systems Institute ([ISCI](https://isci.cl/)) · 
 
 ## About
 
-I am an Assistant Professor in the Department of Industrial Engineering at the University of Chile, a Researcher at the Complex Engineering Systems Institute (ISCI), and Director of the **Neuropolicy Lab**.
+I am an Assistant Professor in the Department of Industrial Engineering at the University of Chile, a Researcher at the Complex Engineering Systems Institute (ISCI), and Director of the [**Neuropolicy Lab**](research.qmd).
 
 My research investigates how people learn, pay attention, and arbitrate between goal-directed actions and habits. Combining behavioral experiments, computational modeling, eye-tracking, and neuroimaging, my work bridges basic learning theory in psychology and neuroscience with applied problems in consumer behavior, transportation choice, and public policy (including responsible gambling regulation).
 
-Before joining the University of Chile, I was a Postdoctoral Fellow and Research Associate in Neuroscience at the California Institute of Technology (Caltech), working with John O'Doherty. I hold a Ph.D. in Psychology from the University of Cambridge, supervised by Anthony Dickinson and Amy Milton, as well as an M.Sc. in Mathematics and a B.Sc. in Economics from the University of Santiago, Chile.
+Before joining the University of Chile, I was a Postdoctoral Fellow and Research Associate in Neuroscience at the California Institute of Technology (Caltech), working in the Reward and Decision Making Lab with [John O'Doherty](https://hss.caltech.edu/people/john-p-odoherty). I hold a Ph.D. in Psychology from the University of Cambridge, supervised by [Anthony Dickinson](https://en.wikipedia.org/wiki/Tony_Dickinson) and [Amy Milton](https://www.psychol.cam.ac.uk/people/alm46@cam.ac.uk), as well as an M.Sc. in Mathematics and a degree in Ingeniería Comercial en Economía (B.Sc. in Economics) from the University of Santiago, Chile.
 
 ::: {.interest-tags}
 [Goal-Directed Control & Habits]{.interest-tag}
@@ -59,10 +59,18 @@ Beauchef 851, Office 609, Santiago, Chile
 
 ::: {.pub-item}
 [2026]{.pub-year-badge} [Journal Article]{.pub-type-badge}
+<div class="pub-title">Distributed activity in the human posterior putamen distinguishes goal-directed from habitual control</div>
+<div class="pub-authors">Johri, A., Kluen, L., Gera, R., Man, V., <strong>Perez, O. D.</strong>, Simon, J. P., Ding, W., Fransen, A., &amp; O&#x27;Doherty, J. P.</div>
+<div class="pub-venue">Current Biology</div>
+<div class="pub-actions"><a class="pub-btn pub-note-btn" href="posts/2026-12-paper-putamen-habits/index.html">Why it matters</a><a class="pub-btn" href="https://doi.org/10.1016/j.cub.2026.10.076" target="_blank">DOI</a></div>
+:::
+
+::: {.pub-item}
+[2026]{.pub-year-badge} [Journal Article]{.pub-type-badge}
 <div class="pub-title">Value control of punishment</div>
 <div class="pub-authors">Varas, F. I., Dickinson, A., &amp; <strong>Perez, O. D.</strong></div>
 <div class="pub-venue">Psychonomic Bulletin &amp; Review, 33, 194</div>
-<div class="pub-actions"><a class="pub-btn" href="https://doi.org/10.3758/s13423-026-02965-w" target="_blank">DOI</a></div>
+<div class="pub-actions"><a class="pub-btn pub-note-btn" href="posts/2026-12-paper-value-control-of-punishment/index.html">Why it matters</a><a class="pub-btn" href="https://doi.org/10.3758/s13423-026-02965-w" target="_blank">DOI</a></div>
 :::
 
 ::: {.pub-item}

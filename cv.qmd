@@ -21,7 +21,7 @@ subtitle: "Academic appointments, education, and downloadable PDF versions."
 
 - **2013-2017** · **Ph.D. in Psychology** (Computational and Experimental track), University of Cambridge, UK
 - **2009-2012** · **M.Sc. in Mathematics**, University of Santiago, Chile
-- **2005-2008** · **B.Sc. in Economics (Ingeniería Comercial)**, University of Santiago, Chile
+- **2005-2008** · **Ingeniería Comercial en Economía (B.Sc. in Economics)**, University of Santiago, Chile
 
 ## Embedded CV Preview
 
