@@ -1,0 +1,68 @@
+---
+title: "Avoiding danger with goals and with habits"
+description: "Paper note on Pérez & Dickinson (2024), JEP: Animal Learning and Cognition. We extend our dual-system theory of rewarded behavior to avoidance, where actions prevent something bad."
+author: "Omar David Pérez"
+date: "2026-12-11"
+categories: [English, Paper notes, Actions & Habits, Theory]
+lang: en
+---
+
+::: {.lang-switch-banner}
+También disponible en español: [Evitar el peligro con metas y con hábitos](../2026-12-nota-evitacion-dos-sistemas/index.html)
+:::
+
+::: {.paper-ref}
+**Pérez, O. D., & Dickinson, A. (2024).** Dual-system free-operant avoidance: extension of a theory. *Journal of Experimental Psychology: Animal Learning and Cognition, 50(3), 225-234*. [doi.org/10.1037/xan0000377](https://doi.org/10.1037/xan0000377)
+:::
+
+::: {.blog-post-body}
+
+::: {.significance}
+**Why it matters.** Much of what we do is not about getting rewards but about preventing bad things: locking the door, checking the stove, avoiding a feared situation. We show that the same two systems that control reward seeking, one goal-directed and one habitual, can explain avoidance, including why it can persist long after the danger is gone.
+:::
+
+## The question, in plain words
+
+In avoidance, a response is "rewarded" by something that does *not* happen. That makes it a puzzle for learning theories: what exactly reinforces the action? Our [theory of actions and habits](../2026-12-paper-theory-actions-habits/index.html) explained rewarded behavior with two cooperating systems. Here we asked whether the same framework can account for avoidance.
+
+```{=html}
+<figure class="paper-figure">
+<svg viewBox="0 0 760 192" role="img" aria-label="The two systems applied to avoidance." xmlns="http://www.w3.org/2000/svg" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="nt-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5d636e"/></marker></defs>
+<rect x="2.0" y="2" width="234.7" height="188" rx="6" fill="#ffffff" stroke="#e4e1da"/>
+<text x="16.0" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">GOAL-DIRECTED SYSTEM</text>
+<text x="16.0" y="54" font-size="13" font-weight="600" fill="#1d1f23">"Does responding more mean</text>
+<text x="16.0" y="71" font-size="13" font-weight="600" fill="#1d1f23">fewer bad events?"</text>
+<text x="16.0" y="96" font-size="11.5" fill="#5d636e">Tracks how the rate of aversive</text>
+<text x="16.0" y="112" font-size="11.5" fill="#5d636e">events falls as the response rate</text>
+<text x="16.0" y="128" font-size="11.5" fill="#5d636e">rises.</text>
+<line x1="237.7" y1="96.0" x2="257.7" y2="96.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"/>
+<rect x="262.7" y="2" width="234.7" height="188" rx="6" fill="#ffffff" stroke="#e4e1da"/>
+<text x="276.7" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#b4532a">HABIT SYSTEM</text>
+<text x="276.7" y="54" font-size="13" font-weight="600" fill="#1d1f23">Safety signals reinforce the</text>
+<text x="276.7" y="71" font-size="13" font-weight="600" fill="#1d1f23">response</text>
+<text x="276.7" y="96" font-size="11.5" fill="#5d636e">Feedback from each response is</text>
+<text x="276.7" y="112" font-size="11.5" fill="#5d636e">never followed by danger, so it</text>
+<text x="276.7" y="128" font-size="11.5" fill="#5d636e">becomes a safety signal that</text>
+<text x="276.7" y="144" font-size="11.5" fill="#5d636e">strengthens the habit.</text>
+<line x1="498.3" y1="96.0" x2="518.3" y2="96.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"/>
+<rect x="523.3" y="2" width="234.7" height="188" rx="6" fill="#ffffff" stroke="#1f5f8b"/>
+<text x="537.3" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">TOGETHER</text>
+<text x="537.3" y="54" font-size="13" font-weight="600" fill="#1d1f23">Avoidance behavior</text>
+<text x="537.3" y="79" font-size="11.5" fill="#5d636e">The two outputs summate, as in</text>
+<text x="537.3" y="95" font-size="11.5" fill="#5d636e">rewarded behavior.</text>
+</svg>
+<figcaption>The two systems applied to avoidance.</figcaption>
+</figure>
+```
+
+## What the extension proposes
+
+- The **goal-directed system** tracks how the rate of aversive events goes down as responding goes up. This explains why avoidance increases both with the experienced rate of negative reinforcement and with the difference between that rate and the rate programmed by the avoidance schedule.
+- The **habit system** is reinforced by the feedback that each response generates. Because those feedback stimuli are never followed by danger, they become **safety signals**, and safety itself reinforces the habit.
+
+## Why this is important
+
+The distinction between goal-directed and habitual control has mostly been studied with rewards. Showing that it applies to aversive control matters for understanding conditions in which avoidance becomes excessive and rigid, such as anxiety disorders and obsessive-compulsive disorder, where people may keep avoiding even when they know the danger is gone. Our later experiments on [punishment](../2026-12-paper-value-control-of-punishment/index.html) follow the same logic.
+
+:::

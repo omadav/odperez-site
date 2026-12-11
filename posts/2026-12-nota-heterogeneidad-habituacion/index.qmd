@@ -1,0 +1,70 @@
+---
+title: "El aprendiz promedio podría no existir: curvas individuales en la habituación"
+description: "Nota sobre Pérez, Cancino, Hermosilla, Soto y Vogel (2026), bioRxiv. Ajustar curvas de habituación persona por persona muestra que la forma del promedio grupal no describe al individuo típico."
+author: "Omar David Pérez"
+date: "2026-12-11"
+categories: [Español, Notas de artículos, Teoría del aprendizaje, Métodos]
+lang: es
+---
+
+::: {.lang-switch-banner}
+Also available in English: [The average learner may not exist: individual curves in habituation](../2026-12-paper-habituation-heterogeneity/index.html)
+:::
+
+::: {.paper-ref}
+**Pérez, O. D., Cancino, N., Hermosilla, D., Soto, F. A., & Vogel, E. H. (2026).** What group averages conceal: functional heterogeneity in human eyeblink habituation. *bioRxiv preprint*.
+:::
+
+::: {.blog-post-body}
+
+::: {.significance}
+**Por qué importa.** El aprendizaje suele resumirse graficando la respuesta promedio de un grupo a lo largo de los ensayos, y la forma de esa curva se usa para sacar conclusiones teóricas y clínicas. Con datos de habituación del parpadeo de 157 personas mostramos que ninguna forma de curva describe a la mayoría de los individuos, y que la forma elegida para el promedio grupal difirió de la forma individual más común en todos los grupos. El promedio mismo puede crear una curva engañosa.
+:::
+
+## La pregunta, en simple
+
+La **habituación** es una de las formas más simples de aprendizaje: cuando un estímulo se repite, la respuesta a él disminuye. Los investigadores suelen describir la habituación con una **curva**: la respuesta promedio graficada contra las repeticiones del estímulo. La forma de la curva (lineal, curva, que se estabiliza, o que primero sube y luego baja) se usa para caracterizar qué impulsa la habituación y para comparar individuos y grupos clínicos. Pero ¿refleja la forma del promedio la forma de cada persona?
+
+```{=html}
+<figure class="paper-figure">
+<svg viewBox="0 0 760 160" role="img" aria-label="Por qué un promedio grupal puede engañar." xmlns="http://www.w3.org/2000/svg" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="nt-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5d636e"/></marker></defs>
+<rect x="2.0" y="2" width="234.7" height="156" rx="6" fill="#ffffff" stroke="#e4e1da"/>
+<text x="16.0" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">INDIVIDUOS</text>
+<text x="16.0" y="54" font-size="13" font-weight="600" fill="#1d1f23">157 personas, cinco curvas</text>
+<text x="16.0" y="71" font-size="13" font-weight="600" fill="#1d1f23">candidatas</text>
+<text x="16.0" y="96" font-size="11.5" fill="#5d636e">La curva de habituación de cada</text>
+<text x="16.0" y="112" font-size="11.5" fill="#5d636e">persona se ajusta por separado.</text>
+<line x1="237.7" y1="80.0" x2="257.7" y2="80.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"/>
+<rect x="262.7" y="2" width="234.7" height="156" rx="6" fill="#ffffff" stroke="#e4e1da"/>
+<text x="276.7" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#b4532a">HETEROGENEIDAD</text>
+<text x="276.7" y="54" font-size="13" font-weight="600" fill="#1d1f23">Ninguna forma describe a la</text>
+<text x="276.7" y="71" font-size="13" font-weight="600" fill="#1d1f23">mayoría</text>
+<text x="276.7" y="96" font-size="11.5" fill="#5d636e">Aparecen formas lineales, curvas,</text>
+<text x="276.7" y="112" font-size="11.5" fill="#5d636e">asintóticas y mixtas.</text>
+<line x1="498.3" y1="80.0" x2="518.3" y2="80.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"/>
+<rect x="523.3" y="2" width="234.7" height="156" rx="6" fill="#ffffff" stroke="#1f5f8b"/>
+<text x="537.3" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">PROMEDIO GRUPAL</text>
+<text x="537.3" y="54" font-size="13" font-weight="600" fill="#1d1f23">Una forma que no coincide con</text>
+<text x="537.3" y="71" font-size="13" font-weight="600" fill="#1d1f23">la mayoría</text>
+<text x="537.3" y="96" font-size="11.5" fill="#5d636e">El promedio mismo puede favorecer</text>
+<text x="537.3" y="112" font-size="11.5" fill="#5d636e">un modelo más complejo.</text>
+</svg>
+<figcaption>Por qué un promedio grupal puede engañar.</figcaption>
+</figure>
+```
+
+## Qué hicimos y encontramos
+
+Analizamos datos archivados de habituación del parpadeo de **157 participantes** en cuatro grupos, ajustando cinco funciones candidatas por separado a cada persona y al promedio de su grupo.
+
+- **Ninguna función caracterizó a la mayoría de los individuos.**
+- El modelo seleccionado para el promedio grupal **difirió del modelo individual más frecuente en los cuatro grupos**.
+- Al juntar los grupos, el promedio favoreció una forma de **doble proceso** que no coincidía con la pluralidad individual en ninguno de ellos.
+- Las simulaciones mostraron que **promediar trayectorias individuales heterogéneas puede por sí solo producir** una curva grupal que favorece un modelo más complejo.
+
+## Por qué es importante
+
+Las curvas de habituación promediadas por grupo no deberían tratarse como descripciones directas de la trayectoria individual típica. Esto importa para las teorías que dependen de la forma de las curvas de aprendizaje y para el trabajo clínico que usa perfiles de habituación para caracterizar a las personas. Es un recordatorio, relevante mucho más allá de la habituación, de que las diferencias individuales pueden quedar ocultas, o incluso distorsionadas, por los promedios.
+
+:::

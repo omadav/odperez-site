@@ -1,0 +1,69 @@
+---
+title: "Why adding an option changes what we prefer: a lesson from animal learning"
+description: "Paper note on Pérez (2026), Zenodo. The Similarity-Weighted Utility model brings stimulus generalization into random utility theory and explains attraction, compromise and similarity effects, plus new predictions."
+author: "Omar David Pérez"
+date: "2026-12-11"
+categories: [English, Paper notes, Choice modeling, Theory]
+lang: en
+---
+
+::: {.lang-switch-banner}
+También disponible en español: [Por qué agregar una opción cambia lo que preferimos: una lección del aprendizaje animal](../2026-12-nota-utilidad-ponderada-similitud/index.html)
+:::
+
+::: {.paper-ref}
+**Pérez, O. D. (2026).** Context Effects from Stimulus Generalization: A Similarity-Weighted Random Utility Model. *Zenodo*. [doi.org/10.5281/zenodo.20705721](https://doi.org/10.5281/zenodo.20705721)
+:::
+
+::: {.blog-post-body}
+
+::: {.significance}
+**Why it matters.** Adding or removing an option can change which of the remaining options people prefer, something standard economic choice models struggle to explain. This paper borrows **stimulus generalization** from animal learning: value spreads between similar options, and very similar options also compete. Within the familiar logit framework, the model reproduces the classic context effects and makes new, testable predictions.
+:::
+
+## The problem, in plain words
+
+Suppose you are choosing between two phones, A and B. A third phone appears that is clearly worse than A but similar to it, and suddenly A looks more attractive (the **attraction** effect). Or a middle option makes the "compromise" more popular (the **compromise** effect). Or a new option similar to A steals choices mainly from A (the **similarity** effect). These **context effects** show that preferences are not fixed: they depend on the set of options on offer.
+
+```{=html}
+<figure class="paper-figure">
+<svg viewBox="0 0 760 160" role="img" aria-label="The two processes in the Similarity-Weighted Utility model." xmlns="http://www.w3.org/2000/svg" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="nt-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5d636e"/></marker></defs>
+<rect x="2.0" y="2" width="234.7" height="156" rx="6" fill="#ffffff" stroke="#e4e1da"/>
+<text x="16.0" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">GENERALIZATION</text>
+<text x="16.0" y="54" font-size="13" font-weight="600" fill="#1d1f23">Value spreads to similar</text>
+<text x="16.0" y="71" font-size="13" font-weight="600" fill="#1d1f23">options</text>
+<text x="16.0" y="96" font-size="11.5" fill="#5d636e">As in stimulus generalization in</text>
+<text x="16.0" y="112" font-size="11.5" fill="#5d636e">animal learning.</text>
+<line x1="237.7" y1="80.0" x2="257.7" y2="80.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"/>
+<rect x="262.7" y="2" width="234.7" height="156" rx="6" fill="#ffffff" stroke="#e4e1da"/>
+<text x="276.7" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#b4532a">COMPETITION</text>
+<text x="276.7" y="54" font-size="13" font-weight="600" fill="#1d1f23">Very similar options compete</text>
+<text x="276.7" y="79" font-size="11.5" fill="#5d636e">Close neighbours take value from</text>
+<text x="276.7" y="95" font-size="11.5" fill="#5d636e">each other.</text>
+<line x1="498.3" y1="80.0" x2="518.3" y2="80.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"/>
+<rect x="523.3" y="2" width="234.7" height="156" rx="6" fill="#ffffff" stroke="#1f5f8b"/>
+<text x="537.3" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">LOGIT CHOICE</text>
+<text x="537.3" y="54" font-size="13" font-weight="600" fill="#1d1f23">Context effects emerge</text>
+<text x="537.3" y="79" font-size="11.5" fill="#5d636e">Attraction, compromise, similarity</text>
+<text x="537.3" y="95" font-size="11.5" fill="#5d636e">and new predictions.</text>
+</svg>
+<figcaption>The two processes in the Similarity-Weighted Utility model.</figcaption>
+</figure>
+```
+
+## The model
+
+The **Similarity-Weighted Utility (SWU)** model combines two processes that affect the systematic utility of each option. **Value spreads** between similar options, as in stimulus generalization in animal learning; and **very similar options compete** with each other. Choice then follows the usual logit rule of random utility theory.
+
+## What it explains and predicts
+
+- It produces the **attraction, compromise and similarity** effects.
+- The same setting accounts for **effects of decoy position**, an increase in preference for a target when a **superior but unavailable** option is presented, and **background contrast** when earlier options remain in memory.
+- New predictions: **improving every option by the same amount can reverse a compromise preference** while leaving similarities and all binary choices unchanged; and an unavailable negative option can **shift the peak of preference away from itself**.
+
+## Why this is important
+
+Context effects are usually explained with special-purpose models outside the random utility framework used in economics and transport. SWU shows they can arise from two well-understood learning processes inside that framework, connecting animal and cognitive psychology with economic choice modeling, and offering predictions that can be tested in choice experiments.
+
+:::

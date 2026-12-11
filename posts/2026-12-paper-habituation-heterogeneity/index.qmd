@@ -1,0 +1,70 @@
+---
+title: "The average learner may not exist: individual curves in habituation"
+description: "Paper note on Pérez, Cancino, Hermosilla, Soto & Vogel (2026), bioRxiv. Fitting habituation curves person by person shows that the shape of the group average does not describe the typical individual."
+author: "Omar David Pérez"
+date: "2026-12-11"
+categories: [English, Paper notes, Learning theory, Methods]
+lang: en
+---
+
+::: {.lang-switch-banner}
+También disponible en español: [El aprendiz promedio podría no existir: curvas individuales en la habituación](../2026-12-nota-heterogeneidad-habituacion/index.html)
+:::
+
+::: {.paper-ref}
+**Pérez, O. D., Cancino, N., Hermosilla, D., Soto, F. A., & Vogel, E. H. (2026).** What group averages conceal: functional heterogeneity in human eyeblink habituation. *bioRxiv preprint*.
+:::
+
+::: {.blog-post-body}
+
+::: {.significance}
+**Why it matters.** Learning is often summarized by plotting a group's average response across trials, and the shape of that curve is used to draw theoretical and clinical conclusions. Using eyeblink habituation data from 157 people, we show that no single curve shape describes most individuals, and that the shape chosen for the group average differed from the most common individual shape in every group. Averaging itself can create a misleading curve.
+:::
+
+## The question, in plain words
+
+**Habituation** is one of the simplest forms of learning: when a stimulus is repeated, the response to it decreases. Researchers often describe habituation with a **curve**: the average response plotted against stimulus repetitions. The curve's shape (linear, curved, levelling off, or first rising and then falling) is used to characterize what drives habituation and to compare individuals and clinical groups. But does the shape of the average reflect the shape for each person?
+
+```{=html}
+<figure class="paper-figure">
+<svg viewBox="0 0 760 160" role="img" aria-label="Why a group average can mislead." xmlns="http://www.w3.org/2000/svg" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="nt-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5d636e"/></marker></defs>
+<rect x="2.0" y="2" width="234.7" height="156" rx="6" fill="#ffffff" stroke="#e4e1da"/>
+<text x="16.0" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">INDIVIDUALS</text>
+<text x="16.0" y="54" font-size="13" font-weight="600" fill="#1d1f23">157 people, five candidate</text>
+<text x="16.0" y="71" font-size="13" font-weight="600" fill="#1d1f23">curves</text>
+<text x="16.0" y="96" font-size="11.5" fill="#5d636e">Each person's habituation curve is</text>
+<text x="16.0" y="112" font-size="11.5" fill="#5d636e">fitted separately.</text>
+<line x1="237.7" y1="80.0" x2="257.7" y2="80.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"/>
+<rect x="262.7" y="2" width="234.7" height="156" rx="6" fill="#ffffff" stroke="#e4e1da"/>
+<text x="276.7" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#b4532a">HETEROGENEITY</text>
+<text x="276.7" y="54" font-size="13" font-weight="600" fill="#1d1f23">No single shape fits most</text>
+<text x="276.7" y="71" font-size="13" font-weight="600" fill="#1d1f23">people</text>
+<text x="276.7" y="96" font-size="11.5" fill="#5d636e">Linear, curved, asymptotic and</text>
+<text x="276.7" y="112" font-size="11.5" fill="#5d636e">mixed shapes all appear.</text>
+<line x1="498.3" y1="80.0" x2="518.3" y2="80.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"/>
+<rect x="523.3" y="2" width="234.7" height="156" rx="6" fill="#ffffff" stroke="#1f5f8b"/>
+<text x="537.3" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">GROUP AVERAGE</text>
+<text x="537.3" y="54" font-size="13" font-weight="600" fill="#1d1f23">A shape that matches no</text>
+<text x="537.3" y="71" font-size="13" font-weight="600" fill="#1d1f23">group's majority</text>
+<text x="537.3" y="96" font-size="11.5" fill="#5d636e">Averaging itself can favour a more</text>
+<text x="537.3" y="112" font-size="11.5" fill="#5d636e">complex model.</text>
+</svg>
+<figcaption>Why a group average can mislead.</figcaption>
+</figure>
+```
+
+## What we did and found
+
+We analyzed archived human eyeblink habituation data from **157 participants** in four groups, fitting five candidate functions separately to each person and to the corresponding group average.
+
+- **No single function characterized most individuals.**
+- The model selected for the group average **differed from the most frequent individual model in all four groups**.
+- When groups were pooled, the average favoured a **dual-process** form that matched the individual plurality in none of them.
+- Simulations showed that **averaging heterogeneous individual trajectories can itself produce** a group curve that favours a more complex model.
+
+## Why this is important
+
+Group-averaged habituation curves should not be treated as direct descriptions of the typical individual. This matters for theories that rely on the shape of learning curves, and for clinical work that uses habituation profiles to characterize people. It is a reminder, relevant well beyond habituation, that individual differences can be hidden, or even distorted, by averages.
+
+:::

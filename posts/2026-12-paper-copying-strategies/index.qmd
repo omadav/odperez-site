@@ -1,0 +1,64 @@
+---
+title: "Copying others: goals, habits and what we pay attention to"
+description: "Paper note on Pérez (2022), Behavioral and Brain Sciences. A commentary linking the bifocal stance theory of cultural learning to dual-system theories of goal-directed and habitual behavior."
+author: "Omar David Pérez"
+date: "2026-12-11"
+categories: [English, Paper notes, Actions & Habits, Commentary]
+lang: en
+---
+
+::: {.lang-switch-banner}
+También disponible en español: [Copiar a otros: metas, hábitos y aquello a lo que atendemos](../2026-12-nota-estrategias-copia/index.html)
+:::
+
+::: {.paper-ref}
+**Pérez, O. D. (2022).** Action sequences, habits and attention in copying strategies. *Behavioral and Brain Sciences*. [doi.org/10.1017/S0140525X22001388](https://doi.org/10.1017/S0140525X22001388)
+:::
+
+::: {.blog-post-body}
+
+::: {.significance}
+**Why it matters.** How does culture spread? The bifocal stance theory proposes that people copy others in two ways: by reproducing the goal of an action or by faithfully reproducing its steps. In this invited commentary, I argue that these strategies map onto the goal-directed and habitual systems, and that research on those systems can help explain when each kind of copying is used.
+:::
+
+## The idea, in plain words
+
+When we learn from others, we can copy **what they were trying to achieve** or **exactly how they did it**, step by step, even when some steps seem unnecessary. The bifocal stance theory says people switch between these two copying strategies. This commentary, selected following the journal's call for commentaries, connects that theory to the distinction between goal-directed actions and habits.
+
+```{=html}
+<figure class="paper-figure">
+<svg viewBox="0 0 760 160" role="img" aria-label="Two copying strategies and the dual-system view." xmlns="http://www.w3.org/2000/svg" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="nt-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5d636e"/></marker></defs>
+<rect x="2.0" y="2" width="234.7" height="156" rx="6" fill="#ffffff" stroke="#e4e1da"/>
+<text x="16.0" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">GOAL COPYING</text>
+<text x="16.0" y="54" font-size="13" font-weight="600" fill="#1d1f23">Reproduce what the model</text>
+<text x="16.0" y="71" font-size="13" font-weight="600" fill="#1d1f23">achieved</text>
+<text x="16.0" y="96" font-size="11.5" fill="#5d636e">Linked to the goal-directed system.</text>
+<line x1="237.7" y1="80.0" x2="257.7" y2="80.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"/>
+<rect x="262.7" y="2" width="234.7" height="156" rx="6" fill="#ffffff" stroke="#e4e1da"/>
+<text x="276.7" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#b4532a">STEP COPYING</text>
+<text x="276.7" y="54" font-size="13" font-weight="600" fill="#1d1f23">Reproduce exactly how it was</text>
+<text x="276.7" y="71" font-size="13" font-weight="600" fill="#1d1f23">done</text>
+<text x="276.7" y="96" font-size="11.5" fill="#5d636e">Linked to habitual action</text>
+<text x="276.7" y="112" font-size="11.5" fill="#5d636e">sequences.</text>
+<line x1="498.3" y1="80.0" x2="518.3" y2="80.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"/>
+<rect x="523.3" y="2" width="234.7" height="156" rx="6" fill="#ffffff" stroke="#1f5f8b"/>
+<text x="537.3" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">WHAT DECIDES</text>
+<text x="537.3" y="54" font-size="13" font-weight="600" fill="#1d1f23">Attention and the environment</text>
+<text x="537.3" y="79" font-size="11.5" fill="#5d636e">Attention to goals or steps, and</text>
+<text x="537.3" y="95" font-size="11.5" fill="#5d636e">environmental cues, prompt each</text>
+<text x="537.3" y="111" font-size="11.5" fill="#5d636e">strategy.</text>
+</svg>
+<figcaption>Two copying strategies and the dual-system view.</figcaption>
+</figure>
+```
+
+## The argument
+
+The commentary makes two points. First, research on dual-system theories shows how attention to the **goals** versus the **steps** of a behavioral sequence can evolve with experience, as actions become organized into habitual sequences. Second, the **environment** can prompt one copying strategy or the other, much as stable environments favour habits.
+
+## Why this is important
+
+Understanding how culture evolves is extremely difficult. Linking cultural learning to well-studied mechanisms of goal-directed and habitual control offers testable hypotheses about when people imitate faithfully and when they innovate, with implications for education, the spread of rituals and the transmission of skills.
+
+:::

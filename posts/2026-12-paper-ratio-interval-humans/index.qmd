@@ -1,0 +1,66 @@
+---
+title: "Why do people prefer ratio schedules? Not for the reason we thought"
+description: "Paper note on Pérez et al. (2019), Quarterly Journal of Experimental Psychology. A schedule that removes the usual explanation still produced lower responding than a matched ratio schedule."
+author: "Omar David Pérez"
+date: "2026-12-11"
+categories: [English, Paper notes, Actions & Habits]
+lang: en
+---
+
+::: {.lang-switch-banner}
+También disponible en español: [¿Por qué las personas prefieren los programas de razón? No por lo que creíamos](../2026-12-nota-razon-intervalo-humanos/index.html)
+:::
+
+::: {.paper-ref}
+**Pérez, O. D., Aitken, M. R. F., Zhukovsky, P., Soto, F. A., Urcelay, G. P., & Dickinson, A. (2019).** Human instrumental performance in ratio and interval contingencies: A challenge for associative theory. *Quarterly Journal of Experimental Psychology, 72(2), 311-321*. [doi.org/10.1080/17470218.2016.1265996](https://doi.org/10.1080/17470218.2016.1265996)
+:::
+
+::: {.blog-post-body}
+
+::: {.significance}
+**Why it matters.** People and animals respond faster when each response has a chance of reward (ratio schedules) than when rewards become available over time (interval schedules), even with the same reward probability. The standard explanation was that interval schedules reward long pauses. We designed a schedule that rules that out, and the preference for ratio remained, challenging associative accounts that rely only on reward probability.
+:::
+
+## The question, in plain words
+
+Associative learning theories treat the probability of reinforcement as what determines responding. Yet responding is higher on variable ratio than on variable interval schedules with matched probabilities. The usual explanation is that interval schedules are more likely to reward a response after a long pause, which slows people down. We used a **regulated-probability interval (RPI)** schedule, which keeps the interval character but sets the probability of reward independently of how long one has paused.
+
+```{=html}
+<figure class="paper-figure">
+<svg viewBox="0 0 760 176" role="img" aria-label="Schematic of the design." xmlns="http://www.w3.org/2000/svg" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="nt-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5d636e"/></marker></defs>
+<rect x="2.0" y="2" width="234.7" height="172" rx="6" fill="#ffffff" stroke="#e4e1da"/>
+<text x="16.0" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">RATIO SCHEDULE</text>
+<text x="16.0" y="54" font-size="13" font-weight="600" fill="#1d1f23">Each response has a fixed</text>
+<text x="16.0" y="71" font-size="13" font-weight="600" fill="#1d1f23">chance of reward</text>
+<text x="16.0" y="96" font-size="11.5" fill="#5d636e">The classic high-responding</text>
+<text x="16.0" y="112" font-size="11.5" fill="#5d636e">schedule.</text>
+<line x1="237.7" y1="88.0" x2="257.7" y2="88.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"/>
+<rect x="262.7" y="2" width="234.7" height="172" rx="6" fill="#ffffff" stroke="#e4e1da"/>
+<text x="276.7" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#b4532a">RPI SCHEDULE</text>
+<text x="276.7" y="54" font-size="13" font-weight="600" fill="#1d1f23">Interval schedule with</text>
+<text x="276.7" y="71" font-size="13" font-weight="600" fill="#1d1f23">regulated probability</text>
+<text x="276.7" y="96" font-size="11.5" fill="#5d636e">Reward probability does not depend</text>
+<text x="276.7" y="112" font-size="11.5" fill="#5d636e">on how long you paused, removing</text>
+<text x="276.7" y="128" font-size="11.5" fill="#5d636e">the usual explanation.</text>
+<line x1="498.3" y1="88.0" x2="518.3" y2="88.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"/>
+<rect x="523.3" y="2" width="234.7" height="172" rx="6" fill="#ffffff" stroke="#1f5f8b"/>
+<text x="537.3" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">CHOICE TEST</text>
+<text x="537.3" y="54" font-size="13" font-weight="600" fill="#1d1f23">Less responding on RPI</text>
+<text x="537.3" y="79" font-size="11.5" fill="#5d636e">Training rates were similar, but</text>
+<text x="537.3" y="95" font-size="11.5" fill="#5d636e">people favoured the ratio schedule</text>
+<text x="537.3" y="111" font-size="11.5" fill="#5d636e">when choosing.</text>
+</svg>
+<figcaption>Schematic of the design.</figcaption>
+</figure>
+```
+
+## What we did and found
+
+Participants responded on a random ratio and on a matched RPI schedule, and then took a final choice test in which they distributed their responses between two similar schedules. Response rates did not differ during training, but in the **choice test people responded less on the RPI schedule** than on the ratio schedule.
+
+## Why this is important
+
+The preference for ratio schedules cannot be explained by the reinforcement of long pauses. This questions the idea that the same associative processes underlie classical and instrumental conditioning, and points towards something like the correlation between response rate and reward rate, which later became the basis of our [theory of actions and habits](../2026-12-paper-theory-actions-habits/index.html).
+
+:::

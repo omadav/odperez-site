@@ -1,0 +1,69 @@
+---
+title: "Evitar el peligro con metas y con hábitos"
+description: "Nota sobre Pérez y Dickinson (2024), JEP: Animal Learning and Cognition. Extendemos nuestra teoría de dos sistemas de la conducta recompensada a la evitación, en que las acciones previenen algo malo."
+author: "Omar David Pérez"
+date: "2026-12-11"
+categories: [Español, Notas de artículos, Acciones y hábitos, Teoría]
+lang: es
+---
+
+::: {.lang-switch-banner}
+Also available in English: [Avoiding danger with goals and with habits](../2026-12-paper-dual-system-avoidance/index.html)
+:::
+
+::: {.paper-ref}
+**Pérez, O. D., & Dickinson, A. (2024).** Dual-system free-operant avoidance: extension of a theory. *Journal of Experimental Psychology: Animal Learning and Cognition, 50(3), 225-234*. [doi.org/10.1037/xan0000377](https://doi.org/10.1037/xan0000377)
+:::
+
+::: {.blog-post-body}
+
+::: {.significance}
+**Por qué importa.** Mucho de lo que hacemos no busca obtener recompensas sino prevenir cosas malas: cerrar la puerta con llave, revisar la cocina, evitar una situación temida. Mostramos que los mismos dos sistemas que controlan la búsqueda de recompensas, uno dirigido a metas y otro habitual, pueden explicar la evitación, incluido por qué puede persistir mucho después de que el peligro desapareció.
+:::
+
+## La pregunta, en simple
+
+En la evitación, una respuesta es "recompensada" por algo que *no* ocurre. Eso la vuelve un enigma para las teorías del aprendizaje: ¿qué es exactamente lo que refuerza la acción? Nuestra [teoría de las acciones y los hábitos](../2026-12-nota-teoria-acciones-habitos/index.html) explicaba la conducta recompensada con dos sistemas que cooperan. Aquí nos preguntamos si el mismo marco puede dar cuenta de la evitación.
+
+```{=html}
+<figure class="paper-figure">
+<svg viewBox="0 0 760 208" role="img" aria-label="Los dos sistemas aplicados a la evitación." xmlns="http://www.w3.org/2000/svg" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="nt-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5d636e"/></marker></defs>
+<rect x="2.0" y="2" width="234.7" height="204" rx="6" fill="#ffffff" stroke="#e4e1da"/>
+<text x="16.0" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">SISTEMA DIRIGIDO A METAS</text>
+<text x="16.0" y="54" font-size="13" font-weight="600" fill="#1d1f23">"¿Responder más significa</text>
+<text x="16.0" y="71" font-size="13" font-weight="600" fill="#1d1f23">menos eventos malos?"</text>
+<text x="16.0" y="96" font-size="11.5" fill="#5d636e">Registra cómo baja la tasa de</text>
+<text x="16.0" y="112" font-size="11.5" fill="#5d636e">eventos aversivos cuando sube la</text>
+<text x="16.0" y="128" font-size="11.5" fill="#5d636e">tasa de respuesta.</text>
+<line x1="237.7" y1="104.0" x2="257.7" y2="104.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"/>
+<rect x="262.7" y="2" width="234.7" height="204" rx="6" fill="#ffffff" stroke="#e4e1da"/>
+<text x="276.7" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#b4532a">SISTEMA DE HÁBITOS</text>
+<text x="276.7" y="54" font-size="13" font-weight="600" fill="#1d1f23">Las señales de seguridad</text>
+<text x="276.7" y="71" font-size="13" font-weight="600" fill="#1d1f23">refuerzan la respuesta</text>
+<text x="276.7" y="96" font-size="11.5" fill="#5d636e">La retroalimentación de cada</text>
+<text x="276.7" y="112" font-size="11.5" fill="#5d636e">respuesta nunca es seguida por</text>
+<text x="276.7" y="128" font-size="11.5" fill="#5d636e">peligro, así que se vuelve una</text>
+<text x="276.7" y="144" font-size="11.5" fill="#5d636e">señal de seguridad que fortalece el</text>
+<text x="276.7" y="160" font-size="11.5" fill="#5d636e">hábito.</text>
+<line x1="498.3" y1="104.0" x2="518.3" y2="104.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"/>
+<rect x="523.3" y="2" width="234.7" height="204" rx="6" fill="#ffffff" stroke="#1f5f8b"/>
+<text x="537.3" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">EN CONJUNTO</text>
+<text x="537.3" y="54" font-size="13" font-weight="600" fill="#1d1f23">Conducta de evitación</text>
+<text x="537.3" y="79" font-size="11.5" fill="#5d636e">Los dos aportes se suman, igual que</text>
+<text x="537.3" y="95" font-size="11.5" fill="#5d636e">en la conducta recompensada.</text>
+</svg>
+<figcaption>Los dos sistemas aplicados a la evitación.</figcaption>
+</figure>
+```
+
+## Qué propone la extensión
+
+- El **sistema dirigido a metas** registra cómo baja la tasa de eventos aversivos a medida que sube la respuesta. Esto explica por qué la evitación aumenta tanto con la tasa experimentada de reforzamiento negativo como con la diferencia entre esa tasa y la que programa el esquema de evitación.
+- El **sistema de hábitos** se refuerza con la retroalimentación que genera cada respuesta. Como esos estímulos de retroalimentación nunca son seguidos por peligro, se convierten en **señales de seguridad**, y la seguridad misma refuerza el hábito.
+
+## Por qué es importante
+
+La distinción entre control dirigido a metas y habitual se ha estudiado sobre todo con recompensas. Mostrar que se aplica al control aversivo importa para entender condiciones en que la evitación se vuelve excesiva y rígida, como los trastornos de ansiedad y el trastorno obsesivo-compulsivo, en que las personas pueden seguir evitando aun sabiendo que el peligro ya no está. Nuestros experimentos posteriores sobre [castigo](../2026-12-nota-control-por-valor-del-castigo/index.html) siguen la misma lógica.
+
+:::

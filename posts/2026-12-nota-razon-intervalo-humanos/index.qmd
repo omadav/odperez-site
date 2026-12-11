@@ -1,0 +1,66 @@
+---
+title: "¿Por qué las personas prefieren los programas de razón? No por lo que creíamos"
+description: "Nota sobre Pérez et al. (2019), Quarterly Journal of Experimental Psychology. Un programa que elimina la explicación habitual igual produjo menos respuesta que un programa de razón equivalente."
+author: "Omar David Pérez"
+date: "2026-12-11"
+categories: [Español, Notas de artículos, Acciones y hábitos]
+lang: es
+---
+
+::: {.lang-switch-banner}
+Also available in English: [Why do people prefer ratio schedules? Not for the reason we thought](../2026-12-paper-ratio-interval-humans/index.html)
+:::
+
+::: {.paper-ref}
+**Pérez, O. D., Aitken, M. R. F., Zhukovsky, P., Soto, F. A., Urcelay, G. P., & Dickinson, A. (2019).** Human instrumental performance in ratio and interval contingencies: A challenge for associative theory. *Quarterly Journal of Experimental Psychology, 72(2), 311-321*. [doi.org/10.1080/17470218.2016.1265996](https://doi.org/10.1080/17470218.2016.1265996)
+:::
+
+::: {.blog-post-body}
+
+::: {.significance}
+**Por qué importa.** Personas y animales responden más rápido cuando cada respuesta tiene una probabilidad de premio (programas de razón) que cuando las recompensas se habilitan con el tiempo (programas de intervalo), incluso con la misma probabilidad de recompensa. La explicación estándar era que los programas de intervalo premian las pausas largas. Diseñamos un programa que descarta esa explicación, y la preferencia por la razón se mantuvo, lo que desafía las explicaciones asociativas basadas solo en la probabilidad de recompensa.
+:::
+
+## La pregunta, en simple
+
+Las teorías del aprendizaje asociativo consideran que la probabilidad de reforzamiento es lo que determina la respuesta. Sin embargo, la respuesta es mayor en programas de razón variable que de intervalo variable con probabilidades igualadas. La explicación habitual es que los programas de intervalo tienen más probabilidad de premiar una respuesta después de una pausa larga, lo que enlentece a las personas. Usamos un programa de **intervalo con probabilidad regulada (RPI)**, que mantiene el carácter de intervalo pero fija la probabilidad de recompensa independientemente de cuánto se haya pausado.
+
+```{=html}
+<figure class="paper-figure">
+<svg viewBox="0 0 760 176" role="img" aria-label="Esquema del diseño." xmlns="http://www.w3.org/2000/svg" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="nt-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5d636e"/></marker></defs>
+<rect x="2.0" y="2" width="234.7" height="172" rx="6" fill="#ffffff" stroke="#e4e1da"/>
+<text x="16.0" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">PROGRAMA DE RAZÓN</text>
+<text x="16.0" y="54" font-size="13" font-weight="600" fill="#1d1f23">Cada respuesta tiene una</text>
+<text x="16.0" y="71" font-size="13" font-weight="600" fill="#1d1f23">probabilidad fija de premio</text>
+<text x="16.0" y="96" font-size="11.5" fill="#5d636e">El programa clásico de alta</text>
+<text x="16.0" y="112" font-size="11.5" fill="#5d636e">respuesta.</text>
+<line x1="237.7" y1="88.0" x2="257.7" y2="88.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"/>
+<rect x="262.7" y="2" width="234.7" height="172" rx="6" fill="#ffffff" stroke="#e4e1da"/>
+<text x="276.7" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#b4532a">PROGRAMA RPI</text>
+<text x="276.7" y="54" font-size="13" font-weight="600" fill="#1d1f23">Intervalo con probabilidad</text>
+<text x="276.7" y="71" font-size="13" font-weight="600" fill="#1d1f23">regulada</text>
+<text x="276.7" y="96" font-size="11.5" fill="#5d636e">La probabilidad de premio no</text>
+<text x="276.7" y="112" font-size="11.5" fill="#5d636e">depende de cuánto se pausó, lo que</text>
+<text x="276.7" y="128" font-size="11.5" fill="#5d636e">elimina la explicación habitual.</text>
+<line x1="498.3" y1="88.0" x2="518.3" y2="88.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"/>
+<rect x="523.3" y="2" width="234.7" height="172" rx="6" fill="#ffffff" stroke="#1f5f8b"/>
+<text x="537.3" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">PRUEBA DE ELECCIÓN</text>
+<text x="537.3" y="54" font-size="13" font-weight="600" fill="#1d1f23">Menos respuesta en RPI</text>
+<text x="537.3" y="79" font-size="11.5" fill="#5d636e">Las tasas en el entrenamiento</text>
+<text x="537.3" y="95" font-size="11.5" fill="#5d636e">fueron similares, pero al elegir</text>
+<text x="537.3" y="111" font-size="11.5" fill="#5d636e">las personas favorecieron la razón.</text>
+</svg>
+<figcaption>Esquema del diseño.</figcaption>
+</figure>
+```
+
+## Qué hicimos y encontramos
+
+Los participantes respondieron en un programa de razón aleatoria y en un programa RPI equivalente, y luego hicieron una prueba final de elección en que distribuían sus respuestas entre dos programas similares. Las tasas de respuesta no difirieron durante el entrenamiento, pero en la **prueba de elección las personas respondieron menos en el programa RPI** que en el de razón.
+
+## Por qué es importante
+
+La preferencia por los programas de razón no se explica por el reforzamiento de pausas largas. Esto cuestiona la idea de que los mismos procesos asociativos subyacen al condicionamiento clásico y al instrumental, y apunta a algo como la correlación entre tasa de respuesta y tasa de recompensa, que luego se convirtió en la base de nuestra [teoría de las acciones y los hábitos](../2026-12-nota-teoria-acciones-habitos/index.html).
+
+:::

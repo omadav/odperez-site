@@ -1,0 +1,74 @@
+---
+title: "Por qué una regla de aprendizaje simple marcó medio siglo de ciencia"
+description: "Nota sobre Soto, Vogel, Uribe-Bahamonde y Pérez (2023), Neurobiology of Learning and Memory. Una revisión de por qué el modelo de Rescorla-Wagner llegó a ser tan influyente pese a sus limitaciones conocidas."
+author: "Omar David Pérez"
+date: "2026-12-11"
+categories: [Español, Notas de artículos, Teoría del aprendizaje, Revisión]
+lang: es
+---
+
+::: {.lang-switch-banner}
+Also available in English: [Why one simple learning rule shaped half a century of science](../2026-12-paper-rescorla-wagner/index.html)
+:::
+
+::: {.paper-ref}
+**Soto, F. A., Vogel, E. H., Uribe-Bahamonde, Y. E., & Pérez, O. D. (2023).** Why is the Rescorla-Wagner model so influential? *Neurobiology of Learning and Memory, 204, 107794*. [doi.org/10.1016/j.nlm.2023.107794](https://doi.org/10.1016/j.nlm.2023.107794)
+:::
+
+::: {.blog-post-body}
+
+::: {.significance}
+**Por qué importa.** El modelo de Rescorla-Wagner, publicado en 1972, sigue sustentando la investigación sobre aprendizaje en psicología, neurociencia e inteligencia artificial, aunque computacionalmente es cercano a sus predecesores y sus limitaciones son bien conocidas. Argumentamos que su influencia proviene de la búsqueda de teorías de procesos generales del aprendizaje, que produjo un modelo aplicable a una gama notable de problemas.
+:::
+
+## El modelo, en simple
+
+El modelo de Rescorla-Wagner dice que aprendemos de la **sorpresa**. En cada ocasión comparamos lo que esperábamos con lo que realmente ocurrió. La diferencia, llamada **error de predicción**, impulsa el aprendizaje: si el resultado fue mejor o peor de lo esperado, la expectativa se ajusta en esa dirección, y cuando hay varias claves presentes comparten el mismo error. Cuando no ocurre nada sorprendente, no se aprende nada nuevo.
+
+```{=html}
+<figure class="paper-figure">
+<svg viewBox="0 0 760 192" role="img" aria-label="La idea central del modelo y su alcance." xmlns="http://www.w3.org/2000/svg" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="nt-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5d636e"/></marker></defs>
+<rect x="2.0" y="2" width="169.5" height="188" rx="6" fill="#ffffff" stroke="#e4e1da"/>
+<text x="16.0" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">EXPECTATIVA</text>
+<text x="16.0" y="54" font-size="13" font-weight="600" fill="#1d1f23">Lo que predije</text>
+<text x="16.0" y="79" font-size="11.5" fill="#5d636e">A partir de las claves</text>
+<text x="16.0" y="95" font-size="11.5" fill="#5d636e">presentes.</text>
+<line x1="172.5" y1="96.0" x2="192.5" y2="96.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"/>
+<rect x="197.5" y="2" width="169.5" height="188" rx="6" fill="#ffffff" stroke="#e4e1da"/>
+<text x="211.5" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">RESULTADO</text>
+<text x="211.5" y="54" font-size="13" font-weight="600" fill="#1d1f23">Lo que ocurrió</text>
+<text x="211.5" y="79" font-size="11.5" fill="#5d636e">Mejor, peor o como se</text>
+<text x="211.5" y="95" font-size="11.5" fill="#5d636e">esperaba.</text>
+<line x1="368.0" y1="96.0" x2="388.0" y2="96.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"/>
+<rect x="393.0" y="2" width="169.5" height="188" rx="6" fill="#ffffff" stroke="#e4e1da"/>
+<text x="407.0" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#b4532a">ERROR DE PREDICCIÓN</text>
+<text x="407.0" y="54" font-size="13" font-weight="600" fill="#1d1f23">La sorpresa impulsa</text>
+<text x="407.0" y="71" font-size="13" font-weight="600" fill="#1d1f23">el aprendizaje</text>
+<text x="407.0" y="96" font-size="11.5" fill="#5d636e">Las expectativas cambian</text>
+<text x="407.0" y="112" font-size="11.5" fill="#5d636e">según el error,</text>
+<text x="407.0" y="128" font-size="11.5" fill="#5d636e">compartido entre las</text>
+<text x="407.0" y="144" font-size="11.5" fill="#5d636e">claves presentes.</text>
+<line x1="563.5" y1="96.0" x2="583.5" y2="96.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"/>
+<rect x="588.5" y="2" width="169.5" height="188" rx="6" fill="#ffffff" stroke="#1f5f8b"/>
+<text x="602.5" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">ALCANCE</text>
+<text x="602.5" y="54" font-size="13" font-weight="600" fill="#1d1f23">Psicología,</text>
+<text x="602.5" y="71" font-size="13" font-weight="600" fill="#1d1f23">neurociencia, IA</text>
+<text x="602.5" y="96" font-size="11.5" fill="#5d636e">Señales de dopamina,</text>
+<text x="602.5" y="112" font-size="11.5" fill="#5d636e">aprendizaje por refuerzo,</text>
+<text x="602.5" y="128" font-size="11.5" fill="#5d636e">psiquiatría</text>
+<text x="602.5" y="144" font-size="11.5" fill="#5d636e">computacional.</text>
+</svg>
+<figcaption>La idea central del modelo y su alcance.</figcaption>
+</figure>
+```
+
+## Qué argumenta la revisión
+
+Discutimos los antecedentes teóricos y empíricos del modelo, sus conexiones con desarrollos posteriores a lo largo de los niveles de análisis de Marr (desde qué intenta calcular quien aprende, al algoritmo que usa, hasta cómo podría implementarse en el cerebro), y la gran variedad de investigación que ha guiado. Nuestro argumento central es que la influencia del modelo no proviene de su novedad ni de su exactitud, sino de la búsqueda constante de **teorías de procesos generales**: principios simples que se aplican a distintas especies, tareas y estímulos.
+
+## Por qué es importante
+
+Los errores de predicción son hoy centrales en el estudio de la dopamina, en el aprendizaje por refuerzo de las máquinas y en la psiquiatría computacional. Entender por qué un modelo simple llegó tan lejos ayuda a explicar qué hace útil a una teoría científica: no que acierte en todo, sino que sea precisa, general y fácil de extender. La misma regla de error de predicción es el motor del sistema de hábitos en nuestra [teoría de las acciones y los hábitos](../2026-12-nota-teoria-acciones-habitos/index.html).
+
+:::

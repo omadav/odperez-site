@@ -1,0 +1,64 @@
+---
+title: "Aprender qué señales indican cuándo importan otras señales"
+description: "Nota sobre Zbozinek, Pérez, Wise, Fanselow y Mobbs (2022), PLOS Computational Biology. Las personas pueden aprender el establecimiento de la ocasión de segundo orden, y un nuevo modelo computacional trata la ambigüedad como el gatillo de este aprendizaje de orden superior."
+author: "Omar David Pérez"
+date: "2026-12-11"
+categories: [Español, Notas de artículos, Aprendizaje pavloviano, Modelamiento computacional]
+lang: es
+---
+
+::: {.lang-switch-banner}
+Also available in English: [Learning which signals tell you when other signals matter](../2026-12-paper-higher-order-occasion-setting/index.html)
+:::
+
+::: {.paper-ref}
+**Zbozinek, T. D., Pérez, O. D., Wise, T., Fanselow, M., & Mobbs, D. (2022).** Ambiguity Drives Higher-Order Pavlovian Learning. *PLOS Computational Biology*. [doi.org/10.31234/osf.io/t2x8r](https://doi.org/10.31234/osf.io/t2x8r)
+:::
+
+::: {.blog-post-body}
+
+::: {.significance}
+**Por qué importa.** En la vida real, que una clave prediga algo suele depender de la situación, y a veces incluso las claves situacionales son ambiguas. En dos estudios preregistrados mostramos que las personas pueden aprender estas relaciones en capas, de segundo orden, y desarrollamos el primer modelo computacional que predice asociaciones directas y establecimiento de la ocasión de primer y segundo orden, con la ambigüedad de los estímulos como el mecanismo que activa el aprendizaje de orden superior.
+:::
+
+## La pregunta, en simple
+
+Un **establecedor de la ocasión** es un estímulo que indica si otro estímulo será seguido por un resultado. El ladrido de un perro puede ser una advertencia en una calle oscura e inofensivo en un parque: el entorno desambigua el ladrido. Pero ¿qué pasa cuando el propio establecedor de la ocasión es ambiguo, y solo a veces indica si otro estímulo será reforzado? Se sabía muy poco sobre cómo aprenden las personas en esa situación.
+
+```{=html}
+<figure class="paper-figure">
+<svg viewBox="0 0 760 160" role="img" aria-label="Niveles del aprendizaje pavloviano." xmlns="http://www.w3.org/2000/svg" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="nt-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5d636e"/></marker></defs>
+<rect x="2.0" y="2" width="234.7" height="156" rx="6" fill="#ffffff" stroke="#e4e1da"/>
+<text x="16.0" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">ASOCIACIÓN DIRECTA</text>
+<text x="16.0" y="54" font-size="13" font-weight="600" fill="#1d1f23">Clave → resultado</text>
+<text x="16.0" y="79" font-size="11.5" fill="#5d636e">Una clave simplemente predice el</text>
+<text x="16.0" y="95" font-size="11.5" fill="#5d636e">resultado.</text>
+<line x1="237.7" y1="80.0" x2="257.7" y2="80.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"/>
+<rect x="262.7" y="2" width="234.7" height="156" rx="6" fill="#ffffff" stroke="#e4e1da"/>
+<text x="276.7" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">OCASIÓN DE 1ER ORDEN</text>
+<text x="276.7" y="54" font-size="13" font-weight="600" fill="#1d1f23">El contexto indica si la clave</text>
+<text x="276.7" y="71" font-size="13" font-weight="600" fill="#1d1f23">vale</text>
+<text x="276.7" y="96" font-size="11.5" fill="#5d636e">Un establecedor desambigua una</text>
+<text x="276.7" y="112" font-size="11.5" fill="#5d636e">clave ambigua.</text>
+<line x1="498.3" y1="80.0" x2="518.3" y2="80.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"/>
+<rect x="523.3" y="2" width="234.7" height="156" rx="6" fill="#ffffff" stroke="#1f5f8b"/>
+<text x="537.3" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">OCASIÓN DE 2º ORDEN</text>
+<text x="537.3" y="54" font-size="13" font-weight="600" fill="#1d1f23">Otro establecedor indica si el</text>
+<text x="537.3" y="71" font-size="13" font-weight="600" fill="#1d1f23">establecedor vale</text>
+<text x="537.3" y="96" font-size="11.5" fill="#5d636e">Se aprende cuando el establecedor</text>
+<text x="537.3" y="112" font-size="11.5" fill="#5d636e">de primer orden es ambiguo.</text>
+</svg>
+<figcaption>Niveles del aprendizaje pavloviano.</figcaption>
+</figure>
+```
+
+## Qué hicimos y encontramos
+
+En dos estudios preregistrados con humanos pusimos a prueba el establecimiento de la ocasión pavloviano de orden superior y ajustamos un nuevo modelo computacional que abarca asociaciones directas, establecimiento de la ocasión de primer orden y de segundo orden. Tanto la conducta como el modelamiento indicaron que **se aprendió el establecimiento de la ocasión de segundo orden**: las propiedades de establecimiento de la ocasión se transfirieron cuando se esperaba y no se transfirieron cuando se esperaba, y el modelo de segundo orden se ajustó mejor que las alternativas.
+
+## Por qué es importante
+
+Es una mirada controlada a algunas de las formas más complejas de aprendizaje asociativo. Como el aprendizaje pavloviano está involucrado en condiciones como los trastornos de ansiedad y el consumo de sustancias, entender cómo aprendemos cuándo y dónde importan las claves podría eventualmente orientar tratamientos, por ejemplo al explicar por qué un miedo aprendido en un contexto reaparece en otro.
+
+:::

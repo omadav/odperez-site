@@ -1,0 +1,65 @@
+---
+title: "Teaching a learning model to value travel time and cost"
+description: "Paper note on Henríquez-Jara, Balbontín & Pérez (2026), SSRN. We extend Q-learning so that rewards have several attributes valued by subjective tastes, and test it in a route choice experiment."
+author: "Omar David Pérez"
+date: "2026-12-11"
+categories: [English, Paper notes, Choice modeling, Reinforcement learning, Transport]
+lang: en
+---
+
+::: {.lang-switch-banner}
+También disponible en español: [Enseñar a un modelo de aprendizaje a valorar el tiempo y el costo de viaje](../2026-12-nota-q-learning-multiatributo/index.html)
+:::
+
+::: {.paper-ref}
+**Henríquez-Jara, B., Balbontín, C., & Pérez, O. D. (2026).** Multiattribute Q-Learning: Identification, Economic Interpretation and Behavioral Testing in a Route Choice Experiment. *SSRN working paper*. [doi.org/10.2139/ssrn.6767936](https://doi.org/10.2139/ssrn.6767936)
+:::
+
+::: {.blog-post-body}
+
+::: {.significance}
+**Why it matters.** Transport models usually assume people know what each option is worth, and learning models from psychology usually assume a single, known reward. Real trips have several attributes, such as time, cost and reliability, and people value them differently. We extend Q-learning to multiattribute rewards with individual taste parameters, show it can be reliably estimated and interpreted economically, and apply it to a route choice experiment.
+:::
+
+## The problem, in plain words
+
+Random utility models, the workhorse of transport and economic choice modeling, describe choices well but say little about how experience changes them. Reinforcement learning models such as **Q-learning** do capture learning, through parameters like the learning rate, but treat the reward as one number whose value the modeler already knows. A commuter, however, experiences travel time, cost and comfort, and how much each matters is exactly what we want to estimate.
+
+```{=html}
+<figure class="paper-figure">
+<svg viewBox="0 0 760 160" role="img" aria-label="From a single reward to multiattribute rewards." xmlns="http://www.w3.org/2000/svg" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="nt-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5d636e"/></marker></defs>
+<rect x="2.0" y="2" width="234.7" height="156" rx="6" fill="#ffffff" stroke="#e4e1da"/>
+<text x="16.0" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">STANDARD Q-LEARNING</text>
+<text x="16.0" y="54" font-size="13" font-weight="600" fill="#1d1f23">One reward, value known in</text>
+<text x="16.0" y="71" font-size="13" font-weight="600" fill="#1d1f23">advance</text>
+<text x="16.0" y="96" font-size="11.5" fill="#5d636e">Learning rate captures how fast</text>
+<text x="16.0" y="112" font-size="11.5" fill="#5d636e">people update.</text>
+<line x1="237.7" y1="80.0" x2="257.7" y2="80.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"/>
+<rect x="262.7" y="2" width="234.7" height="156" rx="6" fill="#ffffff" stroke="#e4e1da"/>
+<text x="276.7" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#b4532a">MULTIATTRIBUTE REWARD</text>
+<text x="276.7" y="54" font-size="13" font-weight="600" fill="#1d1f23">Time, cost and more, weighted</text>
+<text x="276.7" y="71" font-size="13" font-weight="600" fill="#1d1f23">by tastes</text>
+<text x="276.7" y="96" font-size="11.5" fill="#5d636e">Each person values each attribute</text>
+<text x="276.7" y="112" font-size="11.5" fill="#5d636e">differently.</text>
+<line x1="498.3" y1="80.0" x2="518.3" y2="80.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"/>
+<rect x="523.3" y="2" width="234.7" height="156" rx="6" fill="#ffffff" stroke="#1f5f8b"/>
+<text x="537.3" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">RESULT</text>
+<text x="537.3" y="54" font-size="13" font-weight="600" fill="#1d1f23">Identifiable and interpretable</text>
+<text x="537.3" y="79" font-size="11.5" fill="#5d636e">Marginal rates of substitution,</text>
+<text x="537.3" y="95" font-size="11.5" fill="#5d636e">tested in a route choice</text>
+<text x="537.3" y="111" font-size="11.5" fill="#5d636e">experiment.</text>
+</svg>
+<figcaption>From a single reward to multiattribute rewards.</figcaption>
+</figure>
+```
+
+## What we did
+
+We extended Q-learning so that the reward from each choice is a function of several attributes, weighted by each person's **subjective taste parameters**. We showed that the model is **identifiable** and well behaved across different reward sizes, learning rates and sample sizes, and that **marginal rates of substitution**, such as the value of travel time, can be derived and interpreted directly. We then estimated it on a route choice experiment and extended it to capture differences between and within individuals.
+
+## Why this is important
+
+The model keeps a simple and interpretable structure while adding the learning processes behind real choices. That opens the door to transport and policy analyses in which people's preferences are estimated together with how they learn from experience, for instance after a new route or fare is introduced.
+
+:::

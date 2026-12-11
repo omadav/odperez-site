@@ -1,0 +1,79 @@
+---
+title: "Breaking the link between an action and its outcome does not make it a habit"
+description: "Paper note on Pérez, Oh, Dickinson, Arenas & Merlo (2026), BMC Psychology. Extinction and non-contingent rewards reduced responding, but people kept acting with the goal in mind."
+author: "Omar David Pérez"
+date: "2026-12-11"
+categories: [English, Paper notes, Actions & Habits]
+lang: en
+---
+
+::: {.lang-switch-banner}
+También disponible en español: [Romper el vínculo entre una acción y su resultado no la convierte en hábito](../2026-12-nota-intervenciones-contingencia/index.html)
+:::
+
+::: {.paper-ref}
+**Pérez, O. D., Oh, S., Dickinson, A., Arenas, J., & Merlo, E. (2026).** Human goal-directed behavior is resistant to interventions on the action-outcome contingency. *BMC Psychology, 14, 444*. [doi.org/10.1186/s40359-026-04115-2](https://doi.org/10.1186/s40359-026-04115-2)
+:::
+
+::: {.blog-post-body}
+
+::: {.significance}
+**Why it matters.** If an action stops producing its outcome, people do it less. But do they also stop doing it *for* that outcome? We show that, even after the action-outcome link was weakened, human responding still tracked how much the outcome was currently wanted. Weakening an action is not the same as turning it into a habit.
+:::
+
+## The question, in plain words
+
+A goal-directed action is one we perform because we expect a particular result, so it adjusts as soon as that result becomes less attractive, without having to try the action again. Classic ways of weakening an action include **extinction** (the action simply stops paying off) and **non-contingent training** (the reward keeps arriving, but whether or not you act). Both reduce how much people respond. We asked whether they also change *why* people respond: do the remaining responses stay goal-directed?
+
+```{=html}
+<figure class="paper-figure">
+<svg viewBox="0 0 760 192" role="img" aria-label="Schematic of the design." xmlns="http://www.w3.org/2000/svg" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="nt-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5d636e"/></marker></defs>
+<rect x="2.0" y="2" width="169.5" height="188" rx="6" fill="#ffffff" stroke="#e4e1da"/>
+<text x="16.0" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">1 · LEARN</text>
+<text x="16.0" y="54" font-size="13" font-weight="600" fill="#1d1f23">Two actions, two</text>
+<text x="16.0" y="71" font-size="13" font-weight="600" fill="#1d1f23">outcomes</text>
+<text x="16.0" y="96" font-size="11.5" fill="#5d636e">Each action produces its</text>
+<text x="16.0" y="112" font-size="11.5" fill="#5d636e">own distinct outcome.</text>
+<line x1="172.5" y1="96.0" x2="192.5" y2="96.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"/>
+<rect x="197.5" y="2" width="169.5" height="188" rx="6" fill="#ffffff" stroke="#e4e1da"/>
+<text x="211.5" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#b4532a">2 · WEAKEN THE LINK</text>
+<text x="211.5" y="54" font-size="13" font-weight="600" fill="#1d1f23">Extinction or non-</text>
+<text x="211.5" y="71" font-size="13" font-weight="600" fill="#1d1f23">contingent outcomes</text>
+<text x="211.5" y="96" font-size="11.5" fill="#5d636e">One group: the action</text>
+<text x="211.5" y="112" font-size="11.5" fill="#5d636e">stops paying off. Other</text>
+<text x="211.5" y="128" font-size="11.5" fill="#5d636e">group: outcomes arrive</text>
+<text x="211.5" y="144" font-size="11.5" fill="#5d636e">regardless of responding.</text>
+<line x1="368.0" y1="96.0" x2="388.0" y2="96.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"/>
+<rect x="393.0" y="2" width="169.5" height="188" rx="6" fill="#ffffff" stroke="#e4e1da"/>
+<text x="407.0" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">3 · DEVALUE</text>
+<text x="407.0" y="54" font-size="13" font-weight="600" fill="#1d1f23">One outcome becomes</text>
+<text x="407.0" y="71" font-size="13" font-weight="600" fill="#1d1f23">less desirable</text>
+<text x="407.0" y="96" font-size="11.5" fill="#5d636e">The test is run without</text>
+<text x="407.0" y="112" font-size="11.5" fill="#5d636e">delivering any outcome.</text>
+<line x1="563.5" y1="96.0" x2="583.5" y2="96.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"/>
+<rect x="588.5" y="2" width="169.5" height="188" rx="6" fill="#ffffff" stroke="#1f5f8b"/>
+<text x="602.5" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">4 · RESULT</text>
+<text x="602.5" y="54" font-size="13" font-weight="600" fill="#1d1f23">Still goal-directed</text>
+<text x="602.5" y="79" font-size="11.5" fill="#5d636e">Responding dropped, but</text>
+<text x="602.5" y="95" font-size="11.5" fill="#5d636e">people still responded</text>
+<text x="602.5" y="111" font-size="11.5" fill="#5d636e">less for the devalued</text>
+<text x="602.5" y="127" font-size="11.5" fill="#5d636e">outcome.</text>
+</svg>
+<figcaption>Schematic of the design.</figcaption>
+</figure>
+```
+
+## What we did
+
+Participants learned two different actions, each producing a distinct outcome. One group then went through extinction: one previously rewarded action stopped producing its outcome. The other group received non-contingent training, in which outcomes appeared independently of what participants did. Finally, we made one of the two outcomes less desirable (outcome devaluation) and tested responding with no outcomes delivered.
+
+## What we found
+
+Both interventions clearly reduced responding. Yet in both groups responding remained **sensitive to the current value of the outcome**: people still responded less for the devalued outcome. Weakening the action-outcome relation reduced behavior without making it habitual.
+
+## Why this is important
+
+In everyday terms, cutting the link between an action and its payoff makes people act less, but what is left still follows their goals. This matters for theories of goal-directed control, including our own [rate-correlation theory](../2026-12-paper-theory-actions-habits/index.html), which have to explain how knowledge of what an action causes survives when the action stops paying off. It also cautions against reading any drop in responding as a sign that a habit has formed or been broken.
+
+:::

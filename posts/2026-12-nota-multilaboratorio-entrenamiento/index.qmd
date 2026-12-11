@@ -1,0 +1,67 @@
+---
+title: "¿Crea hábitos la práctica en humanos? Una prueba en cuatro laboratorios"
+description: "Nota sobre Pool, Gera, Fransen, Pérez et al. (2022), Learning & Memory. Un estudio preregistrado en consorcio no encontró un efecto general de la duración del entrenamiento sobre los hábitos, pero el estrés pareció moderarlo."
+author: "Omar David Pérez"
+date: "2026-12-11"
+categories: [Español, Notas de artículos, Acciones y hábitos]
+lang: es
+---
+
+::: {.lang-switch-banner}
+Also available in English: [Does more practice create habits in humans? A four-lab test](../2026-12-paper-multilab-training-duration/index.html)
+:::
+
+::: {.paper-ref}
+**Pool, E. R.*, Gera, R.*, Fransen, A.*, Pérez, O. D.*, Cremer, A.*, Aleksic, M.*, Tanwisuth, S.*, Quail, S.*, Ceceli, A., Manfredi, D., Nave, G., Tricomi, E., Balleine, B., Schonberg, T., Schwabe, L., & O'Doherty, J. P. (2022).** Determining the effects of training duration on the behavioral expression of habitual control in humans: a multi-laboratory investigation. *Learning & Memory*. [doi.org/10.31234/osf.io/z756h](https://doi.org/10.31234/osf.io/z756h)
+:::
+
+::: {.blog-post-body}
+
+::: {.significance}
+**Por qué importa.** En ratas, más entrenamiento convierte de forma confiable las acciones en hábitos. En humanos la evidencia era contradictoria. Cuatro laboratorios unieron fuerzas en un estudio preregistrado para resolver la pregunta. La duración del entrenamiento por sí sola no produjo hábitos, pero las personas con alto estrés afectivo parecían ser habituales desde el comienzo, lo que apunta a las diferencias individuales como una pieza clave del problema.
+:::
+
+## La pregunta, en simple
+
+Un hallazgo clásico en animales es que una acción es dirigida a metas después de un entrenamiento moderado pero se vuelve hábito después de un entrenamiento extenso. Los estudios en humanos que intentaron reproducirlo han reportado resultados contradictorios. Para obtener una respuesta definitiva formamos un consorcio en que cuatro laboratorios realizaron el mismo experimento preregistrado manipulando la cantidad de entrenamiento.
+
+```{=html}
+<figure class="paper-figure">
+<svg viewBox="0 0 760 176" role="img" aria-label="Esquema del diseño del consorcio." xmlns="http://www.w3.org/2000/svg" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="nt-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5d636e"/></marker></defs>
+<rect x="2.0" y="2" width="234.7" height="172" rx="6" fill="#ffffff" stroke="#e4e1da"/>
+<text x="16.0" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">DISEÑO</text>
+<text x="16.0" y="54" font-size="13" font-weight="600" fill="#1d1f23">Cuatro laboratorios, un</text>
+<text x="16.0" y="71" font-size="13" font-weight="600" fill="#1d1f23">protocolo preregistrado</text>
+<text x="16.0" y="96" font-size="11.5" fill="#5d636e">Entrenamiento moderado versus</text>
+<text x="16.0" y="112" font-size="11.5" fill="#5d636e">extenso, seguido de devaluación del</text>
+<text x="16.0" y="128" font-size="11.5" fill="#5d636e">resultado.</text>
+<line x1="237.7" y1="88.0" x2="257.7" y2="88.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"/>
+<rect x="262.7" y="2" width="234.7" height="172" rx="6" fill="#ffffff" stroke="#e4e1da"/>
+<text x="276.7" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#b4532a">RESULTADO PRINCIPAL</text>
+<text x="276.7" y="54" font-size="13" font-weight="600" fill="#1d1f23">Sin efecto general de la</text>
+<text x="276.7" y="71" font-size="13" font-weight="600" fill="#1d1f23">duración del entrenamiento</text>
+<text x="276.7" y="96" font-size="11.5" fill="#5d636e">La práctica por sí sola no produjo</text>
+<text x="276.7" y="112" font-size="11.5" fill="#5d636e">hábitos.</text>
+<line x1="498.3" y1="88.0" x2="518.3" y2="88.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"/>
+<rect x="523.3" y="2" width="234.7" height="172" rx="6" fill="#ffffff" stroke="#1f5f8b"/>
+<text x="537.3" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">EXPLORATORIO</text>
+<text x="537.3" y="54" font-size="13" font-weight="600" fill="#1d1f23">El estrés modera la expresión</text>
+<text x="537.3" y="71" font-size="13" font-weight="600" fill="#1d1f23">de hábitos</text>
+<text x="537.3" y="96" font-size="11.5" fill="#5d636e">Alto estrés afectivo: habitual ya</text>
+<text x="537.3" y="112" font-size="11.5" fill="#5d636e">con entrenamiento moderado.</text>
+</svg>
+<figcaption>Esquema del diseño del consorcio.</figcaption>
+</figure>
+```
+
+## Qué encontramos
+
+- **No hubo evidencia estadística de un efecto principal de la cantidad de entrenamiento** sobre la formación y expresión de hábitos.
+- Análisis exploratorios sugirieron un **papel moderador del estrés afectivo**: las personas con menor estrés afectivo eran inicialmente dirigidas a metas y se volvían habituales con más entrenamiento, mientras que las personas con alto estrés afectivo ya eran habituales después de un entrenamiento moderado.
+
+## Por qué es importante
+
+Los estudios grandes, preregistrados y multicéntricos son la forma más confiable de resolver una pregunta en disputa. Este sugiere que repetir una acción no basta para crear hábitos en humanos en el laboratorio, y que hay que considerar diferencias individuales como el estrés y la ansiedad. Nuestro posterior [estudio del putamen posterior](../2026-12-nota-putamen-habitos/index.html) siguió un enfoque relacionado, usando las diferencias naturales entre personas en vez de intentar forzar hábitos mediante sobreentrenamiento.
+
+:::

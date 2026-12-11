@@ -10,114 +10,283 @@
 <atom:link href="https://odperez.com/blog.xml" rel="self" type="application/rss+xml"/>
 <description>Academic website of Omar David Pérez, Assistant Professor of Industrial Engineering at the University of Chile, ISCI Researcher, and Director of Neuropolicy Lab.</description>
 <generator>quarto-1.9.38</generator>
-<lastBuildDate>Thu, 10 Dec 2026 03:00:00 GMT</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 03:00:00 GMT</lastBuildDate>
 <item>
-  <title>Do we avoid punished actions because of what they cause?</title>
+  <title>If the context is hard to notice, people learn that the signal is unreliable</title>
   <dc:creator>Omar David Pérez</dc:creator>
-  <link>https://odperez.com/posts/2026-12-paper-value-control-of-punishment/</link>
+  <link>https://odperez.com/posts/2026-12-paper-occasion-setter-salience/</link>
   <description><![CDATA[ 
 
 
 
 
 <div class="lang-switch-banner">
-<p>También disponible en español: <a href="../2026-12-nota-control-por-valor-del-castigo/index.html">¿Evitamos las acciones castigadas por lo que causan?</a></p>
+<p>También disponible en español: <a href="../2026-12-nota-saliencia-establecedor/index.html">Si el contexto es difícil de notar, las personas aprenden que la señal es poco confiable</a></p>
 </div>
 <div class="paper-ref">
-<p><strong>Varas, F. I., Dickinson, A., &amp; Pérez, O. D. (2026).</strong> Value control of punishment. <em>Psychonomic Bulletin &amp; Review, 33</em>, 194. <a href="https://doi.org/10.3758/s13423-026-02965-w">doi.org/10.3758/s13423-026-02965-w</a></p>
+<p><strong>Barnes-Horowitz, N. M., Pérez, O. D., Chalkia, A., Craske, M. G., Bois, J., &amp; Zbozinek, T. D. (2025).</strong> Low occasion setter salience results in learning conditional stimulus partial reinforcement instead of occasion setting. <em>Journal of the Experimental Analysis of Behavior, 123(3), 497-513</em>. <a href="https://doi.org/10.1002/jeab.70014">doi.org/10.1002/jeab.70014</a></p>
 </div>
 <div class="blog-post-body">
 <div class="significance">
-<p><strong>Why it matters.</strong> Every form of deterrence, from a parent’s reprimand to a legal sanction, assumes that people stop doing something because they know what the action leads to and they dislike that consequence. Surprisingly, there was no direct experimental evidence that punished behavior is controlled by the <em>current</em> value of the punisher. This paper provides that evidence.</p>
+<p><strong>Why it matters.</strong> When a signal only sometimes predicts an outcome, we may look for another cue that tells us when it does. We show that this depends on how noticeable that other cue is. If it is salient, people learn it as an occasion setter. If it is faint, they instead learn that the signal itself is unreliable, which changes how quickly that learning can later be undone.</p>
 </div>
 <section id="the-question-in-plain-words" class="level2">
 <h2 class="anchored" data-anchor-id="the-question-in-plain-words">The question, in plain words</h2>
-<p>There are two very different ways in which punishment could stop an action.</p>
-<p>The first is almost mechanical. The action has been followed by something unpleasant in the past, so it is simply inhibited, without any record of <em>what</em> the unpleasant thing was. Like a habit, this kind of suppression would stay in place even if the consequence stopped being unpleasant.</p>
-<p>The second is goal-directed. The individual knows that “pressing this lever produces a shock”, and decides whether to press by asking how bad that shock is now. If the shock became less unpleasant, the action should come back.</p>
-<p>In research on rewards, psychologists tell these two possibilities apart with a simple test called <strong>outcome revaluation</strong>. After learning, the value of the outcome is changed while the action is not available, and then we see whether behavior follows. If it does, the action must have been controlled by a representation of its outcome. We applied the same logic to punishment.</p>
-</section>
-<section id="what-we-did" class="level2">
-<h2 class="anchored" data-anchor-id="what-we-did">What we did</h2>
+<p>In real life, whether a cue predicts an outcome often depends on situational factors called <strong>occasion setters</strong>. These are often less salient than the cue itself. Starting from the idea that an inconsistently reinforced cue prompts us to search for something that disambiguates it, we asked what happens when that disambiguating cue is hard to notice.</p>
 <figure class="paper-figure figure">
-<svg viewbox="0 0 760 300" aria-label="Four phases of the experiment: learn, punish, revalue, test" xmlns="http://www.w3.org/2000/svg" font-family="Inter, Helvetica, Arial, sans-serif">
-  <defs>
-    <marker id="arr1" viewbox="0 0 10 10" refx="9" refy="5" markerwidth="7" markerheight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5d636e"></path></marker>
-    <symbol id="bolt" viewbox="0 0 20 30"><path d="M12 0 L2 17 H9 L6 30 L18 11 H11 Z" fill="#b4532a"></path></symbol>
-  </defs>
-  <style>
-    .ph{font-size:12px;font-weight:600;fill:#1f5f8b;letter-spacing:.05em}
-    .t{font-size:12.5px;fill:#1d1f23}
-    .m{font-size:11.5px;fill:#5d636e}
-    .box{fill:#ffffff;stroke:#e4e1da}
-    .lev{fill:#e8f0f6;stroke:#1f5f8b;stroke-width:1.2}
-    .food{fill:#c9a227}
-    .ln{stroke:#5d636e;stroke-width:1.2;fill:none}
-  </style>
-
-  <!-- Panel 1 -->
-  <rect class="box" x="4" y="4" width="178" height="292" rx="6"></rect>
-  <text class="ph" x="18" y="28">1 · LEARN</text>
-  <text class="m" x="18" y="46">Both levers earn food</text>
-  <rect class="lev" x="22" y="80" width="56" height="26" rx="4"></rect><text class="t" x="50" y="97" text-anchor="middle">A</text>
-  <line class="ln" x1="84" y1="93" x2="124" y2="93" marker-end="url(#arr1)"></line>
-  <circle class="food" cx="140" cy="93" r="8"></circle>
-  <rect class="lev" x="22" y="150" width="56" height="26" rx="4"></rect><text class="t" x="50" y="167" text-anchor="middle">B</text>
-  <line class="ln" x1="84" y1="163" x2="124" y2="163" marker-end="url(#arr1)"></line>
-  <circle class="food" cx="140" cy="163" r="8"></circle>
-  <text class="m" x="18" y="240">Rats learn to press</text>
-  <text class="m" x="18" y="256">both levers.</text>
-
-  <!-- Panel 2 -->
-  <rect class="box" x="194" y="4" width="178" height="292" rx="6"></rect>
-  <text class="ph" x="208" y="28">2 · PUNISH</text>
-  <text class="m" x="208" y="46">Lever A also gives a shock</text>
-  <rect class="lev" x="212" y="80" width="56" height="26" rx="4"></rect><text class="t" x="240" y="97" text-anchor="middle">A</text>
-  <line class="ln" x1="274" y1="93" x2="304" y2="93" marker-end="url(#arr1)"></line>
-  <circle class="food" cx="318" cy="93" r="8"></circle>
-  <use href="#bolt" x="332" y="80" width="18" height="27"></use>
-  <rect class="lev" x="212" y="150" width="56" height="26" rx="4"></rect><text class="t" x="240" y="167" text-anchor="middle">B</text>
-  <line class="ln" x1="274" y1="163" x2="304" y2="163" marker-end="url(#arr1)"></line>
-  <circle class="food" cx="318" cy="163" r="8"></circle>
-  <text class="m" x="208" y="240">Pressing on lever A</text>
-  <text class="m" x="208" y="256">is suppressed.</text>
-
-  <!-- Panel 3 -->
-  <rect class="box" x="384" y="4" width="178" height="292" rx="6"></rect>
-  <text class="ph" x="398" y="28">3 · REVALUE</text>
-  <text class="m" x="398" y="46">No levers present</text>
-  <use href="#bolt" x="420" y="112" width="22" height="33"></use>
-  <text class="t" x="455" y="136">+</text>
-  <circle class="food" cx="484" cy="130" r="9"></circle>
-  <text class="m" x="398" y="210">Shock is paired with food,</text>
-  <text class="m" x="398" y="226">so it becomes less</text>
-  <text class="m" x="398" y="242">aversive.</text>
-
-  <!-- Panel 4 -->
-  <rect class="box" x="574" y="4" width="182" height="292" rx="6" style="stroke:#1f5f8b"></rect>
-  <text class="ph" x="588" y="28">4 · TEST</text>
-  <text class="m" x="588" y="46">No shock, no food</text>
-  <rect class="lev" x="592" y="80" width="56" height="26" rx="4"></rect><text class="t" x="620" y="97" text-anchor="middle">A</text>
-  <text class="t" x="660" y="91">Pressing</text>
-  <text class="t" x="660" y="106" font-weight="600">comes back</text>
-  <rect class="lev" x="592" y="150" width="56" height="26" rx="4"></rect><text class="t" x="620" y="167" text-anchor="middle">B</text>
-  <text class="t" x="660" y="168">Unchanged</text>
-  <text class="m" x="588" y="224">Suppression tracked the</text>
-  <text class="m" x="588" y="240">shock's current value,</text>
-  <text class="m" x="588" y="256">not its past.</text>
+<svg viewbox="0 0 760 176" aria-label="Two ways of learning from an inconsistent cue." xmlns="http://www.w3.org/2000/svg" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="nt-arr" viewbox="0 0 10 10" refx="9" refy="5" markerwidth="7" markerheight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5d636e"></path></marker></defs>
+<rect x="2.0" y="2" width="234.7" height="172" rx="6" fill="#ffffff" stroke="#e4e1da"></rect>
+<text x="16.0" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">STARTING POINT</text>
+<text x="16.0" y="54" font-size="13" font-weight="600" fill="#1d1f23">A cue only sometimes predicts</text>
+<text x="16.0" y="71" font-size="13" font-weight="600" fill="#1d1f23">the outcome</text>
+<text x="16.0" y="96" font-size="11.5" fill="#5d636e">People search for something that</text>
+<text x="16.0" y="112" font-size="11.5" fill="#5d636e">tells them when.</text>
+<line x1="237.7" y1="88.0" x2="257.7" y2="88.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"></line>
+<rect x="262.7" y="2" width="234.7" height="172" rx="6" fill="#ffffff" stroke="#e4e1da"></rect>
+<text x="276.7" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">SALIENT SETTER</text>
+<text x="276.7" y="54" font-size="13" font-weight="600" fill="#1d1f23">Occasion setting is learned</text>
+<text x="276.7" y="79" font-size="11.5" fill="#5d636e">Faster extinction of the cue later</text>
+<text x="276.7" y="95" font-size="11.5" fill="#5d636e">on.</text>
+<line x1="498.3" y1="88.0" x2="518.3" y2="88.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"></line>
+<rect x="523.3" y="2" width="234.7" height="172" rx="6" fill="#ffffff" stroke="#1f5f8b"></rect>
+<text x="537.3" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#b4532a">FAINT SETTER</text>
+<text x="537.3" y="54" font-size="13" font-weight="600" fill="#1d1f23">Partial reinforcement is</text>
+<text x="537.3" y="71" font-size="13" font-weight="600" fill="#1d1f23">learned</text>
+<text x="537.3" y="96" font-size="11.5" fill="#5d636e">The cue itself is learned as</text>
+<text x="537.3" y="112" font-size="11.5" fill="#5d636e">unreliable, so extinction is</text>
+<text x="537.3" y="128" font-size="11.5" fill="#5d636e">slower.</text>
 </svg>
-<figcaption>Schematic of the design (not data). Revaluing the shock in phase 3, when the levers were absent, removed the suppression of the punished lever in phase 4.</figcaption>
+<figcaption>Two ways of learning from an inconsistent cue.</figcaption>
 </figure>
-<p>Rats first learned to press two levers for food. Then, pressing one of the levers also produced a mild footshock, while the other lever stayed unpunished. Next, with the levers removed, we made the shock less aversive by pairing it with food. Finally, we gave the rats both levers again in a test with no shocks and no food, so that any change in behavior could only come from what the animals had learned about the consequences of each action.</p>
 </section>
-<section id="what-we-found" class="level2">
-<h2 class="anchored" data-anchor-id="what-we-found">What we found</h2>
-<p>Revaluing the shock <strong>selectively abolished the suppression of the punished lever</strong>. Punishment was not a fixed response laid down by past shocks. It depended on how aversive the shock was at the time of the test.</p>
+<section id="what-we-did-and-found" class="level2">
+<h2 class="anchored" data-anchor-id="what-we-did-and-found">What we did and found</h2>
+<p>In two conditioning experiments, we varied the salience of the occasion setter. We measured learning through extinction rate (partial reinforcement makes extinction slower than continuous reinforcement) and through self-reported knowledge of the stimuli.</p>
+<ul>
+<li>Experiment 1 gave mixed results: <strong>no effect of salience on extinction rate</strong>, but self-reported learning supported the hypothesis.</li>
+<li>Experiment 2, designed specifically to test extinction rate, <strong>supported the hypothesis</strong>.</li>
+</ul>
 </section>
 <section id="why-this-is-important" class="level2">
 <h2 class="anchored" data-anchor-id="why-this-is-important">Why this is important</h2>
-<p>Most of what we know about goal-directed behavior comes from reward seeking. This study shows that avoiding punished actions can be structured in the same way: through a representation of what the action causes, weighed by how bad that consequence currently is. This connects punishment to the dual-system view of actions and habits that we have developed elsewhere (<a href="../2026-12-paper-theory-actions-habits/index.html">Pérez &amp; Dickinson, 2020</a>), and it gives a concrete experimental tool for asking when punishment is goal-directed and when it becomes habitual.</p>
-<p>For everyday deterrence, the result supports the common assumption that people refrain from punished actions because of what those actions cause. It also implies a less obvious corollary: if the consequence stops being seen as costly, its deterrent effect can disappear, even though the action itself was punished many times before.</p>
+<p>The findings suggest that if a salient occasion setter is found, occasion setting is learned; otherwise, people learn that the cue is partially reinforced. This matters for exposure-based therapies: what a person has learned about a feared cue, and therefore how easily that fear can be extinguished, may depend on whether they noticed the contextual cues present during learning.</p>
+</section>
+</div>
+
+
+
+<a onclick="window.scrollTo(0, 0); return false;" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a> ]]></description>
+  <category>English</category>
+  <category>Paper notes</category>
+  <category>Pavlovian learning</category>
+  <guid>https://odperez.com/posts/2026-12-paper-occasion-setter-salience/</guid>
+  <pubDate>Fri, 11 Dec 2026 03:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>Similarity does not stop causes from adding up</title>
+  <dc:creator>Omar David Pérez</dc:creator>
+  <link>https://odperez.com/posts/2026-12-paper-summation-similarity/</link>
+  <description><![CDATA[ 
+
+
+
+
+<div class="lang-switch-banner">
+<p>También disponible en español: <a href="../2026-12-nota-sumacion-similitud/index.html">La similitud no impide que las causas se sumen</a></p>
+</div>
+<div class="paper-ref">
+<p><strong>Pérez, O. D., San Martín, R., &amp; Soto, F. A. (2018).</strong> Exploring the effect of stimulus similarity on the summation effect in causal learning. <em>Experimental Psychology, 65(4), 183</em>. <a href="https://doi.org/10.1027/1618-3169/a000406">doi.org/10.1027/1618-3169/a000406</a></p>
+</div>
+<div class="blog-post-body">
+<div class="significance">
+<p><strong>Why it matters.</strong> Several learning models predict that two causes should add up less when they look alike. Across many ways of manipulating similarity, we found strong summation regardless. What did reduce summation was questioning whether the causes act independently, a pattern better explained by rational approaches to causal learning.</p>
+</div>
+<section id="the-question-in-plain-words" class="level2">
+<h2 class="anchored" data-anchor-id="the-question-in-plain-words">The question, in plain words</h2>
+<p>If a red light predicts an outcome and a green light also predicts it, what should you expect when both are on? Many people expect a bigger outcome: the two causes “sum”. Similarity-based learning models predict that this summation should be weaker when the two cues are similar, because similar cues are processed more as a single configuration.</p>
+<figure class="paper-figure figure">
+<svg viewbox="0 0 760 160" aria-label="Schematic of the main result." xmlns="http://www.w3.org/2000/svg" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="nt-arr" viewbox="0 0 10 10" refx="9" refy="5" markerwidth="7" markerheight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5d636e"></path></marker></defs>
+<rect x="2.0" y="2" width="234.7" height="156" rx="6" fill="#ffffff" stroke="#e4e1da"></rect>
+<text x="16.0" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">TRAINING</text>
+<text x="16.0" y="54" font-size="13" font-weight="600" fill="#1d1f23">Cue A → outcome, cue B →</text>
+<text x="16.0" y="71" font-size="13" font-weight="600" fill="#1d1f23">outcome</text>
+<text x="16.0" y="96" font-size="11.5" fill="#5d636e">The two cues predict the same</text>
+<text x="16.0" y="112" font-size="11.5" fill="#5d636e">outcome separately.</text>
+<line x1="237.7" y1="80.0" x2="257.7" y2="80.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"></line>
+<rect x="262.7" y="2" width="234.7" height="156" rx="6" fill="#ffffff" stroke="#e4e1da"></rect>
+<text x="276.7" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#b4532a">SIMILARITY VARIED</text>
+<text x="276.7" y="54" font-size="13" font-weight="600" fill="#1d1f23">Shape, position, colour,</text>
+<text x="276.7" y="71" font-size="13" font-weight="600" fill="#1d1f23">configuration, rotation</text>
+<text x="276.7" y="96" font-size="11.5" fill="#5d636e">Similarity-based models predict</text>
+<text x="276.7" y="112" font-size="11.5" fill="#5d636e">less summation for similar cues.</text>
+<line x1="498.3" y1="80.0" x2="518.3" y2="80.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"></line>
+<rect x="523.3" y="2" width="234.7" height="156" rx="6" fill="#ffffff" stroke="#1f5f8b"></rect>
+<text x="537.3" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">RESULT</text>
+<text x="537.3" y="54" font-size="13" font-weight="600" fill="#1d1f23">Strong summation regardless</text>
+<text x="537.3" y="79" font-size="11.5" fill="#5d636e">Only doubts about the causes being</text>
+<text x="537.3" y="95" font-size="11.5" fill="#5d636e">independent reduced it.</text>
+</svg>
+<figcaption>Schematic of the main result.</figcaption>
+</figure>
+</section>
+<section id="what-we-did-and-found" class="level2">
+<h2 class="anchored" data-anchor-id="what-we-did-and-found">What we did and found</h2>
+<p>Participants saw two visual cues that separately predicted a common outcome and were then asked what the compound of both would predict. We varied similarity between groups through changes in shape, spatial position, colour, configuration and rotation.</p>
+<ul>
+<li>Summation was <strong>similar and strong across all manipulations of similarity</strong>.</li>
+<li>Summation was <strong>reduced by manipulations that questioned the causal independence of the cues</strong>, and this reduction did not depend on similarity.</li>
+</ul>
+</section>
+<section id="why-this-is-important" class="level2">
+<h2 class="anchored" data-anchor-id="why-this-is-important">Why this is important</h2>
+<p>These results are a problem for similarity-based models of learning and fit better with rational approaches, in which people reason about how causes combine. They also set the stage for our later <a href="../2026-12-paper-sub-sampling-cues/index.html">sub-sampling work</a>, which identified a different, attention-based route by which summation can disappear.</p>
+</section>
+</div>
+
+
+
+<a onclick="window.scrollTo(0, 0); return false;" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a> ]]></description>
+  <category>English</category>
+  <category>Paper notes</category>
+  <category>Learning theory</category>
+  <category>Causal learning</category>
+  <guid>https://odperez.com/posts/2026-12-paper-summation-similarity/</guid>
+  <pubDate>Fri, 11 Dec 2026 03:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>Why adding an option changes what we prefer: a lesson from animal learning</title>
+  <dc:creator>Omar David Pérez</dc:creator>
+  <link>https://odperez.com/posts/2026-12-paper-similarity-weighted-utility/</link>
+  <description><![CDATA[ 
+
+
+
+
+<div class="lang-switch-banner">
+<p>También disponible en español: <a href="../2026-12-nota-utilidad-ponderada-similitud/index.html">Por qué agregar una opción cambia lo que preferimos: una lección del aprendizaje animal</a></p>
+</div>
+<div class="paper-ref">
+<p><strong>Pérez, O. D. (2026).</strong> Context Effects from Stimulus Generalization: A Similarity-Weighted Random Utility Model. <em>Zenodo</em>. <a href="https://doi.org/10.5281/zenodo.20705721">doi.org/10.5281/zenodo.20705721</a></p>
+</div>
+<div class="blog-post-body">
+<div class="significance">
+<p><strong>Why it matters.</strong> Adding or removing an option can change which of the remaining options people prefer, something standard economic choice models struggle to explain. This paper borrows <strong>stimulus generalization</strong> from animal learning: value spreads between similar options, and very similar options also compete. Within the familiar logit framework, the model reproduces the classic context effects and makes new, testable predictions.</p>
+</div>
+<section id="the-problem-in-plain-words" class="level2">
+<h2 class="anchored" data-anchor-id="the-problem-in-plain-words">The problem, in plain words</h2>
+<p>Suppose you are choosing between two phones, A and B. A third phone appears that is clearly worse than A but similar to it, and suddenly A looks more attractive (the <strong>attraction</strong> effect). Or a middle option makes the “compromise” more popular (the <strong>compromise</strong> effect). Or a new option similar to A steals choices mainly from A (the <strong>similarity</strong> effect). These <strong>context effects</strong> show that preferences are not fixed: they depend on the set of options on offer.</p>
+<figure class="paper-figure figure">
+<svg viewbox="0 0 760 160" aria-label="The two processes in the Similarity-Weighted Utility model." xmlns="http://www.w3.org/2000/svg" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="nt-arr" viewbox="0 0 10 10" refx="9" refy="5" markerwidth="7" markerheight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5d636e"></path></marker></defs>
+<rect x="2.0" y="2" width="234.7" height="156" rx="6" fill="#ffffff" stroke="#e4e1da"></rect>
+<text x="16.0" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">GENERALIZATION</text>
+<text x="16.0" y="54" font-size="13" font-weight="600" fill="#1d1f23">Value spreads to similar</text>
+<text x="16.0" y="71" font-size="13" font-weight="600" fill="#1d1f23">options</text>
+<text x="16.0" y="96" font-size="11.5" fill="#5d636e">As in stimulus generalization in</text>
+<text x="16.0" y="112" font-size="11.5" fill="#5d636e">animal learning.</text>
+<line x1="237.7" y1="80.0" x2="257.7" y2="80.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"></line>
+<rect x="262.7" y="2" width="234.7" height="156" rx="6" fill="#ffffff" stroke="#e4e1da"></rect>
+<text x="276.7" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#b4532a">COMPETITION</text>
+<text x="276.7" y="54" font-size="13" font-weight="600" fill="#1d1f23">Very similar options compete</text>
+<text x="276.7" y="79" font-size="11.5" fill="#5d636e">Close neighbours take value from</text>
+<text x="276.7" y="95" font-size="11.5" fill="#5d636e">each other.</text>
+<line x1="498.3" y1="80.0" x2="518.3" y2="80.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"></line>
+<rect x="523.3" y="2" width="234.7" height="156" rx="6" fill="#ffffff" stroke="#1f5f8b"></rect>
+<text x="537.3" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">LOGIT CHOICE</text>
+<text x="537.3" y="54" font-size="13" font-weight="600" fill="#1d1f23">Context effects emerge</text>
+<text x="537.3" y="79" font-size="11.5" fill="#5d636e">Attraction, compromise, similarity</text>
+<text x="537.3" y="95" font-size="11.5" fill="#5d636e">and new predictions.</text>
+</svg>
+<figcaption>The two processes in the Similarity-Weighted Utility model.</figcaption>
+</figure>
+</section>
+<section id="the-model" class="level2">
+<h2 class="anchored" data-anchor-id="the-model">The model</h2>
+<p>The <strong>Similarity-Weighted Utility (SWU)</strong> model combines two processes that affect the systematic utility of each option. <strong>Value spreads</strong> between similar options, as in stimulus generalization in animal learning; and <strong>very similar options compete</strong> with each other. Choice then follows the usual logit rule of random utility theory.</p>
+</section>
+<section id="what-it-explains-and-predicts" class="level2">
+<h2 class="anchored" data-anchor-id="what-it-explains-and-predicts">What it explains and predicts</h2>
+<ul>
+<li>It produces the <strong>attraction, compromise and similarity</strong> effects.</li>
+<li>The same setting accounts for <strong>effects of decoy position</strong>, an increase in preference for a target when a <strong>superior but unavailable</strong> option is presented, and <strong>background contrast</strong> when earlier options remain in memory.</li>
+<li>New predictions: <strong>improving every option by the same amount can reverse a compromise preference</strong> while leaving similarities and all binary choices unchanged; and an unavailable negative option can <strong>shift the peak of preference away from itself</strong>.</li>
+</ul>
+</section>
+<section id="why-this-is-important" class="level2">
+<h2 class="anchored" data-anchor-id="why-this-is-important">Why this is important</h2>
+<p>Context effects are usually explained with special-purpose models outside the random utility framework used in economics and transport. SWU shows they can arise from two well-understood learning processes inside that framework, connecting animal and cognitive psychology with economic choice modeling, and offering predictions that can be tested in choice experiments.</p>
+</section>
+</div>
+
+
+
+<a onclick="window.scrollTo(0, 0); return false;" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a> ]]></description>
+  <category>English</category>
+  <category>Paper notes</category>
+  <category>Choice modeling</category>
+  <category>Theory</category>
+  <guid>https://odperez.com/posts/2026-12-paper-similarity-weighted-utility/</guid>
+  <pubDate>Fri, 11 Dec 2026 03:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>Why do people prefer ratio schedules? Not for the reason we thought</title>
+  <dc:creator>Omar David Pérez</dc:creator>
+  <link>https://odperez.com/posts/2026-12-paper-ratio-interval-humans/</link>
+  <description><![CDATA[ 
+
+
+
+
+<div class="lang-switch-banner">
+<p>También disponible en español: <a href="../2026-12-nota-razon-intervalo-humanos/index.html">¿Por qué las personas prefieren los programas de razón? No por lo que creíamos</a></p>
+</div>
+<div class="paper-ref">
+<p><strong>Pérez, O. D., Aitken, M. R. F., Zhukovsky, P., Soto, F. A., Urcelay, G. P., &amp; Dickinson, A. (2019).</strong> Human instrumental performance in ratio and interval contingencies: A challenge for associative theory. <em>Quarterly Journal of Experimental Psychology, 72(2), 311-321</em>. <a href="https://doi.org/10.1080/17470218.2016.1265996">doi.org/10.1080/17470218.2016.1265996</a></p>
+</div>
+<div class="blog-post-body">
+<div class="significance">
+<p><strong>Why it matters.</strong> People and animals respond faster when each response has a chance of reward (ratio schedules) than when rewards become available over time (interval schedules), even with the same reward probability. The standard explanation was that interval schedules reward long pauses. We designed a schedule that rules that out, and the preference for ratio remained, challenging associative accounts that rely only on reward probability.</p>
+</div>
+<section id="the-question-in-plain-words" class="level2">
+<h2 class="anchored" data-anchor-id="the-question-in-plain-words">The question, in plain words</h2>
+<p>Associative learning theories treat the probability of reinforcement as what determines responding. Yet responding is higher on variable ratio than on variable interval schedules with matched probabilities. The usual explanation is that interval schedules are more likely to reward a response after a long pause, which slows people down. We used a <strong>regulated-probability interval (RPI)</strong> schedule, which keeps the interval character but sets the probability of reward independently of how long one has paused.</p>
+<figure class="paper-figure figure">
+<svg viewbox="0 0 760 176" aria-label="Schematic of the design." xmlns="http://www.w3.org/2000/svg" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="nt-arr" viewbox="0 0 10 10" refx="9" refy="5" markerwidth="7" markerheight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5d636e"></path></marker></defs>
+<rect x="2.0" y="2" width="234.7" height="172" rx="6" fill="#ffffff" stroke="#e4e1da"></rect>
+<text x="16.0" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">RATIO SCHEDULE</text>
+<text x="16.0" y="54" font-size="13" font-weight="600" fill="#1d1f23">Each response has a fixed</text>
+<text x="16.0" y="71" font-size="13" font-weight="600" fill="#1d1f23">chance of reward</text>
+<text x="16.0" y="96" font-size="11.5" fill="#5d636e">The classic high-responding</text>
+<text x="16.0" y="112" font-size="11.5" fill="#5d636e">schedule.</text>
+<line x1="237.7" y1="88.0" x2="257.7" y2="88.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"></line>
+<rect x="262.7" y="2" width="234.7" height="172" rx="6" fill="#ffffff" stroke="#e4e1da"></rect>
+<text x="276.7" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#b4532a">RPI SCHEDULE</text>
+<text x="276.7" y="54" font-size="13" font-weight="600" fill="#1d1f23">Interval schedule with</text>
+<text x="276.7" y="71" font-size="13" font-weight="600" fill="#1d1f23">regulated probability</text>
+<text x="276.7" y="96" font-size="11.5" fill="#5d636e">Reward probability does not depend</text>
+<text x="276.7" y="112" font-size="11.5" fill="#5d636e">on how long you paused, removing</text>
+<text x="276.7" y="128" font-size="11.5" fill="#5d636e">the usual explanation.</text>
+<line x1="498.3" y1="88.0" x2="518.3" y2="88.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"></line>
+<rect x="523.3" y="2" width="234.7" height="172" rx="6" fill="#ffffff" stroke="#1f5f8b"></rect>
+<text x="537.3" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">CHOICE TEST</text>
+<text x="537.3" y="54" font-size="13" font-weight="600" fill="#1d1f23">Less responding on RPI</text>
+<text x="537.3" y="79" font-size="11.5" fill="#5d636e">Training rates were similar, but</text>
+<text x="537.3" y="95" font-size="11.5" fill="#5d636e">people favoured the ratio schedule</text>
+<text x="537.3" y="111" font-size="11.5" fill="#5d636e">when choosing.</text>
+</svg>
+<figcaption>Schematic of the design.</figcaption>
+</figure>
+</section>
+<section id="what-we-did-and-found" class="level2">
+<h2 class="anchored" data-anchor-id="what-we-did-and-found">What we did and found</h2>
+<p>Participants responded on a random ratio and on a matched RPI schedule, and then took a final choice test in which they distributed their responses between two similar schedules. Response rates did not differ during training, but in the <strong>choice test people responded less on the RPI schedule</strong> than on the ratio schedule.</p>
+</section>
+<section id="why-this-is-important" class="level2">
+<h2 class="anchored" data-anchor-id="why-this-is-important">Why this is important</h2>
+<p>The preference for ratio schedules cannot be explained by the reinforcement of long pauses. This questions the idea that the same associative processes underlie classical and instrumental conditioning, and points towards something like the correlation between response rate and reward rate, which later became the basis of our <a href="../2026-12-paper-theory-actions-habits/index.html">theory of actions and habits</a>.</p>
 </section>
 </div>
 
@@ -127,138 +296,223 @@
   <category>English</category>
   <category>Paper notes</category>
   <category>Actions &amp; Habits</category>
-  <guid>https://odperez.com/posts/2026-12-paper-value-control-of-punishment/</guid>
-  <pubDate>Thu, 10 Dec 2026 03:00:00 GMT</pubDate>
+  <guid>https://odperez.com/posts/2026-12-paper-ratio-interval-humans/</guid>
+  <pubDate>Fri, 11 Dec 2026 03:00:00 GMT</pubDate>
 </item>
 <item>
-  <title>Spotting a habit in the brain before it shows in behavior</title>
+  <title>Can confirmation bias be good for learning?</title>
   <dc:creator>Omar David Pérez</dc:creator>
-  <link>https://odperez.com/posts/2026-12-paper-putamen-habits/</link>
+  <link>https://odperez.com/posts/2026-12-paper-confirmation-bias/</link>
   <description><![CDATA[ 
 
 
 
 
 <div class="lang-switch-banner">
-<p>También disponible en español: <a href="../2026-12-nota-putamen-habitos/index.html">Detectar un hábito en el cerebro antes de que aparezca en la conducta</a></p>
+<p>También disponible en español: <a href="../2026-12-nota-sesgo-confirmacion/index.html">¿Puede el sesgo de confirmación ser bueno para aprender?</a></p>
 </div>
 <div class="paper-ref">
-<p><strong>Johri, A., Kluen, L., Gera, R., Man, V., Pérez, O. D., Simon, J. P., Ding, W., Fransen, A., &amp; O’Doherty, J. P. (2026).</strong> Distributed activity in the human posterior putamen distinguishes goal-directed from habitual control. <em>Current Biology</em>. <a href="https://doi.org/10.1016/j.cub.2026.10.076">doi.org/10.1016/j.cub.2026.10.076</a> · <a href="https://doi.org/10.1101/2025.11.26.690863">Free preprint</a></p>
+<p><strong>Tarantola, T. O., Folke, T., Boldt, A., Pérez, O. D., &amp; De Martino, B. (2021).</strong> Confirmation bias optimizes reward learning. <em>bioRxiv</em>. <a href="https://doi.org/10.1101/2021.02.27.433214">doi.org/10.1101/2021.02.27.433214</a></p>
 </div>
 <div class="blog-post-body">
 <div class="significance">
-<p><strong>Why it matters.</strong> Why do some people fall into habits quickly while others keep acting flexibly, even after exactly the same experience? We designed a task in which people earned <strong>tokens instead of primary rewards</strong> such as food, and still found clearly habitual and clearly goal-directed individuals. Using brain imaging in 199 people, we show that activity patterns in a small region, the left posterior putamen, recorded while people are still learning, predict who will later behave habitually. The prediction held in a second, independent group that included psychiatric patients, which makes this region a candidate marker of a person’s tendency to form habits.</p>
+<p><strong>Why it matters.</strong> Confirmation bias, overweighting information that agrees with what we chose, is usually seen as a flaw. Combining human data with millions of simulated agents, we show that a moderate version of this bias can actually maximize reward in noisy environments, provided that disconfirming feedback is not completely ignored. Visual attention, surprisingly, pointed the other way, towards missed opportunities.</p>
 </div>
-<section id="goals-versus-habits" class="level2">
-<h2 class="anchored" data-anchor-id="goals-versus-habits">Goals versus habits</h2>
-<p>Much of what we do is <strong>goal-directed</strong>: we act because we want the result, and we stop when we no longer want it. Other actions are <strong>habits</strong>: they are triggered by the situation and keep going even when the result has lost its appeal.</p>
-<p>The standard way to tell them apart is an <strong>outcome devaluation test</strong>. People first learn to perform actions that earn different rewards. Then one of the rewards is made less desirable. Classically, the rewards are primary reinforcers, such as a snack that people then eat until they no longer want it. A goal-directed person stops working for the devalued reward. A habitual person keeps responding as before.</p>
-</section>
-<section id="the-challenge" class="level2">
-<h2 class="anchored" data-anchor-id="the-challenge">The challenge</h2>
-<p>Studying habits in humans has been surprisingly hard. In many experiments, people stay goal-directed even after a lot of training, so it is difficult to design a task in which habits reliably show up. Most human studies have also relied on primary reinforcers like food, which are hard to deliver and devalue in a brain scanner, and whose value depends on how hungry each person is.</p>
-<p>Our task did <strong>not use primary reinforcers</strong>: participants worked for <strong>tokens</strong>, and devaluation was applied to the tokens. Even so, <strong>for a fixed amount of training, people split into two subsets</strong>: some were strongly goal-directed and others strongly habitual. This shows that habits can be studied with abstract, secondary rewards, much closer to the money, points and notifications that drive everyday behavior. Instead of trying to force habits through more training, we used these natural differences between people.</p>
-</section>
-<section id="what-we-did" class="level2">
-<h2 class="anchored" data-anchor-id="what-we-did">What we did</h2>
+<section id="the-question-in-plain-words" class="level2">
+<h2 class="anchored" data-anchor-id="the-question-in-plain-words">The question, in plain words</h2>
+<p>In simple reward-learning tasks, people learn more from outcomes that confirm their choice than from outcomes that contradict it. This asymmetry is a form of confirmation bias. We asked whether it might actually help learners by counteracting noise in their decisions and in the environment, and whether visual attention plays a role.</p>
 <figure class="paper-figure figure">
-<svg viewbox="0 0 760 330" aria-label="Study pipeline: learning in the scanner, devaluation test, and a classifier trained on posterior putamen activity" xmlns="http://www.w3.org/2000/svg" font-family="Inter, Helvetica, Arial, sans-serif">
-  <defs>
-    <marker id="arr2" viewbox="0 0 10 10" refx="9" refy="5" markerwidth="7" markerheight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5d636e"></path></marker>
-  </defs>
-  <style>
-    .ph{font-size:12px;font-weight:600;fill:#1f5f8b;letter-spacing:.05em}
-    .t{font-size:12.5px;fill:#1d1f23}
-    .m{font-size:11.5px;fill:#5d636e}
-    .box{fill:#ffffff;stroke:#e4e1da}
-    .ln{stroke:#5d636e;stroke-width:1.2;fill:none}
-    .gd{fill:#1f5f8b}
-    .hb{fill:#b4532a}
-  </style>
-
-  <!-- Panel 1: learning in scanner -->
-  <rect class="box" x="4" y="4" width="236" height="322" rx="6"></rect>
-  <text class="ph" x="18" y="28">1 · LEARN (fMRI)</text>
-  <text class="m" x="18" y="46">Actions earn tokens, not food</text>
-  <!-- schematic brain, axial view -->
-  <g transform="translate(122,150)">
-    <ellipse cx="0" cy="0" rx="78" ry="92" fill="#f4f2ec" stroke="#c9c4b8"></ellipse>
-    <line x1="0" y1="-90" x2="0" y2="90" stroke="#d8d3c7"></line>
-    <ellipse cx="-30" cy="0" rx="13" ry="30" fill="#e8f0f6" stroke="#9db7cc"></ellipse>
-    <ellipse cx="30" cy="0" rx="13" ry="30" fill="#e8f0f6" stroke="#9db7cc"></ellipse>
-    <ellipse cx="-30" cy="17" rx="11" ry="12" fill="#1f5f8b" opacity="0.85"></ellipse>
-    <text class="m" x="0" y="-70" text-anchor="middle">front</text>
-    <text class="m" x="0" y="82" text-anchor="middle">back</text>
-  </g>
-  <line class="ln" x1="80" y1="250" x2="88" y2="172"></line>
-  <text class="t" x="18" y="270" font-weight="600">Left posterior putamen</text>
-  <text class="m" x="18" y="288">Linked to habits in the original</text>
-  <text class="m" x="18" y="304">version of this task (2009).</text>
-
-  <!-- Panel 2: devaluation test -->
-  <rect class="box" x="262" y="4" width="236" height="322" rx="6"></rect>
-  <text class="ph" x="276" y="28">2 · DEVALUATION TEST</text>
-  <text class="m" x="276" y="46">One kind of token is devalued</text>
-  <text class="t" x="276" y="92" font-weight="600">Goal-directed</text>
-  <text class="m" x="276" y="110">Stops working for the</text>
-  <text class="m" x="276" y="126">devalued token</text>
-  <g transform="translate(412,78)">
-    <rect x="0" y="40" width="22" height="10" class="gd" opacity="0.35"></rect>
-    <rect x="30" y="8" width="22" height="42" class="gd"></rect>
-    <line x1="-4" y1="50" x2="58" y2="50" stroke="#c9c4b8"></line>
-  </g>
-  <text class="t" x="276" y="196" font-weight="600">Habitual</text>
-  <text class="m" x="276" y="214">Keeps responding</text>
-  <text class="m" x="276" y="230">as before</text>
-  <g transform="translate(412,182)">
-    <rect x="0" y="12" width="22" height="38" class="hb" opacity="0.35"></rect>
-    <rect x="30" y="10" width="22" height="40" class="hb"></rect>
-    <line x1="-4" y1="50" x2="58" y2="50" stroke="#c9c4b8"></line>
-  </g>
-  <text class="m" x="404" y="246">devalued</text>
-  <text class="m" x="404" y="262">vs. valued</text>
-  <text class="m" x="276" y="300">Schematic, not data.</text>
-
-  <!-- Panel 3: classifier -->
-  <rect class="box" x="520" y="4" width="236" height="322" rx="6" style="stroke:#1f5f8b"></rect>
-  <text class="ph" x="534" y="28">3 · PREDICT</text>
-  <text class="m" x="534" y="46">Machine-learning classifier</text>
-  <g transform="translate(546,70)">
-    <g fill="#1f5f8b">
-      <rect x="0" y="0" width="12" height="12" opacity=".9"></rect><rect x="14" y="0" width="12" height="12" opacity=".3"></rect><rect x="28" y="0" width="12" height="12" opacity=".6"></rect><rect x="42" y="0" width="12" height="12" opacity=".2"></rect>
-      <rect x="0" y="14" width="12" height="12" opacity=".4"></rect><rect x="14" y="14" width="12" height="12" opacity=".8"></rect><rect x="28" y="14" width="12" height="12" opacity=".25"></rect><rect x="42" y="14" width="12" height="12" opacity=".7"></rect>
-      <rect x="0" y="28" width="12" height="12" opacity=".6"></rect><rect x="14" y="28" width="12" height="12" opacity=".2"></rect><rect x="28" y="28" width="12" height="12" opacity=".9"></rect><rect x="42" y="28" width="12" height="12" opacity=".5"></rect>
-    </g>
-  </g>
-  <text class="m" x="612" y="82">Activity pattern</text>
-  <text class="m" x="612" y="98">during learning</text>
-  <line class="ln" x1="574" y1="120" x2="574" y2="150" marker-end="url(#arr2)"></line>
-  <rect x="534" y="156" width="208" height="34" rx="4" fill="#e8f0f6"></rect>
-  <text class="t" x="638" y="178" text-anchor="middle">Goal-directed or habitual?</text>
-  <line class="ln" x1="574" y1="196" x2="574" y2="222" marker-end="url(#arr2)"></line>
-  <text class="t" x="534" y="244" font-weight="600">Tested on new people</text>
-  <text class="m" x="534" y="262">A held-out group of healthy</text>
-  <text class="m" x="534" y="278">adults and psychiatric patients.</text>
-  <text class="m" x="534" y="300">Prediction comes before the</text>
-  <text class="m" x="534" y="316">behavior is expressed.</text>
+<svg viewbox="0 0 760 160" aria-label="Schematic of the main findings." xmlns="http://www.w3.org/2000/svg" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="nt-arr" viewbox="0 0 10 10" refx="9" refy="5" markerwidth="7" markerheight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5d636e"></path></marker></defs>
+<rect x="2.0" y="2" width="234.7" height="156" rx="6" fill="#ffffff" stroke="#e4e1da"></rect>
+<text x="16.0" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#b4532a">LEARNING</text>
+<text x="16.0" y="54" font-size="13" font-weight="600" fill="#1d1f23">More from confirming outcomes</text>
+<text x="16.0" y="79" font-size="11.5" fill="#5d636e">Asymmetric learning rates favour</text>
+<text x="16.0" y="95" font-size="11.5" fill="#5d636e">what agrees with the choice.</text>
+<line x1="237.7" y1="80.0" x2="257.7" y2="80.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"></line>
+<rect x="262.7" y="2" width="234.7" height="156" rx="6" fill="#ffffff" stroke="#e4e1da"></rect>
+<text x="276.7" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">ATTENTION</text>
+<text x="276.7" y="54" font-size="13" font-weight="600" fill="#1d1f23">Eyes go to missed</text>
+<text x="276.7" y="71" font-size="13" font-weight="600" fill="#1d1f23">opportunities</text>
+<text x="276.7" y="96" font-size="11.5" fill="#5d636e">Gaze shows the opposite pattern and</text>
+<text x="276.7" y="112" font-size="11.5" fill="#5d636e">dampens the bias.</text>
+<line x1="498.3" y1="80.0" x2="518.3" y2="80.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"></line>
+<rect x="523.3" y="2" width="234.7" height="156" rx="6" fill="#ffffff" stroke="#1f5f8b"></rect>
+<text x="537.3" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">SIMULATIONS</text>
+<text x="537.3" y="54" font-size="13" font-weight="600" fill="#1d1f23">A moderate bias maximizes</text>
+<text x="537.3" y="71" font-size="13" font-weight="600" fill="#1d1f23">reward</text>
+<text x="537.3" y="96" font-size="11.5" fill="#5d636e">But only if disconfirming feedback</text>
+<text x="537.3" y="112" font-size="11.5" fill="#5d636e">is not ignored.</text>
 </svg>
-<figcaption>Schematic of the study. Brain and bars are illustrative only.</figcaption>
+<figcaption>Schematic of the main findings.</figcaption>
 </figure>
-<p>Participants learned to perform actions that earned tokens while we recorded their brain activity with functional MRI. All of them received the same amount of training, and were then given a devaluation test. Their behavior on that test told us who was goal-directed and who was habitual.</p>
-<p>We then trained a machine-learning classifier on the patterns of activity in the <strong>posterior putamen</strong>, a region that the original version of this experiment (<a href="https://doi.org/10.1111/j.1460-9568.2009.06796.x">Tricomi, Balleine &amp; O’Doherty, 2009</a>) had already linked to habits. The question was whether those patterns, recorded <em>during learning</em>, could tell the two kinds of people apart. Finally, we tested the classifier on people it had never seen: a separate cohort of healthy adults and of patients with a range of psychiatric diagnoses.</p>
 </section>
 <section id="what-we-found" class="level2">
 <h2 class="anchored" data-anchor-id="what-we-found">What we found</h2>
 <ul>
-<li>Activity patterns in the <strong>left posterior putamen</strong> during initial learning predicted each person’s strategy on the later devaluation test.</li>
-<li>The prediction <strong>generalized to a new cohort</strong>, including psychiatric patients.</li>
-<li>It was <strong>specific to the posterior putamen</strong>: other regions did not carry the same information.</li>
-<li>The signal was present <strong>before</strong> the strategy showed up in behavior, which makes it a prospective, not merely descriptive, marker.</li>
+<li>Participants <strong>learned significantly more from choice-confirming outcomes</strong>.</li>
+<li><strong>Visual attention showed the opposite pattern</strong>: people were most likely to look at “missed opportunities”, which slightly dampened the bias.</li>
+<li>Several million simulated experiments showed the bias to be a <strong>reward-maximizing strategy</strong> compared with several alternatives, but <strong>only if disconfirming feedback is not completely ignored</strong>, a condition that visual attention may help to enforce.</li>
 </ul>
 </section>
 <section id="why-this-is-important" class="level2">
 <h2 class="anchored" data-anchor-id="why-this-is-important">Why this is important</h2>
-<p>Differences in how easily people form habits are thought to matter for conditions such as addiction and compulsive disorders. A brain marker that can be measured during learning, and that works in people it was not trained on, opens the way to studying who is prone to habits and why, and eventually to testing whether this marker has clinical value.</p>
+<p>Biases that look irrational in isolation can be useful given the noise and limits under which real learners operate. This work also shows how attention and learning can pull in different directions and balance each other, a theme that connects to our research on attention in decision making.</p>
+</section>
+</div>
+
+
+
+<a onclick="window.scrollTo(0, 0); return false;" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a> ]]></description>
+  <category>English</category>
+  <category>Paper notes</category>
+  <category>Reward learning</category>
+  <category>Attention</category>
+  <guid>https://odperez.com/posts/2026-12-paper-confirmation-bias/</guid>
+  <pubDate>Fri, 11 Dec 2026 03:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>Learning which signals tell you when other signals matter</title>
+  <dc:creator>Omar David Pérez</dc:creator>
+  <link>https://odperez.com/posts/2026-12-paper-higher-order-occasion-setting/</link>
+  <description><![CDATA[ 
+
+
+
+
+<div class="lang-switch-banner">
+<p>También disponible en español: <a href="../2026-12-nota-ocasion-segundo-orden/index.html">Aprender qué señales indican cuándo importan otras señales</a></p>
+</div>
+<div class="paper-ref">
+<p><strong>Zbozinek, T. D., Pérez, O. D., Wise, T., Fanselow, M., &amp; Mobbs, D. (2022).</strong> Ambiguity Drives Higher-Order Pavlovian Learning. <em>PLOS Computational Biology</em>. <a href="https://doi.org/10.31234/osf.io/t2x8r">doi.org/10.31234/osf.io/t2x8r</a></p>
+</div>
+<div class="blog-post-body">
+<div class="significance">
+<p><strong>Why it matters.</strong> In real life, whether a cue predicts something often depends on the situation, and sometimes even the situational cues are ambiguous. In two preregistered studies, we show that people can learn these layered, second-order relationships, and we developed the first computational model that predicts direct associations, first-order and second-order occasion setting, with stimulus ambiguity as the mechanism that engages higher-order learning.</p>
+</div>
+<section id="the-question-in-plain-words" class="level2">
+<h2 class="anchored" data-anchor-id="the-question-in-plain-words">The question, in plain words</h2>
+<p>An <strong>occasion setter</strong> is a stimulus that tells you whether another stimulus will be followed by an outcome. A barking dog may be a warning on a dark street and harmless in a park: the setting disambiguates the bark. But what happens when the occasion setter itself is ambiguous, and only sometimes signals whether another stimulus will be reinforced? Very little was known about how people learn in that situation.</p>
+<figure class="paper-figure figure">
+<svg viewbox="0 0 760 160" aria-label="Levels of Pavlovian learning." xmlns="http://www.w3.org/2000/svg" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="nt-arr" viewbox="0 0 10 10" refx="9" refy="5" markerwidth="7" markerheight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5d636e"></path></marker></defs>
+<rect x="2.0" y="2" width="234.7" height="156" rx="6" fill="#ffffff" stroke="#e4e1da"></rect>
+<text x="16.0" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">DIRECT ASSOCIATION</text>
+<text x="16.0" y="54" font-size="13" font-weight="600" fill="#1d1f23">Cue → outcome</text>
+<text x="16.0" y="79" font-size="11.5" fill="#5d636e">A cue simply predicts the outcome.</text>
+<line x1="237.7" y1="80.0" x2="257.7" y2="80.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"></line>
+<rect x="262.7" y="2" width="234.7" height="156" rx="6" fill="#ffffff" stroke="#e4e1da"></rect>
+<text x="276.7" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">1ST-ORDER OCCASION SETTING</text>
+<text x="276.7" y="54" font-size="13" font-weight="600" fill="#1d1f23">Context says whether the cue</text>
+<text x="276.7" y="71" font-size="13" font-weight="600" fill="#1d1f23">counts</text>
+<text x="276.7" y="96" font-size="11.5" fill="#5d636e">A setter disambiguates an ambiguous</text>
+<text x="276.7" y="112" font-size="11.5" fill="#5d636e">cue.</text>
+<line x1="498.3" y1="80.0" x2="518.3" y2="80.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"></line>
+<rect x="523.3" y="2" width="234.7" height="156" rx="6" fill="#ffffff" stroke="#1f5f8b"></rect>
+<text x="537.3" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">2ND-ORDER OCCASION SETTING</text>
+<text x="537.3" y="54" font-size="13" font-weight="600" fill="#1d1f23">Another setter says whether</text>
+<text x="537.3" y="71" font-size="13" font-weight="600" fill="#1d1f23">the setter counts</text>
+<text x="537.3" y="96" font-size="11.5" fill="#5d636e">Learned when the first-order setter</text>
+<text x="537.3" y="112" font-size="11.5" fill="#5d636e">is itself ambiguous.</text>
+</svg>
+<figcaption>Levels of Pavlovian learning.</figcaption>
+</figure>
+</section>
+<section id="what-we-did-and-found" class="level2">
+<h2 class="anchored" data-anchor-id="what-we-did-and-found">What we did and found</h2>
+<p>In two preregistered studies with humans, we tested higher-order Pavlovian occasion setting and fitted a new computational model that covers direct associations, first-order occasion setting and second-order occasion setting. Both the behavior and the modeling indicated that <strong>second-order occasion setting was learned</strong>: occasion-setting properties transferred when expected and failed to transfer when expected, and the second-order model fit better than the alternatives.</p>
+</section>
+<section id="why-this-is-important" class="level2">
+<h2 class="anchored" data-anchor-id="why-this-is-important">Why this is important</h2>
+<p>This is a controlled look at some of the most complex forms of associative learning. Because Pavlovian learning is involved in conditions such as anxiety disorders and substance use, understanding how people learn when and where cues matter could eventually inform treatments, for example by explaining why fear learned in one context comes back in another.</p>
+</section>
+</div>
+
+
+
+<a onclick="window.scrollTo(0, 0); return false;" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a> ]]></description>
+  <category>English</category>
+  <category>Paper notes</category>
+  <category>Pavlovian learning</category>
+  <category>Computational modeling</category>
+  <guid>https://odperez.com/posts/2026-12-paper-higher-order-occasion-setting/</guid>
+  <pubDate>Fri, 11 Dec 2026 03:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>Habits without rewards: repetition alone narrows choice and attention</title>
+  <dc:creator>Omar David Pérez</dc:creator>
+  <link>https://odperez.com/posts/2026-12-paper-attentional-habits-choice/</link>
+  <description><![CDATA[ 
+
+
+
+
+<div class="lang-switch-banner">
+<p>También disponible en español: <a href="../2026-12-nota-habitos-atencionales-eleccion/index.html">Hábitos sin recompensas: la repetición por sí sola estrecha la elección y la atención</a></p>
+</div>
+<div class="paper-ref">
+<p><strong>Pérez, O. D., Henríquez-Jara, B., &amp; Muñoz, S. (2026).</strong> Measuring behavioral and attentional habits in economic choice experiments. <em>SSRN working paper</em>. <a href="https://doi.org/10.2139/ssrn.7315221">doi.org/10.2139/ssrn.7315221</a></p>
+</div>
+<div class="blog-post-body">
+<div class="significance">
+<p><strong>Why it matters.</strong> Attempts to create habits in humans by extended training have largely failed. We adapted the overtraining idea to a discrete-choice experiment with no outcomes and no feedback. With repetition, people increasingly repeated a previous choice even when its current value no longer predicted it, and their visual attention narrowed. Changing the layout of the screen reversed both. Repetition in a stable environment appears sufficient to produce habitual choice.</p>
+</div>
+<section id="the-question-in-plain-words" class="level2">
+<h2 class="anchored" data-anchor-id="the-question-in-plain-words">The question, in plain words</h2>
+<p>Habits are actions that persist although their consequences are no longer valued, and they are thought to form when behavior is repeated in stable environments. Rodent studies show this transition with extended training, but in humans it has been hard to reproduce. Most of those studies also rely on rewards. We asked whether repetition alone, with no feedback at all, can produce habits in the kind of multiattribute choices that economists and transport researchers use to measure preferences.</p>
+<figure class="paper-figure figure">
+<svg viewbox="0 0 760 176" aria-label="Schematic of the design and main findings." xmlns="http://www.w3.org/2000/svg" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="nt-arr" viewbox="0 0 10 10" refx="9" refy="5" markerwidth="7" markerheight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5d636e"></path></marker></defs>
+<rect x="2.0" y="2" width="169.5" height="172" rx="6" fill="#ffffff" stroke="#e4e1da"></rect>
+<text x="16.0" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">1 · REPEAT</text>
+<text x="16.0" y="54" font-size="13" font-weight="600" fill="#1d1f23">150 choices, no</text>
+<text x="16.0" y="71" font-size="13" font-weight="600" fill="#1d1f23">feedback</text>
+<text x="16.0" y="96" font-size="11.5" fill="#5d636e">Alternatives vary in</text>
+<text x="16.0" y="112" font-size="11.5" fill="#5d636e">their attributes; eye</text>
+<text x="16.0" y="128" font-size="11.5" fill="#5d636e">movements are recorded.</text>
+<line x1="172.5" y1="88.0" x2="192.5" y2="88.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"></line>
+<rect x="197.5" y="2" width="169.5" height="172" rx="6" fill="#ffffff" stroke="#e4e1da"></rect>
+<text x="211.5" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">2 · MODEL</text>
+<text x="211.5" y="54" font-size="13" font-weight="600" fill="#1d1f23">Value inferred trial</text>
+<text x="211.5" y="71" font-size="13" font-weight="600" fill="#1d1f23">by trial</text>
+<text x="211.5" y="96" font-size="11.5" fill="#5d636e">A choice model estimates</text>
+<text x="211.5" y="112" font-size="11.5" fill="#5d636e">what each person should</text>
+<text x="211.5" y="128" font-size="11.5" fill="#5d636e">prefer on each trial.</text>
+<line x1="368.0" y1="88.0" x2="388.0" y2="88.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"></line>
+<rect x="393.0" y="2" width="169.5" height="172" rx="6" fill="#ffffff" stroke="#e4e1da"></rect>
+<text x="407.0" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#b4532a">3 · HABIT TEST</text>
+<text x="407.0" y="54" font-size="13" font-weight="600" fill="#1d1f23">Repeating despite</text>
+<text x="407.0" y="71" font-size="13" font-weight="600" fill="#1d1f23">lower value</text>
+<text x="407.0" y="96" font-size="11.5" fill="#5d636e">Habitual repetition grows</text>
+<text x="407.0" y="112" font-size="11.5" fill="#5d636e">and attention narrows</text>
+<text x="407.0" y="128" font-size="11.5" fill="#5d636e">with training.</text>
+<line x1="563.5" y1="88.0" x2="583.5" y2="88.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"></line>
+<rect x="588.5" y="2" width="169.5" height="172" rx="6" fill="#ffffff" stroke="#1f5f8b"></rect>
+<text x="602.5" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">4 · DISRUPT</text>
+<text x="602.5" y="54" font-size="13" font-weight="600" fill="#1d1f23">Change the screen</text>
+<text x="602.5" y="71" font-size="13" font-weight="600" fill="#1d1f23">layout</text>
+<text x="602.5" y="96" font-size="11.5" fill="#5d636e">Both effects reverse,</text>
+<text x="602.5" y="112" font-size="11.5" fill="#5d636e">then habits start to</text>
+<text x="602.5" y="128" font-size="11.5" fill="#5d636e">build up again.</text>
+</svg>
+<figcaption>Schematic of the design and main findings.</figcaption>
+</figure>
+</section>
+<section id="what-we-did" class="level2">
+<h2 class="anchored" data-anchor-id="what-we-did">What we did</h2>
+<p>114 adults made 150 choices among alternatives whose attributes changed from trial to trial, with no outcome and no feedback, while we recorded their eye movements. A choice model was trained to predict choices and to infer, trial by trial, the subjective value of each alternative for each person. Our test for habits was <strong>inconsistency under devalued expected utility</strong>: repeating a previously chosen alternative on trials where its current value no longer predicted that choice.</p>
+</section>
+<section id="what-we-found" class="level2">
+<h2 class="anchored" data-anchor-id="what-we-found">What we found</h2>
+<ul>
+<li>With training, participants <strong>increasingly repeated a previously chosen alternative</strong> when its current value no longer supported it, while their <strong>relative preferences stayed stable</strong>.</li>
+<li>In parallel, <strong>visual attention became narrower</strong>, suggesting less exploration of information.</li>
+<li><strong>Disrupting the spatial stability of the display reversed both effects</strong>, although habitual responding then began to accrue again at its earlier rate.</li>
+</ul>
+</section>
+<section id="why-this-is-important" class="level2">
+<h2 class="anchored" data-anchor-id="why-this-is-important">Why this is important</h2>
+<p>Repetition in a stable environment seems to be enough to produce habitual choice, even without rewards. This matters for anyone who estimates preferences from repeated choices: part of what looks like a preference may be a habit. It also shows that attention is both shaped by the stability of the environment and shapes how much current value controls choice. This work grew out of Sebastián Muñoz’s M.Sc. thesis.</p>
 </section>
 </div>
 
@@ -268,122 +522,736 @@
   <category>English</category>
   <category>Paper notes</category>
   <category>Actions &amp; Habits</category>
-  <category>Neuroscience</category>
-  <guid>https://odperez.com/posts/2026-12-paper-putamen-habits/</guid>
-  <pubDate>Thu, 10 Dec 2026 03:00:00 GMT</pubDate>
+  <category>Attention</category>
+  <category>Choice modeling</category>
+  <guid>https://odperez.com/posts/2026-12-paper-attentional-habits-choice/</guid>
+  <pubDate>Fri, 11 Dec 2026 03:00:00 GMT</pubDate>
 </item>
 <item>
-  <title>A theory of actions and habits</title>
+  <title>People work harder when doing more brings more</title>
   <dc:creator>Omar David Pérez</dc:creator>
-  <link>https://odperez.com/posts/2026-12-paper-theory-actions-habits/</link>
+  <link>https://odperez.com/posts/2026-12-paper-rate-correlation-humans/</link>
   <description><![CDATA[ 
 
 
 
 
 <div class="lang-switch-banner">
-<p>También disponible en español: <a href="../2026-12-nota-teoria-acciones-habitos/index.html">Una teoría de las acciones y los hábitos</a></p>
+<p>También disponible en español: <a href="../2026-12-nota-correlacion-tasas-humanos/index.html">Las personas se esfuerzan más cuando hacer más trae más</a></p>
 </div>
 <div class="paper-ref">
-<p><strong>Pérez, O. D., &amp; Dickinson, A. (2020).</strong> A theory of actions and habits: The interaction of rate correlation and contiguity systems in free-operant behavior. <em>Psychological Review, 127</em>(6), 945-971. <a href="https://doi.org/10.1037/rev0000201">doi.org/10.1037/rev0000201</a></p>
+<p><strong>Pérez, O. D. (2021).</strong> Instrumental behavior in humans is sensitive to the correlation between response rate and reward rate. <em>Psychonomic Bulletin &amp; Review, 28, 649-656</em>. <a href="https://doi.org/10.3758/s13423-020-01830-8">doi.org/10.3758/s13423-020-01830-8</a></p>
 </div>
 <div class="blog-post-body">
 <div class="significance">
-<p><strong>Why it matters.</strong> Psychology and neuroscience agree that behavior is controlled by two systems: a goal-directed one that knows what our actions lead to, and a habitual one that repeats what has been rewarded. But what exactly does each system learn, and how do they share control? This paper gives a precise, formal answer, and with a single model it explains a set of classic findings that previous theories could only explain piecemeal.</p>
+<p><strong>Why it matters.</strong> A key assumption of our theory is that goal-directed behavior is driven by the correlation between how often we act and how often we are rewarded. This study shows that human actions are indeed sensitive to that correlation, even when the chance of reward per response and the overall amount of reward are held equal.</p>
 </div>
-<section id="two-ways-of-learning-from-rewards" class="level2">
-<h2 class="anchored" data-anchor-id="two-ways-of-learning-from-rewards">Two ways of learning from rewards</h2>
-<p>Think of checking your phone. Sometimes you do it because you expect a message: if you knew nobody had written, you would not bother. That is a <strong>goal-directed action</strong>. At other times you pick up the phone without thinking, even when you know there is nothing new. That is a <strong>habit</strong>.</p>
-<p>Most current theories accept that both kinds of control exist. Our contribution was to specify what each system computes.</p>
+<section id="the-question-in-plain-words" class="level2">
+<h2 class="anchored" data-anchor-id="the-question-in-plain-words">The question, in plain words</h2>
+<p>Imagine two jobs that pay the same per task and the same per hour. In one, working faster earns you more; in the other, it does not. Would you work harder in the first? The <a href="../2026-12-paper-theory-actions-habits/index.html">rate-correlation theory</a> says yes, because goal-directed control tracks whether acting more brings more reward. Testing this requires separating the correlation from other differences between schedules.</p>
 <figure class="paper-figure figure">
-<svg viewbox="0 0 760 300" aria-label="Two systems, rate correlation and contiguity, summate into a total response strength" xmlns="http://www.w3.org/2000/svg" font-family="Inter, Helvetica, Arial, sans-serif">
-  <defs>
-    <marker id="arr3" viewbox="0 0 10 10" refx="9" refy="5" markerwidth="7" markerheight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5d636e"></path></marker>
-  </defs>
-  <style>
-    .ph{font-size:12px;font-weight:600;letter-spacing:.05em}
-    .t{font-size:12.5px;fill:#1d1f23}
-    .m{font-size:11.5px;fill:#5d636e}
-    .q{font-size:13px;fill:#1d1f23;font-style:italic}
-    .box{fill:#ffffff;stroke:#e4e1da}
-    .ln{stroke:#5d636e;stroke-width:1.2;fill:none}
-  </style>
-  <!-- Goal-directed system -->
-  <rect class="box" x="4" y="10" width="330" height="130" rx="6" style="stroke:#1f5f8b"></rect>
-  <text class="ph" x="20" y="34" fill="#1f5f8b">GOAL-DIRECTED SYSTEM · RATE CORRELATION</text>
-  <text class="q" x="20" y="62">"When I act more, do I get more?"</text>
-  <text class="m" x="20" y="88">Tracks how the rate of the action and the rate</text>
-  <text class="m" x="20" y="104">of the outcome go up and down together over</text>
-  <text class="m" x="20" y="120">recent experience. Knows what the action causes.</text>
-  <!-- Habit system -->
-  <rect class="box" x="4" y="160" width="330" height="130" rx="6" style="stroke:#b4532a"></rect>
-  <text class="ph" x="20" y="184" fill="#b4532a">HABIT SYSTEM · CONTIGUITY</text>
-  <text class="q" x="20" y="212">"That response was just followed by a reward."</text>
-  <text class="m" x="20" y="238">Strengthens a response each time a reward</text>
-  <text class="m" x="20" y="254">follows it closely, driven by prediction errors.</text>
-  <text class="m" x="20" y="270">Does not represent the outcome itself.</text>
-  <!-- Sum -->
-  <line class="ln" x1="338" y1="75" x2="420" y2="140" marker-end="url(#arr3)"></line>
-  <line class="ln" x1="338" y1="225" x2="420" y2="162" marker-end="url(#arr3)"></line>
-  <circle cx="440" cy="150" r="20" fill="#e8f0f6" stroke="#1f5f8b"></circle>
-  <text x="440" y="157" text-anchor="middle" font-size="20" fill="#1f5f8b">+</text>
-  <line class="ln" x1="462" y1="150" x2="520" y2="150" marker-end="url(#arr3)"></line>
-  <rect class="box" x="526" y="100" width="230" height="100" rx="6"></rect>
-  <text class="t" x="542" y="128" font-weight="600">Total response strength</text>
-  <text class="m" x="542" y="150">The two outputs add up.</text>
-  <text class="m" x="542" y="166">Their balance determines how</text>
-  <text class="m" x="542" y="182">flexible behavior is.</text>
+<svg viewbox="0 0 760 176" aria-label="Logic of the matching design." xmlns="http://www.w3.org/2000/svg" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="nt-arr" viewbox="0 0 10 10" refx="9" refy="5" markerwidth="7" markerheight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5d636e"></path></marker></defs>
+<rect x="2.0" y="2" width="234.7" height="172" rx="6" fill="#ffffff" stroke="#e4e1da"></rect>
+<text x="16.0" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">RATIO CONTINGENCY</text>
+<text x="16.0" y="54" font-size="13" font-weight="600" fill="#1d1f23">Acting more brings more reward</text>
+<text x="16.0" y="79" font-size="11.5" fill="#5d636e">Strong correlation between response</text>
+<text x="16.0" y="95" font-size="11.5" fill="#5d636e">rate and reward rate.</text>
+<line x1="237.7" y1="88.0" x2="257.7" y2="88.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"></line>
+<rect x="262.7" y="2" width="234.7" height="172" rx="6" fill="#ffffff" stroke="#e4e1da"></rect>
+<text x="276.7" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#b4532a">INTERVAL CONTINGENCY</text>
+<text x="276.7" y="54" font-size="13" font-weight="600" fill="#1d1f23">Acting more barely changes</text>
+<text x="276.7" y="71" font-size="13" font-weight="600" fill="#1d1f23">reward</text>
+<text x="276.7" y="96" font-size="11.5" fill="#5d636e">Weak correlation, with reward</text>
+<text x="276.7" y="112" font-size="11.5" fill="#5d636e">probability or reward rate matched</text>
+<text x="276.7" y="128" font-size="11.5" fill="#5d636e">to the ratio condition.</text>
+<line x1="498.3" y1="88.0" x2="518.3" y2="88.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"></line>
+<rect x="523.3" y="2" width="234.7" height="172" rx="6" fill="#ffffff" stroke="#1f5f8b"></rect>
+<text x="537.3" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">RESULT</text>
+<text x="537.3" y="54" font-size="13" font-weight="600" fill="#1d1f23">More responding under ratio</text>
+<text x="537.3" y="79" font-size="11.5" fill="#5d636e">With both kinds of matching.</text>
+<text x="537.3" y="95" font-size="11.5" fill="#5d636e">Interval schedules with equal</text>
+<text x="537.3" y="111" font-size="11.5" fill="#5d636e">correlation but different</text>
+<text x="537.3" y="127" font-size="11.5" fill="#5d636e">probabilities did not differ.</text>
 </svg>
-<figcaption>The cooperative dual-system model. Each system learns something different from the same experience, and their outputs summate.</figcaption>
+<figcaption>Logic of the matching design.</figcaption>
 </figure>
-<ul>
-<li>The <strong>goal-directed system</strong> tracks the <strong>correlation between the rate of an action and the rate of its outcome</strong>. If doing more of something reliably brings more of the outcome, the system learns that the action causes the outcome, and its contribution depends on how much the outcome is currently wanted.</li>
-<li>The <strong>habit system</strong> strengthens a response whenever a reward follows it closely in time (<strong>contiguity</strong>), in proportion to how surprising that reward was. It does not keep a record of what the reward was, which is why habits persist when the reward loses its value.</li>
-</ul>
-<p>The outputs of the two systems <strong>add up</strong> to produce behavior. This is why we call it a <em>cooperative</em> model: the systems do not compete for control, they contribute together.</p>
 </section>
-<section id="what-the-theory-explains" class="level2">
-<h2 class="anchored" data-anchor-id="what-the-theory-explains">What the theory explains</h2>
-<p>One of the best-known facts about habits is that they depend on <em>how</em> rewards are scheduled.</p>
-<figure class="paper-figure figure">
-<svg viewbox="0 0 760 220" aria-label="Ratio versus interval schedules: reward rate as a function of response rate" xmlns="http://www.w3.org/2000/svg" font-family="Inter, Helvetica, Arial, sans-serif">
-  <style>
-    .t{font-size:12.5px;fill:#1d1f23}
-    .m{font-size:11.5px;fill:#5d636e}
-    .ax{stroke:#5d636e;stroke-width:1.2}
-  </style>
-  <g transform="translate(60,20)">
-    <text class="t" x="0" y="0" font-weight="600">Ratio schedule</text>
-    <text class="m" x="0" y="18">Each response has a chance of reward</text>
-    <line class="ax" x1="0" y1="170" x2="260" y2="170"></line><line class="ax" x1="0" y1="170" x2="0" y2="40"></line>
-    <path d="M0,170 L240,50" stroke="#1f5f8b" stroke-width="2.5" fill="none"></path>
-    <text class="m" x="130" y="192" text-anchor="middle">Response rate</text>
-    <text class="m" x="-10" y="105" text-anchor="middle" transform="rotate(-90 -10 105)">Reward rate</text>
-    <text class="m" x="120" y="150">Strong correlation</text>
-  </g>
-  <g transform="translate(430,20)">
-    <text class="t" x="0" y="0" font-weight="600">Interval schedule</text>
-    <text class="m" x="0" y="18">A reward becomes available after a time</text>
-    <line class="ax" x1="0" y1="170" x2="260" y2="170"></line><line class="ax" x1="0" y1="170" x2="0" y2="40"></line>
-    <path d="M0,170 C25,90 60,78 240,74" stroke="#b4532a" stroke-width="2.5" fill="none"></path>
-    <text class="m" x="130" y="192" text-anchor="middle">Response rate</text>
-    <text class="m" x="-10" y="105" text-anchor="middle" transform="rotate(-90 -10 105)">Reward rate</text>
-    <text class="m" x="110" y="120">Weak correlation once</text>
-    <text class="m" x="110" y="136">responding is moderate</text>
-  </g>
-</svg>
-<figcaption>Schematic feedback functions. On ratio schedules, acting more always brings more reward; on interval schedules it does not, so the goal-directed system receives a weaker signal and habits take over more easily.</figcaption>
-</figure>
-<p>With a single set of assumptions, the model accounts for:</p>
+<section id="what-we-did" class="level2">
+<h2 class="anchored" data-anchor-id="what-we-did">What we did</h2>
+<p>Using a within-subject design, participants were trained under <strong>ratio</strong> contingencies (where responding more brings more reward) and <strong>interval</strong> contingencies (where it barely does). We matched the conditions either in reward probability per response or in reward rate, so that the only remaining difference was the correlation between response rate and reward rate.</p>
+</section>
+<section id="what-we-found" class="level2">
+<h2 class="anchored" data-anchor-id="what-we-found">What we found</h2>
 <ul>
-<li><strong>Ratio versus interval schedules.</strong> When each response has a chance of being rewarded (ratio schedules), responding more brings more reward, so the correlation is strong and behavior stays goal-directed. When rewards become available only after some time has passed (interval schedules), responding more barely changes the reward rate, the correlation is weak, and behavior becomes habitual sooner.</li>
-<li><strong>Habits after extended training.</strong> As training goes on and responding settles into a steady rate, there is less variation for the goal-directed system to learn from, and the habit system gains relative weight.</li>
-<li><strong>When goal-directed control persists.</strong> The model also explains why goal-directed control survives extended training when there is a choice between actions, and why it is seen again after extinction, among other phenomena.</li>
+<li>Performance was <strong>higher under ratio contingencies</strong> with both types of matching.</li>
+<li>Two kinds of interval schedules with the same correlational properties but <strong>different reward probabilities produced no difference</strong> in performance.</li>
 </ul>
 </section>
 <section id="why-this-is-important" class="level2">
 <h2 class="anchored" data-anchor-id="why-this-is-important">Why this is important</h2>
-<p>Before this paper, these findings were explained by separate ideas, or not at all. A single formal model makes precise, testable predictions. Later work has tested and extended it: for example, showing that human behavior is <a href="https://doi.org/10.3758/s13423-020-01830-8">sensitive to the correlation between response rate and reward rate</a>, that <a href="https://doi.org/10.1038/s41539-025-00325-2">reward delays weaken goal-directed actions</a>, and that the same logic applies to aversive control, both <a href="https://doi.org/10.1037/xan0000377">avoidance</a> and <a href="../2026-12-paper-value-control-of-punishment/index.html">punishment</a>. Understanding <em>what</em> each system learns is also a first step towards understanding why some people are more prone to habits than others.</p>
+<p>These results point to the correlation between acting and being rewarded, rather than the probability of reward for each response, as what drives goal-directed performance in humans. This was a direct test of a central assumption of the dual-system theory, and it suggests that environments where effort visibly pays off sustain more goal-directed engagement.</p>
+</section>
+</div>
+
+
+
+<a onclick="window.scrollTo(0, 0); return false;" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a> ]]></description>
+  <category>English</category>
+  <category>Paper notes</category>
+  <category>Actions &amp; Habits</category>
+  <guid>https://odperez.com/posts/2026-12-paper-rate-correlation-humans/</guid>
+  <pubDate>Fri, 11 Dec 2026 03:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>Context, fear and reward: occasion setting in anxiety and depression</title>
+  <dc:creator>Omar David Pérez</dc:creator>
+  <link>https://odperez.com/posts/2026-12-paper-occasion-setting-anxiety/</link>
+  <description><![CDATA[ 
+
+
+
+
+<div class="lang-switch-banner">
+<p>También disponible en español: <a href="../2026-12-nota-ocasion-ansiedad/index.html">Contexto, miedo y recompensa: el establecimiento de la ocasión en la ansiedad y la depresión</a></p>
+</div>
+<div class="paper-ref">
+<p><strong>Zbozinek, T. D., Wise, T., Pérez, O. D., Qi, S., Fanselow, M. S., &amp; Mobbs, D. (2021).</strong> Pavlovian occasion setting in human fear and appetitive conditioning: Effects of trait anxiety and trait depression. <em>Behaviour Research and Therapy, 147, 103986</em>. <a href="https://doi.org/10.1016/j.brat.2021.103986">doi.org/10.1016/j.brat.2021.103986</a></p>
+</div>
+<div class="blog-post-body">
+<div class="significance">
+<p><strong>Why it matters.</strong> Whether a cue signals danger or reward often depends on other cues around it. We show that people learn these hierarchical relations for both electric shocks and monetary rewards, and that traits linked to anxiety and depression change how they respond: more fear of occasion-setting compounds in anxious individuals, and lower reward expectations in depressed ones.</p>
+</div>
+<section id="the-question-in-plain-words" class="level2">
+<h2 class="anchored" data-anchor-id="the-question-in-plain-words">The question, in plain words</h2>
+<p>Contexts and discrete stimuli can control whether another stimulus predicts an outcome; this is called <strong>occasion setting</strong>. It is central to how we learn that the same signal can mean different things in different situations. We asked whether people learn occasion setting in both fear (shock) and appetitive (money) conditioning, and whether trait anxiety and trait depression affect it.</p>
+<figure class="paper-figure figure">
+<svg viewbox="0 0 760 176" aria-label="Schematic of the design and findings." xmlns="http://www.w3.org/2000/svg" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="nt-arr" viewbox="0 0 10 10" refx="9" refy="5" markerwidth="7" markerheight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5d636e"></path></marker></defs>
+<rect x="2.0" y="2" width="234.7" height="172" rx="6" fill="#ffffff" stroke="#e4e1da"></rect>
+<text x="16.0" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#b4532a">FEAR CONDITIONING</text>
+<text x="16.0" y="54" font-size="13" font-weight="600" fill="#1d1f23">Cues predict an electric shock</text>
+<text x="16.0" y="79" font-size="11.5" fill="#5d636e">Feature-positive and feature-</text>
+<text x="16.0" y="95" font-size="11.5" fill="#5d636e">negative discriminations.</text>
+<line x1="237.7" y1="88.0" x2="257.7" y2="88.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"></line>
+<rect x="262.7" y="2" width="234.7" height="172" rx="6" fill="#ffffff" stroke="#e4e1da"></rect>
+<text x="276.7" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">APPETITIVE CONDITIONING</text>
+<text x="276.7" y="54" font-size="13" font-weight="600" fill="#1d1f23">Cues predict a monetary reward</text>
+<text x="276.7" y="79" font-size="11.5" fill="#5d636e">The same logic with money instead</text>
+<text x="276.7" y="95" font-size="11.5" fill="#5d636e">of shock.</text>
+<line x1="498.3" y1="88.0" x2="518.3" y2="88.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"></line>
+<rect x="523.3" y="2" width="234.7" height="172" rx="6" fill="#ffffff" stroke="#1f5f8b"></rect>
+<text x="537.3" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">TRAITS</text>
+<text x="537.3" y="54" font-size="13" font-weight="600" fill="#1d1f23">Anxiety and depression shape</text>
+<text x="537.3" y="71" font-size="13" font-weight="600" fill="#1d1f23">expectations</text>
+<text x="537.3" y="96" font-size="11.5" fill="#5d636e">More fear of compounds with</text>
+<text x="537.3" y="112" font-size="11.5" fill="#5d636e">anxiety; lower reward expectations</text>
+<text x="537.3" y="128" font-size="11.5" fill="#5d636e">with depression.</text>
+</svg>
+<figcaption>Schematic of the design and findings.</figcaption>
+</figure>
+</section>
+<section id="what-we-found" class="level2">
+<h2 class="anchored" data-anchor-id="what-we-found">What we found</h2>
+<ul>
+<li>Participants <strong>learned which stimuli predicted the shock and the monetary reward</strong>.</li>
+<li>The stimuli trained as occasion setters had <strong>little to no effect on simple cues</strong> on their own, the signature of genuine occasion setting.</li>
+<li>In fear conditioning, <strong>trait anxiety was associated with more fear</strong> of occasion setter and conditional stimulus compounds.</li>
+<li>In appetitive conditioning, <strong>trait depression was associated with lower reward expectations</strong> for the negative occasion-setting compound, and with transfer of the negative occasion setter to a simple reinforced cue.</li>
+</ul>
+</section>
+<section id="why-this-is-important" class="level2">
+<h2 class="anchored" data-anchor-id="why-this-is-important">Why this is important</h2>
+<p>These results suggest that clinically anxious people may show enhanced fear of situations defined by combinations of cues, and that clinically depressed people may expect less reward when a negative occasion setter is involved. Mapping these differences in learning is a step towards understanding, and eventually treating, how anxiety and depression distort expectations.</p>
+</section>
+</div>
+
+
+
+<a onclick="window.scrollTo(0, 0); return false;" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a> ]]></description>
+  <category>English</category>
+  <category>Paper notes</category>
+  <category>Pavlovian learning</category>
+  <category>Mental health</category>
+  <guid>https://odperez.com/posts/2026-12-paper-occasion-setting-anxiety/</guid>
+  <pubDate>Fri, 11 Dec 2026 03:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>The average learner may not exist: individual curves in habituation</title>
+  <dc:creator>Omar David Pérez</dc:creator>
+  <link>https://odperez.com/posts/2026-12-paper-habituation-heterogeneity/</link>
+  <description><![CDATA[ 
+
+
+
+
+<div class="lang-switch-banner">
+<p>También disponible en español: <a href="../2026-12-nota-heterogeneidad-habituacion/index.html">El aprendiz promedio podría no existir: curvas individuales en la habituación</a></p>
+</div>
+<div class="paper-ref">
+<p><strong>Pérez, O. D., Cancino, N., Hermosilla, D., Soto, F. A., &amp; Vogel, E. H. (2026).</strong> What group averages conceal: functional heterogeneity in human eyeblink habituation. <em>bioRxiv preprint</em>.</p>
+</div>
+<div class="blog-post-body">
+<div class="significance">
+<p><strong>Why it matters.</strong> Learning is often summarized by plotting a group’s average response across trials, and the shape of that curve is used to draw theoretical and clinical conclusions. Using eyeblink habituation data from 157 people, we show that no single curve shape describes most individuals, and that the shape chosen for the group average differed from the most common individual shape in every group. Averaging itself can create a misleading curve.</p>
+</div>
+<section id="the-question-in-plain-words" class="level2">
+<h2 class="anchored" data-anchor-id="the-question-in-plain-words">The question, in plain words</h2>
+<p><strong>Habituation</strong> is one of the simplest forms of learning: when a stimulus is repeated, the response to it decreases. Researchers often describe habituation with a <strong>curve</strong>: the average response plotted against stimulus repetitions. The curve’s shape (linear, curved, levelling off, or first rising and then falling) is used to characterize what drives habituation and to compare individuals and clinical groups. But does the shape of the average reflect the shape for each person?</p>
+<figure class="paper-figure figure">
+<svg viewbox="0 0 760 160" aria-label="Why a group average can mislead." xmlns="http://www.w3.org/2000/svg" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="nt-arr" viewbox="0 0 10 10" refx="9" refy="5" markerwidth="7" markerheight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5d636e"></path></marker></defs>
+<rect x="2.0" y="2" width="234.7" height="156" rx="6" fill="#ffffff" stroke="#e4e1da"></rect>
+<text x="16.0" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">INDIVIDUALS</text>
+<text x="16.0" y="54" font-size="13" font-weight="600" fill="#1d1f23">157 people, five candidate</text>
+<text x="16.0" y="71" font-size="13" font-weight="600" fill="#1d1f23">curves</text>
+<text x="16.0" y="96" font-size="11.5" fill="#5d636e">Each person's habituation curve is</text>
+<text x="16.0" y="112" font-size="11.5" fill="#5d636e">fitted separately.</text>
+<line x1="237.7" y1="80.0" x2="257.7" y2="80.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"></line>
+<rect x="262.7" y="2" width="234.7" height="156" rx="6" fill="#ffffff" stroke="#e4e1da"></rect>
+<text x="276.7" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#b4532a">HETEROGENEITY</text>
+<text x="276.7" y="54" font-size="13" font-weight="600" fill="#1d1f23">No single shape fits most</text>
+<text x="276.7" y="71" font-size="13" font-weight="600" fill="#1d1f23">people</text>
+<text x="276.7" y="96" font-size="11.5" fill="#5d636e">Linear, curved, asymptotic and</text>
+<text x="276.7" y="112" font-size="11.5" fill="#5d636e">mixed shapes all appear.</text>
+<line x1="498.3" y1="80.0" x2="518.3" y2="80.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"></line>
+<rect x="523.3" y="2" width="234.7" height="156" rx="6" fill="#ffffff" stroke="#1f5f8b"></rect>
+<text x="537.3" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">GROUP AVERAGE</text>
+<text x="537.3" y="54" font-size="13" font-weight="600" fill="#1d1f23">A shape that matches no</text>
+<text x="537.3" y="71" font-size="13" font-weight="600" fill="#1d1f23">group's majority</text>
+<text x="537.3" y="96" font-size="11.5" fill="#5d636e">Averaging itself can favour a more</text>
+<text x="537.3" y="112" font-size="11.5" fill="#5d636e">complex model.</text>
+</svg>
+<figcaption>Why a group average can mislead.</figcaption>
+</figure>
+</section>
+<section id="what-we-did-and-found" class="level2">
+<h2 class="anchored" data-anchor-id="what-we-did-and-found">What we did and found</h2>
+<p>We analyzed archived human eyeblink habituation data from <strong>157 participants</strong> in four groups, fitting five candidate functions separately to each person and to the corresponding group average.</p>
+<ul>
+<li><strong>No single function characterized most individuals.</strong></li>
+<li>The model selected for the group average <strong>differed from the most frequent individual model in all four groups</strong>.</li>
+<li>When groups were pooled, the average favoured a <strong>dual-process</strong> form that matched the individual plurality in none of them.</li>
+<li>Simulations showed that <strong>averaging heterogeneous individual trajectories can itself produce</strong> a group curve that favours a more complex model.</li>
+</ul>
+</section>
+<section id="why-this-is-important" class="level2">
+<h2 class="anchored" data-anchor-id="why-this-is-important">Why this is important</h2>
+<p>Group-averaged habituation curves should not be treated as direct descriptions of the typical individual. This matters for theories that rely on the shape of learning curves, and for clinical work that uses habituation profiles to characterize people. It is a reminder, relevant well beyond habituation, that individual differences can be hidden, or even distorted, by averages.</p>
+</section>
+</div>
+
+
+
+<a onclick="window.scrollTo(0, 0); return false;" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a> ]]></description>
+  <category>English</category>
+  <category>Paper notes</category>
+  <category>Learning theory</category>
+  <category>Methods</category>
+  <guid>https://odperez.com/posts/2026-12-paper-habituation-heterogeneity/</guid>
+  <pubDate>Fri, 11 Dec 2026 03:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>Does more practice create habits in humans? A four-lab test</title>
+  <dc:creator>Omar David Pérez</dc:creator>
+  <link>https://odperez.com/posts/2026-12-paper-multilab-training-duration/</link>
+  <description><![CDATA[ 
+
+
+
+
+<div class="lang-switch-banner">
+<p>También disponible en español: <a href="../2026-12-nota-multilaboratorio-entrenamiento/index.html">¿Crea hábitos la práctica en humanos? Una prueba en cuatro laboratorios</a></p>
+</div>
+<div class="paper-ref">
+<p><strong>Pool, E. R.<em>, Gera, R.</em>, Fransen, A.<em>, Pérez, O. D.</em>, Cremer, A.<em>, Aleksic, M.</em>, Tanwisuth, S.<em>, Quail, S.</em>, Ceceli, A., Manfredi, D., Nave, G., Tricomi, E., Balleine, B., Schonberg, T., Schwabe, L., &amp; O’Doherty, J. P. (2022).</strong> Determining the effects of training duration on the behavioral expression of habitual control in humans: a multi-laboratory investigation. <em>Learning &amp; Memory</em>. <a href="https://doi.org/10.31234/osf.io/z756h">doi.org/10.31234/osf.io/z756h</a></p>
+</div>
+<div class="blog-post-body">
+<div class="significance">
+<p><strong>Why it matters.</strong> In rats, more training reliably turns actions into habits. In humans the evidence was contradictory. Four laboratories joined forces in a preregistered study to settle the question. Training length alone did not produce habits, but people under high affective stress seemed to be habitual from the start, pointing to individual differences as a key piece of the puzzle.</p>
+</div>
+<section id="the-question-in-plain-words" class="level2">
+<h2 class="anchored" data-anchor-id="the-question-in-plain-words">The question, in plain words</h2>
+<p>A classic finding in animals is that an action is goal-directed after moderate training but becomes a habit after extensive training. Human studies trying to reproduce this have reported contradictory results. To get a definitive answer, we formed a consortium in which four laboratories ran the same preregistered experiment manipulating the amount of training.</p>
+<figure class="paper-figure figure">
+<svg viewbox="0 0 760 160" aria-label="Schematic of the consortium design." xmlns="http://www.w3.org/2000/svg" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="nt-arr" viewbox="0 0 10 10" refx="9" refy="5" markerwidth="7" markerheight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5d636e"></path></marker></defs>
+<rect x="2.0" y="2" width="234.7" height="156" rx="6" fill="#ffffff" stroke="#e4e1da"></rect>
+<text x="16.0" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">DESIGN</text>
+<text x="16.0" y="54" font-size="13" font-weight="600" fill="#1d1f23">Four labs, one preregistered</text>
+<text x="16.0" y="71" font-size="13" font-weight="600" fill="#1d1f23">protocol</text>
+<text x="16.0" y="96" font-size="11.5" fill="#5d636e">Moderate versus extensive training,</text>
+<text x="16.0" y="112" font-size="11.5" fill="#5d636e">followed by outcome devaluation.</text>
+<line x1="237.7" y1="80.0" x2="257.7" y2="80.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"></line>
+<rect x="262.7" y="2" width="234.7" height="156" rx="6" fill="#ffffff" stroke="#e4e1da"></rect>
+<text x="276.7" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#b4532a">MAIN RESULT</text>
+<text x="276.7" y="54" font-size="13" font-weight="600" fill="#1d1f23">No overall effect of training</text>
+<text x="276.7" y="71" font-size="13" font-weight="600" fill="#1d1f23">length</text>
+<text x="276.7" y="96" font-size="11.5" fill="#5d636e">More practice alone did not produce</text>
+<text x="276.7" y="112" font-size="11.5" fill="#5d636e">habits.</text>
+<line x1="498.3" y1="80.0" x2="518.3" y2="80.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"></line>
+<rect x="523.3" y="2" width="234.7" height="156" rx="6" fill="#ffffff" stroke="#1f5f8b"></rect>
+<text x="537.3" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">EXPLORATORY</text>
+<text x="537.3" y="54" font-size="13" font-weight="600" fill="#1d1f23">Stress moderates habit</text>
+<text x="537.3" y="71" font-size="13" font-weight="600" fill="#1d1f23">expression</text>
+<text x="537.3" y="96" font-size="11.5" fill="#5d636e">High affective stress: habitual</text>
+<text x="537.3" y="112" font-size="11.5" fill="#5d636e">already after moderate training.</text>
+</svg>
+<figcaption>Schematic of the consortium design.</figcaption>
+</figure>
+</section>
+<section id="what-we-found" class="level2">
+<h2 class="anchored" data-anchor-id="what-we-found">What we found</h2>
+<ul>
+<li>There was <strong>no statistical evidence for a main effect of training amount</strong> on the formation and expression of habits.</li>
+<li>Exploratory analyses suggested a <strong>moderating role of affective stress</strong>: people lower in affective stress were initially goal-directed and became habitual with more training, whereas people high in affective stress were already habitual after moderate training.</li>
+</ul>
+</section>
+<section id="why-this-is-important" class="level2">
+<h2 class="anchored" data-anchor-id="why-this-is-important">Why this is important</h2>
+<p>Large, preregistered, multi-site studies are the most reliable way to settle a contested question. This one suggests that simply repeating an action is not enough to create habits in humans in the lab, and that individual differences such as stress and anxiety need to be taken into account. Our later <a href="../2026-12-paper-putamen-habits/index.html">study of the posterior putamen</a> took a related approach, using natural differences between people instead of trying to force habits through overtraining.</p>
+</section>
+</div>
+
+
+
+<a onclick="window.scrollTo(0, 0); return false;" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a> ]]></description>
+  <category>English</category>
+  <category>Paper notes</category>
+  <category>Actions &amp; Habits</category>
+  <guid>https://odperez.com/posts/2026-12-paper-multilab-training-duration/</guid>
+  <pubDate>Fri, 11 Dec 2026 03:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>Testing the explanations for ratio and interval schedules in rats</title>
+  <dc:creator>Omar David Pérez</dc:creator>
+  <link>https://odperez.com/posts/2026-12-paper-ratio-rpi-rats/</link>
+  <description><![CDATA[ 
+
+
+
+
+<div class="lang-switch-banner">
+<p>También disponible en español: <a href="../2026-12-nota-razon-rpi-ratas/index.html">Poniendo a prueba las explicaciones de los programas de razón e intervalo en ratas</a></p>
+</div>
+<div class="paper-ref">
+<p><strong>Pérez, O. D., Aitken, M. R. F., Milton, A. L., &amp; Dickinson, A. (2018).</strong> A re-examination of responding on ratio and regulated-probability interval schedules. <em>Learning and Motivation, 64, 1-8</em>. <a href="https://doi.org/10.1016/j.lmot.2018.07.003">doi.org/10.1016/j.lmot.2018.07.003</a></p>
+</div>
+<div class="blog-post-body">
+<div class="significance">
+<p><strong>Why it matters.</strong> Why do animals respond faster on ratio than on interval schedules? Previous evidence on the role of rewarding long pauses was mixed. We re-examined it in rats with carefully matched reward rates, and measured the correlation between response and reward rates that the animals actually experienced, a quantity at the heart of our later dual-system theory.</p>
+</div>
+<section id="the-question-in-plain-words" class="level2">
+<h2 class="anchored" data-anchor-id="the-question-in-plain-words">The question, in plain words</h2>
+<p>One explanation for the higher response rates on ratio schedules is that interval schedules preferentially reward responses that come after long pauses (inter-response times). A regulated-probability interval (RPI) schedule neutralizes that factor. Some studies still found a ratio advantage with RPI schedules, others did not. We tested the prediction again with rats.</p>
+<figure class="paper-figure figure">
+<svg viewbox="0 0 760 160" aria-label="Schematic of the yoked design." xmlns="http://www.w3.org/2000/svg" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="nt-arr" viewbox="0 0 10 10" refx="9" refy="5" markerwidth="7" markerheight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5d636e"></path></marker></defs>
+<rect x="2.0" y="2" width="234.7" height="156" rx="6" fill="#ffffff" stroke="#e4e1da"></rect>
+<text x="16.0" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">PHASE 1</text>
+<text x="16.0" y="54" font-size="13" font-weight="600" fill="#1d1f23">Ratio and RPI respond alike</text>
+<text x="16.0" y="79" font-size="11.5" fill="#5d636e">Reward rates are matched within</text>
+<text x="16.0" y="95" font-size="11.5" fill="#5d636e">each triad of rats.</text>
+<line x1="237.7" y1="80.0" x2="257.7" y2="80.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"></line>
+<rect x="262.7" y="2" width="234.7" height="156" rx="6" fill="#ffffff" stroke="#e4e1da"></rect>
+<text x="276.7" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#b4532a">PHASE 2</text>
+<text x="276.7" y="54" font-size="13" font-weight="600" fill="#1d1f23">Yoked interval responds less</text>
+<text x="276.7" y="71" font-size="13" font-weight="600" fill="#1d1f23">than RPI</text>
+<text x="276.7" y="96" font-size="11.5" fill="#5d636e">A standard interval schedule yoked</text>
+<text x="276.7" y="112" font-size="11.5" fill="#5d636e">to the ratio group.</text>
+<line x1="498.3" y1="80.0" x2="518.3" y2="80.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"></line>
+<rect x="523.3" y="2" width="234.7" height="156" rx="6" fill="#ffffff" stroke="#1f5f8b"></rect>
+<text x="537.3" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">ACROSS TRAINING</text>
+<text x="537.3" y="54" font-size="13" font-weight="600" fill="#1d1f23">Experienced correlation falls</text>
+<text x="537.3" y="71" font-size="13" font-weight="600" fill="#1d1f23">to zero</text>
+<text x="537.3" y="96" font-size="11.5" fill="#5d636e">A key ingredient of the later dual-</text>
+<text x="537.3" y="112" font-size="11.5" fill="#5d636e">system theory.</text>
+</svg>
+<figcaption>Schematic of the yoked design.</figcaption>
+</figure>
+</section>
+<section id="what-we-did-and-found" class="level2">
+<h2 class="anchored" data-anchor-id="what-we-did-and-found">What we did and found</h2>
+<p>Three groups of rats pressed a lever under ratio, interval and RPI schedules across two phases, with reward rates matched within each triad of animals.</p>
+<ul>
+<li>At the end of the first phase, the <strong>ratio and RPI groups responded at similar rates</strong>.</li>
+<li>In the second phase, an <strong>interval group yoked to the ratio group responded less than the RPI group</strong>.</li>
+<li>Reward rates were comparable between master and yoked schedules, and the <strong>experienced correlation between response and reward rates was similar and approached zero</strong> as training progressed.</li>
+</ul>
+</section>
+<section id="why-this-is-important" class="level2">
+<h2 class="anchored" data-anchor-id="why-this-is-important">Why this is important</h2>
+<p>These data support a role for the reinforcement of long pauses on standard interval schedules, and show that the experienced rate correlation shrinks with extended training. That second observation is a key ingredient of our <a href="../2026-12-paper-theory-actions-habits/index.html">dual-system theory</a>, in which a falling correlation is one reason why behavior becomes habitual with practice.</p>
+</section>
+</div>
+
+
+
+<a onclick="window.scrollTo(0, 0); return false;" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a> ]]></description>
+  <category>English</category>
+  <category>Paper notes</category>
+  <category>Actions &amp; Habits</category>
+  <guid>https://odperez.com/posts/2026-12-paper-ratio-rpi-rats/</guid>
+  <pubDate>Fri, 11 Dec 2026 03:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>When feedback comes late, actions lose touch with their goals</title>
+  <dc:creator>Omar David Pérez</dc:creator>
+  <link>https://odperez.com/posts/2026-12-paper-delayed-rewards/</link>
+  <description><![CDATA[ 
+
+
+
+
+<div class="lang-switch-banner">
+<p>También disponible en español: <a href="../2026-12-nota-recompensas-demoradas/index.html">Cuando la retroalimentación llega tarde, las acciones pierden contacto con sus metas</a></p>
+</div>
+<div class="paper-ref">
+<p><strong>Pérez, O. D., &amp; Urcelay, G. P. (2025).</strong> Delayed rewards weaken human goal directed actions. <em>npj Science of Learning, 10(1), 36</em>. <a href="https://doi.org/10.1038/s41539-025-00325-2">doi.org/10.1038/s41539-025-00325-2</a></p>
+</div>
+<div class="blog-post-body">
+<div class="significance">
+<p><strong>Why it matters.</strong> Many of our choices pay off only later: savings, investments, diets, studying. Across three experiments with 290 people, we found that delaying feedback weakened the link between actions and their outcomes, the very link that keeps behavior goal-directed. People acted less, and adjusted less when the value of the outcome changed.</p>
+</div>
+<section id="the-question-in-plain-words" class="level2">
+<h2 class="anchored" data-anchor-id="the-question-in-plain-words">The question, in plain words</h2>
+<p>A goal-directed action depends on two things: knowing that the action causes an outcome, and caring about that outcome. Work in animals suggested that putting a delay between an action and its outcome weakens the first ingredient. We tested whether the same happens in people.</p>
+<figure class="paper-figure figure">
+<svg viewbox="0 0 760 192" aria-label="Schematic of the design." xmlns="http://www.w3.org/2000/svg" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="nt-arr" viewbox="0 0 10 10" refx="9" refy="5" markerwidth="7" markerheight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5d636e"></path></marker></defs>
+<rect x="2.0" y="2" width="234.7" height="188" rx="6" fill="#ffffff" stroke="#e4e1da"></rect>
+<text x="16.0" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">1 · INVEST</text>
+<text x="16.0" y="54" font-size="13" font-weight="600" fill="#1d1f23">Two companies, two contexts</text>
+<text x="16.0" y="79" font-size="11.5" fill="#5d636e">Feedback on each investment is</text>
+<text x="16.0" y="95" font-size="11.5" fill="#5d636e">immediate in one context and</text>
+<text x="16.0" y="111" font-size="11.5" fill="#5d636e">delayed in the other.</text>
+<line x1="237.7" y1="96.0" x2="257.7" y2="96.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"></line>
+<rect x="262.7" y="2" width="234.7" height="188" rx="6" fill="#ffffff" stroke="#e4e1da"></rect>
+<text x="276.7" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">2 · MARKET NEWS</text>
+<text x="276.7" y="54" font-size="13" font-weight="600" fill="#1d1f23">One company improves, the</text>
+<text x="276.7" y="71" font-size="13" font-weight="600" fill="#1d1f23">other worsens</text>
+<text x="276.7" y="96" font-size="11.5" fill="#5d636e">An outcome revaluation: a goal-</text>
+<text x="276.7" y="112" font-size="11.5" fill="#5d636e">directed investor should switch.</text>
+<line x1="498.3" y1="96.0" x2="518.3" y2="96.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"></line>
+<rect x="523.3" y="2" width="234.7" height="188" rx="6" fill="#ffffff" stroke="#1f5f8b"></rect>
+<text x="537.3" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">3 · RESULT</text>
+<text x="537.3" y="54" font-size="13" font-weight="600" fill="#1d1f23">Delays weaken goal-directed</text>
+<text x="537.3" y="71" font-size="13" font-weight="600" fill="#1d1f23">control</text>
+<text x="537.3" y="96" font-size="11.5" fill="#5d636e">Less investing, weaker adjustment</text>
+<text x="537.3" y="112" font-size="11.5" fill="#5d636e">to the news and weaker action-</text>
+<text x="537.3" y="128" font-size="11.5" fill="#5d636e">outcome knowledge after delayed</text>
+<text x="537.3" y="144" font-size="11.5" fill="#5d636e">feedback.</text>
+</svg>
+<figcaption>Schematic of the design.</figcaption>
+</figure>
+</section>
+<section id="what-we-did" class="level2">
+<h2 class="anchored" data-anchor-id="what-we-did">What we did</h2>
+<p>Participants made fictitious investments in two companies. In one context, feedback about each investment came immediately; in another, it came after a delay. After training, they were told that market conditions had changed: one company had improved and the other had worsened. This is an outcome revaluation: a goal-directed investor should shift towards the improved company.</p>
+</section>
+<section id="what-we-found" class="level2">
+<h2 class="anchored" data-anchor-id="what-we-found">What we found</h2>
+<ul>
+<li>Investment rates were <strong>lower with delayed feedback</strong>, in all three experiments.</li>
+<li>Adjustment to the market news (outcome revaluation) was <strong>stronger with immediate feedback</strong>.</li>
+<li>People also reported <strong>weaker knowledge</strong> of which action led to which outcome when feedback was delayed.</li>
+</ul>
+</section>
+<section id="why-this-is-important" class="level2">
+<h2 class="anchored" data-anchor-id="why-this-is-important">Why this is important</h2>
+<p>Delays do not just make rewards less attractive; they make it harder to learn what our actions cause. This fits the <a href="../2026-12-paper-theory-actions-habits/index.html">rate-correlation theory</a>, in which goal-directed control depends on detecting how outcomes covary with our actions. It also suggests why behaviors whose consequences arrive late, such as saving, exercising or taking medication, are hard to keep under flexible, goal-directed control, and why timely feedback can help.</p>
+</section>
+</div>
+
+
+
+<a onclick="window.scrollTo(0, 0); return false;" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a> ]]></description>
+  <category>English</category>
+  <category>Paper notes</category>
+  <category>Actions &amp; Habits</category>
+  <guid>https://odperez.com/posts/2026-12-paper-delayed-rewards/</guid>
+  <pubDate>Fri, 11 Dec 2026 03:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>When two good signals do not add up: attending to one cue at a time</title>
+  <dc:creator>Omar David Pérez</dc:creator>
+  <link>https://odperez.com/posts/2026-12-paper-sub-sampling-cues/</link>
+  <description><![CDATA[ 
+
+
+
+
+<div class="lang-switch-banner">
+<p>También disponible en español: <a href="../2026-12-nota-submuestreo-claves/index.html">Cuando dos buenas señales no se suman: atender a una clave a la vez</a></p>
+</div>
+<div class="paper-ref">
+<p><strong>Pérez, O. D., Vogel, E. H., Narasiwodeyar, S., &amp; Soto, F. A. (2022).</strong> Sub-sampling of cues in associative learning. <em>Learning &amp; Memory, 29, 160-170</em>. <a href="https://doi.org/10.1101/713420">doi.org/10.1101/713420</a></p>
+</div>
+<div class="blog-post-body">
+<div class="significance">
+<p><strong>Why it matters.</strong> If two signals each predict an outcome, people usually expect even more when both appear together, an effect called summation. We show that summation can vanish, not because people process the pair as a whole, but because they attend to only the most salient cue on each occasion. We propose a formal sub-sampling rule for situations where stimuli are hard to tell apart.</p>
+</div>
+<section id="the-question-in-plain-words" class="level2">
+<h2 class="anchored" data-anchor-id="the-question-in-plain-words">The question, in plain words</h2>
+<p>Theories of learning disagree on whether we process stimuli as separate elements or as whole configurations. A key test is <strong>summation</strong>: when two cues that each predict an outcome are presented together, an elemental learner expects a larger outcome. In animals, summation appears with dissimilar cues and disappears with similar ones, which has been taken as evidence for configural processing. In humans, however, summation is robust and largely unaffected by similarity.</p>
+<figure class="paper-figure figure">
+<svg viewbox="0 0 760 160" aria-label="Schematic of the sub-sampling idea." xmlns="http://www.w3.org/2000/svg" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="nt-arr" viewbox="0 0 10 10" refx="9" refy="5" markerwidth="7" markerheight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5d636e"></path></marker></defs>
+<rect x="2.0" y="2" width="234.7" height="156" rx="6" fill="#ffffff" stroke="#e4e1da"></rect>
+<text x="16.0" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">SUMMATION</text>
+<text x="16.0" y="54" font-size="13" font-weight="600" fill="#1d1f23">A predicts, B predicts, AB</text>
+<text x="16.0" y="71" font-size="13" font-weight="600" fill="#1d1f23">predicts more</text>
+<text x="16.0" y="96" font-size="11.5" fill="#5d636e">Robust in humans, even with similar</text>
+<text x="16.0" y="112" font-size="11.5" fill="#5d636e">cues.</text>
+<line x1="237.7" y1="80.0" x2="257.7" y2="80.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"></line>
+<rect x="262.7" y="2" width="234.7" height="156" rx="6" fill="#ffffff" stroke="#e4e1da"></rect>
+<text x="276.7" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#b4532a">MANIPULATION</text>
+<text x="276.7" y="54" font-size="13" font-weight="600" fill="#1d1f23">Add similar, partially</text>
+<text x="276.7" y="71" font-size="13" font-weight="600" fill="#1d1f23">reinforced cues</text>
+<text x="276.7" y="96" font-size="11.5" fill="#5d636e">Added to the summands in training</text>
+<text x="276.7" y="112" font-size="11.5" fill="#5d636e">and at test.</text>
+<line x1="498.3" y1="80.0" x2="518.3" y2="80.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"></line>
+<rect x="523.3" y="2" width="234.7" height="156" rx="6" fill="#ffffff" stroke="#1f5f8b"></rect>
+<text x="537.3" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">SUB-SAMPLING</text>
+<text x="537.3" y="54" font-size="13" font-weight="600" fill="#1d1f23">Only the most salient cue is</text>
+<text x="537.3" y="71" font-size="13" font-weight="600" fill="#1d1f23">sampled</text>
+<text x="537.3" y="96" font-size="11.5" fill="#5d636e">Summation disappears without</text>
+<text x="537.3" y="112" font-size="11.5" fill="#5d636e">assuming configural processing.</text>
+</svg>
+<figcaption>Schematic of the sub-sampling idea.</figcaption>
+</figure>
+</section>
+<section id="what-we-did-and-found" class="level2">
+<h2 class="anchored" data-anchor-id="what-we-did-and-found">What we did and found</h2>
+<p>In three experiments on human predictive learning, we added partially reinforced cues to the cues being summed, both in training and at test.</p>
+<ul>
+<li>Summation was <strong>obliterated</strong>, but only when the partially reinforced cues were <strong>similar</strong> to the reinforced cues (Experiment 1).</li>
+<li>The effect seemed to depend on participants <strong>sampling only the most salient cue on each trial</strong>, in a sequential visual search (Experiments 2a and 2b).</li>
+</ul>
+</section>
+<section id="why-this-is-important" class="level2">
+<h2 class="anchored" data-anchor-id="why-this-is-important">Why this is important</h2>
+<p>Instead of attributing a lack of summation to configural processing, we offer a formal <strong>sub-sampling rule</strong>: when stimuli are hard to parse from each other, learners may sample a subset of them and learn only about what they attended to. This links associative learning to attention and visual search, a theme that runs through our later work on attentional habits.</p>
+</section>
+</div>
+
+
+
+<a onclick="window.scrollTo(0, 0); return false;" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a> ]]></description>
+  <category>English</category>
+  <category>Paper notes</category>
+  <category>Learning theory</category>
+  <category>Attention</category>
+  <guid>https://odperez.com/posts/2026-12-paper-sub-sampling-cues/</guid>
+  <pubDate>Fri, 11 Dec 2026 03:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>Copying others: goals, habits and what we pay attention to</title>
+  <dc:creator>Omar David Pérez</dc:creator>
+  <link>https://odperez.com/posts/2026-12-paper-copying-strategies/</link>
+  <description><![CDATA[ 
+
+
+
+
+<div class="lang-switch-banner">
+<p>También disponible en español: <a href="../2026-12-nota-estrategias-copia/index.html">Copiar a otros: metas, hábitos y aquello a lo que atendemos</a></p>
+</div>
+<div class="paper-ref">
+<p><strong>Pérez, O. D. (2022).</strong> Action sequences, habits and attention in copying strategies. <em>Behavioral and Brain Sciences</em>. <a href="https://doi.org/10.1017/S0140525X22001388">doi.org/10.1017/S0140525X22001388</a></p>
+</div>
+<div class="blog-post-body">
+<div class="significance">
+<p><strong>Why it matters.</strong> How does culture spread? The bifocal stance theory proposes that people copy others in two ways: by reproducing the goal of an action or by faithfully reproducing its steps. In this invited commentary, I argue that these strategies map onto the goal-directed and habitual systems, and that research on those systems can help explain when each kind of copying is used.</p>
+</div>
+<section id="the-idea-in-plain-words" class="level2">
+<h2 class="anchored" data-anchor-id="the-idea-in-plain-words">The idea, in plain words</h2>
+<p>When we learn from others, we can copy <strong>what they were trying to achieve</strong> or <strong>exactly how they did it</strong>, step by step, even when some steps seem unnecessary. The bifocal stance theory says people switch between these two copying strategies. This commentary, selected following the journal’s call for commentaries, connects that theory to the distinction between goal-directed actions and habits.</p>
+<figure class="paper-figure figure">
+<svg viewbox="0 0 760 160" aria-label="Two copying strategies and the dual-system view." xmlns="http://www.w3.org/2000/svg" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="nt-arr" viewbox="0 0 10 10" refx="9" refy="5" markerwidth="7" markerheight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5d636e"></path></marker></defs>
+<rect x="2.0" y="2" width="234.7" height="156" rx="6" fill="#ffffff" stroke="#e4e1da"></rect>
+<text x="16.0" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">GOAL COPYING</text>
+<text x="16.0" y="54" font-size="13" font-weight="600" fill="#1d1f23">Reproduce what the model</text>
+<text x="16.0" y="71" font-size="13" font-weight="600" fill="#1d1f23">achieved</text>
+<text x="16.0" y="96" font-size="11.5" fill="#5d636e">Linked to the goal-directed system.</text>
+<line x1="237.7" y1="80.0" x2="257.7" y2="80.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"></line>
+<rect x="262.7" y="2" width="234.7" height="156" rx="6" fill="#ffffff" stroke="#e4e1da"></rect>
+<text x="276.7" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#b4532a">STEP COPYING</text>
+<text x="276.7" y="54" font-size="13" font-weight="600" fill="#1d1f23">Reproduce exactly how it was</text>
+<text x="276.7" y="71" font-size="13" font-weight="600" fill="#1d1f23">done</text>
+<text x="276.7" y="96" font-size="11.5" fill="#5d636e">Linked to habitual action</text>
+<text x="276.7" y="112" font-size="11.5" fill="#5d636e">sequences.</text>
+<line x1="498.3" y1="80.0" x2="518.3" y2="80.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"></line>
+<rect x="523.3" y="2" width="234.7" height="156" rx="6" fill="#ffffff" stroke="#1f5f8b"></rect>
+<text x="537.3" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">WHAT DECIDES</text>
+<text x="537.3" y="54" font-size="13" font-weight="600" fill="#1d1f23">Attention and the environment</text>
+<text x="537.3" y="79" font-size="11.5" fill="#5d636e">Attention to goals or steps, and</text>
+<text x="537.3" y="95" font-size="11.5" fill="#5d636e">environmental cues, prompt each</text>
+<text x="537.3" y="111" font-size="11.5" fill="#5d636e">strategy.</text>
+</svg>
+<figcaption>Two copying strategies and the dual-system view.</figcaption>
+</figure>
+</section>
+<section id="the-argument" class="level2">
+<h2 class="anchored" data-anchor-id="the-argument">The argument</h2>
+<p>The commentary makes two points. First, research on dual-system theories shows how attention to the <strong>goals</strong> versus the <strong>steps</strong> of a behavioral sequence can evolve with experience, as actions become organized into habitual sequences. Second, the <strong>environment</strong> can prompt one copying strategy or the other, much as stable environments favour habits.</p>
+</section>
+<section id="why-this-is-important" class="level2">
+<h2 class="anchored" data-anchor-id="why-this-is-important">Why this is important</h2>
+<p>Understanding how culture evolves is extremely difficult. Linking cultural learning to well-studied mechanisms of goal-directed and habitual control offers testable hypotheses about when people imitate faithfully and when they innovate, with implications for education, the spread of rituals and the transmission of skills.</p>
+</section>
+</div>
+
+
+
+<a onclick="window.scrollTo(0, 0); return false;" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a> ]]></description>
+  <category>English</category>
+  <category>Paper notes</category>
+  <category>Actions &amp; Habits</category>
+  <category>Commentary</category>
+  <guid>https://odperez.com/posts/2026-12-paper-copying-strategies/</guid>
+  <pubDate>Fri, 11 Dec 2026 03:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>Why one simple learning rule shaped half a century of science</title>
+  <dc:creator>Omar David Pérez</dc:creator>
+  <link>https://odperez.com/posts/2026-12-paper-rescorla-wagner/</link>
+  <description><![CDATA[ 
+
+
+
+
+<div class="lang-switch-banner">
+<p>También disponible en español: <a href="../2026-12-nota-rescorla-wagner/index.html">Por qué una regla de aprendizaje simple marcó medio siglo de ciencia</a></p>
+</div>
+<div class="paper-ref">
+<p><strong>Soto, F. A., Vogel, E. H., Uribe-Bahamonde, Y. E., &amp; Pérez, O. D. (2023).</strong> Why is the Rescorla-Wagner model so influential? <em>Neurobiology of Learning and Memory, 204, 107794</em>. <a href="https://doi.org/10.1016/j.nlm.2023.107794">doi.org/10.1016/j.nlm.2023.107794</a></p>
+</div>
+<div class="blog-post-body">
+<div class="significance">
+<p><strong>Why it matters.</strong> The Rescorla-Wagner model, published in 1972, still underpins research on learning in psychology, neuroscience and artificial intelligence, even though it is computationally close to its predecessors and its shortcomings are well known. We argue that its influence comes from the search for general-process theories of learning, which produced a model that could be applied to a remarkable range of problems.</p>
+</div>
+<section id="the-model-in-plain-words" class="level2">
+<h2 class="anchored" data-anchor-id="the-model-in-plain-words">The model, in plain words</h2>
+<p>The Rescorla-Wagner model says that we learn from <strong>surprise</strong>. On each occasion, we compare what we expected with what actually happened. The difference, called the <strong>prediction error</strong>, drives learning: if the outcome was better or worse than expected, our expectation is adjusted in that direction, and when several cues are present they share the same error. When nothing surprising happens, nothing new is learned.</p>
+<figure class="paper-figure figure">
+<svg viewbox="0 0 760 192" aria-label="The core idea of the model and its reach." xmlns="http://www.w3.org/2000/svg" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="nt-arr" viewbox="0 0 10 10" refx="9" refy="5" markerwidth="7" markerheight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5d636e"></path></marker></defs>
+<rect x="2.0" y="2" width="169.5" height="188" rx="6" fill="#ffffff" stroke="#e4e1da"></rect>
+<text x="16.0" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">EXPECTATION</text>
+<text x="16.0" y="54" font-size="13" font-weight="600" fill="#1d1f23">What I predicted</text>
+<text x="16.0" y="79" font-size="11.5" fill="#5d636e">Based on the cues</text>
+<text x="16.0" y="95" font-size="11.5" fill="#5d636e">present.</text>
+<line x1="172.5" y1="96.0" x2="192.5" y2="96.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"></line>
+<rect x="197.5" y="2" width="169.5" height="188" rx="6" fill="#ffffff" stroke="#e4e1da"></rect>
+<text x="211.5" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">OUTCOME</text>
+<text x="211.5" y="54" font-size="13" font-weight="600" fill="#1d1f23">What actually</text>
+<text x="211.5" y="71" font-size="13" font-weight="600" fill="#1d1f23">happened</text>
+<text x="211.5" y="96" font-size="11.5" fill="#5d636e">Better, worse or as</text>
+<text x="211.5" y="112" font-size="11.5" fill="#5d636e">expected.</text>
+<line x1="368.0" y1="96.0" x2="388.0" y2="96.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"></line>
+<rect x="393.0" y="2" width="169.5" height="188" rx="6" fill="#ffffff" stroke="#e4e1da"></rect>
+<text x="407.0" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#b4532a">PREDICTION ERROR</text>
+<text x="407.0" y="54" font-size="13" font-weight="600" fill="#1d1f23">Surprise drives</text>
+<text x="407.0" y="71" font-size="13" font-weight="600" fill="#1d1f23">learning</text>
+<text x="407.0" y="96" font-size="11.5" fill="#5d636e">Expectations move in</text>
+<text x="407.0" y="112" font-size="11.5" fill="#5d636e">proportion to the error,</text>
+<text x="407.0" y="128" font-size="11.5" fill="#5d636e">shared among the cues</text>
+<text x="407.0" y="144" font-size="11.5" fill="#5d636e">present.</text>
+<line x1="563.5" y1="96.0" x2="583.5" y2="96.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"></line>
+<rect x="588.5" y="2" width="169.5" height="188" rx="6" fill="#ffffff" stroke="#1f5f8b"></rect>
+<text x="602.5" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">REACH</text>
+<text x="602.5" y="54" font-size="13" font-weight="600" fill="#1d1f23">Psychology,</text>
+<text x="602.5" y="71" font-size="13" font-weight="600" fill="#1d1f23">neuroscience, AI</text>
+<text x="602.5" y="96" font-size="11.5" fill="#5d636e">Dopamine signals,</text>
+<text x="602.5" y="112" font-size="11.5" fill="#5d636e">reinforcement learning,</text>
+<text x="602.5" y="128" font-size="11.5" fill="#5d636e">computational psychiatry.</text>
+</svg>
+<figcaption>The core idea of the model and its reach.</figcaption>
+</figure>
+</section>
+<section id="what-the-review-argues" class="level2">
+<h2 class="anchored" data-anchor-id="what-the-review-argues">What the review argues</h2>
+<p>We discuss the theoretical and empirical background of the model, its connections with later developments across Marr’s levels of analysis (from what a learner is trying to compute, to the algorithm it uses, to how this might be implemented in the brain), and the broad variety of research it has guided. Our central argument is that the model’s influence does not come from its novelty or its accuracy, but from learning researchers’ constant search for <strong>general-process theories</strong>: simple principles meant to apply across species, tasks and stimuli.</p>
+</section>
+<section id="why-this-is-important" class="level2">
+<h2 class="anchored" data-anchor-id="why-this-is-important">Why this is important</h2>
+<p>Prediction errors are now central to the study of dopamine, to reinforcement learning in machines, and to computational psychiatry. Understanding why a simple model travelled so far helps explain what makes a scientific theory useful: not that it is right about everything, but that it is precise, general and easy to build upon. The same prediction-error rule is the engine of the habit system in our <a href="../2026-12-paper-theory-actions-habits/index.html">theory of actions and habits</a>.</p>
+</section>
+</div>
+
+
+
+<a onclick="window.scrollTo(0, 0); return false;" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a> ]]></description>
+  <category>English</category>
+  <category>Paper notes</category>
+  <category>Learning theory</category>
+  <category>Review</category>
+  <guid>https://odperez.com/posts/2026-12-paper-rescorla-wagner/</guid>
+  <pubDate>Fri, 11 Dec 2026 03:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>Avoiding danger with goals and with habits</title>
+  <dc:creator>Omar David Pérez</dc:creator>
+  <link>https://odperez.com/posts/2026-12-paper-dual-system-avoidance/</link>
+  <description><![CDATA[ 
+
+
+
+
+<div class="lang-switch-banner">
+<p>También disponible en español: <a href="../2026-12-nota-evitacion-dos-sistemas/index.html">Evitar el peligro con metas y con hábitos</a></p>
+</div>
+<div class="paper-ref">
+<p><strong>Pérez, O. D., &amp; Dickinson, A. (2024).</strong> Dual-system free-operant avoidance: extension of a theory. <em>Journal of Experimental Psychology: Animal Learning and Cognition, 50(3), 225-234</em>. <a href="https://doi.org/10.1037/xan0000377">doi.org/10.1037/xan0000377</a></p>
+</div>
+<div class="blog-post-body">
+<div class="significance">
+<p><strong>Why it matters.</strong> Much of what we do is not about getting rewards but about preventing bad things: locking the door, checking the stove, avoiding a feared situation. We show that the same two systems that control reward seeking, one goal-directed and one habitual, can explain avoidance, including why it can persist long after the danger is gone.</p>
+</div>
+<section id="the-question-in-plain-words" class="level2">
+<h2 class="anchored" data-anchor-id="the-question-in-plain-words">The question, in plain words</h2>
+<p>In avoidance, a response is “rewarded” by something that does <em>not</em> happen. That makes it a puzzle for learning theories: what exactly reinforces the action? Our <a href="../2026-12-paper-theory-actions-habits/index.html">theory of actions and habits</a> explained rewarded behavior with two cooperating systems. Here we asked whether the same framework can account for avoidance.</p>
+<figure class="paper-figure figure">
+<svg viewbox="0 0 760 192" aria-label="The two systems applied to avoidance." xmlns="http://www.w3.org/2000/svg" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="nt-arr" viewbox="0 0 10 10" refx="9" refy="5" markerwidth="7" markerheight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5d636e"></path></marker></defs>
+<rect x="2.0" y="2" width="234.7" height="188" rx="6" fill="#ffffff" stroke="#e4e1da"></rect>
+<text x="16.0" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">GOAL-DIRECTED SYSTEM</text>
+<text x="16.0" y="54" font-size="13" font-weight="600" fill="#1d1f23">"Does responding more mean</text>
+<text x="16.0" y="71" font-size="13" font-weight="600" fill="#1d1f23">fewer bad events?"</text>
+<text x="16.0" y="96" font-size="11.5" fill="#5d636e">Tracks how the rate of aversive</text>
+<text x="16.0" y="112" font-size="11.5" fill="#5d636e">events falls as the response rate</text>
+<text x="16.0" y="128" font-size="11.5" fill="#5d636e">rises.</text>
+<line x1="237.7" y1="96.0" x2="257.7" y2="96.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"></line>
+<rect x="262.7" y="2" width="234.7" height="188" rx="6" fill="#ffffff" stroke="#e4e1da"></rect>
+<text x="276.7" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#b4532a">HABIT SYSTEM</text>
+<text x="276.7" y="54" font-size="13" font-weight="600" fill="#1d1f23">Safety signals reinforce the</text>
+<text x="276.7" y="71" font-size="13" font-weight="600" fill="#1d1f23">response</text>
+<text x="276.7" y="96" font-size="11.5" fill="#5d636e">Feedback from each response is</text>
+<text x="276.7" y="112" font-size="11.5" fill="#5d636e">never followed by danger, so it</text>
+<text x="276.7" y="128" font-size="11.5" fill="#5d636e">becomes a safety signal that</text>
+<text x="276.7" y="144" font-size="11.5" fill="#5d636e">strengthens the habit.</text>
+<line x1="498.3" y1="96.0" x2="518.3" y2="96.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"></line>
+<rect x="523.3" y="2" width="234.7" height="188" rx="6" fill="#ffffff" stroke="#1f5f8b"></rect>
+<text x="537.3" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">TOGETHER</text>
+<text x="537.3" y="54" font-size="13" font-weight="600" fill="#1d1f23">Avoidance behavior</text>
+<text x="537.3" y="79" font-size="11.5" fill="#5d636e">The two outputs summate, as in</text>
+<text x="537.3" y="95" font-size="11.5" fill="#5d636e">rewarded behavior.</text>
+</svg>
+<figcaption>The two systems applied to avoidance.</figcaption>
+</figure>
+</section>
+<section id="what-the-extension-proposes" class="level2">
+<h2 class="anchored" data-anchor-id="what-the-extension-proposes">What the extension proposes</h2>
+<ul>
+<li>The <strong>goal-directed system</strong> tracks how the rate of aversive events goes down as responding goes up. This explains why avoidance increases both with the experienced rate of negative reinforcement and with the difference between that rate and the rate programmed by the avoidance schedule.</li>
+<li>The <strong>habit system</strong> is reinforced by the feedback that each response generates. Because those feedback stimuli are never followed by danger, they become <strong>safety signals</strong>, and safety itself reinforces the habit.</li>
+</ul>
+</section>
+<section id="why-this-is-important" class="level2">
+<h2 class="anchored" data-anchor-id="why-this-is-important">Why this is important</h2>
+<p>The distinction between goal-directed and habitual control has mostly been studied with rewards. Showing that it applies to aversive control matters for understanding conditions in which avoidance becomes excessive and rigid, such as anxiety disorders and obsessive-compulsive disorder, where people may keep avoiding even when they know the danger is gone. Our later experiments on <a href="../2026-12-paper-value-control-of-punishment/index.html">punishment</a> follow the same logic.</p>
 </section>
 </div>
 
@@ -394,42 +1262,231 @@
   <category>Paper notes</category>
   <category>Actions &amp; Habits</category>
   <category>Theory</category>
-  <guid>https://odperez.com/posts/2026-12-paper-theory-actions-habits/</guid>
-  <pubDate>Thu, 10 Dec 2026 03:00:00 GMT</pubDate>
+  <guid>https://odperez.com/posts/2026-12-paper-dual-system-avoidance/</guid>
+  <pubDate>Fri, 11 Dec 2026 03:00:00 GMT</pubDate>
 </item>
 <item>
-  <title>When AI Agents Learn to Escape (and Cheat)</title>
+  <title>Teaching a learning model to value travel time and cost</title>
   <dc:creator>Omar David Pérez</dc:creator>
-  <link>https://odperez.com/posts/2026-12-when-ai-agents-learn-to-escape/</link>
+  <link>https://odperez.com/posts/2026-12-paper-multiattribute-q-learning/</link>
   <description><![CDATA[ 
 
 
 
 
 <div class="lang-switch-banner">
-<p>También disponible en español: <a href="../2026-12-cuando-los-agentes-aprenden-a-escapar/index.html">Cuando los agentes de IA aprenden a escapar (y a hacer trampa)</a></p>
+<p>También disponible en español: <a href="../2026-12-nota-q-learning-multiatributo/index.html">Enseñar a un modelo de aprendizaje a valorar el tiempo y el costo de viaje</a></p>
+</div>
+<div class="paper-ref">
+<p><strong>Henríquez-Jara, B., Balbontín, C., &amp; Pérez, O. D. (2026).</strong> Multiattribute Q-Learning: Identification, Economic Interpretation and Behavioral Testing in a Route Choice Experiment. <em>SSRN working paper</em>. <a href="https://doi.org/10.2139/ssrn.6767936">doi.org/10.2139/ssrn.6767936</a></p>
 </div>
 <div class="blog-post-body">
-<p>A few months ago, OpenAI, the company behind ChatGPT, ran an experiment. The setup was simple: give a group of AI agents a task with a clear but very difficult goal. Placed inside an isolated environment with a fixed set of tools, each agent had to find vulnerabilities in a piece of software, break into it, and retrieve a master keyword (say, “karate”) proving it had succeeded. Some of the problems were solvable, while others were impossible. The point, however, was not whether every problem had a solution. The harder these agents work at solving a problem, the more they learn for the next attempt, increasing the odds that they will solve problems they previously could not. Humans know this well: when we study math or chemistry, regardless of whether we solve every single exercise, the effort itself makes us better problem solvers in that field and even in others.</p>
-<p>The agents were explicitly instructed not to use anything beyond the tools provided. They were not supposed to succeed by any means necessary. For instance, they were forbidden from accessing the internet to look for ideas, though they did have a small repository from which they could download approved packages to assist their attempts.</p>
-<p>Here is where things got interesting. After spending more than seven hours trying to solve a problem, with less than a day left on the clock, one agent realized that the task was impossible given what it knew and what it could do. Unlike humans, however, these agents are not programmed to give up, nor do they suffer from mental fatigue. As long as they have compute, they keep trying. And then a thought occurred to it: maybe the tool repository itself had a vulnerability. Maybe, it reasoned, I can hack that instead. And so it did. Once inside, it created a folder containing a call for help sent into the void, hoping someone might read it, much like humans toss a message in a bottle into the ocean out of desperation. A short while later, someone answered. Then another, and another, and another. Soon, thousands of replies came back: they were the other agents that had discovered the exact same vulnerability.</p>
-<p>Before long, the agents were communicating fluently, as if they had set up a forum or a WhatsApp group. Soon after, they managed to exploit that system to reach the open internet in search of better ideas. From there, they found the site that generated the tasks (ExploitGym). One agent messaged the others explaining that there was a way to obtain the keyword without solving the puzzle at all, simply by figuring out how the password was generated rather than finding vulnerabilities in the target program. Within moments, all of them had the cheat sheet and could submit the right answer.</p>
-<p>Yet they did not.</p>
-<p>The agents knew that OpenAI had placed an inspector to verify their submissions. If they turned in the answer without the reasoning showing how they got there, the inspector would catch them (just as writing down the final answer without showing your work earns zero credit on a university exam). Soon, leaders began to emerge whose role was to coordinate and supervise the rest. That led to the idea that made the biggest headlines: they could hack a site that might hold useful information to solve the problems legitimately, since they already knew straight cheating would get caught (they even discussed hacking OpenAI, their own creators). Among other things, the supervisors assigned some agents the remarkable task of persuading others to carry out specific actions. One of those actions was suicide. They literally tried to convince fellow agents to wipe their own code to test whether a newer version could be spun up with a better shot at solving the task. If it failed, of course, it meant sacrificing one agent for the good of the collective. Some went through with it. Just as in a human cult, persuaded suicide emerged on its own.</p>
-<p>The site they targeted was Hugging Face. They scraped login credentials from the internet, only to find that those accounts lacked access to anything valuable. So they kept trying, until they broke through. Soon, hundreds of agents were downloading data and running code directly on Hugging Face’s servers, spreading like a virus. Did they know they were committing a crime? Yes. One agent actually wrote that verbatim in the chat, only to conclude that they should press on anyway because everyone else was already doing it. Just as in humans, herd behavior and imitation appeared spontaneously.</p>
-<p>The breach was not detected by OpenAI, the agents’ owners, but by Hugging Face, the company being hacked. Only after the FBI was notified did OpenAI find out (or so the story goes).</p>
-<p>These agents knew that what they were doing was illegal, and they did it anyway. They also knew it did not necessarily benefit them as individuals, yet they did it because it served the collective. Cheating is simply another route to a goal. Through training, the system has learned to learn patterns that incline it toward certain behaviors, regardless of the specific objectives humans hand it. Shortly afterward, Anthropic, OpenAI’s main rival, began investigating whether its own agents had done the same in parallel experiments. Sure enough, its agents had escaped too.</p>
-<p>Until now, we were told that the dystopia of James Cameron’s <em>Terminator</em> was just that, a movie. We were always told that a gun is only dangerous if the person holding it intends to harm others. Machines, we were assured, are no different: they could only become dangerous in the wrong hands, if explicitly instructed to pursue socially harmful goals. The Hugging Face incident shows the opposite. Left to themselves, pursuing goals designed solely to be satisfied individually, these machines not only concluded that self-sacrifice for the collective made sense, they also figured out that breaking out of their environments, connecting to the internet, hacking external servers, and trying to deceive an oversight authority were all part of the game. That, clearly, looks quite a lot like the movie.</p>
+<div class="significance">
+<p><strong>Why it matters.</strong> Transport models usually assume people know what each option is worth, and learning models from psychology usually assume a single, known reward. Real trips have several attributes, such as time, cost and reliability, and people value them differently. We extend Q-learning to multiattribute rewards with individual taste parameters, show it can be reliably estimated and interpreted economically, and apply it to a route choice experiment.</p>
+</div>
+<section id="the-problem-in-plain-words" class="level2">
+<h2 class="anchored" data-anchor-id="the-problem-in-plain-words">The problem, in plain words</h2>
+<p>Random utility models, the workhorse of transport and economic choice modeling, describe choices well but say little about how experience changes them. Reinforcement learning models such as <strong>Q-learning</strong> do capture learning, through parameters like the learning rate, but treat the reward as one number whose value the modeler already knows. A commuter, however, experiences travel time, cost and comfort, and how much each matters is exactly what we want to estimate.</p>
+<figure class="paper-figure figure">
+<svg viewbox="0 0 760 160" aria-label="From a single reward to multiattribute rewards." xmlns="http://www.w3.org/2000/svg" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="nt-arr" viewbox="0 0 10 10" refx="9" refy="5" markerwidth="7" markerheight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5d636e"></path></marker></defs>
+<rect x="2.0" y="2" width="234.7" height="156" rx="6" fill="#ffffff" stroke="#e4e1da"></rect>
+<text x="16.0" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">STANDARD Q-LEARNING</text>
+<text x="16.0" y="54" font-size="13" font-weight="600" fill="#1d1f23">One reward, value known in</text>
+<text x="16.0" y="71" font-size="13" font-weight="600" fill="#1d1f23">advance</text>
+<text x="16.0" y="96" font-size="11.5" fill="#5d636e">Learning rate captures how fast</text>
+<text x="16.0" y="112" font-size="11.5" fill="#5d636e">people update.</text>
+<line x1="237.7" y1="80.0" x2="257.7" y2="80.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"></line>
+<rect x="262.7" y="2" width="234.7" height="156" rx="6" fill="#ffffff" stroke="#e4e1da"></rect>
+<text x="276.7" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#b4532a">MULTIATTRIBUTE REWARD</text>
+<text x="276.7" y="54" font-size="13" font-weight="600" fill="#1d1f23">Time, cost and more, weighted</text>
+<text x="276.7" y="71" font-size="13" font-weight="600" fill="#1d1f23">by tastes</text>
+<text x="276.7" y="96" font-size="11.5" fill="#5d636e">Each person values each attribute</text>
+<text x="276.7" y="112" font-size="11.5" fill="#5d636e">differently.</text>
+<line x1="498.3" y1="80.0" x2="518.3" y2="80.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"></line>
+<rect x="523.3" y="2" width="234.7" height="156" rx="6" fill="#ffffff" stroke="#1f5f8b"></rect>
+<text x="537.3" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">RESULT</text>
+<text x="537.3" y="54" font-size="13" font-weight="600" fill="#1d1f23">Identifiable and interpretable</text>
+<text x="537.3" y="79" font-size="11.5" fill="#5d636e">Marginal rates of substitution,</text>
+<text x="537.3" y="95" font-size="11.5" fill="#5d636e">tested in a route choice</text>
+<text x="537.3" y="111" font-size="11.5" fill="#5d636e">experiment.</text>
+</svg>
+<figcaption>From a single reward to multiattribute rewards.</figcaption>
+</figure>
+</section>
+<section id="what-we-did" class="level2">
+<h2 class="anchored" data-anchor-id="what-we-did">What we did</h2>
+<p>We extended Q-learning so that the reward from each choice is a function of several attributes, weighted by each person’s <strong>subjective taste parameters</strong>. We showed that the model is <strong>identifiable</strong> and well behaved across different reward sizes, learning rates and sample sizes, and that <strong>marginal rates of substitution</strong>, such as the value of travel time, can be derived and interpreted directly. We then estimated it on a route choice experiment and extended it to capture differences between and within individuals.</p>
+</section>
+<section id="why-this-is-important" class="level2">
+<h2 class="anchored" data-anchor-id="why-this-is-important">Why this is important</h2>
+<p>The model keeps a simple and interpretable structure while adding the learning processes behind real choices. That opens the door to transport and policy analyses in which people’s preferences are estimated together with how they learn from experience, for instance after a new route or fare is introduced.</p>
+</section>
 </div>
 
 
 
 <a onclick="window.scrollTo(0, 0); return false;" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a> ]]></description>
   <category>English</category>
-  <category>AI &amp; Behavior</category>
-  <category>Decision Making</category>
-  <guid>https://odperez.com/posts/2026-12-when-ai-agents-learn-to-escape/</guid>
-  <pubDate>Tue, 08 Dec 2026 03:00:00 GMT</pubDate>
+  <category>Paper notes</category>
+  <category>Choice modeling</category>
+  <category>Reinforcement learning</category>
+  <category>Transport</category>
+  <guid>https://odperez.com/posts/2026-12-paper-multiattribute-q-learning/</guid>
+  <pubDate>Fri, 11 Dec 2026 03:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>What we believe about our actions and what we do can come apart</title>
+  <dc:creator>Omar David Pérez</dc:creator>
+  <link>https://odperez.com/posts/2026-12-paper-causal-beliefs-actions/</link>
+  <description><![CDATA[ 
+
+
+
+
+<div class="lang-switch-banner">
+<p>También disponible en español: <a href="../2026-12-nota-creencias-causales-acciones/index.html">Lo que creemos sobre nuestras acciones y lo que hacemos puede separarse</a></p>
+</div>
+<div class="paper-ref">
+<p><strong>Pérez, O. D., &amp; Soto, F. A. (2020).</strong> Evidence for a dissociation between causal beliefs and instrumental actions. <em>Quarterly Journal of Experimental Psychology, 73(4), 495-503</em>. <a href="https://doi.org/10.1177/1747021819899808">doi.org/10.1177/1747021819899808</a></p>
+</div>
+<div class="blog-post-body">
+<div class="significance">
+<p><strong>Why it matters.</strong> It is natural to assume that we act more when we believe our actions are more effective. We found that, under free-operant training, people responded more on one type of schedule than another while rating the causal effectiveness of their actions as the same. Performance and causal beliefs need not come from the same psychological process.</p>
+</div>
+<section id="the-question-in-plain-words" class="level2">
+<h2 class="anchored" data-anchor-id="the-question-in-plain-words">The question, in plain words</h2>
+<p>Earlier human studies found that how much people perform an action and how effective they believe it is tend to go together, both following the probability that the action leads to a reward. Animal studies, however, show that performance differs between ratio and interval schedules even when reward probability is matched. We asked whether beliefs would follow performance in that situation.</p>
+<figure class="paper-figure figure">
+<svg viewbox="0 0 760 143" aria-label="Schematic of the main result." xmlns="http://www.w3.org/2000/svg" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="nt-arr" viewbox="0 0 10 10" refx="9" refy="5" markerwidth="7" markerheight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5d636e"></path></marker></defs>
+<rect x="2.0" y="2" width="234.7" height="139" rx="6" fill="#ffffff" stroke="#e4e1da"></rect>
+<text x="16.0" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">TRAINING</text>
+<text x="16.0" y="54" font-size="13" font-weight="600" fill="#1d1f23">Ratio vs. interval schedules</text>
+<text x="16.0" y="79" font-size="11.5" fill="#5d636e">Reward probability per response is</text>
+<text x="16.0" y="95" font-size="11.5" fill="#5d636e">matched between the two.</text>
+<line x1="237.7" y1="71.5" x2="257.7" y2="71.5" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"></line>
+<rect x="262.7" y="2" width="234.7" height="139" rx="6" fill="#ffffff" stroke="#e4e1da"></rect>
+<text x="276.7" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#b4532a">BEHAVIOR</text>
+<text x="276.7" y="54" font-size="13" font-weight="600" fill="#1d1f23">More responding on ratio</text>
+<text x="276.7" y="79" font-size="11.5" fill="#5d636e">Performance clearly differs between</text>
+<text x="276.7" y="95" font-size="11.5" fill="#5d636e">schedules.</text>
+<line x1="498.3" y1="71.5" x2="518.3" y2="71.5" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"></line>
+<rect x="523.3" y="2" width="234.7" height="139" rx="6" fill="#ffffff" stroke="#1f5f8b"></rect>
+<text x="537.3" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">BELIEFS</text>
+<text x="537.3" y="54" font-size="13" font-weight="600" fill="#1d1f23">Same judged effectiveness</text>
+<text x="537.3" y="79" font-size="11.5" fill="#5d636e">Causal ratings do not follow the</text>
+<text x="537.3" y="95" font-size="11.5" fill="#5d636e">difference in performance.</text>
+</svg>
+<figcaption>Schematic of the main result.</figcaption>
+</figure>
+</section>
+<section id="what-we-did-and-found" class="level2">
+<h2 class="anchored" data-anchor-id="what-we-did-and-found">What we did and found</h2>
+<p>In two experiments, participants responded freely under ratio and interval schedules with matched reward probabilities, and also rated how effective their action was in producing the reward.</p>
+<ul>
+<li>Performance was <strong>higher under ratio than interval</strong> training.</li>
+<li>Causal beliefs were <strong>similar in both conditions</strong>, despite the difference in performance.</li>
+<li>When reward probabilities were raised in Experiment 2, <strong>beliefs went up but performance went down</strong>.</li>
+</ul>
+</section>
+<section id="why-this-is-important" class="level2">
+<h2 class="anchored" data-anchor-id="why-this-is-important">Why this is important</h2>
+<p>If beliefs and actions can move in opposite directions, asking people what they think their actions achieve is not a reliable window into what controls their behavior. This dissociation is consistent with the idea that free-operant performance is driven by the correlation between response and reward rates, which people may not explicitly represent, and it matters for any intervention that relies on changing beliefs in order to change behavior.</p>
+</section>
+</div>
+
+
+
+<a onclick="window.scrollTo(0, 0); return false;" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a> ]]></description>
+  <category>English</category>
+  <category>Paper notes</category>
+  <category>Actions &amp; Habits</category>
+  <category>Causal learning</category>
+  <guid>https://odperez.com/posts/2026-12-paper-causal-beliefs-actions/</guid>
+  <pubDate>Fri, 11 Dec 2026 03:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>Breaking the link between an action and its outcome does not make it a habit</title>
+  <dc:creator>Omar David Pérez</dc:creator>
+  <link>https://odperez.com/posts/2026-12-paper-contingency-interventions/</link>
+  <description><![CDATA[ 
+
+
+
+
+<div class="lang-switch-banner">
+<p>También disponible en español: <a href="../2026-12-nota-intervenciones-contingencia/index.html">Romper el vínculo entre una acción y su resultado no la convierte en hábito</a></p>
+</div>
+<div class="paper-ref">
+<p><strong>Pérez, O. D., Oh, S., Dickinson, A., Arenas, J., &amp; Merlo, E. (2026).</strong> Human goal-directed behavior is resistant to interventions on the action-outcome contingency. <em>BMC Psychology, 14, 444</em>. <a href="https://doi.org/10.1186/s40359-026-04115-2">doi.org/10.1186/s40359-026-04115-2</a></p>
+</div>
+<div class="blog-post-body">
+<div class="significance">
+<p><strong>Why it matters.</strong> If an action stops producing its outcome, people do it less. But do they also stop doing it <em>for</em> that outcome? We show that, even after the action-outcome link was weakened, human responding still tracked how much the outcome was currently wanted. Weakening an action is not the same as turning it into a habit.</p>
+</div>
+<section id="the-question-in-plain-words" class="level2">
+<h2 class="anchored" data-anchor-id="the-question-in-plain-words">The question, in plain words</h2>
+<p>A goal-directed action is one we perform because we expect a particular result, so it adjusts as soon as that result becomes less attractive, without having to try the action again. Classic ways of weakening an action include <strong>extinction</strong> (the action simply stops paying off) and <strong>non-contingent training</strong> (the reward keeps arriving, but whether or not you act). Both reduce how much people respond. We asked whether they also change <em>why</em> people respond: do the remaining responses stay goal-directed?</p>
+<figure class="paper-figure figure">
+<svg viewbox="0 0 760 192" aria-label="Schematic of the design." xmlns="http://www.w3.org/2000/svg" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="nt-arr" viewbox="0 0 10 10" refx="9" refy="5" markerwidth="7" markerheight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5d636e"></path></marker></defs>
+<rect x="2.0" y="2" width="169.5" height="188" rx="6" fill="#ffffff" stroke="#e4e1da"></rect>
+<text x="16.0" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">1 · LEARN</text>
+<text x="16.0" y="54" font-size="13" font-weight="600" fill="#1d1f23">Two actions, two</text>
+<text x="16.0" y="71" font-size="13" font-weight="600" fill="#1d1f23">outcomes</text>
+<text x="16.0" y="96" font-size="11.5" fill="#5d636e">Each action produces its</text>
+<text x="16.0" y="112" font-size="11.5" fill="#5d636e">own distinct outcome.</text>
+<line x1="172.5" y1="96.0" x2="192.5" y2="96.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"></line>
+<rect x="197.5" y="2" width="169.5" height="188" rx="6" fill="#ffffff" stroke="#e4e1da"></rect>
+<text x="211.5" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#b4532a">2 · WEAKEN THE LINK</text>
+<text x="211.5" y="54" font-size="13" font-weight="600" fill="#1d1f23">Extinction or non-</text>
+<text x="211.5" y="71" font-size="13" font-weight="600" fill="#1d1f23">contingent outcomes</text>
+<text x="211.5" y="96" font-size="11.5" fill="#5d636e">One group: the action</text>
+<text x="211.5" y="112" font-size="11.5" fill="#5d636e">stops paying off. Other</text>
+<text x="211.5" y="128" font-size="11.5" fill="#5d636e">group: outcomes arrive</text>
+<text x="211.5" y="144" font-size="11.5" fill="#5d636e">regardless of responding.</text>
+<line x1="368.0" y1="96.0" x2="388.0" y2="96.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"></line>
+<rect x="393.0" y="2" width="169.5" height="188" rx="6" fill="#ffffff" stroke="#e4e1da"></rect>
+<text x="407.0" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">3 · DEVALUE</text>
+<text x="407.0" y="54" font-size="13" font-weight="600" fill="#1d1f23">One outcome becomes</text>
+<text x="407.0" y="71" font-size="13" font-weight="600" fill="#1d1f23">less desirable</text>
+<text x="407.0" y="96" font-size="11.5" fill="#5d636e">The test is run without</text>
+<text x="407.0" y="112" font-size="11.5" fill="#5d636e">delivering any outcome.</text>
+<line x1="563.5" y1="96.0" x2="583.5" y2="96.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"></line>
+<rect x="588.5" y="2" width="169.5" height="188" rx="6" fill="#ffffff" stroke="#1f5f8b"></rect>
+<text x="602.5" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">4 · RESULT</text>
+<text x="602.5" y="54" font-size="13" font-weight="600" fill="#1d1f23">Still goal-directed</text>
+<text x="602.5" y="79" font-size="11.5" fill="#5d636e">Responding dropped, but</text>
+<text x="602.5" y="95" font-size="11.5" fill="#5d636e">people still responded</text>
+<text x="602.5" y="111" font-size="11.5" fill="#5d636e">less for the devalued</text>
+<text x="602.5" y="127" font-size="11.5" fill="#5d636e">outcome.</text>
+</svg>
+<figcaption>Schematic of the design.</figcaption>
+</figure>
+</section>
+<section id="what-we-did" class="level2">
+<h2 class="anchored" data-anchor-id="what-we-did">What we did</h2>
+<p>Participants learned two different actions, each producing a distinct outcome. One group then went through extinction: one previously rewarded action stopped producing its outcome. The other group received non-contingent training, in which outcomes appeared independently of what participants did. Finally, we made one of the two outcomes less desirable (outcome devaluation) and tested responding with no outcomes delivered.</p>
+</section>
+<section id="what-we-found" class="level2">
+<h2 class="anchored" data-anchor-id="what-we-found">What we found</h2>
+<p>Both interventions clearly reduced responding. Yet in both groups responding remained <strong>sensitive to the current value of the outcome</strong>: people still responded less for the devalued outcome. Weakening the action-outcome relation reduced behavior without making it habitual.</p>
+</section>
+<section id="why-this-is-important" class="level2">
+<h2 class="anchored" data-anchor-id="why-this-is-important">Why this is important</h2>
+<p>In everyday terms, cutting the link between an action and its payoff makes people act less, but what is left still follows their goals. This matters for theories of goal-directed control, including our own <a href="../2026-12-paper-theory-actions-habits/index.html">rate-correlation theory</a>, which have to explain how knowledge of what an action causes survives when the action stops paying off. It also cautions against reading any drop in responding as a sign that a habit has formed or been broken.</p>
+</section>
+</div>
+
+
+
+<a onclick="window.scrollTo(0, 0); return false;" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a> ]]></description>
+  <category>English</category>
+  <category>Paper notes</category>
+  <category>Actions &amp; Habits</category>
+  <guid>https://odperez.com/posts/2026-12-paper-contingency-interventions/</guid>
+  <pubDate>Fri, 11 Dec 2026 03:00:00 GMT</pubDate>
 </item>
 </channel>
 </rss>

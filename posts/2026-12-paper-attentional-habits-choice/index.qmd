@@ -1,0 +1,82 @@
+---
+title: "Habits without rewards: repetition alone narrows choice and attention"
+description: "Paper note on Pérez, Henríquez-Jara & Muñoz (2026), SSRN. In a choice experiment with no feedback at all, repeated decisions in a stable display produced habitual choice and narrower visual attention."
+author: "Omar David Pérez"
+date: "2026-12-11"
+categories: [English, Paper notes, Actions & Habits, Attention, Choice modeling]
+lang: en
+---
+
+::: {.lang-switch-banner}
+También disponible en español: [Hábitos sin recompensas: la repetición por sí sola estrecha la elección y la atención](../2026-12-nota-habitos-atencionales-eleccion/index.html)
+:::
+
+::: {.paper-ref}
+**Pérez, O. D., Henríquez-Jara, B., & Muñoz, S. (2026).** Measuring behavioral and attentional habits in economic choice experiments. *SSRN working paper*. [doi.org/10.2139/ssrn.7315221](https://doi.org/10.2139/ssrn.7315221)
+:::
+
+::: {.blog-post-body}
+
+::: {.significance}
+**Why it matters.** Attempts to create habits in humans by extended training have largely failed. We adapted the overtraining idea to a discrete-choice experiment with no outcomes and no feedback. With repetition, people increasingly repeated a previous choice even when its current value no longer predicted it, and their visual attention narrowed. Changing the layout of the screen reversed both. Repetition in a stable environment appears sufficient to produce habitual choice.
+:::
+
+## The question, in plain words
+
+Habits are actions that persist although their consequences are no longer valued, and they are thought to form when behavior is repeated in stable environments. Rodent studies show this transition with extended training, but in humans it has been hard to reproduce. Most of those studies also rely on rewards. We asked whether repetition alone, with no feedback at all, can produce habits in the kind of multiattribute choices that economists and transport researchers use to measure preferences.
+
+```{=html}
+<figure class="paper-figure">
+<svg viewBox="0 0 760 176" role="img" aria-label="Schematic of the design and main findings." xmlns="http://www.w3.org/2000/svg" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="nt-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5d636e"/></marker></defs>
+<rect x="2.0" y="2" width="169.5" height="172" rx="6" fill="#ffffff" stroke="#e4e1da"/>
+<text x="16.0" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">1 · REPEAT</text>
+<text x="16.0" y="54" font-size="13" font-weight="600" fill="#1d1f23">150 choices, no</text>
+<text x="16.0" y="71" font-size="13" font-weight="600" fill="#1d1f23">feedback</text>
+<text x="16.0" y="96" font-size="11.5" fill="#5d636e">Alternatives vary in</text>
+<text x="16.0" y="112" font-size="11.5" fill="#5d636e">their attributes; eye</text>
+<text x="16.0" y="128" font-size="11.5" fill="#5d636e">movements are recorded.</text>
+<line x1="172.5" y1="88.0" x2="192.5" y2="88.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"/>
+<rect x="197.5" y="2" width="169.5" height="172" rx="6" fill="#ffffff" stroke="#e4e1da"/>
+<text x="211.5" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">2 · MODEL</text>
+<text x="211.5" y="54" font-size="13" font-weight="600" fill="#1d1f23">Value inferred trial</text>
+<text x="211.5" y="71" font-size="13" font-weight="600" fill="#1d1f23">by trial</text>
+<text x="211.5" y="96" font-size="11.5" fill="#5d636e">A choice model estimates</text>
+<text x="211.5" y="112" font-size="11.5" fill="#5d636e">what each person should</text>
+<text x="211.5" y="128" font-size="11.5" fill="#5d636e">prefer on each trial.</text>
+<line x1="368.0" y1="88.0" x2="388.0" y2="88.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"/>
+<rect x="393.0" y="2" width="169.5" height="172" rx="6" fill="#ffffff" stroke="#e4e1da"/>
+<text x="407.0" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#b4532a">3 · HABIT TEST</text>
+<text x="407.0" y="54" font-size="13" font-weight="600" fill="#1d1f23">Repeating despite</text>
+<text x="407.0" y="71" font-size="13" font-weight="600" fill="#1d1f23">lower value</text>
+<text x="407.0" y="96" font-size="11.5" fill="#5d636e">Habitual repetition grows</text>
+<text x="407.0" y="112" font-size="11.5" fill="#5d636e">and attention narrows</text>
+<text x="407.0" y="128" font-size="11.5" fill="#5d636e">with training.</text>
+<line x1="563.5" y1="88.0" x2="583.5" y2="88.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"/>
+<rect x="588.5" y="2" width="169.5" height="172" rx="6" fill="#ffffff" stroke="#1f5f8b"/>
+<text x="602.5" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">4 · DISRUPT</text>
+<text x="602.5" y="54" font-size="13" font-weight="600" fill="#1d1f23">Change the screen</text>
+<text x="602.5" y="71" font-size="13" font-weight="600" fill="#1d1f23">layout</text>
+<text x="602.5" y="96" font-size="11.5" fill="#5d636e">Both effects reverse,</text>
+<text x="602.5" y="112" font-size="11.5" fill="#5d636e">then habits start to</text>
+<text x="602.5" y="128" font-size="11.5" fill="#5d636e">build up again.</text>
+</svg>
+<figcaption>Schematic of the design and main findings.</figcaption>
+</figure>
+```
+
+## What we did
+
+114 adults made 150 choices among alternatives whose attributes changed from trial to trial, with no outcome and no feedback, while we recorded their eye movements. A choice model was trained to predict choices and to infer, trial by trial, the subjective value of each alternative for each person. Our test for habits was **inconsistency under devalued expected utility**: repeating a previously chosen alternative on trials where its current value no longer predicted that choice.
+
+## What we found
+
+- With training, participants **increasingly repeated a previously chosen alternative** when its current value no longer supported it, while their **relative preferences stayed stable**.
+- In parallel, **visual attention became narrower**, suggesting less exploration of information.
+- **Disrupting the spatial stability of the display reversed both effects**, although habitual responding then began to accrue again at its earlier rate.
+
+## Why this is important
+
+Repetition in a stable environment seems to be enough to produce habitual choice, even without rewards. This matters for anyone who estimates preferences from repeated choices: part of what looks like a preference may be a habit. It also shows that attention is both shaped by the stability of the environment and shapes how much current value controls choice. This work grew out of Sebastián Muñoz's M.Sc. thesis.
+
+:::

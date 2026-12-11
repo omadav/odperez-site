@@ -1,0 +1,65 @@
+---
+title: "Enseñar a un modelo de aprendizaje a valorar el tiempo y el costo de viaje"
+description: "Nota sobre Henríquez-Jara, Balbontín y Pérez (2026), SSRN. Extendemos Q-learning para que las recompensas tengan varios atributos valorados según gustos subjetivos, y lo ponemos a prueba en un experimento de elección de ruta."
+author: "Omar David Pérez"
+date: "2026-12-11"
+categories: [Español, Notas de artículos, Modelos de elección, Aprendizaje por refuerzo, Transporte]
+lang: es
+---
+
+::: {.lang-switch-banner}
+Also available in English: [Teaching a learning model to value travel time and cost](../2026-12-paper-multiattribute-q-learning/index.html)
+:::
+
+::: {.paper-ref}
+**Henríquez-Jara, B., Balbontín, C., & Pérez, O. D. (2026).** Multiattribute Q-Learning: Identification, Economic Interpretation and Behavioral Testing in a Route Choice Experiment. *SSRN working paper*. [doi.org/10.2139/ssrn.6767936](https://doi.org/10.2139/ssrn.6767936)
+:::
+
+::: {.blog-post-body}
+
+::: {.significance}
+**Por qué importa.** Los modelos de transporte suelen suponer que las personas saben cuánto vale cada opción, y los modelos de aprendizaje de la psicología suelen suponer una única recompensa conocida. Los viajes reales tienen varios atributos, como tiempo, costo y confiabilidad, y las personas los valoran de forma distinta. Extendemos Q-learning a recompensas multiatributo con parámetros de gusto individuales, mostramos que puede estimarse de forma confiable e interpretarse económicamente, y lo aplicamos a un experimento de elección de ruta.
+:::
+
+## El problema, en simple
+
+Los modelos de utilidad aleatoria, la herramienta principal de los modelos de elección en transporte y economía, describen bien las elecciones pero dicen poco sobre cómo la experiencia las cambia. Los modelos de aprendizaje por refuerzo como **Q-learning** sí capturan el aprendizaje, mediante parámetros como la tasa de aprendizaje, pero tratan la recompensa como un número cuyo valor el modelador ya conoce. Quien viaja al trabajo, en cambio, experimenta tiempo de viaje, costo y comodidad, y cuánto importa cada uno es justamente lo que queremos estimar.
+
+```{=html}
+<figure class="paper-figure">
+<svg viewBox="0 0 760 160" role="img" aria-label="De una recompensa única a recompensas multiatributo." xmlns="http://www.w3.org/2000/svg" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="nt-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5d636e"/></marker></defs>
+<rect x="2.0" y="2" width="234.7" height="156" rx="6" fill="#ffffff" stroke="#e4e1da"/>
+<text x="16.0" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">Q-LEARNING ESTÁNDAR</text>
+<text x="16.0" y="54" font-size="13" font-weight="600" fill="#1d1f23">Una recompensa de valor</text>
+<text x="16.0" y="71" font-size="13" font-weight="600" fill="#1d1f23">conocido</text>
+<text x="16.0" y="96" font-size="11.5" fill="#5d636e">La tasa de aprendizaje capta cuán</text>
+<text x="16.0" y="112" font-size="11.5" fill="#5d636e">rápido se actualiza.</text>
+<line x1="237.7" y1="80.0" x2="257.7" y2="80.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"/>
+<rect x="262.7" y="2" width="234.7" height="156" rx="6" fill="#ffffff" stroke="#e4e1da"/>
+<text x="276.7" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#b4532a">RECOMPENSA MULTIATRIBUTO</text>
+<text x="276.7" y="54" font-size="13" font-weight="600" fill="#1d1f23">Tiempo, costo y más, según los</text>
+<text x="276.7" y="71" font-size="13" font-weight="600" fill="#1d1f23">gustos</text>
+<text x="276.7" y="96" font-size="11.5" fill="#5d636e">Cada persona valora cada atributo</text>
+<text x="276.7" y="112" font-size="11.5" fill="#5d636e">de forma distinta.</text>
+<line x1="498.3" y1="80.0" x2="518.3" y2="80.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"/>
+<rect x="523.3" y="2" width="234.7" height="156" rx="6" fill="#ffffff" stroke="#1f5f8b"/>
+<text x="537.3" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">RESULTADO</text>
+<text x="537.3" y="54" font-size="13" font-weight="600" fill="#1d1f23">Identificable e interpretable</text>
+<text x="537.3" y="79" font-size="11.5" fill="#5d636e">Tasas marginales de sustitución,</text>
+<text x="537.3" y="95" font-size="11.5" fill="#5d636e">probado en un experimento de</text>
+<text x="537.3" y="111" font-size="11.5" fill="#5d636e">elección de ruta.</text>
+</svg>
+<figcaption>De una recompensa única a recompensas multiatributo.</figcaption>
+</figure>
+```
+
+## Qué hicimos
+
+Extendimos Q-learning para que la recompensa de cada elección sea una función de varios atributos, ponderados por los **parámetros de gusto subjetivos** de cada persona. Mostramos que el modelo está **identificado** y se comporta bien con distintos tamaños de recompensa, tasas de aprendizaje y tamaños muestrales, y que las **tasas marginales de sustitución**, como el valor del tiempo de viaje, pueden derivarse e interpretarse directamente. Luego lo estimamos en un experimento de elección de ruta y lo extendimos para capturar diferencias entre e intra individuos.
+
+## Por qué es importante
+
+El modelo mantiene una estructura simple e interpretable mientras incorpora los procesos de aprendizaje detrás de las elecciones reales. Eso abre la puerta a análisis de transporte y de políticas en que las preferencias se estiman junto con la forma en que las personas aprenden de la experiencia, por ejemplo después de que se introduce una nueva ruta o tarifa.
+
+:::

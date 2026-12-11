@@ -1,0 +1,71 @@
+---
+title: "Las personas se esfuerzan más cuando hacer más trae más"
+description: "Nota sobre Pérez (2021), Psychonomic Bulletin & Review. Aun igualando la probabilidad y la tasa de recompensa, las personas respondieron más cuando su tasa de respuesta y su tasa de recompensa estaban correlacionadas."
+author: "Omar David Pérez"
+date: "2026-12-11"
+categories: [Español, Notas de artículos, Acciones y hábitos]
+lang: es
+---
+
+::: {.lang-switch-banner}
+Also available in English: [People work harder when doing more brings more](../2026-12-paper-rate-correlation-humans/index.html)
+:::
+
+::: {.paper-ref}
+**Pérez, O. D. (2021).** Instrumental behavior in humans is sensitive to the correlation between response rate and reward rate. *Psychonomic Bulletin & Review, 28, 649-656*. [doi.org/10.3758/s13423-020-01830-8](https://doi.org/10.3758/s13423-020-01830-8)
+:::
+
+::: {.blog-post-body}
+
+::: {.significance}
+**Por qué importa.** Un supuesto clave de nuestra teoría es que la conducta dirigida a metas depende de la correlación entre cuán seguido actuamos y cuán seguido somos recompensados. Este estudio muestra que las acciones humanas son efectivamente sensibles a esa correlación, incluso cuando la probabilidad de recompensa por respuesta y la cantidad total de recompensa se mantienen iguales.
+:::
+
+## La pregunta, en simple
+
+Imagina dos trabajos que pagan lo mismo por tarea y lo mismo por hora. En uno, trabajar más rápido te hace ganar más; en el otro, no. ¿Trabajarías más en el primero? La [teoría de correlación de tasas](../2026-12-nota-teoria-acciones-habitos/index.html) dice que sí, porque el control dirigido a metas registra si actuar más trae más recompensa. Ponerlo a prueba exige separar la correlación de otras diferencias entre programas.
+
+```{=html}
+<figure class="paper-figure">
+<svg viewBox="0 0 760 176" role="img" aria-label="Lógica del diseño de igualación." xmlns="http://www.w3.org/2000/svg" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="nt-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5d636e"/></marker></defs>
+<rect x="2.0" y="2" width="234.7" height="172" rx="6" fill="#ffffff" stroke="#e4e1da"/>
+<text x="16.0" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">CONTINGENCIA DE RAZÓN</text>
+<text x="16.0" y="54" font-size="13" font-weight="600" fill="#1d1f23">Actuar más trae más recompensa</text>
+<text x="16.0" y="79" font-size="11.5" fill="#5d636e">Correlación fuerte entre tasa de</text>
+<text x="16.0" y="95" font-size="11.5" fill="#5d636e">respuesta y tasa de recompensa.</text>
+<line x1="237.7" y1="88.0" x2="257.7" y2="88.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"/>
+<rect x="262.7" y="2" width="234.7" height="172" rx="6" fill="#ffffff" stroke="#e4e1da"/>
+<text x="276.7" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#b4532a">CONTINGENCIA DE INTERVALO</text>
+<text x="276.7" y="54" font-size="13" font-weight="600" fill="#1d1f23">Actuar más casi no cambia la</text>
+<text x="276.7" y="71" font-size="13" font-weight="600" fill="#1d1f23">recompensa</text>
+<text x="276.7" y="96" font-size="11.5" fill="#5d636e">Correlación débil, con probabilidad</text>
+<text x="276.7" y="112" font-size="11.5" fill="#5d636e">o tasa de recompensa igualada a la</text>
+<text x="276.7" y="128" font-size="11.5" fill="#5d636e">condición de razón.</text>
+<line x1="498.3" y1="88.0" x2="518.3" y2="88.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"/>
+<rect x="523.3" y="2" width="234.7" height="172" rx="6" fill="#ffffff" stroke="#1f5f8b"/>
+<text x="537.3" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">RESULTADO</text>
+<text x="537.3" y="54" font-size="13" font-weight="600" fill="#1d1f23">Más respuesta bajo razón</text>
+<text x="537.3" y="79" font-size="11.5" fill="#5d636e">Con ambos tipos de igualación.</text>
+<text x="537.3" y="95" font-size="11.5" fill="#5d636e">Programas de intervalo con igual</text>
+<text x="537.3" y="111" font-size="11.5" fill="#5d636e">correlación pero distinta</text>
+<text x="537.3" y="127" font-size="11.5" fill="#5d636e">probabilidad no difirieron.</text>
+</svg>
+<figcaption>Lógica del diseño de igualación.</figcaption>
+</figure>
+```
+
+## Qué hicimos
+
+Con un diseño intrasujeto, los participantes fueron entrenados bajo contingencias de **razón** (en que responder más trae más recompensa) y de **intervalo** (en que casi no lo hace). Igualamos las condiciones ya sea en la probabilidad de recompensa por respuesta o en la tasa de recompensa, de modo que la única diferencia restante fuera la correlación entre tasa de respuesta y tasa de recompensa.
+
+## Qué encontramos
+
+- El desempeño fue **mayor bajo contingencias de razón** con ambos tipos de igualación.
+- Dos tipos de programas de intervalo con las mismas propiedades correlacionales pero **distinta probabilidad de recompensa no produjeron diferencias** en el desempeño.
+
+## Por qué es importante
+
+Estos resultados apuntan a que lo que impulsa el desempeño dirigido a metas en humanos es la correlación entre actuar y ser recompensado, y no la probabilidad de recompensa de cada respuesta. Fue una prueba directa de un supuesto central de la teoría de dos sistemas, y sugiere que los entornos en que el esfuerzo rinde visiblemente sostienen un compromiso más dirigido a metas.
+
+:::

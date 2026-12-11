@@ -1,0 +1,66 @@
+---
+title: "Does more practice create habits in humans? A four-lab test"
+description: "Paper note on Pool, Gera, Fransen, Pérez et al. (2022), Learning & Memory. A preregistered consortium study found no overall effect of training length on habits, but stress appeared to moderate it."
+author: "Omar David Pérez"
+date: "2026-12-11"
+categories: [English, Paper notes, Actions & Habits]
+lang: en
+---
+
+::: {.lang-switch-banner}
+También disponible en español: [¿Crea hábitos la práctica en humanos? Una prueba en cuatro laboratorios](../2026-12-nota-multilaboratorio-entrenamiento/index.html)
+:::
+
+::: {.paper-ref}
+**Pool, E. R.*, Gera, R.*, Fransen, A.*, Pérez, O. D.*, Cremer, A.*, Aleksic, M.*, Tanwisuth, S.*, Quail, S.*, Ceceli, A., Manfredi, D., Nave, G., Tricomi, E., Balleine, B., Schonberg, T., Schwabe, L., & O'Doherty, J. P. (2022).** Determining the effects of training duration on the behavioral expression of habitual control in humans: a multi-laboratory investigation. *Learning & Memory*. [doi.org/10.31234/osf.io/z756h](https://doi.org/10.31234/osf.io/z756h)
+:::
+
+::: {.blog-post-body}
+
+::: {.significance}
+**Why it matters.** In rats, more training reliably turns actions into habits. In humans the evidence was contradictory. Four laboratories joined forces in a preregistered study to settle the question. Training length alone did not produce habits, but people under high affective stress seemed to be habitual from the start, pointing to individual differences as a key piece of the puzzle.
+:::
+
+## The question, in plain words
+
+A classic finding in animals is that an action is goal-directed after moderate training but becomes a habit after extensive training. Human studies trying to reproduce this have reported contradictory results. To get a definitive answer, we formed a consortium in which four laboratories ran the same preregistered experiment manipulating the amount of training.
+
+```{=html}
+<figure class="paper-figure">
+<svg viewBox="0 0 760 160" role="img" aria-label="Schematic of the consortium design." xmlns="http://www.w3.org/2000/svg" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="nt-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5d636e"/></marker></defs>
+<rect x="2.0" y="2" width="234.7" height="156" rx="6" fill="#ffffff" stroke="#e4e1da"/>
+<text x="16.0" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">DESIGN</text>
+<text x="16.0" y="54" font-size="13" font-weight="600" fill="#1d1f23">Four labs, one preregistered</text>
+<text x="16.0" y="71" font-size="13" font-weight="600" fill="#1d1f23">protocol</text>
+<text x="16.0" y="96" font-size="11.5" fill="#5d636e">Moderate versus extensive training,</text>
+<text x="16.0" y="112" font-size="11.5" fill="#5d636e">followed by outcome devaluation.</text>
+<line x1="237.7" y1="80.0" x2="257.7" y2="80.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"/>
+<rect x="262.7" y="2" width="234.7" height="156" rx="6" fill="#ffffff" stroke="#e4e1da"/>
+<text x="276.7" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#b4532a">MAIN RESULT</text>
+<text x="276.7" y="54" font-size="13" font-weight="600" fill="#1d1f23">No overall effect of training</text>
+<text x="276.7" y="71" font-size="13" font-weight="600" fill="#1d1f23">length</text>
+<text x="276.7" y="96" font-size="11.5" fill="#5d636e">More practice alone did not produce</text>
+<text x="276.7" y="112" font-size="11.5" fill="#5d636e">habits.</text>
+<line x1="498.3" y1="80.0" x2="518.3" y2="80.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"/>
+<rect x="523.3" y="2" width="234.7" height="156" rx="6" fill="#ffffff" stroke="#1f5f8b"/>
+<text x="537.3" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">EXPLORATORY</text>
+<text x="537.3" y="54" font-size="13" font-weight="600" fill="#1d1f23">Stress moderates habit</text>
+<text x="537.3" y="71" font-size="13" font-weight="600" fill="#1d1f23">expression</text>
+<text x="537.3" y="96" font-size="11.5" fill="#5d636e">High affective stress: habitual</text>
+<text x="537.3" y="112" font-size="11.5" fill="#5d636e">already after moderate training.</text>
+</svg>
+<figcaption>Schematic of the consortium design.</figcaption>
+</figure>
+```
+
+## What we found
+
+- There was **no statistical evidence for a main effect of training amount** on the formation and expression of habits.
+- Exploratory analyses suggested a **moderating role of affective stress**: people lower in affective stress were initially goal-directed and became habitual with more training, whereas people high in affective stress were already habitual after moderate training.
+
+## Why this is important
+
+Large, preregistered, multi-site studies are the most reliable way to settle a contested question. This one suggests that simply repeating an action is not enough to create habits in humans in the lab, and that individual differences such as stress and anxiety need to be taken into account. Our later [study of the posterior putamen](../2026-12-paper-putamen-habits/index.html) took a related approach, using natural differences between people instead of trying to force habits through overtraining.
+
+:::

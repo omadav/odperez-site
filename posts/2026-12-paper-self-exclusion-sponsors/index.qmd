@@ -1,0 +1,81 @@
+---
+title: "Who helps gamblers stay excluded? The role of family in Chile's self-exclusion system"
+description: "Paper note on Pérez, Arenas, Sanclemente & Sharman (2026), working paper. In Chile, leaving self-exclusion requires a sponsor's consent; having a close family member as sponsor is associated with much longer exclusions."
+author: "Omar David Pérez"
+date: "2026-12-11"
+categories: [English, Paper notes, Behavioral policy, Gambling]
+lang: en
+---
+
+::: {.lang-switch-banner}
+También disponible en español: [¿Quién ayuda a los jugadores a mantenerse autoexcluidos? El papel de la familia en el sistema chileno](../2026-12-nota-autoexclusion-patrocinadores/index.html)
+:::
+
+::: {.paper-ref}
+**Pérez, O. D., Arenas, J., Sanclemente, M., & Sharman, S. (2026).** Gamblers Against Social Barriers: A Survival Analysis of Chile's Self-Exclusion System. *Working paper, ISCI and Superintendencia de Casinos de Juego*.
+:::
+
+::: {.blog-post-body}
+
+::: {.significance}
+**Why it matters.** Self-exclusion lets people ban themselves from casinos. In most countries, leaving the program is the gambler's own decision; in Chile, it requires the consent of a sponsor nominated by the participant. Using the national registry, we found that people whose sponsor was a close family member stayed excluded roughly twice as long, and that switching to a family sponsor was followed by a lower chance of leaving.
+:::
+
+## The question, in plain words
+
+Self-exclusion programs are a key tool of responsible gambling policy, but many participants leave them early. Chile's system has an unusual feature: to revoke an exclusion, the participant needs the consent of a **sponsor** they nominate at enrollment and may later replace. We asked whether the relationship with that sponsor, and later changes of sponsor, relate to how long people remain excluded.
+
+```{=html}
+<figure class="paper-figure">
+<svg viewBox="0 0 760 192" role="img" aria-label="Schematic of the self-exclusion process and main findings." xmlns="http://www.w3.org/2000/svg" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="nt-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5d636e"/></marker></defs>
+<rect x="2.0" y="2" width="169.5" height="188" rx="6" fill="#ffffff" stroke="#e4e1da"/>
+<text x="16.0" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">ENROLLMENT</text>
+<text x="16.0" y="54" font-size="13" font-weight="600" fill="#1d1f23">The gambler nominates</text>
+<text x="16.0" y="71" font-size="13" font-weight="600" fill="#1d1f23">a sponsor</text>
+<text x="16.0" y="96" font-size="11.5" fill="#5d636e">Revoking the exclusion</text>
+<text x="16.0" y="112" font-size="11.5" fill="#5d636e">requires the sponsor's</text>
+<text x="16.0" y="128" font-size="11.5" fill="#5d636e">consent.</text>
+<line x1="172.5" y1="96.0" x2="192.5" y2="96.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"/>
+<rect x="197.5" y="2" width="169.5" height="188" rx="6" fill="#ffffff" stroke="#e4e1da"/>
+<text x="211.5" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">REGISTRY DATA</text>
+<text x="211.5" y="54" font-size="13" font-weight="600" fill="#1d1f23">3,825 participants,</text>
+<text x="211.5" y="71" font-size="13" font-weight="600" fill="#1d1f23">2019-2025</text>
+<text x="211.5" y="96" font-size="11.5" fill="#5d636e">Survival analysis of the</text>
+<text x="211.5" y="112" font-size="11.5" fill="#5d636e">time to first revocation.</text>
+<line x1="368.0" y1="96.0" x2="388.0" y2="96.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"/>
+<rect x="393.0" y="2" width="169.5" height="188" rx="6" fill="#ffffff" stroke="#1f5f8b"/>
+<text x="407.0" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">FAMILY SPONSOR</text>
+<text x="407.0" y="54" font-size="13" font-weight="600" fill="#1d1f23">Longer exclusions</text>
+<text x="407.0" y="79" font-size="11.5" fill="#5d636e">Median 40.4 months versus</text>
+<text x="407.0" y="95" font-size="11.5" fill="#5d636e">20 to 22 months in the</text>
+<text x="407.0" y="111" font-size="11.5" fill="#5d636e">other groups.</text>
+<line x1="563.5" y1="96.0" x2="583.5" y2="96.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"/>
+<rect x="588.5" y="2" width="169.5" height="188" rx="6" fill="#ffffff" stroke="#e4e1da"/>
+<text x="602.5" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#b4532a">RISK POINTS</text>
+<text x="602.5" y="54" font-size="13" font-weight="600" fill="#1d1f23">Rejections and</text>
+<text x="602.5" y="71" font-size="13" font-weight="600" fill="#1d1f23">waiting periods</text>
+<text x="602.5" y="96" font-size="11.5" fill="#5d636e">Revocation risk rises</text>
+<text x="602.5" y="112" font-size="11.5" fill="#5d636e">after a rejected request</text>
+<text x="602.5" y="128" font-size="11.5" fill="#5d636e">and after waiting periods</text>
+<text x="602.5" y="144" font-size="11.5" fill="#5d636e">end.</text>
+</svg>
+<figcaption>Schematic of the self-exclusion process and main findings.</figcaption>
+</figure>
+```
+
+## What we did
+
+We analyzed records from Chile's self-exclusion registry from 2019 to 2025: 3,825 participants and 1,753 revocations. We modelled the time to first revocation with survival analysis, taking into account the relationship with the first sponsor, the direction of any replacements, previous rejected requests, and the three-month waiting period after a replacement.
+
+## What we found
+
+- Participants whose first sponsor was a **close family member** had a **lower revocation hazard** than those who nominated a partner (hazard ratio 0.67), with a median time to revocation of **40.4 months**, against 20 to 22 months in the other groups.
+- **Replacing a non-family sponsor with a close family member** was followed by a lower hazard (0.59); the reverse change showed no detectable difference.
+- Each **rejected request**, and each replacement once its waiting period had ended, was associated with a **higher hazard**, with many revocations right after that period.
+
+## Why this is important
+
+The sponsor appears to work as a **social commitment device**. The results point to concrete moments when participants may benefit from support, such as after a rejected request or when a waiting period ends, and they inform how self-exclusion systems can be designed. This work is part of a formal collaboration between ISCI and Chile's Superintendencia de Casinos de Juego.
+
+:::

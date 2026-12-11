@@ -6,7 +6,7 @@
   var PAGES = ["index.html", "research.html", "publications.html", "blog.html", "teaching.html", "media.html", "cv.html"];
   var NAV_ES = { "Research": "Investigación", "Publications": "Publicaciones", "Blog": "Blog",
                  "Teaching": "Docencia", "Media": "Medios", "CV": "CV" };
-  var FLAG_ES = '<svg viewBox="0 0 30 20" width="22" height="15" aria-hidden="true"><rect width="30" height="20" fill="#AA151B"/><rect y="5" width="30" height="10" fill="#F1BF00"/></svg>';
+  var FLAG_ES = '<svg viewBox="0 0 30 20" width="22" height="15" aria-hidden="true"><rect width="30" height="10" fill="#fff"/><rect y="10" width="30" height="10" fill="#D52B1E"/><rect width="10" height="10" fill="#0039A6"/><polygon points="5.00,1.90 5.73,3.99 7.95,4.04 6.19,5.39 6.82,7.51 5.00,6.25 3.18,7.51 3.81,5.39 2.05,4.04 4.27,3.99" fill="#fff"/></svg>';
   var FLAG_GB = '<svg viewBox="0 0 60 30" width="22" height="15" aria-hidden="true"><clipPath id="gbS"><path d="M0,0 v30 h60 v-30 z"/></clipPath><clipPath id="gbT"><path d="M30,15 h30 v15 z v15 h-30 z h-30 v-15 z v-15 h30 z"/></clipPath><g clip-path="url(#gbS)"><path d="M0,0 v30 h60 v-30 z" fill="#012169"/><path d="M0,0 L60,30 M60,0 L0,30" stroke="#fff" stroke-width="6"/><path d="M0,0 L60,30 M60,0 L0,30" clip-path="url(#gbT)" stroke="#C8102E" stroke-width="4"/><path d="M30,0 v30 M0,15 h60" stroke="#fff" stroke-width="10"/><path d="M30,0 v30 M0,15 h60" stroke="#C8102E" stroke-width="6"/></g></svg>';
 
   var meta = document.querySelector('meta[name="quarto:offset"]');

@@ -1,0 +1,68 @@
+---
+title: "When two good signals do not add up: attending to one cue at a time"
+description: "Paper note on Pérez, Vogel, Narasiwodeyar & Soto (2022), Learning & Memory. Summation disappears when people sample only the most salient cue, and a formal sub-sampling rule explains it."
+author: "Omar David Pérez"
+date: "2026-12-11"
+categories: [English, Paper notes, Learning theory, Attention]
+lang: en
+---
+
+::: {.lang-switch-banner}
+También disponible en español: [Cuando dos buenas señales no se suman: atender a una clave a la vez](../2026-12-nota-submuestreo-claves/index.html)
+:::
+
+::: {.paper-ref}
+**Pérez, O. D., Vogel, E. H., Narasiwodeyar, S., & Soto, F. A. (2022).** Sub-sampling of cues in associative learning. *Learning & Memory, 29, 160-170*. [doi.org/10.1101/713420](https://doi.org/10.1101/713420)
+:::
+
+::: {.blog-post-body}
+
+::: {.significance}
+**Why it matters.** If two signals each predict an outcome, people usually expect even more when both appear together, an effect called summation. We show that summation can vanish, not because people process the pair as a whole, but because they attend to only the most salient cue on each occasion. We propose a formal sub-sampling rule for situations where stimuli are hard to tell apart.
+:::
+
+## The question, in plain words
+
+Theories of learning disagree on whether we process stimuli as separate elements or as whole configurations. A key test is **summation**: when two cues that each predict an outcome are presented together, an elemental learner expects a larger outcome. In animals, summation appears with dissimilar cues and disappears with similar ones, which has been taken as evidence for configural processing. In humans, however, summation is robust and largely unaffected by similarity.
+
+```{=html}
+<figure class="paper-figure">
+<svg viewBox="0 0 760 160" role="img" aria-label="Schematic of the sub-sampling idea." xmlns="http://www.w3.org/2000/svg" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="nt-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5d636e"/></marker></defs>
+<rect x="2.0" y="2" width="234.7" height="156" rx="6" fill="#ffffff" stroke="#e4e1da"/>
+<text x="16.0" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">SUMMATION</text>
+<text x="16.0" y="54" font-size="13" font-weight="600" fill="#1d1f23">A predicts, B predicts, AB</text>
+<text x="16.0" y="71" font-size="13" font-weight="600" fill="#1d1f23">predicts more</text>
+<text x="16.0" y="96" font-size="11.5" fill="#5d636e">Robust in humans, even with similar</text>
+<text x="16.0" y="112" font-size="11.5" fill="#5d636e">cues.</text>
+<line x1="237.7" y1="80.0" x2="257.7" y2="80.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"/>
+<rect x="262.7" y="2" width="234.7" height="156" rx="6" fill="#ffffff" stroke="#e4e1da"/>
+<text x="276.7" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#b4532a">MANIPULATION</text>
+<text x="276.7" y="54" font-size="13" font-weight="600" fill="#1d1f23">Add similar, partially</text>
+<text x="276.7" y="71" font-size="13" font-weight="600" fill="#1d1f23">reinforced cues</text>
+<text x="276.7" y="96" font-size="11.5" fill="#5d636e">Added to the summands in training</text>
+<text x="276.7" y="112" font-size="11.5" fill="#5d636e">and at test.</text>
+<line x1="498.3" y1="80.0" x2="518.3" y2="80.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"/>
+<rect x="523.3" y="2" width="234.7" height="156" rx="6" fill="#ffffff" stroke="#1f5f8b"/>
+<text x="537.3" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">SUB-SAMPLING</text>
+<text x="537.3" y="54" font-size="13" font-weight="600" fill="#1d1f23">Only the most salient cue is</text>
+<text x="537.3" y="71" font-size="13" font-weight="600" fill="#1d1f23">sampled</text>
+<text x="537.3" y="96" font-size="11.5" fill="#5d636e">Summation disappears without</text>
+<text x="537.3" y="112" font-size="11.5" fill="#5d636e">assuming configural processing.</text>
+</svg>
+<figcaption>Schematic of the sub-sampling idea.</figcaption>
+</figure>
+```
+
+## What we did and found
+
+In three experiments on human predictive learning, we added partially reinforced cues to the cues being summed, both in training and at test.
+
+- Summation was **obliterated**, but only when the partially reinforced cues were **similar** to the reinforced cues (Experiment 1).
+- The effect seemed to depend on participants **sampling only the most salient cue on each trial**, in a sequential visual search (Experiments 2a and 2b).
+
+## Why this is important
+
+Instead of attributing a lack of summation to configural processing, we offer a formal **sub-sampling rule**: when stimuli are hard to parse from each other, learners may sample a subset of them and learn only about what they attended to. This links associative learning to attention and visual search, a theme that runs through our later work on attentional habits.
+
+:::

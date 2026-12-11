@@ -1,0 +1,69 @@
+---
+title: "La similitud no impide que las causas se sumen"
+description: "Nota sobre Pérez, San Martín y Soto (2018), Experimental Psychology. Contra los modelos basados en similitud, la sumación en aprendizaje causal fue fuerte cualquiera fuera la similitud de las claves, pero se redujo cuando se puso en duda la independencia causal de las claves."
+author: "Omar David Pérez"
+date: "2026-12-11"
+categories: [Español, Notas de artículos, Teoría del aprendizaje, Aprendizaje causal]
+lang: es
+---
+
+::: {.lang-switch-banner}
+Also available in English: [Similarity does not stop causes from adding up](../2026-12-paper-summation-similarity/index.html)
+:::
+
+::: {.paper-ref}
+**Pérez, O. D., San Martín, R., & Soto, F. A. (2018).** Exploring the effect of stimulus similarity on the summation effect in causal learning. *Experimental Psychology, 65(4), 183*. [doi.org/10.1027/1618-3169/a000406](https://doi.org/10.1027/1618-3169/a000406)
+:::
+
+::: {.blog-post-body}
+
+::: {.significance}
+**Por qué importa.** Varios modelos de aprendizaje predicen que dos causas deberían sumarse menos cuando se parecen. Con muchas formas de manipular la similitud, encontramos una sumación fuerte de todos modos. Lo que sí redujo la sumación fue cuestionar si las causas actúan de forma independiente, un patrón que explican mejor los enfoques racionales del aprendizaje causal.
+:::
+
+## La pregunta, en simple
+
+Si una luz roja predice un resultado y una luz verde también lo predice, ¿qué deberías esperar cuando ambas están encendidas? Muchas personas esperan un resultado mayor: las dos causas "se suman". Los modelos de aprendizaje basados en similitud predicen que esta sumación debería ser más débil cuando las claves se parecen, porque las claves similares se procesan más como una sola configuración.
+
+```{=html}
+<figure class="paper-figure">
+<svg viewBox="0 0 760 176" role="img" aria-label="Esquema del resultado principal." xmlns="http://www.w3.org/2000/svg" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="nt-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5d636e"/></marker></defs>
+<rect x="2.0" y="2" width="234.7" height="172" rx="6" fill="#ffffff" stroke="#e4e1da"/>
+<text x="16.0" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">ENTRENAMIENTO</text>
+<text x="16.0" y="54" font-size="13" font-weight="600" fill="#1d1f23">Clave A → resultado, clave B →</text>
+<text x="16.0" y="71" font-size="13" font-weight="600" fill="#1d1f23">resultado</text>
+<text x="16.0" y="96" font-size="11.5" fill="#5d636e">Las dos claves predicen el mismo</text>
+<text x="16.0" y="112" font-size="11.5" fill="#5d636e">resultado por separado.</text>
+<line x1="237.7" y1="88.0" x2="257.7" y2="88.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"/>
+<rect x="262.7" y="2" width="234.7" height="172" rx="6" fill="#ffffff" stroke="#e4e1da"/>
+<text x="276.7" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#b4532a">SIMILITUD VARIADA</text>
+<text x="276.7" y="54" font-size="13" font-weight="600" fill="#1d1f23">Forma, posición, color,</text>
+<text x="276.7" y="71" font-size="13" font-weight="600" fill="#1d1f23">configuración, rotación</text>
+<text x="276.7" y="96" font-size="11.5" fill="#5d636e">Los modelos de similitud predicen</text>
+<text x="276.7" y="112" font-size="11.5" fill="#5d636e">menos sumación con claves</text>
+<text x="276.7" y="128" font-size="11.5" fill="#5d636e">similares.</text>
+<line x1="498.3" y1="88.0" x2="518.3" y2="88.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"/>
+<rect x="523.3" y="2" width="234.7" height="172" rx="6" fill="#ffffff" stroke="#1f5f8b"/>
+<text x="537.3" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">RESULTADO</text>
+<text x="537.3" y="54" font-size="13" font-weight="600" fill="#1d1f23">Sumación fuerte de todos modos</text>
+<text x="537.3" y="79" font-size="11.5" fill="#5d636e">Solo las dudas sobre la</text>
+<text x="537.3" y="95" font-size="11.5" fill="#5d636e">independencia de las causas la</text>
+<text x="537.3" y="111" font-size="11.5" fill="#5d636e">redujeron.</text>
+</svg>
+<figcaption>Esquema del resultado principal.</figcaption>
+</figure>
+```
+
+## Qué hicimos y encontramos
+
+Los participantes veían dos claves visuales que por separado predecían un mismo resultado y luego se les preguntaba qué predeciría el compuesto de ambas. Variamos la similitud entre grupos mediante cambios de forma, posición espacial, color, configuración y rotación.
+
+- La sumación fue **similar y fuerte en todas las manipulaciones de similitud**.
+- La sumación **se redujo con manipulaciones que cuestionaban la independencia causal de las claves**, y esa reducción no dependió de la similitud.
+
+## Por qué es importante
+
+Estos resultados son un problema para los modelos de aprendizaje basados en similitud y se ajustan mejor a los enfoques racionales, en que las personas razonan sobre cómo se combinan las causas. También prepararon el terreno para nuestro posterior [trabajo de submuestreo](../2026-12-nota-submuestreo-claves/index.html), que identificó otra vía, basada en la atención, por la que la sumación puede desaparecer.
+
+:::

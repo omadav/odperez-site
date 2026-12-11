@@ -1,0 +1,74 @@
+---
+title: "Why one simple learning rule shaped half a century of science"
+description: "Paper note on Soto, Vogel, Uribe-Bahamonde & Pérez (2023), Neurobiology of Learning and Memory. A review of why the Rescorla-Wagner model became so influential despite its known limitations."
+author: "Omar David Pérez"
+date: "2026-12-11"
+categories: [English, Paper notes, Learning theory, Review]
+lang: en
+---
+
+::: {.lang-switch-banner}
+También disponible en español: [Por qué una regla de aprendizaje simple marcó medio siglo de ciencia](../2026-12-nota-rescorla-wagner/index.html)
+:::
+
+::: {.paper-ref}
+**Soto, F. A., Vogel, E. H., Uribe-Bahamonde, Y. E., & Pérez, O. D. (2023).** Why is the Rescorla-Wagner model so influential? *Neurobiology of Learning and Memory, 204, 107794*. [doi.org/10.1016/j.nlm.2023.107794](https://doi.org/10.1016/j.nlm.2023.107794)
+:::
+
+::: {.blog-post-body}
+
+::: {.significance}
+**Why it matters.** The Rescorla-Wagner model, published in 1972, still underpins research on learning in psychology, neuroscience and artificial intelligence, even though it is computationally close to its predecessors and its shortcomings are well known. We argue that its influence comes from the search for general-process theories of learning, which produced a model that could be applied to a remarkable range of problems.
+:::
+
+## The model, in plain words
+
+The Rescorla-Wagner model says that we learn from **surprise**. On each occasion, we compare what we expected with what actually happened. The difference, called the **prediction error**, drives learning: if the outcome was better or worse than expected, our expectation is adjusted in that direction, and when several cues are present they share the same error. When nothing surprising happens, nothing new is learned.
+
+```{=html}
+<figure class="paper-figure">
+<svg viewBox="0 0 760 192" role="img" aria-label="The core idea of the model and its reach." xmlns="http://www.w3.org/2000/svg" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="nt-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5d636e"/></marker></defs>
+<rect x="2.0" y="2" width="169.5" height="188" rx="6" fill="#ffffff" stroke="#e4e1da"/>
+<text x="16.0" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">EXPECTATION</text>
+<text x="16.0" y="54" font-size="13" font-weight="600" fill="#1d1f23">What I predicted</text>
+<text x="16.0" y="79" font-size="11.5" fill="#5d636e">Based on the cues</text>
+<text x="16.0" y="95" font-size="11.5" fill="#5d636e">present.</text>
+<line x1="172.5" y1="96.0" x2="192.5" y2="96.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"/>
+<rect x="197.5" y="2" width="169.5" height="188" rx="6" fill="#ffffff" stroke="#e4e1da"/>
+<text x="211.5" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">OUTCOME</text>
+<text x="211.5" y="54" font-size="13" font-weight="600" fill="#1d1f23">What actually</text>
+<text x="211.5" y="71" font-size="13" font-weight="600" fill="#1d1f23">happened</text>
+<text x="211.5" y="96" font-size="11.5" fill="#5d636e">Better, worse or as</text>
+<text x="211.5" y="112" font-size="11.5" fill="#5d636e">expected.</text>
+<line x1="368.0" y1="96.0" x2="388.0" y2="96.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"/>
+<rect x="393.0" y="2" width="169.5" height="188" rx="6" fill="#ffffff" stroke="#e4e1da"/>
+<text x="407.0" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#b4532a">PREDICTION ERROR</text>
+<text x="407.0" y="54" font-size="13" font-weight="600" fill="#1d1f23">Surprise drives</text>
+<text x="407.0" y="71" font-size="13" font-weight="600" fill="#1d1f23">learning</text>
+<text x="407.0" y="96" font-size="11.5" fill="#5d636e">Expectations move in</text>
+<text x="407.0" y="112" font-size="11.5" fill="#5d636e">proportion to the error,</text>
+<text x="407.0" y="128" font-size="11.5" fill="#5d636e">shared among the cues</text>
+<text x="407.0" y="144" font-size="11.5" fill="#5d636e">present.</text>
+<line x1="563.5" y1="96.0" x2="583.5" y2="96.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"/>
+<rect x="588.5" y="2" width="169.5" height="188" rx="6" fill="#ffffff" stroke="#1f5f8b"/>
+<text x="602.5" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">REACH</text>
+<text x="602.5" y="54" font-size="13" font-weight="600" fill="#1d1f23">Psychology,</text>
+<text x="602.5" y="71" font-size="13" font-weight="600" fill="#1d1f23">neuroscience, AI</text>
+<text x="602.5" y="96" font-size="11.5" fill="#5d636e">Dopamine signals,</text>
+<text x="602.5" y="112" font-size="11.5" fill="#5d636e">reinforcement learning,</text>
+<text x="602.5" y="128" font-size="11.5" fill="#5d636e">computational psychiatry.</text>
+</svg>
+<figcaption>The core idea of the model and its reach.</figcaption>
+</figure>
+```
+
+## What the review argues
+
+We discuss the theoretical and empirical background of the model, its connections with later developments across Marr's levels of analysis (from what a learner is trying to compute, to the algorithm it uses, to how this might be implemented in the brain), and the broad variety of research it has guided. Our central argument is that the model's influence does not come from its novelty or its accuracy, but from learning researchers' constant search for **general-process theories**: simple principles meant to apply across species, tasks and stimuli.
+
+## Why this is important
+
+Prediction errors are now central to the study of dopamine, to reinforcement learning in machines, and to computational psychiatry. Understanding why a simple model travelled so far helps explain what makes a scientific theory useful: not that it is right about everything, but that it is precise, general and easy to build upon. The same prediction-error rule is the engine of the habit system in our [theory of actions and habits](../2026-12-paper-theory-actions-habits/index.html).
+
+:::

@@ -6,11 +6,9 @@ The other Spanish pages (es/index.qmd, es/research.qmd, ...) are written by hand
 """
 import re
 
-NOTES = {  # English note -> Spanish note
-    'posts/2026-12-paper-putamen-habits/index.html': '../posts/2026-12-nota-putamen-habitos/index.html',
-    'posts/2026-12-paper-value-control-of-punishment/index.html': '../posts/2026-12-nota-control-por-valor-del-castigo/index.html',
-    'posts/2026-12-paper-theory-actions-habits/index.html': '../posts/2026-12-nota-teoria-acciones-habitos/index.html',
-}
+import json, os
+# English note -> Spanish note, maintained by tools/notes.py
+NOTES = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'notes_index.json')))
 
 def sub_all(s, pairs):
     for a, b in pairs:

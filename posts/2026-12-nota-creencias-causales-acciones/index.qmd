@@ -1,0 +1,67 @@
+---
+title: "Lo que creemos sobre nuestras acciones y lo que hacemos puede separarse"
+description: "Nota sobre Pérez y Soto (2020), Quarterly Journal of Experimental Psychology. Las personas respondían más en programas de razón que de intervalo, pero juzgaban ambos como igualmente efectivos."
+author: "Omar David Pérez"
+date: "2026-12-11"
+categories: [Español, Notas de artículos, Acciones y hábitos, Aprendizaje causal]
+lang: es
+---
+
+::: {.lang-switch-banner}
+Also available in English: [What we believe about our actions and what we do can come apart](../2026-12-paper-causal-beliefs-actions/index.html)
+:::
+
+::: {.paper-ref}
+**Pérez, O. D., & Soto, F. A. (2020).** Evidence for a dissociation between causal beliefs and instrumental actions. *Quarterly Journal of Experimental Psychology, 73(4), 495-503*. [doi.org/10.1177/1747021819899808](https://doi.org/10.1177/1747021819899808)
+:::
+
+::: {.blog-post-body}
+
+::: {.significance}
+**Por qué importa.** Es natural suponer que actuamos más cuando creemos que nuestras acciones son más efectivas. Encontramos que, en entrenamiento operante libre, las personas respondían más en un tipo de programa que en otro mientras evaluaban igual la efectividad causal de sus acciones. El desempeño y las creencias causales no necesariamente provienen del mismo proceso psicológico.
+:::
+
+## La pregunta, en simple
+
+Estudios previos en humanos encontraron que cuánto realizan las personas una acción y cuán efectiva creen que es tienden a ir juntos, ambos siguiendo la probabilidad de que la acción lleve a una recompensa. Sin embargo, los estudios en animales muestran que el desempeño difiere entre programas de razón y de intervalo aun cuando la probabilidad de recompensa está igualada. Nos preguntamos si las creencias seguirían al desempeño en esa situación.
+
+```{=html}
+<figure class="paper-figure">
+<svg viewBox="0 0 760 160" role="img" aria-label="Esquema del resultado principal." xmlns="http://www.w3.org/2000/svg" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="nt-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5d636e"/></marker></defs>
+<rect x="2.0" y="2" width="234.7" height="156" rx="6" fill="#ffffff" stroke="#e4e1da"/>
+<text x="16.0" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">ENTRENAMIENTO</text>
+<text x="16.0" y="54" font-size="13" font-weight="600" fill="#1d1f23">Programas de razón vs.</text>
+<text x="16.0" y="71" font-size="13" font-weight="600" fill="#1d1f23">intervalo</text>
+<text x="16.0" y="96" font-size="11.5" fill="#5d636e">La probabilidad de recompensa por</text>
+<text x="16.0" y="112" font-size="11.5" fill="#5d636e">respuesta está igualada.</text>
+<line x1="237.7" y1="80.0" x2="257.7" y2="80.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"/>
+<rect x="262.7" y="2" width="234.7" height="156" rx="6" fill="#ffffff" stroke="#e4e1da"/>
+<text x="276.7" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#b4532a">CONDUCTA</text>
+<text x="276.7" y="54" font-size="13" font-weight="600" fill="#1d1f23">Más respuesta en razón</text>
+<text x="276.7" y="79" font-size="11.5" fill="#5d636e">El desempeño difiere claramente</text>
+<text x="276.7" y="95" font-size="11.5" fill="#5d636e">entre programas.</text>
+<line x1="498.3" y1="80.0" x2="518.3" y2="80.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"/>
+<rect x="523.3" y="2" width="234.7" height="156" rx="6" fill="#ffffff" stroke="#1f5f8b"/>
+<text x="537.3" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">CREENCIAS</text>
+<text x="537.3" y="54" font-size="13" font-weight="600" fill="#1d1f23">Misma efectividad percibida</text>
+<text x="537.3" y="79" font-size="11.5" fill="#5d636e">Los juicios causales no siguen la</text>
+<text x="537.3" y="95" font-size="11.5" fill="#5d636e">diferencia de desempeño.</text>
+</svg>
+<figcaption>Esquema del resultado principal.</figcaption>
+</figure>
+```
+
+## Qué hicimos y encontramos
+
+En dos experimentos, los participantes respondían libremente bajo programas de razón y de intervalo con probabilidades de recompensa igualadas, y además evaluaban cuán efectiva era su acción para producir la recompensa.
+
+- El desempeño fue **mayor con entrenamiento de razón que de intervalo**.
+- Las creencias causales fueron **similares en ambas condiciones**, pese a la diferencia en desempeño.
+- Cuando se aumentaron las probabilidades de recompensa en el Experimento 2, **las creencias subieron pero el desempeño bajó**.
+
+## Por qué es importante
+
+Si las creencias y las acciones pueden moverse en direcciones opuestas, preguntarle a las personas qué creen que logran sus acciones no es una ventana confiable a lo que controla su conducta. Esta disociación es consistente con la idea de que el desempeño operante libre depende de la correlación entre tasas de respuesta y de recompensa, que las personas pueden no representar explícitamente, y es relevante para cualquier intervención que busque cambiar la conducta cambiando creencias.
+
+:::

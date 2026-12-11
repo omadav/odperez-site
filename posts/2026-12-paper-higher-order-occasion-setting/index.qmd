@@ -1,0 +1,63 @@
+---
+title: "Learning which signals tell you when other signals matter"
+description: "Paper note on Zbozinek, Pérez, Wise, Fanselow & Mobbs (2022), PLOS Computational Biology. People can learn second-order occasion setting, and a new computational model treats ambiguity as the trigger for this higher-order learning."
+author: "Omar David Pérez"
+date: "2026-12-11"
+categories: [English, Paper notes, Pavlovian learning, Computational modeling]
+lang: en
+---
+
+::: {.lang-switch-banner}
+También disponible en español: [Aprender qué señales indican cuándo importan otras señales](../2026-12-nota-ocasion-segundo-orden/index.html)
+:::
+
+::: {.paper-ref}
+**Zbozinek, T. D., Pérez, O. D., Wise, T., Fanselow, M., & Mobbs, D. (2022).** Ambiguity Drives Higher-Order Pavlovian Learning. *PLOS Computational Biology*. [doi.org/10.31234/osf.io/t2x8r](https://doi.org/10.31234/osf.io/t2x8r)
+:::
+
+::: {.blog-post-body}
+
+::: {.significance}
+**Why it matters.** In real life, whether a cue predicts something often depends on the situation, and sometimes even the situational cues are ambiguous. In two preregistered studies, we show that people can learn these layered, second-order relationships, and we developed the first computational model that predicts direct associations, first-order and second-order occasion setting, with stimulus ambiguity as the mechanism that engages higher-order learning.
+:::
+
+## The question, in plain words
+
+An **occasion setter** is a stimulus that tells you whether another stimulus will be followed by an outcome. A barking dog may be a warning on a dark street and harmless in a park: the setting disambiguates the bark. But what happens when the occasion setter itself is ambiguous, and only sometimes signals whether another stimulus will be reinforced? Very little was known about how people learn in that situation.
+
+```{=html}
+<figure class="paper-figure">
+<svg viewBox="0 0 760 160" role="img" aria-label="Levels of Pavlovian learning." xmlns="http://www.w3.org/2000/svg" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="nt-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5d636e"/></marker></defs>
+<rect x="2.0" y="2" width="234.7" height="156" rx="6" fill="#ffffff" stroke="#e4e1da"/>
+<text x="16.0" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">DIRECT ASSOCIATION</text>
+<text x="16.0" y="54" font-size="13" font-weight="600" fill="#1d1f23">Cue → outcome</text>
+<text x="16.0" y="79" font-size="11.5" fill="#5d636e">A cue simply predicts the outcome.</text>
+<line x1="237.7" y1="80.0" x2="257.7" y2="80.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"/>
+<rect x="262.7" y="2" width="234.7" height="156" rx="6" fill="#ffffff" stroke="#e4e1da"/>
+<text x="276.7" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">1ST-ORDER OCCASION SETTING</text>
+<text x="276.7" y="54" font-size="13" font-weight="600" fill="#1d1f23">Context says whether the cue</text>
+<text x="276.7" y="71" font-size="13" font-weight="600" fill="#1d1f23">counts</text>
+<text x="276.7" y="96" font-size="11.5" fill="#5d636e">A setter disambiguates an ambiguous</text>
+<text x="276.7" y="112" font-size="11.5" fill="#5d636e">cue.</text>
+<line x1="498.3" y1="80.0" x2="518.3" y2="80.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"/>
+<rect x="523.3" y="2" width="234.7" height="156" rx="6" fill="#ffffff" stroke="#1f5f8b"/>
+<text x="537.3" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">2ND-ORDER OCCASION SETTING</text>
+<text x="537.3" y="54" font-size="13" font-weight="600" fill="#1d1f23">Another setter says whether</text>
+<text x="537.3" y="71" font-size="13" font-weight="600" fill="#1d1f23">the setter counts</text>
+<text x="537.3" y="96" font-size="11.5" fill="#5d636e">Learned when the first-order setter</text>
+<text x="537.3" y="112" font-size="11.5" fill="#5d636e">is itself ambiguous.</text>
+</svg>
+<figcaption>Levels of Pavlovian learning.</figcaption>
+</figure>
+```
+
+## What we did and found
+
+In two preregistered studies with humans, we tested higher-order Pavlovian occasion setting and fitted a new computational model that covers direct associations, first-order occasion setting and second-order occasion setting. Both the behavior and the modeling indicated that **second-order occasion setting was learned**: occasion-setting properties transferred when expected and failed to transfer when expected, and the second-order model fit better than the alternatives.
+
+## Why this is important
+
+This is a controlled look at some of the most complex forms of associative learning. Because Pavlovian learning is involved in conditions such as anxiety disorders and substance use, understanding how people learn when and where cues matter could eventually inform treatments, for example by explaining why fear learned in one context comes back in another.
+
+:::

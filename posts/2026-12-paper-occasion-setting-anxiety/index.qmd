@@ -1,0 +1,67 @@
+---
+title: "Context, fear and reward: occasion setting in anxiety and depression"
+description: "Paper note on Zbozinek, Wise, Pérez, Qi, Fanselow & Mobbs (2021), Behaviour Research and Therapy. People learn occasion setting for both shocks and money, and trait anxiety and depression shape what they expect."
+author: "Omar David Pérez"
+date: "2026-12-11"
+categories: [English, Paper notes, Pavlovian learning, Mental health]
+lang: en
+---
+
+::: {.lang-switch-banner}
+También disponible en español: [Contexto, miedo y recompensa: el establecimiento de la ocasión en la ansiedad y la depresión](../2026-12-nota-ocasion-ansiedad/index.html)
+:::
+
+::: {.paper-ref}
+**Zbozinek, T. D., Wise, T., Pérez, O. D., Qi, S., Fanselow, M. S., & Mobbs, D. (2021).** Pavlovian occasion setting in human fear and appetitive conditioning: Effects of trait anxiety and trait depression. *Behaviour Research and Therapy, 147, 103986*. [doi.org/10.1016/j.brat.2021.103986](https://doi.org/10.1016/j.brat.2021.103986)
+:::
+
+::: {.blog-post-body}
+
+::: {.significance}
+**Why it matters.** Whether a cue signals danger or reward often depends on other cues around it. We show that people learn these hierarchical relations for both electric shocks and monetary rewards, and that traits linked to anxiety and depression change how they respond: more fear of occasion-setting compounds in anxious individuals, and lower reward expectations in depressed ones.
+:::
+
+## The question, in plain words
+
+Contexts and discrete stimuli can control whether another stimulus predicts an outcome; this is called **occasion setting**. It is central to how we learn that the same signal can mean different things in different situations. We asked whether people learn occasion setting in both fear (shock) and appetitive (money) conditioning, and whether trait anxiety and trait depression affect it.
+
+```{=html}
+<figure class="paper-figure">
+<svg viewBox="0 0 760 176" role="img" aria-label="Schematic of the design and findings." xmlns="http://www.w3.org/2000/svg" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="nt-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5d636e"/></marker></defs>
+<rect x="2.0" y="2" width="234.7" height="172" rx="6" fill="#ffffff" stroke="#e4e1da"/>
+<text x="16.0" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#b4532a">FEAR CONDITIONING</text>
+<text x="16.0" y="54" font-size="13" font-weight="600" fill="#1d1f23">Cues predict an electric shock</text>
+<text x="16.0" y="79" font-size="11.5" fill="#5d636e">Feature-positive and feature-</text>
+<text x="16.0" y="95" font-size="11.5" fill="#5d636e">negative discriminations.</text>
+<line x1="237.7" y1="88.0" x2="257.7" y2="88.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"/>
+<rect x="262.7" y="2" width="234.7" height="172" rx="6" fill="#ffffff" stroke="#e4e1da"/>
+<text x="276.7" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">APPETITIVE CONDITIONING</text>
+<text x="276.7" y="54" font-size="13" font-weight="600" fill="#1d1f23">Cues predict a monetary reward</text>
+<text x="276.7" y="79" font-size="11.5" fill="#5d636e">The same logic with money instead</text>
+<text x="276.7" y="95" font-size="11.5" fill="#5d636e">of shock.</text>
+<line x1="498.3" y1="88.0" x2="518.3" y2="88.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"/>
+<rect x="523.3" y="2" width="234.7" height="172" rx="6" fill="#ffffff" stroke="#1f5f8b"/>
+<text x="537.3" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">TRAITS</text>
+<text x="537.3" y="54" font-size="13" font-weight="600" fill="#1d1f23">Anxiety and depression shape</text>
+<text x="537.3" y="71" font-size="13" font-weight="600" fill="#1d1f23">expectations</text>
+<text x="537.3" y="96" font-size="11.5" fill="#5d636e">More fear of compounds with</text>
+<text x="537.3" y="112" font-size="11.5" fill="#5d636e">anxiety; lower reward expectations</text>
+<text x="537.3" y="128" font-size="11.5" fill="#5d636e">with depression.</text>
+</svg>
+<figcaption>Schematic of the design and findings.</figcaption>
+</figure>
+```
+
+## What we found
+
+- Participants **learned which stimuli predicted the shock and the monetary reward**.
+- The stimuli trained as occasion setters had **little to no effect on simple cues** on their own, the signature of genuine occasion setting.
+- In fear conditioning, **trait anxiety was associated with more fear** of occasion setter and conditional stimulus compounds.
+- In appetitive conditioning, **trait depression was associated with lower reward expectations** for the negative occasion-setting compound, and with transfer of the negative occasion setter to a simple reinforced cue.
+
+## Why this is important
+
+These results suggest that clinically anxious people may show enhanced fear of situations defined by combinations of cues, and that clinically depressed people may expect less reward when a negative occasion setter is involved. Mapping these differences in learning is a step towards understanding, and eventually treating, how anxiety and depression distort expectations.
+
+:::

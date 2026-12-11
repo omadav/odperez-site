@@ -1,0 +1,66 @@
+---
+title: "What we believe about our actions and what we do can come apart"
+description: "Paper note on Pérez & Soto (2020), Quarterly Journal of Experimental Psychology. People responded more on ratio than interval schedules, yet judged both as equally effective."
+author: "Omar David Pérez"
+date: "2026-12-11"
+categories: [English, Paper notes, Actions & Habits, Causal learning]
+lang: en
+---
+
+::: {.lang-switch-banner}
+También disponible en español: [Lo que creemos sobre nuestras acciones y lo que hacemos puede separarse](../2026-12-nota-creencias-causales-acciones/index.html)
+:::
+
+::: {.paper-ref}
+**Pérez, O. D., & Soto, F. A. (2020).** Evidence for a dissociation between causal beliefs and instrumental actions. *Quarterly Journal of Experimental Psychology, 73(4), 495-503*. [doi.org/10.1177/1747021819899808](https://doi.org/10.1177/1747021819899808)
+:::
+
+::: {.blog-post-body}
+
+::: {.significance}
+**Why it matters.** It is natural to assume that we act more when we believe our actions are more effective. We found that, under free-operant training, people responded more on one type of schedule than another while rating the causal effectiveness of their actions as the same. Performance and causal beliefs need not come from the same psychological process.
+:::
+
+## The question, in plain words
+
+Earlier human studies found that how much people perform an action and how effective they believe it is tend to go together, both following the probability that the action leads to a reward. Animal studies, however, show that performance differs between ratio and interval schedules even when reward probability is matched. We asked whether beliefs would follow performance in that situation.
+
+```{=html}
+<figure class="paper-figure">
+<svg viewBox="0 0 760 143" role="img" aria-label="Schematic of the main result." xmlns="http://www.w3.org/2000/svg" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="nt-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5d636e"/></marker></defs>
+<rect x="2.0" y="2" width="234.7" height="139" rx="6" fill="#ffffff" stroke="#e4e1da"/>
+<text x="16.0" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">TRAINING</text>
+<text x="16.0" y="54" font-size="13" font-weight="600" fill="#1d1f23">Ratio vs. interval schedules</text>
+<text x="16.0" y="79" font-size="11.5" fill="#5d636e">Reward probability per response is</text>
+<text x="16.0" y="95" font-size="11.5" fill="#5d636e">matched between the two.</text>
+<line x1="237.7" y1="71.5" x2="257.7" y2="71.5" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"/>
+<rect x="262.7" y="2" width="234.7" height="139" rx="6" fill="#ffffff" stroke="#e4e1da"/>
+<text x="276.7" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#b4532a">BEHAVIOR</text>
+<text x="276.7" y="54" font-size="13" font-weight="600" fill="#1d1f23">More responding on ratio</text>
+<text x="276.7" y="79" font-size="11.5" fill="#5d636e">Performance clearly differs between</text>
+<text x="276.7" y="95" font-size="11.5" fill="#5d636e">schedules.</text>
+<line x1="498.3" y1="71.5" x2="518.3" y2="71.5" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"/>
+<rect x="523.3" y="2" width="234.7" height="139" rx="6" fill="#ffffff" stroke="#1f5f8b"/>
+<text x="537.3" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">BELIEFS</text>
+<text x="537.3" y="54" font-size="13" font-weight="600" fill="#1d1f23">Same judged effectiveness</text>
+<text x="537.3" y="79" font-size="11.5" fill="#5d636e">Causal ratings do not follow the</text>
+<text x="537.3" y="95" font-size="11.5" fill="#5d636e">difference in performance.</text>
+</svg>
+<figcaption>Schematic of the main result.</figcaption>
+</figure>
+```
+
+## What we did and found
+
+In two experiments, participants responded freely under ratio and interval schedules with matched reward probabilities, and also rated how effective their action was in producing the reward.
+
+- Performance was **higher under ratio than interval** training.
+- Causal beliefs were **similar in both conditions**, despite the difference in performance.
+- When reward probabilities were raised in Experiment 2, **beliefs went up but performance went down**.
+
+## Why this is important
+
+If beliefs and actions can move in opposite directions, asking people what they think their actions achieve is not a reliable window into what controls their behavior. This dissociation is consistent with the idea that free-operant performance is driven by the correlation between response and reward rates, which people may not explicitly represent, and it matters for any intervention that relies on changing beliefs in order to change behavior.
+
+:::

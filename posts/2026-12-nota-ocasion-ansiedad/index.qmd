@@ -1,0 +1,69 @@
+---
+title: "Contexto, miedo y recompensa: el establecimiento de la ocasión en la ansiedad y la depresión"
+description: "Nota sobre Zbozinek, Wise, Pérez, Qi, Fanselow y Mobbs (2021), Behaviour Research and Therapy. Las personas aprenden el establecimiento de la ocasión tanto con shocks como con dinero, y los rasgos de ansiedad y depresión moldean lo que esperan."
+author: "Omar David Pérez"
+date: "2026-12-11"
+categories: [Español, Notas de artículos, Aprendizaje pavloviano, Salud mental]
+lang: es
+---
+
+::: {.lang-switch-banner}
+Also available in English: [Context, fear and reward: occasion setting in anxiety and depression](../2026-12-paper-occasion-setting-anxiety/index.html)
+:::
+
+::: {.paper-ref}
+**Zbozinek, T. D., Wise, T., Pérez, O. D., Qi, S., Fanselow, M. S., & Mobbs, D. (2021).** Pavlovian occasion setting in human fear and appetitive conditioning: Effects of trait anxiety and trait depression. *Behaviour Research and Therapy, 147, 103986*. [doi.org/10.1016/j.brat.2021.103986](https://doi.org/10.1016/j.brat.2021.103986)
+:::
+
+::: {.blog-post-body}
+
+::: {.significance}
+**Por qué importa.** Que una clave señale peligro o recompensa suele depender de otras claves a su alrededor. Mostramos que las personas aprenden estas relaciones jerárquicas tanto para shocks eléctricos como para recompensas monetarias, y que los rasgos asociados a la ansiedad y la depresión cambian su respuesta: más miedo ante compuestos de establecimiento de la ocasión en personas ansiosas, y menores expectativas de recompensa en personas deprimidas.
+:::
+
+## La pregunta, en simple
+
+Los contextos y los estímulos discretos pueden controlar si otro estímulo predice un resultado; a esto se le llama **establecimiento de la ocasión**. Es central para aprender que una misma señal puede significar cosas distintas en situaciones distintas. Nos preguntamos si las personas aprenden el establecimiento de la ocasión tanto en el condicionamiento de miedo (shock) como en el apetitivo (dinero), y si los rasgos de ansiedad y depresión lo afectan.
+
+```{=html}
+<figure class="paper-figure">
+<svg viewBox="0 0 760 176" role="img" aria-label="Esquema del diseño y los hallazgos." xmlns="http://www.w3.org/2000/svg" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="nt-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5d636e"/></marker></defs>
+<rect x="2.0" y="2" width="234.7" height="172" rx="6" fill="#ffffff" stroke="#e4e1da"/>
+<text x="16.0" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#b4532a">CONDICIONAMIENTO DE MIEDO</text>
+<text x="16.0" y="54" font-size="13" font-weight="600" fill="#1d1f23">Las claves predicen un shock</text>
+<text x="16.0" y="71" font-size="13" font-weight="600" fill="#1d1f23">eléctrico</text>
+<text x="16.0" y="96" font-size="11.5" fill="#5d636e">Discriminaciones de rasgo positivo</text>
+<text x="16.0" y="112" font-size="11.5" fill="#5d636e">y negativo.</text>
+<line x1="237.7" y1="88.0" x2="257.7" y2="88.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"/>
+<rect x="262.7" y="2" width="234.7" height="172" rx="6" fill="#ffffff" stroke="#e4e1da"/>
+<text x="276.7" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">CONDICIONAMIENTO APETITIVO</text>
+<text x="276.7" y="54" font-size="13" font-weight="600" fill="#1d1f23">Las claves predicen una</text>
+<text x="276.7" y="71" font-size="13" font-weight="600" fill="#1d1f23">recompensa monetaria</text>
+<text x="276.7" y="96" font-size="11.5" fill="#5d636e">La misma lógica con dinero en vez</text>
+<text x="276.7" y="112" font-size="11.5" fill="#5d636e">de shock.</text>
+<line x1="498.3" y1="88.0" x2="518.3" y2="88.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"/>
+<rect x="523.3" y="2" width="234.7" height="172" rx="6" fill="#ffffff" stroke="#1f5f8b"/>
+<text x="537.3" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">RASGOS</text>
+<text x="537.3" y="54" font-size="13" font-weight="600" fill="#1d1f23">La ansiedad y la depresión</text>
+<text x="537.3" y="71" font-size="13" font-weight="600" fill="#1d1f23">moldean las expectativas</text>
+<text x="537.3" y="96" font-size="11.5" fill="#5d636e">Más miedo ante compuestos con</text>
+<text x="537.3" y="112" font-size="11.5" fill="#5d636e">ansiedad; menores expectativas de</text>
+<text x="537.3" y="128" font-size="11.5" fill="#5d636e">recompensa con depresión.</text>
+</svg>
+<figcaption>Esquema del diseño y los hallazgos.</figcaption>
+</figure>
+```
+
+## Qué encontramos
+
+- Los participantes **aprendieron qué estímulos predecían el shock y la recompensa monetaria**.
+- Los estímulos entrenados como establecedores de la ocasión tuvieron **poco o ningún efecto sobre claves simples** por sí solas, el sello de un verdadero establecimiento de la ocasión.
+- En el condicionamiento de miedo, **la ansiedad rasgo se asoció a más miedo** ante compuestos de establecedor y estímulo condicionado.
+- En el condicionamiento apetitivo, **la depresión rasgo se asoció a menores expectativas de recompensa** para el compuesto de establecimiento negativo, y a la transferencia del establecedor negativo a una clave simple reforzada.
+
+## Por qué es importante
+
+Estos resultados sugieren que las personas con ansiedad clínica podrían mostrar un miedo aumentado ante situaciones definidas por combinaciones de claves, y que las personas con depresión clínica podrían esperar menos recompensa cuando hay un establecedor negativo involucrado. Mapear estas diferencias de aprendizaje es un paso para entender, y eventualmente tratar, cómo la ansiedad y la depresión distorsionan las expectativas.
+
+:::

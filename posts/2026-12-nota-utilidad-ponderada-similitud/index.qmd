@@ -1,0 +1,70 @@
+---
+title: "Por qué agregar una opción cambia lo que preferimos: una lección del aprendizaje animal"
+description: "Nota sobre Pérez (2026), Zenodo. El modelo de Utilidad Ponderada por Similitud lleva la generalización de estímulos a la teoría de utilidad aleatoria y explica los efectos de atracción, compromiso y similitud, además de nuevas predicciones."
+author: "Omar David Pérez"
+date: "2026-12-11"
+categories: [Español, Notas de artículos, Modelos de elección, Teoría]
+lang: es
+---
+
+::: {.lang-switch-banner}
+Also available in English: [Why adding an option changes what we prefer: a lesson from animal learning](../2026-12-paper-similarity-weighted-utility/index.html)
+:::
+
+::: {.paper-ref}
+**Pérez, O. D. (2026).** Context Effects from Stimulus Generalization: A Similarity-Weighted Random Utility Model. *Zenodo*. [doi.org/10.5281/zenodo.20705721](https://doi.org/10.5281/zenodo.20705721)
+:::
+
+::: {.blog-post-body}
+
+::: {.significance}
+**Por qué importa.** Agregar o quitar una opción puede cambiar cuál de las opciones restantes prefieren las personas, algo que a los modelos económicos de elección estándar les cuesta explicar. Este artículo toma prestada la **generalización de estímulos** del aprendizaje animal: el valor se esparce entre opciones similares, y las opciones muy similares además compiten. Dentro del conocido marco logit, el modelo reproduce los efectos de contexto clásicos y hace predicciones nuevas y comprobables.
+:::
+
+## El problema, en simple
+
+Supón que eliges entre dos celulares, A y B. Aparece un tercero claramente peor que A pero parecido a él, y de pronto A se ve más atractivo (el efecto de **atracción**). O una opción intermedia hace más popular el "punto medio" (el efecto de **compromiso**). O una opción nueva parecida a A le quita elecciones sobre todo a A (el efecto de **similitud**). Estos **efectos de contexto** muestran que las preferencias no son fijas: dependen del conjunto de opciones disponibles.
+
+```{=html}
+<figure class="paper-figure">
+<svg viewBox="0 0 760 160" role="img" aria-label="Los dos procesos del modelo de Utilidad Ponderada por Similitud." xmlns="http://www.w3.org/2000/svg" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="nt-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5d636e"/></marker></defs>
+<rect x="2.0" y="2" width="234.7" height="156" rx="6" fill="#ffffff" stroke="#e4e1da"/>
+<text x="16.0" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">GENERALIZACIÓN</text>
+<text x="16.0" y="54" font-size="13" font-weight="600" fill="#1d1f23">El valor se esparce a opciones</text>
+<text x="16.0" y="71" font-size="13" font-weight="600" fill="#1d1f23">similares</text>
+<text x="16.0" y="96" font-size="11.5" fill="#5d636e">Como en la generalización de</text>
+<text x="16.0" y="112" font-size="11.5" fill="#5d636e">estímulos del aprendizaje animal.</text>
+<line x1="237.7" y1="80.0" x2="257.7" y2="80.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"/>
+<rect x="262.7" y="2" width="234.7" height="156" rx="6" fill="#ffffff" stroke="#e4e1da"/>
+<text x="276.7" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#b4532a">COMPETENCIA</text>
+<text x="276.7" y="54" font-size="13" font-weight="600" fill="#1d1f23">Las opciones muy similares</text>
+<text x="276.7" y="71" font-size="13" font-weight="600" fill="#1d1f23">compiten</text>
+<text x="276.7" y="96" font-size="11.5" fill="#5d636e">Las opciones vecinas se quitan</text>
+<text x="276.7" y="112" font-size="11.5" fill="#5d636e">valor entre sí.</text>
+<line x1="498.3" y1="80.0" x2="518.3" y2="80.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"/>
+<rect x="523.3" y="2" width="234.7" height="156" rx="6" fill="#ffffff" stroke="#1f5f8b"/>
+<text x="537.3" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">ELECCIÓN LOGIT</text>
+<text x="537.3" y="54" font-size="13" font-weight="600" fill="#1d1f23">Surgen los efectos de contexto</text>
+<text x="537.3" y="79" font-size="11.5" fill="#5d636e">Atracción, compromiso, similitud y</text>
+<text x="537.3" y="95" font-size="11.5" fill="#5d636e">nuevas predicciones.</text>
+</svg>
+<figcaption>Los dos procesos del modelo de Utilidad Ponderada por Similitud.</figcaption>
+</figure>
+```
+
+## El modelo
+
+El modelo de **Utilidad Ponderada por Similitud (SWU)** combina dos procesos que afectan la utilidad sistemática de cada opción. **El valor se esparce** entre opciones similares, como en la generalización de estímulos del aprendizaje animal; y **las opciones muy similares compiten** entre sí. Luego la elección sigue la regla logit habitual de la teoría de utilidad aleatoria.
+
+## Qué explica y qué predice
+
+- Produce los efectos de **atracción, compromiso y similitud**.
+- El mismo planteamiento da cuenta de los **efectos de la posición del señuelo**, de un aumento en la preferencia por un objetivo cuando se presenta una opción **superior pero no disponible**, y del **contraste de fondo** cuando opciones anteriores siguen en la memoria.
+- Predicciones nuevas: **mejorar todas las opciones en la misma cantidad puede revertir una preferencia de compromiso** sin cambiar las similitudes ni las elecciones binarias; y una opción negativa no disponible puede **desplazar el máximo de preferencia lejos de sí misma**.
+
+## Por qué es importante
+
+Los efectos de contexto suelen explicarse con modelos ad hoc, fuera del marco de utilidad aleatoria que se usa en economía y transporte. SWU muestra que pueden surgir de dos procesos de aprendizaje bien conocidos dentro de ese marco, conectando la psicología animal y cognitiva con los modelos económicos de elección, y ofreciendo predicciones que se pueden poner a prueba en experimentos de elección.
+
+:::

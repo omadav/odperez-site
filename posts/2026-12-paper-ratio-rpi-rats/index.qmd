@@ -1,0 +1,68 @@
+---
+title: "Testing the explanations for ratio and interval schedules in rats"
+description: "Paper note on Pérez, Aitken, Milton & Dickinson (2018), Learning and Motivation. With reward rates matched, rats on a regulated-probability interval schedule responded like rats on a ratio schedule, and the experienced rate correlation fell towards zero with training."
+author: "Omar David Pérez"
+date: "2026-12-11"
+categories: [English, Paper notes, Actions & Habits]
+lang: en
+---
+
+::: {.lang-switch-banner}
+También disponible en español: [Poniendo a prueba las explicaciones de los programas de razón e intervalo en ratas](../2026-12-nota-razon-rpi-ratas/index.html)
+:::
+
+::: {.paper-ref}
+**Pérez, O. D., Aitken, M. R. F., Milton, A. L., & Dickinson, A. (2018).** A re-examination of responding on ratio and regulated-probability interval schedules. *Learning and Motivation, 64, 1-8*. [doi.org/10.1016/j.lmot.2018.07.003](https://doi.org/10.1016/j.lmot.2018.07.003)
+:::
+
+::: {.blog-post-body}
+
+::: {.significance}
+**Why it matters.** Why do animals respond faster on ratio than on interval schedules? Previous evidence on the role of rewarding long pauses was mixed. We re-examined it in rats with carefully matched reward rates, and measured the correlation between response and reward rates that the animals actually experienced, a quantity at the heart of our later dual-system theory.
+:::
+
+## The question, in plain words
+
+One explanation for the higher response rates on ratio schedules is that interval schedules preferentially reward responses that come after long pauses (inter-response times). A regulated-probability interval (RPI) schedule neutralizes that factor. Some studies still found a ratio advantage with RPI schedules, others did not. We tested the prediction again with rats.
+
+```{=html}
+<figure class="paper-figure">
+<svg viewBox="0 0 760 160" role="img" aria-label="Schematic of the yoked design." xmlns="http://www.w3.org/2000/svg" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="nt-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5d636e"/></marker></defs>
+<rect x="2.0" y="2" width="234.7" height="156" rx="6" fill="#ffffff" stroke="#e4e1da"/>
+<text x="16.0" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">PHASE 1</text>
+<text x="16.0" y="54" font-size="13" font-weight="600" fill="#1d1f23">Ratio and RPI respond alike</text>
+<text x="16.0" y="79" font-size="11.5" fill="#5d636e">Reward rates are matched within</text>
+<text x="16.0" y="95" font-size="11.5" fill="#5d636e">each triad of rats.</text>
+<line x1="237.7" y1="80.0" x2="257.7" y2="80.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"/>
+<rect x="262.7" y="2" width="234.7" height="156" rx="6" fill="#ffffff" stroke="#e4e1da"/>
+<text x="276.7" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#b4532a">PHASE 2</text>
+<text x="276.7" y="54" font-size="13" font-weight="600" fill="#1d1f23">Yoked interval responds less</text>
+<text x="276.7" y="71" font-size="13" font-weight="600" fill="#1d1f23">than RPI</text>
+<text x="276.7" y="96" font-size="11.5" fill="#5d636e">A standard interval schedule yoked</text>
+<text x="276.7" y="112" font-size="11.5" fill="#5d636e">to the ratio group.</text>
+<line x1="498.3" y1="80.0" x2="518.3" y2="80.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"/>
+<rect x="523.3" y="2" width="234.7" height="156" rx="6" fill="#ffffff" stroke="#1f5f8b"/>
+<text x="537.3" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">ACROSS TRAINING</text>
+<text x="537.3" y="54" font-size="13" font-weight="600" fill="#1d1f23">Experienced correlation falls</text>
+<text x="537.3" y="71" font-size="13" font-weight="600" fill="#1d1f23">to zero</text>
+<text x="537.3" y="96" font-size="11.5" fill="#5d636e">A key ingredient of the later dual-</text>
+<text x="537.3" y="112" font-size="11.5" fill="#5d636e">system theory.</text>
+</svg>
+<figcaption>Schematic of the yoked design.</figcaption>
+</figure>
+```
+
+## What we did and found
+
+Three groups of rats pressed a lever under ratio, interval and RPI schedules across two phases, with reward rates matched within each triad of animals.
+
+- At the end of the first phase, the **ratio and RPI groups responded at similar rates**.
+- In the second phase, an **interval group yoked to the ratio group responded less than the RPI group**.
+- Reward rates were comparable between master and yoked schedules, and the **experienced correlation between response and reward rates was similar and approached zero** as training progressed.
+
+## Why this is important
+
+These data support a role for the reinforcement of long pauses on standard interval schedules, and show that the experienced rate correlation shrinks with extended training. That second observation is a key ingredient of our [dual-system theory](../2026-12-paper-theory-actions-habits/index.html), in which a falling correlation is one reason why behavior becomes habitual with practice.
+
+:::
