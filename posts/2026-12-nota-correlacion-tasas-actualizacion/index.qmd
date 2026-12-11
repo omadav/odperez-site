@@ -1,0 +1,64 @@
+---
+title: "Saber qué hacen nuestras acciones: una vieja idea sobre tasas, actualizada"
+description: "Nota sobre Pérez (2024), capítulo de libro. Una actualización de la teoría de correlación de tasas, que explica la conducta dirigida a metas por la correlación entre cuán a menudo actuamos y cuán a menudo somos recompensados."
+author: "Omar David Pérez"
+date: "2026-12-11"
+categories: [Español, Notas de artículos, Acciones y hábitos, Teoría]
+lang: es
+---
+
+::: {.lang-switch-banner}
+Also available in English: [Knowing what your actions do: an old idea about rates, updated](../2026-12-paper-rate-correlation-update/index.html)
+:::
+
+::: {.paper-ref}
+**Pérez, O. D. (2024).** The Rate-Correlation Theory of Goal-Directed Behavior: An Update. *In Habits: Their Definition, Neurobiology, and Role in Addiction (pp. 69-86). Springer*. [doi.org/10.1007/978-3-031-55889-4_4](https://doi.org/10.1007/978-3-031-55889-4_4)
+:::
+
+::: {.blog-post-body}
+
+::: {.significance}
+**Por qué importa.** Hace más de medio siglo, William Baum propuso analizar la conducta en términos de **tasas** de actividad en el tiempo y no de respuestas aisladas. Este capítulo revisa la evidencia de que ese marco podría estar a la base del control dirigido a metas: las acciones se realizan más a menudo, y son más sensibles a cambios en el valor de su consecuencia, cuando la tasa de acción está fuertemente correlacionada con la tasa de recompensa. Combinada con una explicación de los hábitos basada en aprendizaje por refuerzo, la teoría explica una amplia gama de datos en animales.
+:::
+
+## La idea, en simple
+
+¿Cómo sabe un animal, o una persona, que sus acciones importan? Una respuesta es momento a momento: a una acción le sigue de cerca una recompensa, y se fortalece el vínculo entre ambas. La respuesta de la correlación de tasas es distinta. A lo largo de un periodo, quien aprende compara **cuán a menudo actúa** con **cuán a menudo llegan las recompensas**. Si los periodos de más acción coinciden con periodos de más recompensa, la acción se experimenta como causa de la recompensa y queda controlada por el valor de esa recompensa: es **dirigida a metas**.
+
+```{=html}
+<figure class="paper-figure">
+<svg viewBox="0 0 760 176" role="img" aria-label="Los dos sistemas de la teoría." xmlns="http://www.w3.org/2000/svg" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="nt-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5d636e"/></marker></defs>
+<rect x="2.0" y="2" width="234.7" height="172" rx="6" fill="#ffffff" stroke="#e4e1da"/>
+<text x="16.0" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">CORRELACIÓN DE TASAS</text>
+<text x="16.0" y="54" font-size="13" font-weight="600" fill="#1d1f23">¿Más acción, más recompensa?</text>
+<text x="16.0" y="79" font-size="11.5" fill="#5d636e">Se comparan en el tiempo la tasa de</text>
+<text x="16.0" y="95" font-size="11.5" fill="#5d636e">respuesta y la de recompensa.</text>
+<line x1="237.7" y1="88.0" x2="257.7" y2="88.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"/>
+<rect x="262.7" y="2" width="234.7" height="172" rx="6" fill="#ffffff" stroke="#1f5f8b"/>
+<text x="276.7" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">DIRIGIDA A METAS</text>
+<text x="276.7" y="54" font-size="13" font-weight="600" fill="#1d1f23">Correlación fuerte</text>
+<text x="276.7" y="79" font-size="11.5" fill="#5d636e">Acciones frecuentes y sensibles al</text>
+<text x="276.7" y="95" font-size="11.5" fill="#5d636e">valor de la consecuencia.</text>
+<line x1="498.3" y1="88.0" x2="518.3" y2="88.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"/>
+<rect x="523.3" y="2" width="234.7" height="172" rx="6" fill="#ffffff" stroke="#e4e1da"/>
+<text x="537.3" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#b4532a">SISTEMA DE HÁBITOS</text>
+<text x="537.3" y="54" font-size="13" font-weight="600" fill="#1d1f23">Contigüidad y aprendizaje por</text>
+<text x="537.3" y="71" font-size="13" font-weight="600" fill="#1d1f23">refuerzo</text>
+<text x="537.3" y="96" font-size="11.5" fill="#5d636e">Crece con el entrenamiento,</text>
+<text x="537.3" y="112" font-size="11.5" fill="#5d636e">insensible al valor de la</text>
+<text x="537.3" y="128" font-size="11.5" fill="#5d636e">consecuencia.</text>
+</svg>
+<figcaption>Los dos sistemas de la teoría.</figcaption>
+</figure>
+```
+
+## Qué hace el capítulo
+
+El capítulo rastrea la idea hasta el análisis molar de la conducta de Baum y revisa los experimentos con animales que sugieren que la correlación entre la tasa de respuesta y la tasa de recompensa controla la conducta dirigida a metas. Luego presenta la versión actual de la teoría, en la que este **sistema de correlación de tasas** funciona junto a un **sistema de hábitos** aprendido mediante un algoritmo de aprendizaje por refuerzo basado en la contigüidad entre respuestas y recompensas, como se desarrolla en nuestra [teoría de las acciones y los hábitos](../2026-12-nota-teoria-acciones-habitos/index.html).
+
+## Por qué es importante
+
+Muchas teorías explican los hábitos, pero pocas explican qué hace que una acción sea dirigida a metas. La teoría de correlación de tasas ofrece una respuesta concreta y comprobable, y da cuenta de hallazgos como el mayor control dirigido a metas en programas de razón que en programas de intervalo. Desde entonces hemos puesto a prueba sus predicciones en humanos, por ejemplo en [la correlación de tasas en la conducta instrumental humana](../2026-12-nota-correlacion-tasas-humanos/index.html) y en experimentos sobre [recompensas demoradas](../2026-12-nota-recompensas-demoradas/index.html).
+
+:::

@@ -33,21 +33,21 @@ In everyday terms, cutting the link between an action and its payoff makes peopl
 '''),
         ]),
     es=dict(
-        title='Romper el vínculo entre una acción y su resultado no la convierte en hábito',
+        title='Romper el vínculo entre una acción y su consecuencia no la convierte en hábito',
         desc='Nota sobre Pérez, Oh, Dickinson, Arenas y Merlo (2026), BMC Psychology. La extinción y las recompensas no contingentes redujeron la respuesta, pero las personas siguieron actuando en función de la meta.',
         cats=['Acciones y hábitos'],
-        sig='Si una acción deja de producir su resultado, las personas la realizan menos. Pero ¿dejan también de hacerla *por* ese resultado? Mostramos que, aun después de debilitar el vínculo entre acción y resultado, la respuesta humana seguía dependiendo de cuánto se deseaba el resultado en ese momento. Debilitar una acción no es lo mismo que convertirla en hábito.',
+        sig='Si una acción deja de producir su consecuencia, las personas la realizan menos. Pero ¿dejan también de hacerla *por* esa consecuencia? Mostramos que, aun después de debilitar el vínculo entre acción y consecuencia, la respuesta humana seguía dependiendo de cuánto se deseaba la consecuencia en ese momento. Debilitar una acción no es lo mismo que convertirla en hábito.',
         caption='Esquema del diseño.',
         sections=[
             ('La pregunta, en simple', '''
-Una acción dirigida a metas es una que realizamos porque esperamos un resultado particular, por lo que se ajusta apenas ese resultado se vuelve menos atractivo, sin necesidad de volver a probar la acción. Dos formas clásicas de debilitar una acción son la **extinción** (la acción simplemente deja de rendir) y el **entrenamiento no contingente** (la recompensa sigue llegando, pero independientemente de lo que uno haga). Ambas reducen cuánto responden las personas. Nos preguntamos si también cambian *por qué* responden: ¿siguen siendo dirigidas a metas las respuestas que quedan?
+Una acción dirigida a metas es una que realizamos porque esperamos una consecuencia particular, por lo que se ajusta apenas esa consecuencia se vuelve menos atractiva, sin necesidad de volver a probar la acción. Dos formas clásicas de debilitar una acción son la **extinción** (la acción simplemente deja de rendir) y el **entrenamiento no contingente** (la recompensa sigue llegando, pero independientemente de lo que uno haga). Ambas reducen cuánto responden las personas. Nos preguntamos si también cambian *por qué* responden: ¿siguen siendo dirigidas a metas las respuestas que quedan?
 '''),
             ('@diagram', ''),
             ('Qué hicimos', '''
-Los participantes aprendieron dos acciones distintas, cada una con un resultado diferente. Luego, un grupo pasó por extinción: una acción antes recompensada dejó de producir su resultado. El otro grupo recibió entrenamiento no contingente, en que los resultados aparecían independientemente de lo que hicieran. Finalmente, hicimos que uno de los dos resultados fuera menos deseable (devaluación del resultado) y medimos la respuesta sin entregar resultados.
+Los participantes aprendieron dos acciones distintas, cada una con una consecuencia diferente. Luego, un grupo pasó por extinción: una acción antes recompensada dejó de producir su consecuencia. El otro grupo recibió entrenamiento no contingente, en que las consecuencias aparecían independientemente de lo que hicieran. Finalmente, hicimos que una de las dos consecuencias fuera menos deseable (devaluación de la consecuencia) y medimos la respuesta sin entregar consecuencias.
 '''),
             ('Qué encontramos', '''
-Ambas intervenciones redujeron claramente la respuesta. Sin embargo, en los dos grupos la respuesta siguió siendo **sensible al valor actual del resultado**: las personas respondían menos por el resultado devaluado. Debilitar la relación entre acción y resultado redujo la conducta sin volverla habitual.
+Ambas intervenciones redujeron claramente la respuesta. Sin embargo, en los dos grupos la respuesta siguió siendo **sensible al valor actual de la consecuencia**: las personas respondían menos por la consecuencia devaluada. Debilitar la relación entre acción y consecuencia redujo la conducta sin volverla habitual.
 '''),
             ('Por qué es importante', '''
 En términos cotidianos, cortar el vínculo entre una acción y su recompensa hace que las personas actúen menos, pero lo que queda sigue guiado por sus metas. Esto es relevante para las teorías del control dirigido a metas, incluida nuestra [teoría de correlación de tasas](../2026-12-nota-teoria-acciones-habitos/index.html), que deben explicar cómo el conocimiento de lo que causa una acción sobrevive cuando la acción deja de rendir. También advierte contra interpretar cualquier caída en la respuesta como señal de que se formó o se rompió un hábito.
@@ -58,10 +58,10 @@ En términos cotidianos, cortar el vínculo entre una acción y su recompensa ha
             dict(k='2 · Weaken the link', t='Extinction or non-contingent outcomes', l='One group: the action stops paying off. Other group: outcomes arrive regardless of responding.', tone='warm'),
             dict(k='3 · Devalue', t='One outcome becomes less desirable', l='The test is run without delivering any outcome.'),
             dict(k='4 · Result', t='Still goal-directed', l='Responding dropped, but people still responded less for the devalued outcome.', hl=True)],
-        es=[dict(k='1 · Aprender', t='Dos acciones, dos resultados', l='Cada acción produce su propio resultado.'),
-            dict(k='2 · Debilitar el vínculo', t='Extinción o resultados no contingentes', l='Un grupo: la acción deja de rendir. Otro grupo: los resultados llegan sin importar la respuesta.', tone='warm'),
-            dict(k='3 · Devaluar', t='Un resultado se vuelve menos deseable', l='La prueba se hace sin entregar ningún resultado.'),
-            dict(k='4 · Resultado', t='Sigue dirigida a metas', l='La respuesta bajó, pero las personas respondían menos por el resultado devaluado.', hl=True)]),
+        es=[dict(k='1 · Aprender', t='Dos acciones, dos consecuencias', l='Cada acción produce su propia consecuencia.'),
+            dict(k='2 · Debilitar el vínculo', t='Extinción o consecuencias no contingentes', l='Un grupo: la acción deja de rendir. Otro grupo: las consecuencias llegan sin importar la respuesta.', tone='warm'),
+            dict(k='3 · Devaluar', t='Una consecuencia se vuelve menos deseable', l='La prueba se hace sin entregar ninguna consecuencia.'),
+            dict(k='4 · Resultado', t='Sigue dirigida a metas', l='La respuesta bajó, pero las personas respondían menos por la consecuencia devaluada.', hl=True)]),
 ),
 # ---------------------------------------------------------------------------
 dict(
@@ -95,25 +95,25 @@ Delays do not just make rewards less attractive; they make it harder to learn wh
         ]),
     es=dict(
         title='Cuando la retroalimentación llega tarde, las acciones pierden contacto con sus metas',
-        desc='Nota sobre Pérez y Urcelay (2025), npj Science of Learning. Demorar el resultado de una acción hace que las personas actúen menos y que sus acciones sean menos sensibles al valor del resultado.',
+        desc='Nota sobre Pérez y Urcelay (2025), npj Science of Learning. Demorar la consecuencia de una acción hace que las personas actúen menos y que sus acciones sean menos sensibles al valor de la consecuencia.',
         cats=['Acciones y hábitos'],
-        sig='Muchas de nuestras decisiones rinden frutos solo después: ahorrar, invertir, hacer dieta, estudiar. En tres experimentos con 290 personas encontramos que demorar la retroalimentación debilitó el vínculo entre las acciones y sus resultados, justamente el vínculo que mantiene la conducta dirigida a metas. Las personas actuaron menos y se ajustaron menos cuando cambió el valor del resultado.',
+        sig='Muchas de nuestras decisiones rinden frutos solo después: ahorrar, invertir, hacer dieta, estudiar. En tres experimentos con 290 personas encontramos que demorar la retroalimentación debilitó el vínculo entre las acciones y sus consecuencias, justamente el vínculo que mantiene la conducta dirigida a metas. Las personas actuaron menos y se ajustaron menos cuando cambió el valor de la consecuencia.',
         caption='Esquema del diseño.',
         sections=[
             ('La pregunta, en simple', '''
-Una acción dirigida a metas depende de dos cosas: saber que la acción causa un resultado y que ese resultado nos importe. Trabajos en animales sugerían que poner una demora entre la acción y su resultado debilita el primer ingrediente. Pusimos a prueba si ocurre lo mismo en personas.
+Una acción dirigida a metas depende de dos cosas: saber que la acción causa una consecuencia y que esa consecuencia nos importe. Trabajos en animales sugerían que poner una demora entre la acción y su consecuencia debilita el primer ingrediente. Pusimos a prueba si ocurre lo mismo en personas.
 '''),
             ('@diagram', ''),
             ('Qué hicimos', '''
-Los participantes hacían inversiones ficticias en dos empresas. En un contexto, la retroalimentación de cada inversión llegaba de inmediato; en otro, llegaba con demora. Después del entrenamiento se les informó que las condiciones del mercado habían cambiado: una empresa había mejorado y la otra había empeorado. Esto es una revaloración del resultado: un inversionista dirigido a metas debería moverse hacia la empresa que mejoró.
+Los participantes hacían inversiones ficticias en dos empresas. En un contexto, la retroalimentación de cada inversión llegaba de inmediato; en otro, llegaba con demora. Después del entrenamiento se les informó que las condiciones del mercado habían cambiado: una empresa había mejorado y la otra había empeorado. Esto es una revaloración de la consecuencia: un inversionista dirigido a metas debería moverse hacia la empresa que mejoró.
 '''),
             ('Qué encontramos', '''
 - Las tasas de inversión fueron **menores con retroalimentación demorada**, en los tres experimentos.
-- El ajuste a la noticia del mercado (revaloración del resultado) fue **más fuerte con retroalimentación inmediata**.
-- Las personas también reportaron un **conocimiento más débil** de qué acción llevaba a qué resultado cuando la retroalimentación se demoraba.
+- El ajuste a la noticia del mercado (revaloración de la consecuencia) fue **más fuerte con retroalimentación inmediata**.
+- Las personas también reportaron un **conocimiento más débil** de qué acción llevaba a qué consecuencia cuando la retroalimentación se demoraba.
 '''),
             ('Por qué es importante', '''
-Las demoras no solo hacen menos atractivas las recompensas; hacen más difícil aprender lo que causan nuestras acciones. Esto calza con la [teoría de correlación de tasas](../2026-12-nota-teoria-acciones-habitos/index.html), en que el control dirigido a metas depende de detectar cómo los resultados covarían con nuestras acciones. También sugiere por qué las conductas cuyas consecuencias llegan tarde, como ahorrar, hacer ejercicio o tomar un medicamento, son difíciles de mantener bajo un control flexible y dirigido a metas, y por qué una retroalimentación oportuna puede ayudar.
+Las demoras no solo hacen menos atractivas las recompensas; hacen más difícil aprender lo que causan nuestras acciones. Esto calza con la [teoría de correlación de tasas](../2026-12-nota-teoria-acciones-habitos/index.html), en que el control dirigido a metas depende de detectar cómo las consecuencias covarían con nuestras acciones. También sugiere por qué las conductas cuyas consecuencias llegan tarde, como ahorrar, hacer ejercicio o tomar un medicamento, son difíciles de mantener bajo un control flexible y dirigido a metas, y por qué una retroalimentación oportuna puede ayudar.
 '''),
         ]),
     diagram=dict(
@@ -121,8 +121,8 @@ Las demoras no solo hacen menos atractivas las recompensas; hacen más difícil 
             dict(k='2 · Market news', t='One company improves, the other worsens', l='An outcome revaluation: a goal-directed investor should switch.'),
             dict(k='3 · Result', t='Delays weaken goal-directed control', l='Less investing, weaker adjustment to the news and weaker action-outcome knowledge after delayed feedback.', hl=True)],
         es=[dict(k='1 · Invertir', t='Dos empresas, dos contextos', l='La retroalimentación es inmediata en un contexto y demorada en el otro.'),
-            dict(k='2 · Noticia del mercado', t='Una empresa mejora y la otra empeora', l='Una revaloración del resultado: un inversionista dirigido a metas debería cambiar.'),
-            dict(k='3 · Resultado', t='Las demoras debilitan el control dirigido a metas', l='Menos inversión, menor ajuste a la noticia y menor conocimiento acción-resultado con retroalimentación demorada.', hl=True)]),
+            dict(k='2 · Noticia del mercado', t='Una empresa mejora y la otra empeora', l='Una revaloración de la consecuencia: un inversionista dirigido a metas debería cambiar.'),
+            dict(k='3 · Resultado', t='Las demoras debilitan el control dirigido a metas', l='Menos inversión, menor ajuste a la noticia y menor conocimiento acción-consecuencia con retroalimentación demorada.', hl=True)]),
 ),
 # ---------------------------------------------------------------------------
 dict(
@@ -297,116 +297,6 @@ Si las creencias y las acciones pueden moverse en direcciones opuestas, pregunta
 ),
 # ---------------------------------------------------------------------------
 dict(
-    slug_en='2026-12-paper-ratio-interval-humans', slug_es='2026-12-nota-razon-intervalo-humanos',
-    match='Human instrumental performance in ratio and interval contingencies: A challenge for associative theory',
-    authors='Pérez, O. D., Aitken, M. R. F., Zhukovsky, P., Soto, F. A., Urcelay, G. P., & Dickinson, A.', year=2019,
-    title='Human instrumental performance in ratio and interval contingencies: A challenge for associative theory',
-    venue='Quarterly Journal of Experimental Psychology, 72(2), 311-321', doi='10.1080/17470218.2016.1265996',
-    en=dict(
-        title='Why do people prefer ratio schedules? Not for the reason we thought',
-        desc='Paper note on Pérez et al. (2019), Quarterly Journal of Experimental Psychology. A schedule that removes the usual explanation still produced lower responding than a matched ratio schedule.',
-        cats=['Actions & Habits'],
-        sig='People and animals respond faster when each response has a chance of reward (ratio schedules) than when rewards become available over time (interval schedules), even with the same reward probability. The standard explanation was that interval schedules reward long pauses. We designed a schedule that rules that out, and the preference for ratio remained, challenging associative accounts that rely only on reward probability.',
-        caption='Schematic of the design.',
-        sections=[
-            ('The question, in plain words', '''
-Associative learning theories treat the probability of reinforcement as what determines responding. Yet responding is higher on variable ratio than on variable interval schedules with matched probabilities. The usual explanation is that interval schedules are more likely to reward a response after a long pause, which slows people down. We used a **regulated-probability interval (RPI)** schedule, which keeps the interval character but sets the probability of reward independently of how long one has paused.
-'''),
-            ('@diagram', ''),
-            ('What we did and found', '''
-Participants responded on a random ratio and on a matched RPI schedule, and then took a final choice test in which they distributed their responses between two similar schedules. Response rates did not differ during training, but in the **choice test people responded less on the RPI schedule** than on the ratio schedule.
-'''),
-            ('Why this is important', '''
-The preference for ratio schedules cannot be explained by the reinforcement of long pauses. This questions the idea that the same associative processes underlie classical and instrumental conditioning, and points towards something like the correlation between response rate and reward rate, which later became the basis of our [theory of actions and habits](../2026-12-paper-theory-actions-habits/index.html).
-'''),
-        ]),
-    es=dict(
-        title='¿Por qué las personas prefieren los programas de razón? No por lo que creíamos',
-        desc='Nota sobre Pérez et al. (2019), Quarterly Journal of Experimental Psychology. Un programa que elimina la explicación habitual igual produjo menos respuesta que un programa de razón equivalente.',
-        cats=['Acciones y hábitos'],
-        sig='Personas y animales responden más rápido cuando cada respuesta tiene una probabilidad de premio (programas de razón) que cuando las recompensas se habilitan con el tiempo (programas de intervalo), incluso con la misma probabilidad de recompensa. La explicación estándar era que los programas de intervalo premian las pausas largas. Diseñamos un programa que descarta esa explicación, y la preferencia por la razón se mantuvo, lo que desafía las explicaciones asociativas basadas solo en la probabilidad de recompensa.',
-        caption='Esquema del diseño.',
-        sections=[
-            ('La pregunta, en simple', '''
-Las teorías del aprendizaje asociativo consideran que la probabilidad de reforzamiento es lo que determina la respuesta. Sin embargo, la respuesta es mayor en programas de razón variable que de intervalo variable con probabilidades igualadas. La explicación habitual es que los programas de intervalo tienen más probabilidad de premiar una respuesta después de una pausa larga, lo que enlentece a las personas. Usamos un programa de **intervalo con probabilidad regulada (RPI)**, que mantiene el carácter de intervalo pero fija la probabilidad de recompensa independientemente de cuánto se haya pausado.
-'''),
-            ('@diagram', ''),
-            ('Qué hicimos y encontramos', '''
-Los participantes respondieron en un programa de razón aleatoria y en un programa RPI equivalente, y luego hicieron una prueba final de elección en que distribuían sus respuestas entre dos programas similares. Las tasas de respuesta no difirieron durante el entrenamiento, pero en la **prueba de elección las personas respondieron menos en el programa RPI** que en el de razón.
-'''),
-            ('Por qué es importante', '''
-La preferencia por los programas de razón no se explica por el reforzamiento de pausas largas. Esto cuestiona la idea de que los mismos procesos asociativos subyacen al condicionamiento clásico y al instrumental, y apunta a algo como la correlación entre tasa de respuesta y tasa de recompensa, que luego se convirtió en la base de nuestra [teoría de las acciones y los hábitos](../2026-12-nota-teoria-acciones-habitos/index.html).
-'''),
-        ]),
-    diagram=dict(
-        en=[dict(k='Ratio schedule', t='Each response has a fixed chance of reward', l='The classic high-responding schedule.'),
-            dict(k='RPI schedule', t='Interval schedule with regulated probability', l='Reward probability does not depend on how long you paused, removing the usual explanation.', tone='warm'),
-            dict(k='Choice test', t='Less responding on RPI', l='Training rates were similar, but people favoured the ratio schedule when choosing.', hl=True)],
-        es=[dict(k='Programa de razón', t='Cada respuesta tiene una probabilidad fija de premio', l='El programa clásico de alta respuesta.'),
-            dict(k='Programa RPI', t='Intervalo con probabilidad regulada', l='La probabilidad de premio no depende de cuánto se pausó, lo que elimina la explicación habitual.', tone='warm'),
-            dict(k='Prueba de elección', t='Menos respuesta en RPI', l='Las tasas en el entrenamiento fueron similares, pero al elegir las personas favorecieron la razón.', hl=True)]),
-),
-# ---------------------------------------------------------------------------
-dict(
-    slug_en='2026-12-paper-ratio-rpi-rats', slug_es='2026-12-nota-razon-rpi-ratas',
-    match='A re-examination of responding on ratio and regulated-probability interval schedules',
-    authors='Pérez, O. D., Aitken, M. R. F., Milton, A. L., & Dickinson, A.', year=2018,
-    title='A re-examination of responding on ratio and regulated-probability interval schedules',
-    venue='Learning and Motivation, 64, 1-8', doi='10.1016/j.lmot.2018.07.003',
-    en=dict(
-        title='Testing the explanations for ratio and interval schedules in rats',
-        desc='Paper note on Pérez, Aitken, Milton & Dickinson (2018), Learning and Motivation. With reward rates matched, rats on a regulated-probability interval schedule responded like rats on a ratio schedule, and the experienced rate correlation fell towards zero with training.',
-        cats=['Actions & Habits'],
-        sig='Why do animals respond faster on ratio than on interval schedules? Previous evidence on the role of rewarding long pauses was mixed. We re-examined it in rats with carefully matched reward rates, and measured the correlation between response and reward rates that the animals actually experienced, a quantity at the heart of our later dual-system theory.',
-        caption='Schematic of the yoked design.',
-        sections=[
-            ('The question, in plain words', '''
-One explanation for the higher response rates on ratio schedules is that interval schedules preferentially reward responses that come after long pauses (inter-response times). A regulated-probability interval (RPI) schedule neutralizes that factor. Some studies still found a ratio advantage with RPI schedules, others did not. We tested the prediction again with rats.
-'''),
-            ('@diagram', ''),
-            ('What we did and found', '''
-Three groups of rats pressed a lever under ratio, interval and RPI schedules across two phases, with reward rates matched within each triad of animals.
-
-- At the end of the first phase, the **ratio and RPI groups responded at similar rates**.
-- In the second phase, an **interval group yoked to the ratio group responded less than the RPI group**.
-- Reward rates were comparable between master and yoked schedules, and the **experienced correlation between response and reward rates was similar and approached zero** as training progressed.
-'''),
-            ('Why this is important', '''
-These data support a role for the reinforcement of long pauses on standard interval schedules, and show that the experienced rate correlation shrinks with extended training. That second observation is a key ingredient of our [dual-system theory](../2026-12-paper-theory-actions-habits/index.html), in which a falling correlation is one reason why behavior becomes habitual with practice.
-'''),
-        ]),
-    es=dict(
-        title='Poniendo a prueba las explicaciones de los programas de razón e intervalo en ratas',
-        desc='Nota sobre Pérez, Aitken, Milton y Dickinson (2018), Learning and Motivation. Con tasas de recompensa igualadas, las ratas en un programa de intervalo con probabilidad regulada respondieron como las ratas en un programa de razón, y la correlación de tasas experimentada cayó hacia cero con el entrenamiento.',
-        cats=['Acciones y hábitos'],
-        sig='¿Por qué los animales responden más rápido en programas de razón que de intervalo? La evidencia previa sobre el papel de premiar las pausas largas era mixta. La reexaminamos en ratas con tasas de recompensa cuidadosamente igualadas, y medimos la correlación entre tasas de respuesta y de recompensa que los animales efectivamente experimentaron, una cantidad central en nuestra posterior teoría de dos sistemas.',
-        caption='Esquema del diseño acoplado.',
-        sections=[
-            ('La pregunta, en simple', '''
-Una explicación de las mayores tasas de respuesta en programas de razón es que los programas de intervalo premian preferentemente las respuestas que llegan después de pausas largas (tiempos entre respuestas). Un programa de intervalo con probabilidad regulada (RPI) neutraliza ese factor. Algunos estudios igual encontraron una ventaja de la razón con programas RPI y otros no. Volvimos a poner a prueba la predicción con ratas.
-'''),
-            ('@diagram', ''),
-            ('Qué hicimos y encontramos', '''
-Tres grupos de ratas presionaban una palanca bajo programas de razón, intervalo y RPI en dos fases, con tasas de recompensa igualadas dentro de cada tríada de animales.
-
-- Al final de la primera fase, **los grupos de razón y RPI respondían a tasas similares**.
-- En la segunda fase, **un grupo de intervalo acoplado al grupo de razón respondió menos que el grupo RPI**.
-- Las tasas de recompensa fueron comparables entre programas maestros y acoplados, y **la correlación experimentada entre tasas de respuesta y de recompensa fue similar y se acercó a cero** a medida que avanzaba el entrenamiento.
-'''),
-            ('Por qué es importante', '''
-Estos datos respaldan un papel del reforzamiento de pausas largas en los programas de intervalo estándar, y muestran que la correlación de tasas experimentada se reduce con el entrenamiento extenso. Esa segunda observación es un ingrediente clave de nuestra [teoría de dos sistemas](../2026-12-nota-teoria-acciones-habitos/index.html), en que una correlación decreciente es una de las razones por las que la conducta se vuelve habitual con la práctica.
-'''),
-        ]),
-    diagram=dict(
-        en=[dict(k='Phase 1', t='Ratio and RPI respond alike', l='Reward rates are matched within each triad of rats.'),
-            dict(k='Phase 2', t='Yoked interval responds less than RPI', l='A standard interval schedule yoked to the ratio group.', tone='warm'),
-            dict(k='Across training', t='Experienced correlation falls to zero', l='A key ingredient of the later dual-system theory.', hl=True)],
-        es=[dict(k='Fase 1', t='Razón y RPI responden igual', l='Las tasas de recompensa están igualadas en cada tríada de ratas.'),
-            dict(k='Fase 2', t='El intervalo acoplado responde menos que RPI', l='Un programa de intervalo estándar acoplado al grupo de razón.', tone='warm'),
-            dict(k='A lo largo del entrenamiento', t='La correlación experimentada cae a cero', l='Un ingrediente clave de la posterior teoría de dos sistemas.', hl=True)]),
-),
-# ---------------------------------------------------------------------------
-dict(
     slug_en='2026-12-paper-multilab-training-duration', slug_es='2026-12-nota-multilaboratorio-entrenamiento',
     match='Determining the effects of training duration on the behavioral expression of habitual control in humans: a multi-laboratory investigation',
     authors='Pool, E. R.*, Gera, R.*, Fransen, A.*, Pérez, O. D.*, Cremer, A.*, Aleksic, M.*, Tanwisuth, S.*, Quail, S.*, Ceceli, A., Manfredi, D., Nave, G., Tricomi, E., Balleine, B., Schonberg, T., Schwabe, L., & O\'Doherty, J. P.', year=2022,
@@ -454,8 +344,9 @@ Los estudios grandes, preregistrados y multicéntricos son la forma más confiab
         en=[dict(k='Design', t='Four labs, one preregistered protocol', l='Moderate versus extensive training, followed by outcome devaluation.'),
             dict(k='Main result', t='No overall effect of training length', l='More practice alone did not produce habits.', tone='warm'),
             dict(k='Exploratory', t='Stress moderates habit expression', l='High affective stress: habitual already after moderate training.', hl=True)],
-        es=[dict(k='Diseño', t='Cuatro laboratorios, un protocolo preregistrado', l='Entrenamiento moderado versus extenso, seguido de devaluación del resultado.'),
+        es=[dict(k='Diseño', t='Cuatro laboratorios, un protocolo preregistrado', l='Entrenamiento moderado versus extenso, seguido de devaluación de la consecuencia.'),
             dict(k='Resultado principal', t='Sin efecto general de la duración del entrenamiento', l='La práctica por sí sola no produjo hábitos.', tone='warm'),
             dict(k='Exploratorio', t='El estrés modera la expresión de hábitos', l='Alto estrés afectivo: habitual ya con entrenamiento moderado.', hl=True)]),
 ),
+
 ]

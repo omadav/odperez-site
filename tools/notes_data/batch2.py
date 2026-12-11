@@ -113,63 +113,6 @@ En lugar de atribuir la falta de sumación al procesamiento configural, ofrecemo
 ),
 # ---------------------------------------------------------------------------
 dict(
-    slug_en='2026-12-paper-summation-similarity', slug_es='2026-12-nota-sumacion-similitud',
-    match='Exploring the effect of stimulus similarity on the summation effect in causal learning',
-    authors='Pérez, O. D., San Martín, R., & Soto, F. A.', year=2018,
-    title='Exploring the effect of stimulus similarity on the summation effect in causal learning',
-    venue='Experimental Psychology, 65(4), 183', doi='10.1027/1618-3169/a000406',
-    en=dict(
-        title='Similarity does not stop causes from adding up',
-        desc='Paper note on Pérez, San Martín & Soto (2018), Experimental Psychology. Contrary to similarity-based models, summation in causal learning was strong whatever the similarity of the cues, but it shrank when the causal independence of the cues was put in doubt.',
-        cats=['Learning theory', 'Causal learning'],
-        sig='Several learning models predict that two causes should add up less when they look alike. Across many ways of manipulating similarity, we found strong summation regardless. What did reduce summation was questioning whether the causes act independently, a pattern better explained by rational approaches to causal learning.',
-        caption='Schematic of the main result.',
-        sections=[
-            ('The question, in plain words', '''
-If a red light predicts an outcome and a green light also predicts it, what should you expect when both are on? Many people expect a bigger outcome: the two causes "sum". Similarity-based learning models predict that this summation should be weaker when the two cues are similar, because similar cues are processed more as a single configuration.
-'''),
-            ('@diagram', ''),
-            ('What we did and found', '''
-Participants saw two visual cues that separately predicted a common outcome and were then asked what the compound of both would predict. We varied similarity between groups through changes in shape, spatial position, colour, configuration and rotation.
-
-- Summation was **similar and strong across all manipulations of similarity**.
-- Summation was **reduced by manipulations that questioned the causal independence of the cues**, and this reduction did not depend on similarity.
-'''),
-            ('Why this is important', '''
-These results are a problem for similarity-based models of learning and fit better with rational approaches, in which people reason about how causes combine. They also set the stage for our later [sub-sampling work](../2026-12-paper-sub-sampling-cues/index.html), which identified a different, attention-based route by which summation can disappear.
-'''),
-        ]),
-    es=dict(
-        title='La similitud no impide que las causas se sumen',
-        desc='Nota sobre Pérez, San Martín y Soto (2018), Experimental Psychology. Contra los modelos basados en similitud, la sumación en aprendizaje causal fue fuerte cualquiera fuera la similitud de las claves, pero se redujo cuando se puso en duda la independencia causal de las claves.',
-        cats=['Teoría del aprendizaje', 'Aprendizaje causal'],
-        sig='Varios modelos de aprendizaje predicen que dos causas deberían sumarse menos cuando se parecen. Con muchas formas de manipular la similitud, encontramos una sumación fuerte de todos modos. Lo que sí redujo la sumación fue cuestionar si las causas actúan de forma independiente, un patrón que explican mejor los enfoques racionales del aprendizaje causal.',
-        caption='Esquema del resultado principal.',
-        sections=[
-            ('La pregunta, en simple', '''
-Si una luz roja predice un resultado y una luz verde también lo predice, ¿qué deberías esperar cuando ambas están encendidas? Muchas personas esperan un resultado mayor: las dos causas "se suman". Los modelos de aprendizaje basados en similitud predicen que esta sumación debería ser más débil cuando las claves se parecen, porque las claves similares se procesan más como una sola configuración.
-'''),
-            ('@diagram', ''),
-            ('Qué hicimos y encontramos', '''
-Los participantes veían dos claves visuales que por separado predecían un mismo resultado y luego se les preguntaba qué predeciría el compuesto de ambas. Variamos la similitud entre grupos mediante cambios de forma, posición espacial, color, configuración y rotación.
-
-- La sumación fue **similar y fuerte en todas las manipulaciones de similitud**.
-- La sumación **se redujo con manipulaciones que cuestionaban la independencia causal de las claves**, y esa reducción no dependió de la similitud.
-'''),
-            ('Por qué es importante', '''
-Estos resultados son un problema para los modelos de aprendizaje basados en similitud y se ajustan mejor a los enfoques racionales, en que las personas razonan sobre cómo se combinan las causas. También prepararon el terreno para nuestro posterior [trabajo de submuestreo](../2026-12-nota-submuestreo-claves/index.html), que identificó otra vía, basada en la atención, por la que la sumación puede desaparecer.
-'''),
-        ]),
-    diagram=dict(
-        en=[dict(k='Training', t='Cue A → outcome, cue B → outcome', l='The two cues predict the same outcome separately.'),
-            dict(k='Similarity varied', t='Shape, position, colour, configuration, rotation', l='Similarity-based models predict less summation for similar cues.', tone='warm'),
-            dict(k='Result', t='Strong summation regardless', l='Only doubts about the causes being independent reduced it.', hl=True)],
-        es=[dict(k='Entrenamiento', t='Clave A → resultado, clave B → resultado', l='Las dos claves predicen el mismo resultado por separado.'),
-            dict(k='Similitud variada', t='Forma, posición, color, configuración, rotación', l='Los modelos de similitud predicen menos sumación con claves similares.', tone='warm'),
-            dict(k='Resultado', t='Sumación fuerte de todos modos', l='Solo las dudas sobre la independencia de las causas la redujeron.', hl=True)]),
-),
-# ---------------------------------------------------------------------------
-dict(
     slug_en='2026-12-paper-higher-order-occasion-setting', slug_es='2026-12-nota-ocasion-segundo-orden',
     match='Ambiguity Drives Higher-Order Pavlovian Learning',
     authors='Zbozinek, T. D., Pérez, O. D., Wise, T., Fanselow, M., & Mobbs, D.', year=2022,
@@ -249,17 +192,17 @@ These results suggest that clinically anxious people may show enhanced fear of s
         ]),
     es=dict(
         title='Contexto, miedo y recompensa: el establecimiento de la ocasión en la ansiedad y la depresión',
-        desc='Nota sobre Zbozinek, Wise, Pérez, Qi, Fanselow y Mobbs (2021), Behaviour Research and Therapy. Las personas aprenden el establecimiento de la ocasión tanto con shocks como con dinero, y los rasgos de ansiedad y depresión moldean lo que esperan.',
+        desc='Nota sobre Zbozinek, Wise, Pérez, Qi, Fanselow y Mobbs (2021), Behaviour Research and Therapy. Las personas aprenden el establecimiento de la ocasión tanto con descargas eléctricas como con dinero, y los rasgos de ansiedad y depresión moldean lo que esperan.',
         cats=['Aprendizaje pavloviano', 'Salud mental'],
-        sig='Que una clave señale peligro o recompensa suele depender de otras claves a su alrededor. Mostramos que las personas aprenden estas relaciones jerárquicas tanto para shocks eléctricos como para recompensas monetarias, y que los rasgos asociados a la ansiedad y la depresión cambian su respuesta: más miedo ante compuestos de establecimiento de la ocasión en personas ansiosas, y menores expectativas de recompensa en personas deprimidas.',
+        sig='Que una clave señale peligro o recompensa suele depender de otras claves a su alrededor. Mostramos que las personas aprenden estas relaciones jerárquicas tanto para descargas eléctricas como para recompensas monetarias, y que los rasgos asociados a la ansiedad y la depresión cambian su respuesta: más miedo ante compuestos de establecimiento de la ocasión en personas ansiosas, y menores expectativas de recompensa en personas deprimidas.',
         caption='Esquema del diseño y los hallazgos.',
         sections=[
             ('La pregunta, en simple', '''
-Los contextos y los estímulos discretos pueden controlar si otro estímulo predice un resultado; a esto se le llama **establecimiento de la ocasión**. Es central para aprender que una misma señal puede significar cosas distintas en situaciones distintas. Nos preguntamos si las personas aprenden el establecimiento de la ocasión tanto en el condicionamiento de miedo (shock) como en el apetitivo (dinero), y si los rasgos de ansiedad y depresión lo afectan.
+Los contextos y los estímulos discretos pueden controlar si otro estímulo predice un resultado; a esto se le llama **establecimiento de la ocasión**. Es central para aprender que una misma señal puede significar cosas distintas en situaciones distintas. Nos preguntamos si las personas aprenden el establecimiento de la ocasión tanto en el condicionamiento de miedo (descargas eléctricas) como en el apetitivo (dinero), y si los rasgos de ansiedad y depresión lo afectan.
 '''),
             ('@diagram', ''),
             ('Qué encontramos', '''
-- Los participantes **aprendieron qué estímulos predecían el shock y la recompensa monetaria**.
+- Los participantes **aprendieron qué estímulos predecían la descarga y la recompensa monetaria**.
 - Los estímulos entrenados como establecedores de la ocasión tuvieron **poco o ningún efecto sobre claves simples** por sí solas, el sello de un verdadero establecimiento de la ocasión.
 - En el condicionamiento de miedo, **la ansiedad rasgo se asoció a más miedo** ante compuestos de establecedor y estímulo condicionado.
 - En el condicionamiento apetitivo, **la depresión rasgo se asoció a menores expectativas de recompensa** para el compuesto de establecimiento negativo, y a la transferencia del establecedor negativo a una clave simple reforzada.
@@ -272,8 +215,8 @@ Estos resultados sugieren que las personas con ansiedad clínica podrían mostra
         en=[dict(k='Fear conditioning', t='Cues predict an electric shock', l='Feature-positive and feature-negative discriminations.', tone='warm'),
             dict(k='Appetitive conditioning', t='Cues predict a monetary reward', l='The same logic with money instead of shock.'),
             dict(k='Traits', t='Anxiety and depression shape expectations', l='More fear of compounds with anxiety; lower reward expectations with depression.', hl=True)],
-        es=[dict(k='Condicionamiento de miedo', t='Las claves predicen un shock eléctrico', l='Discriminaciones de rasgo positivo y negativo.', tone='warm'),
-            dict(k='Condicionamiento apetitivo', t='Las claves predicen una recompensa monetaria', l='La misma lógica con dinero en vez de shock.'),
+        es=[dict(k='Condicionamiento de miedo', t='Las claves predicen una descarga eléctrica', l='Discriminaciones de rasgo positivo y negativo.', tone='warm'),
+            dict(k='Condicionamiento apetitivo', t='Las claves predicen una recompensa monetaria', l='La misma lógica con dinero en vez de descargas.'),
             dict(k='Rasgos', t='La ansiedad y la depresión moldean las expectativas', l='Más miedo ante compuestos con ansiedad; menores expectativas de recompensa con depresión.', hl=True)]),
 ),
 # ---------------------------------------------------------------------------
@@ -335,61 +278,6 @@ Los hallazgos sugieren que si se encuentra un establecedor de la ocasión salien
 ),
 # ---------------------------------------------------------------------------
 dict(
-    slug_en='2026-12-paper-confirmation-bias', slug_es='2026-12-nota-sesgo-confirmacion',
-    match='Confirmation bias optimizes reward learning',
-    authors='Tarantola, T. O., Folke, T., Boldt, A., Pérez, O. D., & De Martino, B.', year=2021,
-    title='Confirmation bias optimizes reward learning',
-    venue='bioRxiv', doi='10.1101/2021.02.27.433214',
-    en=dict(
-        title='Can confirmation bias be good for learning?',
-        desc='Paper note on Tarantola, Folke, Boldt, Pérez & De Martino (2021), bioRxiv. People learn more from outcomes that confirm their choices, and simulations show this can maximize reward, as long as disconfirming feedback is not ignored.',
-        cats=['Reward learning', 'Attention'],
-        sig='Confirmation bias, overweighting information that agrees with what we chose, is usually seen as a flaw. Combining human data with millions of simulated agents, we show that a moderate version of this bias can actually maximize reward in noisy environments, provided that disconfirming feedback is not completely ignored. Visual attention, surprisingly, pointed the other way, towards missed opportunities.',
-        caption='Schematic of the main findings.',
-        sections=[
-            ('The question, in plain words', '''
-In simple reward-learning tasks, people learn more from outcomes that confirm their choice than from outcomes that contradict it. This asymmetry is a form of confirmation bias. We asked whether it might actually help learners by counteracting noise in their decisions and in the environment, and whether visual attention plays a role.
-'''),
-            ('@diagram', ''),
-            ('What we found', '''
-- Participants **learned significantly more from choice-confirming outcomes**.
-- **Visual attention showed the opposite pattern**: people were most likely to look at "missed opportunities", which slightly dampened the bias.
-- Several million simulated experiments showed the bias to be a **reward-maximizing strategy** compared with several alternatives, but **only if disconfirming feedback is not completely ignored**, a condition that visual attention may help to enforce.
-'''),
-            ('Why this is important', '''
-Biases that look irrational in isolation can be useful given the noise and limits under which real learners operate. This work also shows how attention and learning can pull in different directions and balance each other, a theme that connects to our research on attention in decision making.
-'''),
-        ]),
-    es=dict(
-        title='¿Puede el sesgo de confirmación ser bueno para aprender?',
-        desc='Nota sobre Tarantola, Folke, Boldt, Pérez y De Martino (2021), bioRxiv. Las personas aprenden más de los resultados que confirman sus elecciones, y las simulaciones muestran que esto puede maximizar la recompensa, siempre que no se ignore la retroalimentación que la contradice.',
-        cats=['Aprendizaje de recompensas', 'Atención'],
-        sig='El sesgo de confirmación, sobreponderar la información que coincide con lo que elegimos, suele verse como un defecto. Combinando datos humanos con millones de agentes simulados, mostramos que una versión moderada de este sesgo puede de hecho maximizar la recompensa en entornos ruidosos, siempre que la retroalimentación que contradice la elección no se ignore por completo. La atención visual, sorprendentemente, apuntó en la dirección contraria, hacia las oportunidades perdidas.',
-        caption='Esquema de los hallazgos principales.',
-        sections=[
-            ('La pregunta, en simple', '''
-En tareas simples de aprendizaje de recompensas, las personas aprenden más de los resultados que confirman su elección que de los que la contradicen. Esta asimetría es una forma de sesgo de confirmación. Nos preguntamos si podría ayudar a quien aprende al contrarrestar el ruido en sus decisiones y en el entorno, y si la atención visual cumple algún papel.
-'''),
-            ('@diagram', ''),
-            ('Qué encontramos', '''
-- Los participantes **aprendieron significativamente más de los resultados que confirmaban su elección**.
-- **La atención visual mostró el patrón opuesto**: las personas tendían a mirar las "oportunidades perdidas", lo que atenuó levemente el sesgo.
-- Varios millones de experimentos simulados mostraron que el sesgo es una **estrategia que maximiza la recompensa** frente a varias alternativas, pero **solo si la retroalimentación contraria no se ignora por completo**, una condición que la atención visual podría ayudar a asegurar.
-'''),
-            ('Por qué es importante', '''
-Sesgos que parecen irracionales por separado pueden ser útiles dados el ruido y los límites bajo los que operan quienes aprenden en la realidad. Este trabajo también muestra cómo la atención y el aprendizaje pueden tirar en direcciones distintas y equilibrarse, un tema que conecta con nuestra investigación sobre la atención en la toma de decisiones.
-'''),
-        ]),
-    diagram=dict(
-        en=[dict(k='Learning', t='More from confirming outcomes', l='Asymmetric learning rates favour what agrees with the choice.', tone='warm'),
-            dict(k='Attention', t='Eyes go to missed opportunities', l='Gaze shows the opposite pattern and dampens the bias.'),
-            dict(k='Simulations', t='A moderate bias maximizes reward', l='But only if disconfirming feedback is not ignored.', hl=True)],
-        es=[dict(k='Aprendizaje', t='Más de los resultados que confirman', l='Tasas de aprendizaje asimétricas favorecen lo que coincide con la elección.', tone='warm'),
-            dict(k='Atención', t='La mirada va a las oportunidades perdidas', l='La mirada muestra el patrón opuesto y atenúa el sesgo.'),
-            dict(k='Simulaciones', t='Un sesgo moderado maximiza la recompensa', l='Pero solo si no se ignora la retroalimentación contraria.', hl=True)]),
-),
-# ---------------------------------------------------------------------------
-dict(
     slug_en='2026-12-paper-copying-strategies', slug_es='2026-12-nota-estrategias-copia',
     match='Action sequences, habits and attention in copying strategies',
     authors='Pérez, O. D.', year=2022,
@@ -439,4 +327,5 @@ Entender cómo evoluciona la cultura es extremadamente difícil. Vincular el apr
             dict(k='Copiar los pasos', t='Reproducir exactamente cómo se hizo', l='Vinculado a las secuencias de acción habituales.', tone='warm'),
             dict(k='Qué decide', t='La atención y el entorno', l='La atención a metas o pasos, y las claves del entorno, inducen cada estrategia.', hl=True)]),
 ),
+
 ]

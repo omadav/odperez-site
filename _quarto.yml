@@ -1,10 +1,10 @@
 project:
   type: website
   output-dir: docs
+  post-render: tools/postrender_lang.py
   resources:
     - CNAME
     - assets/files/*
-    - assets/lang.js
 
 website:
   title: "Omar D. Pérez"
@@ -61,9 +61,6 @@ format:
       body-width: 760px
     smooth-scroll: true
     link-external-newwindow: true
-    include-after-body:
-      text: |
-        <script>(function(){var m=document.querySelector('meta[name="quarto:offset"]');var s=document.createElement('script');s.src=(m?m.getAttribute('content'):'./')+'assets/lang.js';document.body.appendChild(s);})();</script>
     include-in-header:
       text: |
         <link rel="preconnect" href="https://fonts.googleapis.com">

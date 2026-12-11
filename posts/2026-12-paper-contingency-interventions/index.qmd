@@ -8,7 +8,7 @@ lang: en
 ---
 
 ::: {.lang-switch-banner}
-También disponible en español: [Romper el vínculo entre una acción y su resultado no la convierte en hábito](../2026-12-nota-intervenciones-contingencia/index.html)
+También disponible en español: [Romper el vínculo entre una acción y su consecuencia no la convierte en hábito](../2026-12-nota-intervenciones-contingencia/index.html)
 :::
 
 ::: {.paper-ref}

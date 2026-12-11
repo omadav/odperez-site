@@ -27,9 +27,9 @@ Hay dos maneras muy distintas en que un castigo podría detener una acción.
 
 La primera es casi mecánica. La acción fue seguida en el pasado por algo desagradable, así que simplemente se inhibe, sin ningún registro de *qué* era eso desagradable. Igual que un hábito, este tipo de supresión se mantendría aunque la consecuencia dejara de ser desagradable.
 
-La segunda es dirigida a metas. El individuo sabe que "presionar esta palanca produce un shock" y decide si presionar preguntándose cuán malo es ese shock ahora. Si el shock se volviera menos desagradable, la acción debería reaparecer.
+La segunda es dirigida a metas. El individuo sabe que "presionar esta palanca produce una descarga" y decide si presionar preguntándose cuán mala es esa descarga ahora. Si la descarga se volviera menos desagradable, la acción debería reaparecer.
 
-En la investigación sobre recompensas, los psicólogos distinguen estas dos posibilidades con una prueba simple llamada **revaloración del resultado**. Después del aprendizaje se cambia el valor del resultado sin que la acción esté disponible, y luego se observa si la conducta lo sigue. Si lo hace, la acción estaba controlada por una representación de su resultado. Aplicamos esa misma lógica al castigo.
+En la investigación sobre recompensas, los psicólogos distinguen estas dos posibilidades con una prueba simple llamada **revaloración de la consecuencia**. Después del aprendizaje se cambia el valor de la consecuencia sin que la acción esté disponible, y luego se observa si la conducta lo sigue. Si lo hace, la acción estaba controlada por una representación de su consecuencia. Aplicamos esa misma lógica al castigo.
 
 ## Qué hicimos
 
@@ -66,7 +66,7 @@ En la investigación sobre recompensas, los psicólogos distinguen estas dos pos
   <!-- Panel 2 -->
   <rect class="box" x="194" y="4" width="178" height="292" rx="6"/>
   <text class="ph" x="208" y="28">2 · CASTIGAR</text>
-  <text class="m" x="208" y="46">La palanca A también da un shock</text>
+  <text class="m" x="208" y="46">La palanca A también da una descarga</text>
   <rect class="lev" x="212" y="80" width="56" height="26" rx="4"/><text class="t" x="240" y="97" text-anchor="middle">A</text>
   <line class="ln" x1="274" y1="93" x2="304" y2="93" marker-end="url(#arr1)"/>
   <circle class="food" cx="318" cy="93" r="8"/>
@@ -84,32 +84,32 @@ En la investigación sobre recompensas, los psicólogos distinguen estas dos pos
   <use href="#bolt" x="420" y="112" width="22" height="33"/>
   <text class="t" x="455" y="136">+</text>
   <circle class="food" cx="484" cy="130" r="9"/>
-  <text class="m" x="398" y="210">El shock se asocia con comida,</text>
+  <text class="m" x="398" y="210">La descarga se asocia con comida,</text>
   <text class="m" x="398" y="226">y se vuelve menos</text>
   <text class="m" x="398" y="242">aversivo.</text>
 
   <!-- Panel 4 -->
   <rect class="box" x="574" y="4" width="182" height="292" rx="6" style="stroke:#1f5f8b"/>
   <text class="ph" x="588" y="28">4 · PRUEBA</text>
-  <text class="m" x="588" y="46">Sin shock ni comida</text>
+  <text class="m" x="588" y="46">Sin descargas ni comida</text>
   <rect class="lev" x="592" y="80" width="56" height="26" rx="4"/><text class="t" x="620" y="97" text-anchor="middle">A</text>
   <text class="t" x="660" y="91">La respuesta</text>
   <text class="t" x="660" y="106" font-weight="600">se recupera</text>
   <rect class="lev" x="592" y="150" width="56" height="26" rx="4"/><text class="t" x="620" y="167" text-anchor="middle">B</text>
   <text class="t" x="660" y="168">Sin cambios</text>
   <text class="m" x="588" y="224">La supresión dependía del</text>
-  <text class="m" x="588" y="240">valor actual del shock,</text>
+  <text class="m" x="588" y="240">valor actual de la descarga,</text>
   <text class="m" x="588" y="256">no de su historia.</text>
 </svg>
-<figcaption>Esquema del diseño (no son datos). Revalorar el shock en la fase 3, sin palancas presentes, eliminó la supresión de la palanca castigada en la fase 4.</figcaption>
+<figcaption>Esquema del diseño (no son datos). Revalorar la descarga en la fase 3, sin palancas presentes, eliminó la supresión de la palanca castigada en la fase 4.</figcaption>
 </figure>
 ```
 
-Primero, las ratas aprendieron a presionar dos palancas para obtener comida. Luego, presionar una de las palancas producía además un shock leve en las patas, mientras la otra palanca seguía sin castigo. Después, sin palancas presentes, hicimos el shock menos aversivo asociándolo con comida. Finalmente, les devolvimos ambas palancas en una prueba sin shocks y sin comida, de modo que cualquier cambio en la conducta solo podía venir de lo que los animales habían aprendido sobre las consecuencias de cada acción.
+Primero, las ratas aprendieron a presionar dos palancas para obtener comida. Luego, presionar una de las palancas producía además una descarga eléctrica leve en las patas, mientras la otra palanca seguía sin castigo. Después, sin palancas presentes, hicimos la descarga menos aversiva asociándola con comida. Finalmente, les devolvimos ambas palancas en una prueba sin descargas y sin comida, de modo que cualquier cambio en la conducta solo podía venir de lo que los animales habían aprendido sobre las consecuencias de cada acción.
 
 ## Qué encontramos
 
-Revalorar el shock **eliminó selectivamente la supresión de la palanca castigada**. El castigo no era una respuesta fija instalada por los shocks pasados. Dependía de cuán aversivo era el shock al momento de la prueba.
+Revalorar la descarga **eliminó selectivamente la supresión de la palanca castigada**. El castigo no era una respuesta fija instalada por las descargas pasadas. Dependía de cuán aversiva era la descarga al momento de la prueba.
 
 ## Por qué es importante
 

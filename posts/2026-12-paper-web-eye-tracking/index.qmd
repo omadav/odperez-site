@@ -1,0 +1,78 @@
+---
+title: "Can a webcam replace a lab eye-tracker for studying decisions?"
+description: "Paper note on Muñoz, Maksimenko, Henríquez-Jara, Bansal & Pérez (2025), Behavior Research Methods. We compared a research-grade eye-tracker with webcam-based tracking across screen sizes that mimic common devices."
+author: "Omar David Pérez"
+date: "2026-12-11"
+categories: [English, Paper notes, Methods, Attention, Choice modeling]
+lang: en
+---
+
+::: {.lang-switch-banner}
+También disponible en español: [¿Puede una cámara web reemplazar a un equipo de seguimiento ocular de laboratorio para estudiar decisiones?](../2026-12-nota-eye-tracking-web/index.html)
+:::
+
+::: {.paper-ref}
+**Muñoz, S., Maksimenko, V., Henríquez-Jara, B., Bansal, P., & Pérez, O. D. (2025).** In-lab versus web-based eye-tracking in decision-making: A systematic comparison on multiple display-size conditions mimicking common electronic devices. *Behavior Research Methods, 57(12), 339*. [doi.org/10.3758/s13428-025-02867-0](https://doi.org/10.3758/s13428-025-02867-0) · [Free preprint](https://doi.org/10.2139/ssrn.5201236)
+:::
+
+::: {.blog-post-body}
+
+::: {.significance}
+**Why it matters.** Where people look tells us a lot about how they decide, but lab eye-trackers are expensive and tie studies to a laboratory. Webcam-based tracking could take these studies online, to many more and more diverse participants. We ran a systematic comparison of an in-lab EyeLink system and the webcam-based WebGazer in decision-making tasks, across display sizes that mimic everyday devices. On larger displays and simpler tasks, the webcam gave gaze patterns and model estimates comparable to the lab system; on small displays and complex choices, its reliability dropped.
+:::
+
+## The question, in plain words
+
+Eye movements are a window into decisions: what people look at, for how long and in what order predicts what they choose, and computational models of choice increasingly use gaze as an input. The standard tool is an infrared eye-tracker in the lab, which is precise but costly and limits studies to small samples who can come to the lab. Software such as **WebGazer** estimates gaze from an ordinary webcam in the browser. The question is whether it is good enough for decision-making research, and under which conditions.
+
+```{=html}
+<figure class="paper-figure">
+<svg viewBox="0 0 760 176" role="img" aria-label="Schematic of the comparison and main result." xmlns="http://www.w3.org/2000/svg" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="nt-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5d636e"/></marker></defs>
+<rect x="2.0" y="2" width="169.5" height="172" rx="6" fill="#ffffff" stroke="#e4e1da"/>
+<text x="16.0" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">LAB</text>
+<text x="16.0" y="54" font-size="13" font-weight="600" fill="#1d1f23">EyeLink eye-tracker</text>
+<text x="16.0" y="79" font-size="11.5" fill="#5d636e">Infrared, research grade,</text>
+<text x="16.0" y="95" font-size="11.5" fill="#5d636e">in the laboratory.</text>
+<line x1="172.5" y1="88.0" x2="192.5" y2="88.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"/>
+<rect x="197.5" y="2" width="169.5" height="172" rx="6" fill="#ffffff" stroke="#e4e1da"/>
+<text x="211.5" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">WEB</text>
+<text x="211.5" y="54" font-size="13" font-weight="600" fill="#1d1f23">WebGazer on a webcam</text>
+<text x="211.5" y="79" font-size="11.5" fill="#5d636e">Gaze estimated in the</text>
+<text x="211.5" y="95" font-size="11.5" fill="#5d636e">browser from an ordinary</text>
+<text x="211.5" y="111" font-size="11.5" fill="#5d636e">camera.</text>
+<line x1="368.0" y1="88.0" x2="388.0" y2="88.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"/>
+<rect x="393.0" y="2" width="169.5" height="172" rx="6" fill="#ffffff" stroke="#e4e1da"/>
+<text x="407.0" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#b4532a">COMPARE</text>
+<text x="407.0" y="54" font-size="13" font-weight="600" fill="#1d1f23">Same choices, several</text>
+<text x="407.0" y="71" font-size="13" font-weight="600" fill="#1d1f23">screen sizes</text>
+<text x="407.0" y="96" font-size="11.5" fill="#5d636e">Gaze patterns and choice-</text>
+<text x="407.0" y="112" font-size="11.5" fill="#5d636e">model parameters from</text>
+<text x="407.0" y="128" font-size="11.5" fill="#5d636e">each system.</text>
+<line x1="563.5" y1="88.0" x2="583.5" y2="88.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"/>
+<rect x="588.5" y="2" width="169.5" height="172" rx="6" fill="#ffffff" stroke="#1f5f8b"/>
+<text x="602.5" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">RESULT</text>
+<text x="602.5" y="54" font-size="13" font-weight="600" fill="#1d1f23">Good on large, simple</text>
+<text x="602.5" y="71" font-size="13" font-weight="600" fill="#1d1f23">displays</text>
+<text x="602.5" y="96" font-size="11.5" fill="#5d636e">Less reliable on small</text>
+<text x="602.5" y="112" font-size="11.5" fill="#5d636e">screens and complex</text>
+<text x="602.5" y="128" font-size="11.5" fill="#5d636e">choices.</text>
+</svg>
+<figcaption>Schematic of the comparison and main result.</figcaption>
+</figure>
+```
+
+## What we did
+
+Participants made choices in **discrete-choice experiments** of the kind used in economics and transport research, while their gaze was recorded with a lab-grade **EyeLink** system and with **WebGazer**. We varied the **size of the display** to mimic common electronic devices, and the **complexity of the choice matrix**. To compare like with like, WebGazer's raw gaze samples were parsed offline into fixations, so that both systems produced the same kind of events. We then compared gaze patterns and the parameters that computational models of choice inferred from each system's data.
+
+## What we found
+
+- On **larger displays and simpler tasks**, WebGazer produced **gaze patterns and model-based inferences comparable to EyeLink**.
+- Its **reliability diminished on smaller displays** and with **more complex choice matrices**.
+
+## Why this is important
+
+Web-based eye-tracking can make attention research cheaper, larger and more representative, but only if researchers know its limits. This paper offers a systematic, practical guide: online gaze data can stand in for lab data when the screen is large enough and the choice display is simple, and should be treated with caution otherwise. It is the methodological basis for the attention work in our lab, including our study of [attentional habits in economic choice](../2026-12-paper-attentional-habits-choice/index.html).
+
+:::

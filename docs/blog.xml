@@ -12,6 +12,165 @@
 <generator>quarto-1.9.38</generator>
 <lastBuildDate>Fri, 11 Dec 2026 03:00:00 GMT</lastBuildDate>
 <item>
+  <title>Can a webcam replace a lab eye-tracker for studying decisions?</title>
+  <dc:creator>Omar David Pérez</dc:creator>
+  <link>https://odperez.com/posts/2026-12-paper-web-eye-tracking/</link>
+  <description><![CDATA[ 
+
+
+
+
+<div class="lang-switch-banner">
+<p>También disponible en español: <a href="../2026-12-nota-eye-tracking-web/index.html">¿Puede una cámara web reemplazar a un equipo de seguimiento ocular de laboratorio para estudiar decisiones?</a></p>
+</div>
+<div class="paper-ref">
+<p><strong>Muñoz, S., Maksimenko, V., Henríquez-Jara, B., Bansal, P., &amp; Pérez, O. D. (2025).</strong> In-lab versus web-based eye-tracking in decision-making: A systematic comparison on multiple display-size conditions mimicking common electronic devices. <em>Behavior Research Methods, 57(12), 339</em>. <a href="https://doi.org/10.3758/s13428-025-02867-0">doi.org/10.3758/s13428-025-02867-0</a> · <a href="https://doi.org/10.2139/ssrn.5201236">Free preprint</a></p>
+</div>
+<div class="blog-post-body">
+<div class="significance">
+<p><strong>Why it matters.</strong> Where people look tells us a lot about how they decide, but lab eye-trackers are expensive and tie studies to a laboratory. Webcam-based tracking could take these studies online, to many more and more diverse participants. We ran a systematic comparison of an in-lab EyeLink system and the webcam-based WebGazer in decision-making tasks, across display sizes that mimic everyday devices. On larger displays and simpler tasks, the webcam gave gaze patterns and model estimates comparable to the lab system; on small displays and complex choices, its reliability dropped.</p>
+</div>
+<section id="the-question-in-plain-words" class="level2">
+<h2 class="anchored" data-anchor-id="the-question-in-plain-words">The question, in plain words</h2>
+<p>Eye movements are a window into decisions: what people look at, for how long and in what order predicts what they choose, and computational models of choice increasingly use gaze as an input. The standard tool is an infrared eye-tracker in the lab, which is precise but costly and limits studies to small samples who can come to the lab. Software such as <strong>WebGazer</strong> estimates gaze from an ordinary webcam in the browser. The question is whether it is good enough for decision-making research, and under which conditions.</p>
+<figure class="paper-figure figure">
+<svg viewbox="0 0 760 176" aria-label="Schematic of the comparison and main result." xmlns="http://www.w3.org/2000/svg" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="nt-arr" viewbox="0 0 10 10" refx="9" refy="5" markerwidth="7" markerheight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5d636e"></path></marker></defs>
+<rect x="2.0" y="2" width="169.5" height="172" rx="6" fill="#ffffff" stroke="#e4e1da"></rect>
+<text x="16.0" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">LAB</text>
+<text x="16.0" y="54" font-size="13" font-weight="600" fill="#1d1f23">EyeLink eye-tracker</text>
+<text x="16.0" y="79" font-size="11.5" fill="#5d636e">Infrared, research grade,</text>
+<text x="16.0" y="95" font-size="11.5" fill="#5d636e">in the laboratory.</text>
+<line x1="172.5" y1="88.0" x2="192.5" y2="88.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"></line>
+<rect x="197.5" y="2" width="169.5" height="172" rx="6" fill="#ffffff" stroke="#e4e1da"></rect>
+<text x="211.5" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">WEB</text>
+<text x="211.5" y="54" font-size="13" font-weight="600" fill="#1d1f23">WebGazer on a webcam</text>
+<text x="211.5" y="79" font-size="11.5" fill="#5d636e">Gaze estimated in the</text>
+<text x="211.5" y="95" font-size="11.5" fill="#5d636e">browser from an ordinary</text>
+<text x="211.5" y="111" font-size="11.5" fill="#5d636e">camera.</text>
+<line x1="368.0" y1="88.0" x2="388.0" y2="88.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"></line>
+<rect x="393.0" y="2" width="169.5" height="172" rx="6" fill="#ffffff" stroke="#e4e1da"></rect>
+<text x="407.0" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#b4532a">COMPARE</text>
+<text x="407.0" y="54" font-size="13" font-weight="600" fill="#1d1f23">Same choices, several</text>
+<text x="407.0" y="71" font-size="13" font-weight="600" fill="#1d1f23">screen sizes</text>
+<text x="407.0" y="96" font-size="11.5" fill="#5d636e">Gaze patterns and choice-</text>
+<text x="407.0" y="112" font-size="11.5" fill="#5d636e">model parameters from</text>
+<text x="407.0" y="128" font-size="11.5" fill="#5d636e">each system.</text>
+<line x1="563.5" y1="88.0" x2="583.5" y2="88.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"></line>
+<rect x="588.5" y="2" width="169.5" height="172" rx="6" fill="#ffffff" stroke="#1f5f8b"></rect>
+<text x="602.5" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">RESULT</text>
+<text x="602.5" y="54" font-size="13" font-weight="600" fill="#1d1f23">Good on large, simple</text>
+<text x="602.5" y="71" font-size="13" font-weight="600" fill="#1d1f23">displays</text>
+<text x="602.5" y="96" font-size="11.5" fill="#5d636e">Less reliable on small</text>
+<text x="602.5" y="112" font-size="11.5" fill="#5d636e">screens and complex</text>
+<text x="602.5" y="128" font-size="11.5" fill="#5d636e">choices.</text>
+</svg>
+<figcaption>Schematic of the comparison and main result.</figcaption>
+</figure>
+</section>
+<section id="what-we-did" class="level2">
+<h2 class="anchored" data-anchor-id="what-we-did">What we did</h2>
+<p>Participants made choices in <strong>discrete-choice experiments</strong> of the kind used in economics and transport research, while their gaze was recorded with a lab-grade <strong>EyeLink</strong> system and with <strong>WebGazer</strong>. We varied the <strong>size of the display</strong> to mimic common electronic devices, and the <strong>complexity of the choice matrix</strong>. To compare like with like, WebGazer’s raw gaze samples were parsed offline into fixations, so that both systems produced the same kind of events. We then compared gaze patterns and the parameters that computational models of choice inferred from each system’s data.</p>
+</section>
+<section id="what-we-found" class="level2">
+<h2 class="anchored" data-anchor-id="what-we-found">What we found</h2>
+<ul>
+<li>On <strong>larger displays and simpler tasks</strong>, WebGazer produced <strong>gaze patterns and model-based inferences comparable to EyeLink</strong>.</li>
+<li>Its <strong>reliability diminished on smaller displays</strong> and with <strong>more complex choice matrices</strong>.</li>
+</ul>
+</section>
+<section id="why-this-is-important" class="level2">
+<h2 class="anchored" data-anchor-id="why-this-is-important">Why this is important</h2>
+<p>Web-based eye-tracking can make attention research cheaper, larger and more representative, but only if researchers know its limits. This paper offers a systematic, practical guide: online gaze data can stand in for lab data when the screen is large enough and the choice display is simple, and should be treated with caution otherwise. It is the methodological basis for the attention work in our lab, including our study of <a href="../2026-12-paper-attentional-habits-choice/index.html">attentional habits in economic choice</a>.</p>
+</section>
+</div>
+
+
+
+<a onclick="window.scrollTo(0, 0); return false;" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a> ]]></description>
+  <category>English</category>
+  <category>Paper notes</category>
+  <category>Methods</category>
+  <category>Attention</category>
+  <category>Choice modeling</category>
+  <guid>https://odperez.com/posts/2026-12-paper-web-eye-tracking/</guid>
+  <pubDate>Fri, 11 Dec 2026 03:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>Why commuters miss better routes: habits and the failure to explore</title>
+  <dc:creator>Omar David Pérez</dc:creator>
+  <link>https://odperez.com/posts/2026-12-paper-habits-transport/</link>
+  <description><![CDATA[ 
+
+
+
+
+<div class="lang-switch-banner">
+<p>También disponible en español: <a href="../2026-12-nota-habitos-transporte/index.html">Por qué no descubrimos rutas mejores: los hábitos y la falta de exploración</a></p>
+</div>
+<div class="paper-ref">
+<p><strong>Henríquez-Jara, B., Munizaga, M., Guevara, C. A., &amp; Pérez, O. D. (2025).</strong> Habits and the subexploration of better transportation options: a dual-system approach. <em>Travel Behaviour and Society, 38, 100877</em>. <a href="https://doi.org/10.1016/j.tbs.2024.100877">doi.org/10.1016/j.tbs.2024.100877</a> · <a href="https://doi.org/10.2139/ssrn.4578223">Free preprint</a></p>
+</div>
+<div class="blog-post-body">
+<div class="significance">
+<p><strong>Why it matters.</strong> When a strike closed parts of the London Underground in 2014, many commuters were forced onto new routes, and some found them faster and kept them. Why had they not tried them before? We brought <strong>dual-system theory</strong>, the distinction between habitual and goal-directed control, into transport research. In two experiments, people whose choices were more habitual were less likely to try a new and objectively better travel option. Habits can leave better options underused, with direct implications for transport policy.</p>
+</div>
+<section id="the-question-in-plain-words" class="level2">
+<h2 class="anchored" data-anchor-id="the-question-in-plain-words">The question, in plain words</h2>
+<p>Transport models usually assume that travelers weigh the time, cost and comfort of each option and pick the best. But much of daily travel is automatic: we take the same bus at the same time without deliberating. Psychology distinguishes <strong>goal-directed</strong> choices, guided by their expected consequences, from <strong>habits</strong>, triggered by familiar situations. If habits dominate, people may simply never try new options, even better ones, and demand forecasts that ignore habits can go wrong.</p>
+<figure class="paper-figure figure">
+<svg viewbox="0 0 760 143" aria-label="Schematic of the experiments." xmlns="http://www.w3.org/2000/svg" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="nt-arr" viewbox="0 0 10 10" refx="9" refy="5" markerwidth="7" markerheight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5d636e"></path></marker></defs>
+<rect x="2.0" y="2" width="234.7" height="139" rx="6" fill="#ffffff" stroke="#e4e1da"></rect>
+<text x="16.0" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">1 · ROUTINE</text>
+<text x="16.0" y="54" font-size="13" font-weight="600" fill="#1d1f23">Two bus options</text>
+<text x="16.0" y="79" font-size="11.5" fill="#5d636e">Participants choose repeatedly</text>
+<text x="16.0" y="95" font-size="11.5" fill="#5d636e">between the same two options.</text>
+<line x1="237.7" y1="71.5" x2="257.7" y2="71.5" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"></line>
+<rect x="262.7" y="2" width="234.7" height="139" rx="6" fill="#ffffff" stroke="#e4e1da"></rect>
+<text x="276.7" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">2 · NOVELTY</text>
+<text x="276.7" y="54" font-size="13" font-weight="600" fill="#1d1f23">A better option appears</text>
+<text x="276.7" y="79" font-size="11.5" fill="#5d636e">A third option is objectively</text>
+<text x="276.7" y="95" font-size="11.5" fill="#5d636e">better than both.</text>
+<line x1="498.3" y1="71.5" x2="518.3" y2="71.5" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"></line>
+<rect x="523.3" y="2" width="234.7" height="139" rx="6" fill="#ffffff" stroke="#1f5f8b"></rect>
+<text x="537.3" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">3 · RESULT</text>
+<text x="537.3" y="54" font-size="13" font-weight="600" fill="#1d1f23">Habitual people explore less</text>
+<text x="537.3" y="79" font-size="11.5" fill="#5d636e">They keep their routine and miss</text>
+<text x="537.3" y="95" font-size="11.5" fill="#5d636e">the better option.</text>
+</svg>
+<figcaption>Schematic of the experiments.</figcaption>
+</figure>
+</section>
+<section id="what-we-did" class="level2">
+<h2 class="anchored" data-anchor-id="what-we-did">What we did</h2>
+<p>In two behavioral experiments, participants repeatedly chose between <strong>two bus options</strong>. Later, a <strong>third, objectively better option</strong> became available. We then asked who explored the new option and who kept choosing as before, relating exploration to how habitual each person’s choices were.</p>
+</section>
+<section id="what-we-found" class="level2">
+<h2 class="anchored" data-anchor-id="what-we-found">What we found</h2>
+<ul>
+<li><strong>More habitual participants were less likely to explore the new, better option</strong>, and so made more suboptimal choices.</li>
+<li><strong>Stress</strong> also influenced how strongly habits drove these choices.</li>
+</ul>
+</section>
+<section id="why-this-is-important" class="level2">
+<h2 class="anchored" data-anchor-id="why-this-is-important">Why this is important</h2>
+<p>A new bus route, metro line or cycle lane can be underused not because it is worse, but because habitual travelers never try it. The paper argues that transport policy should take habits into account, for example with interventions that encourage deliberate choice at the moment new options appear. It is part of Bastián Henríquez-Jara’s doctoral work at the University of Chile, and our later <a href="../2026-12-paper-multiattribute-q-learning/index.html">multiattribute Q-learning</a> paper develops the learning models needed to study this kind of choice.</p>
+</section>
+</div>
+
+
+
+<a onclick="window.scrollTo(0, 0); return false;" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a> ]]></description>
+  <category>English</category>
+  <category>Paper notes</category>
+  <category>Actions &amp; Habits</category>
+  <category>Transport</category>
+  <category>Choice modeling</category>
+  <guid>https://odperez.com/posts/2026-12-paper-habits-transport/</guid>
+  <pubDate>Fri, 11 Dec 2026 03:00:00 GMT</pubDate>
+</item>
+<item>
   <title>If the context is hard to notice, people learn that the signal is unreliable</title>
   <dc:creator>Omar David Pérez</dc:creator>
   <link>https://odperez.com/posts/2026-12-paper-occasion-setter-salience/</link>
@@ -84,64 +243,59 @@
   <pubDate>Fri, 11 Dec 2026 03:00:00 GMT</pubDate>
 </item>
 <item>
-  <title>Similarity does not stop causes from adding up</title>
+  <title>Knowing what your actions do: an old idea about rates, updated</title>
   <dc:creator>Omar David Pérez</dc:creator>
-  <link>https://odperez.com/posts/2026-12-paper-summation-similarity/</link>
+  <link>https://odperez.com/posts/2026-12-paper-rate-correlation-update/</link>
   <description><![CDATA[ 
 
 
 
 
 <div class="lang-switch-banner">
-<p>También disponible en español: <a href="../2026-12-nota-sumacion-similitud/index.html">La similitud no impide que las causas se sumen</a></p>
+<p>También disponible en español: <a href="../2026-12-nota-correlacion-tasas-actualizacion/index.html">Saber qué hacen nuestras acciones: una vieja idea sobre tasas, actualizada</a></p>
 </div>
 <div class="paper-ref">
-<p><strong>Pérez, O. D., San Martín, R., &amp; Soto, F. A. (2018).</strong> Exploring the effect of stimulus similarity on the summation effect in causal learning. <em>Experimental Psychology, 65(4), 183</em>. <a href="https://doi.org/10.1027/1618-3169/a000406">doi.org/10.1027/1618-3169/a000406</a></p>
+<p><strong>Pérez, O. D. (2024).</strong> The Rate-Correlation Theory of Goal-Directed Behavior: An Update. <em>In Habits: Their Definition, Neurobiology, and Role in Addiction (pp.&nbsp;69-86). Springer</em>. <a href="https://doi.org/10.1007/978-3-031-55889-4_4">doi.org/10.1007/978-3-031-55889-4_4</a></p>
 </div>
 <div class="blog-post-body">
 <div class="significance">
-<p><strong>Why it matters.</strong> Several learning models predict that two causes should add up less when they look alike. Across many ways of manipulating similarity, we found strong summation regardless. What did reduce summation was questioning whether the causes act independently, a pattern better explained by rational approaches to causal learning.</p>
+<p><strong>Why it matters.</strong> More than half a century ago, William Baum proposed analysing behavior in terms of <strong>rates</strong> of activity over time rather than single responses. This chapter reviews evidence that such a framework could underlie goal-directed control: actions are performed more often, and are more sensitive to changes in the value of their outcome, when the rate of acting is strongly correlated with the rate of reward. Combined with a reinforcement-learning account of habits, the theory explains a wide range of animal data.</p>
 </div>
-<section id="the-question-in-plain-words" class="level2">
-<h2 class="anchored" data-anchor-id="the-question-in-plain-words">The question, in plain words</h2>
-<p>If a red light predicts an outcome and a green light also predicts it, what should you expect when both are on? Many people expect a bigger outcome: the two causes “sum”. Similarity-based learning models predict that this summation should be weaker when the two cues are similar, because similar cues are processed more as a single configuration.</p>
+<section id="the-idea-in-plain-words" class="level2">
+<h2 class="anchored" data-anchor-id="the-idea-in-plain-words">The idea, in plain words</h2>
+<p>How does an animal, or a person, know that its actions matter? One answer is moment by moment: an action is followed closely by a reward, and the link between them is strengthened. The rate-correlation answer is different. Over a period of time, the learner compares <strong>how often it acts</strong> with <strong>how often rewards arrive</strong>. If periods of more acting go with periods of more reward, the action is experienced as causing the reward, and it is controlled by the value of that reward: it is <strong>goal-directed</strong>.</p>
 <figure class="paper-figure figure">
-<svg viewbox="0 0 760 160" aria-label="Schematic of the main result." xmlns="http://www.w3.org/2000/svg" font-family="Inter, Helvetica, Arial, sans-serif">
+<svg viewbox="0 0 760 160" aria-label="The two systems of the theory." xmlns="http://www.w3.org/2000/svg" font-family="Inter, Helvetica, Arial, sans-serif">
 <defs><marker id="nt-arr" viewbox="0 0 10 10" refx="9" refy="5" markerwidth="7" markerheight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5d636e"></path></marker></defs>
 <rect x="2.0" y="2" width="234.7" height="156" rx="6" fill="#ffffff" stroke="#e4e1da"></rect>
-<text x="16.0" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">TRAINING</text>
-<text x="16.0" y="54" font-size="13" font-weight="600" fill="#1d1f23">Cue A → outcome, cue B →</text>
-<text x="16.0" y="71" font-size="13" font-weight="600" fill="#1d1f23">outcome</text>
-<text x="16.0" y="96" font-size="11.5" fill="#5d636e">The two cues predict the same</text>
-<text x="16.0" y="112" font-size="11.5" fill="#5d636e">outcome separately.</text>
+<text x="16.0" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">RATE CORRELATION</text>
+<text x="16.0" y="54" font-size="13" font-weight="600" fill="#1d1f23">More acting, more reward?</text>
+<text x="16.0" y="79" font-size="11.5" fill="#5d636e">Response rate and reward rate</text>
+<text x="16.0" y="95" font-size="11.5" fill="#5d636e">compared over time.</text>
 <line x1="237.7" y1="80.0" x2="257.7" y2="80.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"></line>
-<rect x="262.7" y="2" width="234.7" height="156" rx="6" fill="#ffffff" stroke="#e4e1da"></rect>
-<text x="276.7" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#b4532a">SIMILARITY VARIED</text>
-<text x="276.7" y="54" font-size="13" font-weight="600" fill="#1d1f23">Shape, position, colour,</text>
-<text x="276.7" y="71" font-size="13" font-weight="600" fill="#1d1f23">configuration, rotation</text>
-<text x="276.7" y="96" font-size="11.5" fill="#5d636e">Similarity-based models predict</text>
-<text x="276.7" y="112" font-size="11.5" fill="#5d636e">less summation for similar cues.</text>
+<rect x="262.7" y="2" width="234.7" height="156" rx="6" fill="#ffffff" stroke="#1f5f8b"></rect>
+<text x="276.7" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">GOAL-DIRECTED</text>
+<text x="276.7" y="54" font-size="13" font-weight="600" fill="#1d1f23">Strong correlation</text>
+<text x="276.7" y="79" font-size="11.5" fill="#5d636e">Frequent actions, sensitive to the</text>
+<text x="276.7" y="95" font-size="11.5" fill="#5d636e">value of the outcome.</text>
 <line x1="498.3" y1="80.0" x2="518.3" y2="80.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"></line>
-<rect x="523.3" y="2" width="234.7" height="156" rx="6" fill="#ffffff" stroke="#1f5f8b"></rect>
-<text x="537.3" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">RESULT</text>
-<text x="537.3" y="54" font-size="13" font-weight="600" fill="#1d1f23">Strong summation regardless</text>
-<text x="537.3" y="79" font-size="11.5" fill="#5d636e">Only doubts about the causes being</text>
-<text x="537.3" y="95" font-size="11.5" fill="#5d636e">independent reduced it.</text>
+<rect x="523.3" y="2" width="234.7" height="156" rx="6" fill="#ffffff" stroke="#e4e1da"></rect>
+<text x="537.3" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#b4532a">HABIT SYSTEM</text>
+<text x="537.3" y="54" font-size="13" font-weight="600" fill="#1d1f23">Contiguity and reinforcement</text>
+<text x="537.3" y="71" font-size="13" font-weight="600" fill="#1d1f23">learning</text>
+<text x="537.3" y="96" font-size="11.5" fill="#5d636e">Builds up with training,</text>
+<text x="537.3" y="112" font-size="11.5" fill="#5d636e">insensitive to outcome value.</text>
 </svg>
-<figcaption>Schematic of the main result.</figcaption>
+<figcaption>The two systems of the theory.</figcaption>
 </figure>
 </section>
-<section id="what-we-did-and-found" class="level2">
-<h2 class="anchored" data-anchor-id="what-we-did-and-found">What we did and found</h2>
-<p>Participants saw two visual cues that separately predicted a common outcome and were then asked what the compound of both would predict. We varied similarity between groups through changes in shape, spatial position, colour, configuration and rotation.</p>
-<ul>
-<li>Summation was <strong>similar and strong across all manipulations of similarity</strong>.</li>
-<li>Summation was <strong>reduced by manipulations that questioned the causal independence of the cues</strong>, and this reduction did not depend on similarity.</li>
-</ul>
+<section id="what-the-chapter-does" class="level2">
+<h2 class="anchored" data-anchor-id="what-the-chapter-does">What the chapter does</h2>
+<p>The chapter traces the idea back to Baum’s molar analysis of behavior and reviews the animal experiments suggesting that the correlation between response rate and reward rate controls goal-directed behavior. It then presents the current version of the theory, in which this <strong>rate-correlation system</strong> works alongside a <strong>habit system</strong> learned by a reinforcement-learning algorithm based on contiguity between responses and rewards, as developed in our <a href="../2026-12-paper-theory-actions-habits/index.html">theory of actions and habits</a>.</p>
 </section>
 <section id="why-this-is-important" class="level2">
 <h2 class="anchored" data-anchor-id="why-this-is-important">Why this is important</h2>
-<p>These results are a problem for similarity-based models of learning and fit better with rational approaches, in which people reason about how causes combine. They also set the stage for our later <a href="../2026-12-paper-sub-sampling-cues/index.html">sub-sampling work</a>, which identified a different, attention-based route by which summation can disappear.</p>
+<p>Many theories explain habits, but fewer explain what makes an action goal-directed in the first place. The rate-correlation theory offers a concrete, testable answer, and accounts for findings such as the greater goal-directed control on ratio schedules than on interval schedules. We have since tested its predictions in humans, for example in <a href="../2026-12-paper-rate-correlation-humans/index.html">rate correlation in human instrumental behavior</a> and in experiments on <a href="../2026-12-paper-delayed-rewards/index.html">delayed rewards</a>.</p>
 </section>
 </div>
 
@@ -150,9 +304,9 @@
 <a onclick="window.scrollTo(0, 0); return false;" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a> ]]></description>
   <category>English</category>
   <category>Paper notes</category>
-  <category>Learning theory</category>
-  <category>Causal learning</category>
-  <guid>https://odperez.com/posts/2026-12-paper-summation-similarity/</guid>
+  <category>Actions &amp; Habits</category>
+  <category>Theory</category>
+  <guid>https://odperez.com/posts/2026-12-paper-rate-correlation-update/</guid>
   <pubDate>Fri, 11 Dec 2026 03:00:00 GMT</pubDate>
 </item>
 <item>
@@ -228,147 +382,6 @@
   <category>Choice modeling</category>
   <category>Theory</category>
   <guid>https://odperez.com/posts/2026-12-paper-similarity-weighted-utility/</guid>
-  <pubDate>Fri, 11 Dec 2026 03:00:00 GMT</pubDate>
-</item>
-<item>
-  <title>Why do people prefer ratio schedules? Not for the reason we thought</title>
-  <dc:creator>Omar David Pérez</dc:creator>
-  <link>https://odperez.com/posts/2026-12-paper-ratio-interval-humans/</link>
-  <description><![CDATA[ 
-
-
-
-
-<div class="lang-switch-banner">
-<p>También disponible en español: <a href="../2026-12-nota-razon-intervalo-humanos/index.html">¿Por qué las personas prefieren los programas de razón? No por lo que creíamos</a></p>
-</div>
-<div class="paper-ref">
-<p><strong>Pérez, O. D., Aitken, M. R. F., Zhukovsky, P., Soto, F. A., Urcelay, G. P., &amp; Dickinson, A. (2019).</strong> Human instrumental performance in ratio and interval contingencies: A challenge for associative theory. <em>Quarterly Journal of Experimental Psychology, 72(2), 311-321</em>. <a href="https://doi.org/10.1080/17470218.2016.1265996">doi.org/10.1080/17470218.2016.1265996</a></p>
-</div>
-<div class="blog-post-body">
-<div class="significance">
-<p><strong>Why it matters.</strong> People and animals respond faster when each response has a chance of reward (ratio schedules) than when rewards become available over time (interval schedules), even with the same reward probability. The standard explanation was that interval schedules reward long pauses. We designed a schedule that rules that out, and the preference for ratio remained, challenging associative accounts that rely only on reward probability.</p>
-</div>
-<section id="the-question-in-plain-words" class="level2">
-<h2 class="anchored" data-anchor-id="the-question-in-plain-words">The question, in plain words</h2>
-<p>Associative learning theories treat the probability of reinforcement as what determines responding. Yet responding is higher on variable ratio than on variable interval schedules with matched probabilities. The usual explanation is that interval schedules are more likely to reward a response after a long pause, which slows people down. We used a <strong>regulated-probability interval (RPI)</strong> schedule, which keeps the interval character but sets the probability of reward independently of how long one has paused.</p>
-<figure class="paper-figure figure">
-<svg viewbox="0 0 760 176" aria-label="Schematic of the design." xmlns="http://www.w3.org/2000/svg" font-family="Inter, Helvetica, Arial, sans-serif">
-<defs><marker id="nt-arr" viewbox="0 0 10 10" refx="9" refy="5" markerwidth="7" markerheight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5d636e"></path></marker></defs>
-<rect x="2.0" y="2" width="234.7" height="172" rx="6" fill="#ffffff" stroke="#e4e1da"></rect>
-<text x="16.0" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">RATIO SCHEDULE</text>
-<text x="16.0" y="54" font-size="13" font-weight="600" fill="#1d1f23">Each response has a fixed</text>
-<text x="16.0" y="71" font-size="13" font-weight="600" fill="#1d1f23">chance of reward</text>
-<text x="16.0" y="96" font-size="11.5" fill="#5d636e">The classic high-responding</text>
-<text x="16.0" y="112" font-size="11.5" fill="#5d636e">schedule.</text>
-<line x1="237.7" y1="88.0" x2="257.7" y2="88.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"></line>
-<rect x="262.7" y="2" width="234.7" height="172" rx="6" fill="#ffffff" stroke="#e4e1da"></rect>
-<text x="276.7" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#b4532a">RPI SCHEDULE</text>
-<text x="276.7" y="54" font-size="13" font-weight="600" fill="#1d1f23">Interval schedule with</text>
-<text x="276.7" y="71" font-size="13" font-weight="600" fill="#1d1f23">regulated probability</text>
-<text x="276.7" y="96" font-size="11.5" fill="#5d636e">Reward probability does not depend</text>
-<text x="276.7" y="112" font-size="11.5" fill="#5d636e">on how long you paused, removing</text>
-<text x="276.7" y="128" font-size="11.5" fill="#5d636e">the usual explanation.</text>
-<line x1="498.3" y1="88.0" x2="518.3" y2="88.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"></line>
-<rect x="523.3" y="2" width="234.7" height="172" rx="6" fill="#ffffff" stroke="#1f5f8b"></rect>
-<text x="537.3" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">CHOICE TEST</text>
-<text x="537.3" y="54" font-size="13" font-weight="600" fill="#1d1f23">Less responding on RPI</text>
-<text x="537.3" y="79" font-size="11.5" fill="#5d636e">Training rates were similar, but</text>
-<text x="537.3" y="95" font-size="11.5" fill="#5d636e">people favoured the ratio schedule</text>
-<text x="537.3" y="111" font-size="11.5" fill="#5d636e">when choosing.</text>
-</svg>
-<figcaption>Schematic of the design.</figcaption>
-</figure>
-</section>
-<section id="what-we-did-and-found" class="level2">
-<h2 class="anchored" data-anchor-id="what-we-did-and-found">What we did and found</h2>
-<p>Participants responded on a random ratio and on a matched RPI schedule, and then took a final choice test in which they distributed their responses between two similar schedules. Response rates did not differ during training, but in the <strong>choice test people responded less on the RPI schedule</strong> than on the ratio schedule.</p>
-</section>
-<section id="why-this-is-important" class="level2">
-<h2 class="anchored" data-anchor-id="why-this-is-important">Why this is important</h2>
-<p>The preference for ratio schedules cannot be explained by the reinforcement of long pauses. This questions the idea that the same associative processes underlie classical and instrumental conditioning, and points towards something like the correlation between response rate and reward rate, which later became the basis of our <a href="../2026-12-paper-theory-actions-habits/index.html">theory of actions and habits</a>.</p>
-</section>
-</div>
-
-
-
-<a onclick="window.scrollTo(0, 0); return false;" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a> ]]></description>
-  <category>English</category>
-  <category>Paper notes</category>
-  <category>Actions &amp; Habits</category>
-  <guid>https://odperez.com/posts/2026-12-paper-ratio-interval-humans/</guid>
-  <pubDate>Fri, 11 Dec 2026 03:00:00 GMT</pubDate>
-</item>
-<item>
-  <title>Can confirmation bias be good for learning?</title>
-  <dc:creator>Omar David Pérez</dc:creator>
-  <link>https://odperez.com/posts/2026-12-paper-confirmation-bias/</link>
-  <description><![CDATA[ 
-
-
-
-
-<div class="lang-switch-banner">
-<p>También disponible en español: <a href="../2026-12-nota-sesgo-confirmacion/index.html">¿Puede el sesgo de confirmación ser bueno para aprender?</a></p>
-</div>
-<div class="paper-ref">
-<p><strong>Tarantola, T. O., Folke, T., Boldt, A., Pérez, O. D., &amp; De Martino, B. (2021).</strong> Confirmation bias optimizes reward learning. <em>bioRxiv</em>. <a href="https://doi.org/10.1101/2021.02.27.433214">doi.org/10.1101/2021.02.27.433214</a></p>
-</div>
-<div class="blog-post-body">
-<div class="significance">
-<p><strong>Why it matters.</strong> Confirmation bias, overweighting information that agrees with what we chose, is usually seen as a flaw. Combining human data with millions of simulated agents, we show that a moderate version of this bias can actually maximize reward in noisy environments, provided that disconfirming feedback is not completely ignored. Visual attention, surprisingly, pointed the other way, towards missed opportunities.</p>
-</div>
-<section id="the-question-in-plain-words" class="level2">
-<h2 class="anchored" data-anchor-id="the-question-in-plain-words">The question, in plain words</h2>
-<p>In simple reward-learning tasks, people learn more from outcomes that confirm their choice than from outcomes that contradict it. This asymmetry is a form of confirmation bias. We asked whether it might actually help learners by counteracting noise in their decisions and in the environment, and whether visual attention plays a role.</p>
-<figure class="paper-figure figure">
-<svg viewbox="0 0 760 160" aria-label="Schematic of the main findings." xmlns="http://www.w3.org/2000/svg" font-family="Inter, Helvetica, Arial, sans-serif">
-<defs><marker id="nt-arr" viewbox="0 0 10 10" refx="9" refy="5" markerwidth="7" markerheight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5d636e"></path></marker></defs>
-<rect x="2.0" y="2" width="234.7" height="156" rx="6" fill="#ffffff" stroke="#e4e1da"></rect>
-<text x="16.0" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#b4532a">LEARNING</text>
-<text x="16.0" y="54" font-size="13" font-weight="600" fill="#1d1f23">More from confirming outcomes</text>
-<text x="16.0" y="79" font-size="11.5" fill="#5d636e">Asymmetric learning rates favour</text>
-<text x="16.0" y="95" font-size="11.5" fill="#5d636e">what agrees with the choice.</text>
-<line x1="237.7" y1="80.0" x2="257.7" y2="80.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"></line>
-<rect x="262.7" y="2" width="234.7" height="156" rx="6" fill="#ffffff" stroke="#e4e1da"></rect>
-<text x="276.7" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">ATTENTION</text>
-<text x="276.7" y="54" font-size="13" font-weight="600" fill="#1d1f23">Eyes go to missed</text>
-<text x="276.7" y="71" font-size="13" font-weight="600" fill="#1d1f23">opportunities</text>
-<text x="276.7" y="96" font-size="11.5" fill="#5d636e">Gaze shows the opposite pattern and</text>
-<text x="276.7" y="112" font-size="11.5" fill="#5d636e">dampens the bias.</text>
-<line x1="498.3" y1="80.0" x2="518.3" y2="80.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"></line>
-<rect x="523.3" y="2" width="234.7" height="156" rx="6" fill="#ffffff" stroke="#1f5f8b"></rect>
-<text x="537.3" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">SIMULATIONS</text>
-<text x="537.3" y="54" font-size="13" font-weight="600" fill="#1d1f23">A moderate bias maximizes</text>
-<text x="537.3" y="71" font-size="13" font-weight="600" fill="#1d1f23">reward</text>
-<text x="537.3" y="96" font-size="11.5" fill="#5d636e">But only if disconfirming feedback</text>
-<text x="537.3" y="112" font-size="11.5" fill="#5d636e">is not ignored.</text>
-</svg>
-<figcaption>Schematic of the main findings.</figcaption>
-</figure>
-</section>
-<section id="what-we-found" class="level2">
-<h2 class="anchored" data-anchor-id="what-we-found">What we found</h2>
-<ul>
-<li>Participants <strong>learned significantly more from choice-confirming outcomes</strong>.</li>
-<li><strong>Visual attention showed the opposite pattern</strong>: people were most likely to look at “missed opportunities”, which slightly dampened the bias.</li>
-<li>Several million simulated experiments showed the bias to be a <strong>reward-maximizing strategy</strong> compared with several alternatives, but <strong>only if disconfirming feedback is not completely ignored</strong>, a condition that visual attention may help to enforce.</li>
-</ul>
-</section>
-<section id="why-this-is-important" class="level2">
-<h2 class="anchored" data-anchor-id="why-this-is-important">Why this is important</h2>
-<p>Biases that look irrational in isolation can be useful given the noise and limits under which real learners operate. This work also shows how attention and learning can pull in different directions and balance each other, a theme that connects to our research on attention in decision making.</p>
-</section>
-</div>
-
-
-
-<a onclick="window.scrollTo(0, 0); return false;" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a> ]]></description>
-  <category>English</category>
-  <category>Paper notes</category>
-  <category>Reward learning</category>
-  <category>Attention</category>
-  <guid>https://odperez.com/posts/2026-12-paper-confirmation-bias/</guid>
   <pubDate>Fri, 11 Dec 2026 03:00:00 GMT</pubDate>
 </item>
 <item>
@@ -820,78 +833,6 @@
   <category>Paper notes</category>
   <category>Actions &amp; Habits</category>
   <guid>https://odperez.com/posts/2026-12-paper-multilab-training-duration/</guid>
-  <pubDate>Fri, 11 Dec 2026 03:00:00 GMT</pubDate>
-</item>
-<item>
-  <title>Testing the explanations for ratio and interval schedules in rats</title>
-  <dc:creator>Omar David Pérez</dc:creator>
-  <link>https://odperez.com/posts/2026-12-paper-ratio-rpi-rats/</link>
-  <description><![CDATA[ 
-
-
-
-
-<div class="lang-switch-banner">
-<p>También disponible en español: <a href="../2026-12-nota-razon-rpi-ratas/index.html">Poniendo a prueba las explicaciones de los programas de razón e intervalo en ratas</a></p>
-</div>
-<div class="paper-ref">
-<p><strong>Pérez, O. D., Aitken, M. R. F., Milton, A. L., &amp; Dickinson, A. (2018).</strong> A re-examination of responding on ratio and regulated-probability interval schedules. <em>Learning and Motivation, 64, 1-8</em>. <a href="https://doi.org/10.1016/j.lmot.2018.07.003">doi.org/10.1016/j.lmot.2018.07.003</a></p>
-</div>
-<div class="blog-post-body">
-<div class="significance">
-<p><strong>Why it matters.</strong> Why do animals respond faster on ratio than on interval schedules? Previous evidence on the role of rewarding long pauses was mixed. We re-examined it in rats with carefully matched reward rates, and measured the correlation between response and reward rates that the animals actually experienced, a quantity at the heart of our later dual-system theory.</p>
-</div>
-<section id="the-question-in-plain-words" class="level2">
-<h2 class="anchored" data-anchor-id="the-question-in-plain-words">The question, in plain words</h2>
-<p>One explanation for the higher response rates on ratio schedules is that interval schedules preferentially reward responses that come after long pauses (inter-response times). A regulated-probability interval (RPI) schedule neutralizes that factor. Some studies still found a ratio advantage with RPI schedules, others did not. We tested the prediction again with rats.</p>
-<figure class="paper-figure figure">
-<svg viewbox="0 0 760 160" aria-label="Schematic of the yoked design." xmlns="http://www.w3.org/2000/svg" font-family="Inter, Helvetica, Arial, sans-serif">
-<defs><marker id="nt-arr" viewbox="0 0 10 10" refx="9" refy="5" markerwidth="7" markerheight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5d636e"></path></marker></defs>
-<rect x="2.0" y="2" width="234.7" height="156" rx="6" fill="#ffffff" stroke="#e4e1da"></rect>
-<text x="16.0" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">PHASE 1</text>
-<text x="16.0" y="54" font-size="13" font-weight="600" fill="#1d1f23">Ratio and RPI respond alike</text>
-<text x="16.0" y="79" font-size="11.5" fill="#5d636e">Reward rates are matched within</text>
-<text x="16.0" y="95" font-size="11.5" fill="#5d636e">each triad of rats.</text>
-<line x1="237.7" y1="80.0" x2="257.7" y2="80.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"></line>
-<rect x="262.7" y="2" width="234.7" height="156" rx="6" fill="#ffffff" stroke="#e4e1da"></rect>
-<text x="276.7" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#b4532a">PHASE 2</text>
-<text x="276.7" y="54" font-size="13" font-weight="600" fill="#1d1f23">Yoked interval responds less</text>
-<text x="276.7" y="71" font-size="13" font-weight="600" fill="#1d1f23">than RPI</text>
-<text x="276.7" y="96" font-size="11.5" fill="#5d636e">A standard interval schedule yoked</text>
-<text x="276.7" y="112" font-size="11.5" fill="#5d636e">to the ratio group.</text>
-<line x1="498.3" y1="80.0" x2="518.3" y2="80.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"></line>
-<rect x="523.3" y="2" width="234.7" height="156" rx="6" fill="#ffffff" stroke="#1f5f8b"></rect>
-<text x="537.3" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">ACROSS TRAINING</text>
-<text x="537.3" y="54" font-size="13" font-weight="600" fill="#1d1f23">Experienced correlation falls</text>
-<text x="537.3" y="71" font-size="13" font-weight="600" fill="#1d1f23">to zero</text>
-<text x="537.3" y="96" font-size="11.5" fill="#5d636e">A key ingredient of the later dual-</text>
-<text x="537.3" y="112" font-size="11.5" fill="#5d636e">system theory.</text>
-</svg>
-<figcaption>Schematic of the yoked design.</figcaption>
-</figure>
-</section>
-<section id="what-we-did-and-found" class="level2">
-<h2 class="anchored" data-anchor-id="what-we-did-and-found">What we did and found</h2>
-<p>Three groups of rats pressed a lever under ratio, interval and RPI schedules across two phases, with reward rates matched within each triad of animals.</p>
-<ul>
-<li>At the end of the first phase, the <strong>ratio and RPI groups responded at similar rates</strong>.</li>
-<li>In the second phase, an <strong>interval group yoked to the ratio group responded less than the RPI group</strong>.</li>
-<li>Reward rates were comparable between master and yoked schedules, and the <strong>experienced correlation between response and reward rates was similar and approached zero</strong> as training progressed.</li>
-</ul>
-</section>
-<section id="why-this-is-important" class="level2">
-<h2 class="anchored" data-anchor-id="why-this-is-important">Why this is important</h2>
-<p>These data support a role for the reinforcement of long pauses on standard interval schedules, and show that the experienced rate correlation shrinks with extended training. That second observation is a key ingredient of our <a href="../2026-12-paper-theory-actions-habits/index.html">dual-system theory</a>, in which a falling correlation is one reason why behavior becomes habitual with practice.</p>
-</section>
-</div>
-
-
-
-<a onclick="window.scrollTo(0, 0); return false;" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a> ]]></description>
-  <category>English</category>
-  <category>Paper notes</category>
-  <category>Actions &amp; Habits</category>
-  <guid>https://odperez.com/posts/2026-12-paper-ratio-rpi-rats/</guid>
   <pubDate>Fri, 11 Dec 2026 03:00:00 GMT</pubDate>
 </item>
 <item>
@@ -1416,7 +1357,7 @@
 
 
 <div class="lang-switch-banner">
-<p>También disponible en español: <a href="../2026-12-nota-intervenciones-contingencia/index.html">Romper el vínculo entre una acción y su resultado no la convierte en hábito</a></p>
+<p>También disponible en español: <a href="../2026-12-nota-intervenciones-contingencia/index.html">Romper el vínculo entre una acción y su consecuencia no la convierte en hábito</a></p>
 </div>
 <div class="paper-ref">
 <p><strong>Pérez, O. D., Oh, S., Dickinson, A., Arenas, J., &amp; Merlo, E. (2026).</strong> Human goal-directed behavior is resistant to interventions on the action-outcome contingency. <em>BMC Psychology, 14, 444</em>. <a href="https://doi.org/10.1186/s40359-026-04115-2">doi.org/10.1186/s40359-026-04115-2</a></p>
@@ -1486,6 +1427,93 @@
   <category>Paper notes</category>
   <category>Actions &amp; Habits</category>
   <guid>https://odperez.com/posts/2026-12-paper-contingency-interventions/</guid>
+  <pubDate>Fri, 11 Dec 2026 03:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>Who helps gamblers stay excluded? The role of family in Chile’s self-exclusion system</title>
+  <dc:creator>Omar David Pérez</dc:creator>
+  <link>https://odperez.com/posts/2026-12-paper-self-exclusion-sponsors/</link>
+  <description><![CDATA[ 
+
+
+
+
+<div class="lang-switch-banner">
+<p>También disponible en español: <a href="../2026-12-nota-autoexclusion-patrocinadores/index.html">¿Quién ayuda a los jugadores a mantenerse autoexcluidos? El papel de la familia en el sistema chileno</a></p>
+</div>
+<div class="paper-ref">
+<p><strong>Pérez, O. D., Arenas, J., Sanclemente, M., &amp; Sharman, S. (2026).</strong> Gamblers Against Social Barriers: A Survival Analysis of Chile’s Self-Exclusion System. <em>Working paper, ISCI and Superintendencia de Casinos de Juego</em>.</p>
+</div>
+<div class="blog-post-body">
+<div class="significance">
+<p><strong>Why it matters.</strong> Self-exclusion lets people ban themselves from casinos. In most countries, leaving the program is the gambler’s own decision; in Chile, it requires the consent of a sponsor nominated by the participant. Using the national registry, we found that people whose sponsor was a close family member stayed excluded roughly twice as long, and that switching to a family sponsor was followed by a lower chance of leaving.</p>
+</div>
+<section id="the-question-in-plain-words" class="level2">
+<h2 class="anchored" data-anchor-id="the-question-in-plain-words">The question, in plain words</h2>
+<p>Self-exclusion programs are a key tool of responsible gambling policy, but many participants leave them early. Chile’s system has an unusual feature: to revoke an exclusion, the participant needs the consent of a <strong>sponsor</strong> they nominate at enrollment and may later replace. We asked whether the relationship with that sponsor, and later changes of sponsor, relate to how long people remain excluded.</p>
+<figure class="paper-figure figure">
+<svg viewbox="0 0 760 192" aria-label="Schematic of the self-exclusion process and main findings." xmlns="http://www.w3.org/2000/svg" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="nt-arr" viewbox="0 0 10 10" refx="9" refy="5" markerwidth="7" markerheight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5d636e"></path></marker></defs>
+<rect x="2.0" y="2" width="169.5" height="188" rx="6" fill="#ffffff" stroke="#e4e1da"></rect>
+<text x="16.0" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">ENROLLMENT</text>
+<text x="16.0" y="54" font-size="13" font-weight="600" fill="#1d1f23">The gambler nominates</text>
+<text x="16.0" y="71" font-size="13" font-weight="600" fill="#1d1f23">a sponsor</text>
+<text x="16.0" y="96" font-size="11.5" fill="#5d636e">Revoking the exclusion</text>
+<text x="16.0" y="112" font-size="11.5" fill="#5d636e">requires the sponsor's</text>
+<text x="16.0" y="128" font-size="11.5" fill="#5d636e">consent.</text>
+<line x1="172.5" y1="96.0" x2="192.5" y2="96.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"></line>
+<rect x="197.5" y="2" width="169.5" height="188" rx="6" fill="#ffffff" stroke="#e4e1da"></rect>
+<text x="211.5" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">REGISTRY DATA</text>
+<text x="211.5" y="54" font-size="13" font-weight="600" fill="#1d1f23">3,825 participants,</text>
+<text x="211.5" y="71" font-size="13" font-weight="600" fill="#1d1f23">2019-2025</text>
+<text x="211.5" y="96" font-size="11.5" fill="#5d636e">Survival analysis of the</text>
+<text x="211.5" y="112" font-size="11.5" fill="#5d636e">time to first revocation.</text>
+<line x1="368.0" y1="96.0" x2="388.0" y2="96.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"></line>
+<rect x="393.0" y="2" width="169.5" height="188" rx="6" fill="#ffffff" stroke="#1f5f8b"></rect>
+<text x="407.0" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">FAMILY SPONSOR</text>
+<text x="407.0" y="54" font-size="13" font-weight="600" fill="#1d1f23">Longer exclusions</text>
+<text x="407.0" y="79" font-size="11.5" fill="#5d636e">Median 40.4 months versus</text>
+<text x="407.0" y="95" font-size="11.5" fill="#5d636e">20 to 22 months in the</text>
+<text x="407.0" y="111" font-size="11.5" fill="#5d636e">other groups.</text>
+<line x1="563.5" y1="96.0" x2="583.5" y2="96.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"></line>
+<rect x="588.5" y="2" width="169.5" height="188" rx="6" fill="#ffffff" stroke="#e4e1da"></rect>
+<text x="602.5" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#b4532a">RISK POINTS</text>
+<text x="602.5" y="54" font-size="13" font-weight="600" fill="#1d1f23">Rejections and</text>
+<text x="602.5" y="71" font-size="13" font-weight="600" fill="#1d1f23">waiting periods</text>
+<text x="602.5" y="96" font-size="11.5" fill="#5d636e">Revocation risk rises</text>
+<text x="602.5" y="112" font-size="11.5" fill="#5d636e">after a rejected request</text>
+<text x="602.5" y="128" font-size="11.5" fill="#5d636e">and after waiting periods</text>
+<text x="602.5" y="144" font-size="11.5" fill="#5d636e">end.</text>
+</svg>
+<figcaption>Schematic of the self-exclusion process and main findings.</figcaption>
+</figure>
+</section>
+<section id="what-we-did" class="level2">
+<h2 class="anchored" data-anchor-id="what-we-did">What we did</h2>
+<p>We analyzed records from Chile’s self-exclusion registry from 2019 to 2025: 3,825 participants and 1,753 revocations. We modelled the time to first revocation with survival analysis, taking into account the relationship with the first sponsor, the direction of any replacements, previous rejected requests, and the three-month waiting period after a replacement.</p>
+</section>
+<section id="what-we-found" class="level2">
+<h2 class="anchored" data-anchor-id="what-we-found">What we found</h2>
+<ul>
+<li>Participants whose first sponsor was a <strong>close family member</strong> had a <strong>lower revocation hazard</strong> than those who nominated a partner (hazard ratio 0.67), with a median time to revocation of <strong>40.4 months</strong>, against 20 to 22 months in the other groups.</li>
+<li><strong>Replacing a non-family sponsor with a close family member</strong> was followed by a lower hazard (0.59); the reverse change showed no detectable difference.</li>
+<li>Each <strong>rejected request</strong>, and each replacement once its waiting period had ended, was associated with a <strong>higher hazard</strong>, with many revocations right after that period.</li>
+</ul>
+</section>
+<section id="why-this-is-important" class="level2">
+<h2 class="anchored" data-anchor-id="why-this-is-important">Why this is important</h2>
+<p>The sponsor appears to work as a <strong>social commitment device</strong>. The results point to concrete moments when participants may benefit from support, such as after a rejected request or when a waiting period ends, and they inform how self-exclusion systems can be designed. This work is part of a formal collaboration between ISCI and Chile’s Superintendencia de Casinos de Juego.</p>
+</section>
+</div>
+
+
+
+<a onclick="window.scrollTo(0, 0); return false;" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a> ]]></description>
+  <category>English</category>
+  <category>Paper notes</category>
+  <category>Behavioral policy</category>
+  <category>Gambling</category>
+  <guid>https://odperez.com/posts/2026-12-paper-self-exclusion-sponsors/</guid>
   <pubDate>Fri, 11 Dec 2026 03:00:00 GMT</pubDate>
 </item>
 </channel>

@@ -1,0 +1,67 @@
+---
+title: "Why commuters miss better routes: habits and the failure to explore"
+description: "Paper note on Henríquez-Jara, Munizaga, Guevara & Pérez (2025), Travel Behaviour and Society. Bringing dual-system theory from psychology into travel behavior, we show that more habitual people are less likely to try a new, better option."
+author: "Omar David Pérez"
+date: "2026-12-11"
+categories: [English, Paper notes, Actions & Habits, Transport, Choice modeling]
+lang: en
+---
+
+::: {.lang-switch-banner}
+También disponible en español: [Por qué no descubrimos rutas mejores: los hábitos y la falta de exploración](../2026-12-nota-habitos-transporte/index.html)
+:::
+
+::: {.paper-ref}
+**Henríquez-Jara, B., Munizaga, M., Guevara, C. A., & Pérez, O. D. (2025).** Habits and the subexploration of better transportation options: a dual-system approach. *Travel Behaviour and Society, 38, 100877*. [doi.org/10.1016/j.tbs.2024.100877](https://doi.org/10.1016/j.tbs.2024.100877) · [Free preprint](https://doi.org/10.2139/ssrn.4578223)
+:::
+
+::: {.blog-post-body}
+
+::: {.significance}
+**Why it matters.** When a strike closed parts of the London Underground in 2014, many commuters were forced onto new routes, and some found them faster and kept them. Why had they not tried them before? We brought **dual-system theory**, the distinction between habitual and goal-directed control, into transport research. In two experiments, people whose choices were more habitual were less likely to try a new and objectively better travel option. Habits can leave better options underused, with direct implications for transport policy.
+:::
+
+## The question, in plain words
+
+Transport models usually assume that travelers weigh the time, cost and comfort of each option and pick the best. But much of daily travel is automatic: we take the same bus at the same time without deliberating. Psychology distinguishes **goal-directed** choices, guided by their expected consequences, from **habits**, triggered by familiar situations. If habits dominate, people may simply never try new options, even better ones, and demand forecasts that ignore habits can go wrong.
+
+```{=html}
+<figure class="paper-figure">
+<svg viewBox="0 0 760 143" role="img" aria-label="Schematic of the experiments." xmlns="http://www.w3.org/2000/svg" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="nt-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5d636e"/></marker></defs>
+<rect x="2.0" y="2" width="234.7" height="139" rx="6" fill="#ffffff" stroke="#e4e1da"/>
+<text x="16.0" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">1 · ROUTINE</text>
+<text x="16.0" y="54" font-size="13" font-weight="600" fill="#1d1f23">Two bus options</text>
+<text x="16.0" y="79" font-size="11.5" fill="#5d636e">Participants choose repeatedly</text>
+<text x="16.0" y="95" font-size="11.5" fill="#5d636e">between the same two options.</text>
+<line x1="237.7" y1="71.5" x2="257.7" y2="71.5" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"/>
+<rect x="262.7" y="2" width="234.7" height="139" rx="6" fill="#ffffff" stroke="#e4e1da"/>
+<text x="276.7" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">2 · NOVELTY</text>
+<text x="276.7" y="54" font-size="13" font-weight="600" fill="#1d1f23">A better option appears</text>
+<text x="276.7" y="79" font-size="11.5" fill="#5d636e">A third option is objectively</text>
+<text x="276.7" y="95" font-size="11.5" fill="#5d636e">better than both.</text>
+<line x1="498.3" y1="71.5" x2="518.3" y2="71.5" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"/>
+<rect x="523.3" y="2" width="234.7" height="139" rx="6" fill="#ffffff" stroke="#1f5f8b"/>
+<text x="537.3" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">3 · RESULT</text>
+<text x="537.3" y="54" font-size="13" font-weight="600" fill="#1d1f23">Habitual people explore less</text>
+<text x="537.3" y="79" font-size="11.5" fill="#5d636e">They keep their routine and miss</text>
+<text x="537.3" y="95" font-size="11.5" fill="#5d636e">the better option.</text>
+</svg>
+<figcaption>Schematic of the experiments.</figcaption>
+</figure>
+```
+
+## What we did
+
+In two behavioral experiments, participants repeatedly chose between **two bus options**. Later, a **third, objectively better option** became available. We then asked who explored the new option and who kept choosing as before, relating exploration to how habitual each person's choices were.
+
+## What we found
+
+- **More habitual participants were less likely to explore the new, better option**, and so made more suboptimal choices.
+- **Stress** also influenced how strongly habits drove these choices.
+
+## Why this is important
+
+A new bus route, metro line or cycle lane can be underused not because it is worse, but because habitual travelers never try it. The paper argues that transport policy should take habits into account, for example with interventions that encourage deliberate choice at the moment new options appear. It is part of Bastián Henríquez-Jara's doctoral work at the University of Chile, and our later [multiattribute Q-learning](../2026-12-paper-multiattribute-q-learning/index.html) paper develops the learning models needed to study this kind of choice.
+
+:::

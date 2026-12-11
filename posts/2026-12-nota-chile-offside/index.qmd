@@ -1,0 +1,64 @@
+---
+title: "Chile en offside: el juego en línea crece más rápido que sus reglas"
+description: "Nota sobre Muñoz, Sanclemente, Arenas y Pérez (2025), SSRN. Una comparación de la regulación del juego responsable en jurisdicciones líderes, una descripción del sistema de autoexclusión chileno y lo que necesita el proyecto de ley de apuestas en línea."
+author: "Omar David Pérez"
+date: "2026-12-11"
+categories: [Español, Notas de artículos, Juego y apuestas, Políticas públicas]
+lang: es
+---
+
+::: {.lang-switch-banner}
+Also available in English: [Chile offside: online gambling is growing faster than its rules](../2026-12-paper-chile-offside/index.html)
+:::
+
+::: {.paper-ref}
+**Muñoz, P., Sanclemente, M., Arenas, J., & Pérez, O. D. (2025).** Chile offside: The urgency of a Responsible Gambling Policy. *SSRN working paper*. [doi.org/10.2139/ssrn.5563918](https://doi.org/10.2139/ssrn.5563918)
+:::
+
+::: {.blog-post-body}
+
+::: {.significance}
+**Por qué importa.** Chile es uno de los países más desarrollados de América Latina, pero carece de un marco integral para reducir el daño que causa el juego en línea. Comparamos la regulación del juego responsable en jurisdicciones líderes, describimos el sistema de autoexclusión que existe hoy en Chile y discutimos lo que el país necesita a la luz del proyecto de ley de plataformas de apuestas en línea que se debate en el Congreso.
+:::
+
+## El problema, en simple
+
+Las apuestas en línea han crecido rápidamente en Chile, gran parte en plataformas que operan fuera de la regulación local. El juego puede causar un daño serio a una minoría de jugadores y a sus familias, y los países que lo regulan bien hacen más que cobrar impuestos: exigen herramientas que ayuden a las personas a controlar o detener su juego. Chile discute un proyecto de ley para regular las plataformas de apuestas en línea, y este artículo pregunta qué debería incluir una política de juego responsable.
+
+```{=html}
+<figure class="paper-figure">
+<svg viewBox="0 0 760 160" role="img" aria-label="Las tres partes del artículo." xmlns="http://www.w3.org/2000/svg" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="nt-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5d636e"/></marker></defs>
+<rect x="2.0" y="2" width="234.7" height="156" rx="6" fill="#ffffff" stroke="#e4e1da"/>
+<text x="16.0" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">1 · COMPARAR</text>
+<text x="16.0" y="54" font-size="13" font-weight="600" fill="#1d1f23">Jurisdicciones líderes</text>
+<text x="16.0" y="79" font-size="11.5" fill="#5d636e">Cómo se regula el juego responsable</text>
+<text x="16.0" y="95" font-size="11.5" fill="#5d636e">en otros países.</text>
+<line x1="237.7" y1="80.0" x2="257.7" y2="80.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"/>
+<rect x="262.7" y="2" width="234.7" height="156" rx="6" fill="#ffffff" stroke="#e4e1da"/>
+<text x="276.7" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">2 · DESCRIBIR</text>
+<text x="276.7" y="54" font-size="13" font-weight="600" fill="#1d1f23">El sistema de autoexclusión</text>
+<text x="276.7" y="71" font-size="13" font-weight="600" fill="#1d1f23">chileno</text>
+<text x="276.7" y="96" font-size="11.5" fill="#5d636e">La principal herramienta de</text>
+<text x="276.7" y="112" font-size="11.5" fill="#5d636e">reducción de daño que ya existe.</text>
+<line x1="498.3" y1="80.0" x2="518.3" y2="80.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"/>
+<rect x="523.3" y="2" width="234.7" height="156" rx="6" fill="#ffffff" stroke="#1f5f8b"/>
+<text x="537.3" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">3 · PROPONER</text>
+<text x="537.3" y="54" font-size="13" font-weight="600" fill="#1d1f23">Lo que necesita la ley</text>
+<text x="537.3" y="79" font-size="11.5" fill="#5d636e">Necesidades regulatorias del</text>
+<text x="537.3" y="95" font-size="11.5" fill="#5d636e">proyecto de ley de apuestas en</text>
+<text x="537.3" y="111" font-size="11.5" fill="#5d636e">línea.</text>
+</svg>
+<figcaption>Las tres partes del artículo.</figcaption>
+</figure>
+```
+
+## Qué hicimos
+
+**Comparamos los enfoques regulatorios de jurisdicciones líderes** para poner en perspectiva el contexto chileno de juego responsable. Luego **describimos y caracterizamos el sistema de autoexclusión** que hoy existe en Chile, que permite a las personas pedir que se les prohíba la entrada a los recintos de juego. Por último, **discutimos las necesidades regulatorias de Chile** a la luz del proyecto de ley de plataformas de apuestas en línea.
+
+## Por qué es importante
+
+La regulación del juego en línea en Chile se está decidiendo ahora, y la evidencia sobre lo que funciona en otros países, y sobre cómo se usan las herramientas que ya existen en Chile, puede dar forma a esa ley. El artículo se conecta con nuestro análisis empírico de [quiénes usan la autoexclusión en Chile y qué predice que la abandonen](../2026-12-nota-autoexclusion-patrocinadores/index.html), parte de la investigación sobre juego del Neuropolicy Lab.
+
+:::

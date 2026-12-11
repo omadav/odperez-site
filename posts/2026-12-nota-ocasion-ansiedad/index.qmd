@@ -1,6 +1,6 @@
 ---
 title: "Contexto, miedo y recompensa: el establecimiento de la ocasión en la ansiedad y la depresión"
-description: "Nota sobre Zbozinek, Wise, Pérez, Qi, Fanselow y Mobbs (2021), Behaviour Research and Therapy. Las personas aprenden el establecimiento de la ocasión tanto con shocks como con dinero, y los rasgos de ansiedad y depresión moldean lo que esperan."
+description: "Nota sobre Zbozinek, Wise, Pérez, Qi, Fanselow y Mobbs (2021), Behaviour Research and Therapy. Las personas aprenden el establecimiento de la ocasión tanto con descargas eléctricas como con dinero, y los rasgos de ansiedad y depresión moldean lo que esperan."
 author: "Omar David Pérez"
 date: "2026-12-11"
 categories: [Español, Notas de artículos, Aprendizaje pavloviano, Salud mental]
@@ -18,12 +18,12 @@ Also available in English: [Context, fear and reward: occasion setting in anxiet
 ::: {.blog-post-body}
 
 ::: {.significance}
-**Por qué importa.** Que una clave señale peligro o recompensa suele depender de otras claves a su alrededor. Mostramos que las personas aprenden estas relaciones jerárquicas tanto para shocks eléctricos como para recompensas monetarias, y que los rasgos asociados a la ansiedad y la depresión cambian su respuesta: más miedo ante compuestos de establecimiento de la ocasión en personas ansiosas, y menores expectativas de recompensa en personas deprimidas.
+**Por qué importa.** Que una clave señale peligro o recompensa suele depender de otras claves a su alrededor. Mostramos que las personas aprenden estas relaciones jerárquicas tanto para descargas eléctricas como para recompensas monetarias, y que los rasgos asociados a la ansiedad y la depresión cambian su respuesta: más miedo ante compuestos de establecimiento de la ocasión en personas ansiosas, y menores expectativas de recompensa en personas deprimidas.
 :::
 
 ## La pregunta, en simple
 
-Los contextos y los estímulos discretos pueden controlar si otro estímulo predice un resultado; a esto se le llama **establecimiento de la ocasión**. Es central para aprender que una misma señal puede significar cosas distintas en situaciones distintas. Nos preguntamos si las personas aprenden el establecimiento de la ocasión tanto en el condicionamiento de miedo (shock) como en el apetitivo (dinero), y si los rasgos de ansiedad y depresión lo afectan.
+Los contextos y los estímulos discretos pueden controlar si otro estímulo predice un resultado; a esto se le llama **establecimiento de la ocasión**. Es central para aprender que una misma señal puede significar cosas distintas en situaciones distintas. Nos preguntamos si las personas aprenden el establecimiento de la ocasión tanto en el condicionamiento de miedo (descargas eléctricas) como en el apetitivo (dinero), y si los rasgos de ansiedad y depresión lo afectan.
 
 ```{=html}
 <figure class="paper-figure">
@@ -31,8 +31,8 @@ Los contextos y los estímulos discretos pueden controlar si otro estímulo pred
 <defs><marker id="nt-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5d636e"/></marker></defs>
 <rect x="2.0" y="2" width="234.7" height="172" rx="6" fill="#ffffff" stroke="#e4e1da"/>
 <text x="16.0" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#b4532a">CONDICIONAMIENTO DE MIEDO</text>
-<text x="16.0" y="54" font-size="13" font-weight="600" fill="#1d1f23">Las claves predicen un shock</text>
-<text x="16.0" y="71" font-size="13" font-weight="600" fill="#1d1f23">eléctrico</text>
+<text x="16.0" y="54" font-size="13" font-weight="600" fill="#1d1f23">Las claves predicen una</text>
+<text x="16.0" y="71" font-size="13" font-weight="600" fill="#1d1f23">descarga eléctrica</text>
 <text x="16.0" y="96" font-size="11.5" fill="#5d636e">Discriminaciones de rasgo positivo</text>
 <text x="16.0" y="112" font-size="11.5" fill="#5d636e">y negativo.</text>
 <line x1="237.7" y1="88.0" x2="257.7" y2="88.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"/>
@@ -41,7 +41,7 @@ Los contextos y los estímulos discretos pueden controlar si otro estímulo pred
 <text x="276.7" y="54" font-size="13" font-weight="600" fill="#1d1f23">Las claves predicen una</text>
 <text x="276.7" y="71" font-size="13" font-weight="600" fill="#1d1f23">recompensa monetaria</text>
 <text x="276.7" y="96" font-size="11.5" fill="#5d636e">La misma lógica con dinero en vez</text>
-<text x="276.7" y="112" font-size="11.5" fill="#5d636e">de shock.</text>
+<text x="276.7" y="112" font-size="11.5" fill="#5d636e">de descargas.</text>
 <line x1="498.3" y1="88.0" x2="518.3" y2="88.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"/>
 <rect x="523.3" y="2" width="234.7" height="172" rx="6" fill="#ffffff" stroke="#1f5f8b"/>
 <text x="537.3" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">RASGOS</text>
@@ -57,7 +57,7 @@ Los contextos y los estímulos discretos pueden controlar si otro estímulo pred
 
 ## Qué encontramos
 
-- Los participantes **aprendieron qué estímulos predecían el shock y la recompensa monetaria**.
+- Los participantes **aprendieron qué estímulos predecían la descarga y la recompensa monetaria**.
 - Los estímulos entrenados como establecedores de la ocasión tuvieron **poco o ningún efecto sobre claves simples** por sí solas, el sello de un verdadero establecimiento de la ocasión.
 - En el condicionamiento de miedo, **la ansiedad rasgo se asoció a más miedo** ante compuestos de establecedor y estímulo condicionado.
 - En el condicionamiento apetitivo, **la depresión rasgo se asoció a menores expectativas de recompensa** para el compuesto de establecimiento negativo, y a la transferencia del establecedor negativo a una clave simple reforzada.

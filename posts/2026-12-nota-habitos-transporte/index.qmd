@@ -1,0 +1,69 @@
+---
+title: "Por qué no descubrimos rutas mejores: los hábitos y la falta de exploración"
+description: "Nota sobre Henríquez-Jara, Munizaga, Guevara y Pérez (2025), Travel Behaviour and Society. Llevando la teoría del sistema dual de la psicología al comportamiento de viaje, mostramos que las personas más habituales tienen menos probabilidad de probar una opción nueva y mejor."
+author: "Omar David Pérez"
+date: "2026-12-11"
+categories: [Español, Notas de artículos, Acciones y hábitos, Transporte, Modelos de elección]
+lang: es
+---
+
+::: {.lang-switch-banner}
+Also available in English: [Why commuters miss better routes: habits and the failure to explore](../2026-12-paper-habits-transport/index.html)
+:::
+
+::: {.paper-ref}
+**Henríquez-Jara, B., Munizaga, M., Guevara, C. A., & Pérez, O. D. (2025).** Habits and the subexploration of better transportation options: a dual-system approach. *Travel Behaviour and Society, 38, 100877*. [doi.org/10.1016/j.tbs.2024.100877](https://doi.org/10.1016/j.tbs.2024.100877) · [Preprint de acceso libre](https://doi.org/10.2139/ssrn.4578223)
+:::
+
+::: {.blog-post-body}
+
+::: {.significance}
+**Por qué importa.** Cuando un paro cerró parte del metro de Londres en 2014, muchos usuarios tuvieron que usar rutas nuevas, y algunos descubrieron que eran más rápidas y se quedaron con ellas. ¿Por qué no las habían probado antes? Llevamos la **teoría del sistema dual**, la distinción entre control habitual y dirigido a metas, a la investigación en transporte. En dos experimentos, las personas cuyas elecciones eran más habituales tuvieron menos probabilidad de probar una opción de viaje nueva y objetivamente mejor. Los hábitos pueden dejar subutilizadas opciones mejores, con consecuencias directas para la política de transporte.
+:::
+
+## La pregunta, en simple
+
+Los modelos de transporte suelen suponer que los viajeros sopesan el tiempo, el costo y la comodidad de cada opción y eligen la mejor. Pero gran parte de los viajes diarios es automática: tomamos la misma micro a la misma hora sin deliberar. La psicología distingue las elecciones **dirigidas a metas**, guiadas por sus consecuencias esperadas, de los **hábitos**, gatillados por situaciones familiares. Si dominan los hábitos, las personas pueden simplemente no probar nunca opciones nuevas, aunque sean mejores, y las proyecciones de demanda que ignoran los hábitos pueden fallar.
+
+```{=html}
+<figure class="paper-figure">
+<svg viewBox="0 0 760 160" role="img" aria-label="Esquema de los experimentos." xmlns="http://www.w3.org/2000/svg" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="nt-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5d636e"/></marker></defs>
+<rect x="2.0" y="2" width="234.7" height="156" rx="6" fill="#ffffff" stroke="#e4e1da"/>
+<text x="16.0" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">1 · RUTINA</text>
+<text x="16.0" y="54" font-size="13" font-weight="600" fill="#1d1f23">Dos opciones de bus</text>
+<text x="16.0" y="79" font-size="11.5" fill="#5d636e">Los participantes eligen</text>
+<text x="16.0" y="95" font-size="11.5" fill="#5d636e">repetidamente entre las mismas dos</text>
+<text x="16.0" y="111" font-size="11.5" fill="#5d636e">opciones.</text>
+<line x1="237.7" y1="80.0" x2="257.7" y2="80.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"/>
+<rect x="262.7" y="2" width="234.7" height="156" rx="6" fill="#ffffff" stroke="#e4e1da"/>
+<text x="276.7" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">2 · NOVEDAD</text>
+<text x="276.7" y="54" font-size="13" font-weight="600" fill="#1d1f23">Aparece una opción mejor</text>
+<text x="276.7" y="79" font-size="11.5" fill="#5d636e">Una tercera opción es objetivamente</text>
+<text x="276.7" y="95" font-size="11.5" fill="#5d636e">mejor que ambas.</text>
+<line x1="498.3" y1="80.0" x2="518.3" y2="80.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"/>
+<rect x="523.3" y="2" width="234.7" height="156" rx="6" fill="#ffffff" stroke="#1f5f8b"/>
+<text x="537.3" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">3 · RESULTADO</text>
+<text x="537.3" y="54" font-size="13" font-weight="600" fill="#1d1f23">Los más habituales exploran</text>
+<text x="537.3" y="71" font-size="13" font-weight="600" fill="#1d1f23">menos</text>
+<text x="537.3" y="96" font-size="11.5" fill="#5d636e">Mantienen su rutina y no descubren</text>
+<text x="537.3" y="112" font-size="11.5" fill="#5d636e">la opción mejor.</text>
+</svg>
+<figcaption>Esquema de los experimentos.</figcaption>
+</figure>
+```
+
+## Qué hicimos
+
+En dos experimentos conductuales, los participantes eligieron repetidamente entre **dos opciones de bus**. Más tarde apareció una **tercera opción, objetivamente mejor**. Luego vimos quién exploraba la opción nueva y quién seguía eligiendo como antes, relacionando la exploración con cuán habituales eran las elecciones de cada persona.
+
+## Qué encontramos
+
+- **Los participantes más habituales tuvieron menos probabilidad de explorar la opción nueva y mejor**, y por eso tomaron más decisiones subóptimas.
+- **El estrés** también influyó en cuánto guiaban los hábitos estas elecciones.
+
+## Por qué es importante
+
+Una nueva ruta de buses, línea de metro o ciclovía puede quedar subutilizada no porque sea peor, sino porque los viajeros habituales nunca la prueban. El artículo plantea que la política de transporte debe considerar los hábitos, por ejemplo con intervenciones que fomenten la elección deliberada justo cuando aparecen opciones nuevas. Es parte del doctorado de Bastián Henríquez-Jara en la Universidad de Chile, y nuestro trabajo posterior sobre [Q-learning multiatributo](../2026-12-nota-q-learning-multiatributo/index.html) desarrolla los modelos de aprendizaje necesarios para estudiar este tipo de elección.
+
+:::

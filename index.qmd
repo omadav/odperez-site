@@ -88,24 +88,9 @@ Beauchef 851, Office 609, Santiago, Chile
 <div class="pub-title">In-lab versus web-based eye-tracking in decision-making: A systematic comparison on multiple display-size conditions mimicking common electronic devices</div>
 <div class="pub-authors">Muñoz, S., Maksimenko, V., Henríquez-Jara, B., Bansal, P., &amp; <strong>Perez, O. D.</strong></div>
 <div class="pub-venue">Behavior Research Methods, 57(12), 339</div>
-<div class="pub-actions"><a class="pub-btn" href="https://doi.org/10.3758/s13428-025-02867-0" target="_blank">DOI</a></div>
+<div class="pub-actions"><a class="pub-btn pub-note-btn" href="posts/2026-12-paper-web-eye-tracking/index.html">Why it matters</a><a class="pub-btn" href="https://doi.org/10.3758/s13428-025-02867-0" target="_blank">DOI</a></div>
 :::
 
-::: {.pub-item}
-[2025]{.pub-year-badge} [Journal Article]{.pub-type-badge}
-<div class="pub-title">Delayed rewards weaken human goal-directed actions</div>
-<div class="pub-authors"><strong>Perez, O. D.</strong>, &amp; Urcelay, G. P.</div>
-<div class="pub-venue">npj Science of Learning, 10(1), 36</div>
-<div class="pub-actions"><a class="pub-btn" href="https://doi.org/10.1038/s41539-025-00325-2" target="_blank">DOI</a></div>
-:::
-
-::: {.pub-item}
-[2025]{.pub-year-badge} [Journal Article]{.pub-type-badge}
-<div class="pub-title">Habits and the subexploration of better transportation options: A dual-system approach</div>
-<div class="pub-authors">Henríquez-Jara, B., Guevara, C. A., Munizaga, M., &amp; <strong>Perez, O. D.</strong></div>
-<div class="pub-venue">Travel Behaviour and Society, 38, 100877</div>
-<div class="pub-actions"><a class="pub-btn" href="https://doi.org/10.1016/j.tbs.2024.100877" target="_blank">DOI</a></div>
-:::
 
 <p style="margin-top: 1rem;"><a href="publications.html" style="font-weight: 500;">View full publication list &rarr;</a></p>
 

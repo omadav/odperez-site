@@ -1,0 +1,81 @@
+---
+title: "¿Puede una cámara web reemplazar a un equipo de seguimiento ocular de laboratorio para estudiar decisiones?"
+description: "Nota sobre Muñoz, Maksimenko, Henríquez-Jara, Bansal y Pérez (2025), Behavior Research Methods. Comparamos un equipo de seguimiento ocular de investigación con el seguimiento ocular por cámara web, en tamaños de pantalla que imitan dispositivos comunes."
+author: "Omar David Pérez"
+date: "2026-12-11"
+categories: [Español, Notas de artículos, Métodos, Atención, Modelos de elección]
+lang: es
+---
+
+::: {.lang-switch-banner}
+Also available in English: [Can a webcam replace a lab eye-tracker for studying decisions?](../2026-12-paper-web-eye-tracking/index.html)
+:::
+
+::: {.paper-ref}
+**Muñoz, S., Maksimenko, V., Henríquez-Jara, B., Bansal, P., & Pérez, O. D. (2025).** In-lab versus web-based eye-tracking in decision-making: A systematic comparison on multiple display-size conditions mimicking common electronic devices. *Behavior Research Methods, 57(12), 339*. [doi.org/10.3758/s13428-025-02867-0](https://doi.org/10.3758/s13428-025-02867-0) · [Preprint de acceso libre](https://doi.org/10.2139/ssrn.5201236)
+:::
+
+::: {.blog-post-body}
+
+::: {.significance}
+**Por qué importa.** Dónde mira una persona dice mucho sobre cómo decide, pero los equipos de seguimiento ocular (eye-trackers) de laboratorio son caros y atan los estudios a un laboratorio. El seguimiento ocular con cámara web podría llevar estos estudios a internet, con muchos más participantes y más diversos. Hicimos una comparación sistemática entre un sistema EyeLink de laboratorio y WebGazer, basado en cámara web, en tareas de decisión y con tamaños de pantalla que imitan dispositivos cotidianos. En pantallas grandes y tareas simples, la cámara web entregó patrones de mirada y estimaciones de modelos comparables a las del laboratorio; en pantallas pequeñas y elecciones complejas, su confiabilidad disminuyó.
+:::
+
+## La pregunta, en simple
+
+Los movimientos oculares son una ventana a las decisiones: qué mira una persona, por cuánto tiempo y en qué orden predice lo que elige, y los modelos computacionales de elección usan cada vez más la mirada como insumo. La herramienta estándar es un equipo infrarrojo de seguimiento ocular de laboratorio, preciso pero costoso, que limita los estudios a muestras pequeñas que pueden ir al laboratorio. Programas como **WebGazer** estiman la mirada con una cámara web común desde el navegador. La pregunta es si es suficientemente bueno para investigar decisiones, y bajo qué condiciones.
+
+```{=html}
+<figure class="paper-figure">
+<svg viewBox="0 0 760 193" role="img" aria-label="Esquema de la comparación y el resultado principal." xmlns="http://www.w3.org/2000/svg" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="nt-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5d636e"/></marker></defs>
+<rect x="2.0" y="2" width="169.5" height="189" rx="6" fill="#ffffff" stroke="#e4e1da"/>
+<text x="16.0" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">LABORATORIO</text>
+<text x="16.0" y="54" font-size="13" font-weight="600" fill="#1d1f23">Equipo EyeLink</text>
+<text x="16.0" y="79" font-size="11.5" fill="#5d636e">Infrarrojo, de grado de</text>
+<text x="16.0" y="95" font-size="11.5" fill="#5d636e">investigación, en el</text>
+<text x="16.0" y="111" font-size="11.5" fill="#5d636e">laboratorio.</text>
+<line x1="172.5" y1="96.5" x2="192.5" y2="96.5" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"/>
+<rect x="197.5" y="2" width="169.5" height="189" rx="6" fill="#ffffff" stroke="#e4e1da"/>
+<text x="211.5" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">WEB</text>
+<text x="211.5" y="54" font-size="13" font-weight="600" fill="#1d1f23">WebGazer con cámara</text>
+<text x="211.5" y="71" font-size="13" font-weight="600" fill="#1d1f23">web</text>
+<text x="211.5" y="96" font-size="11.5" fill="#5d636e">Mirada estimada en el</text>
+<text x="211.5" y="112" font-size="11.5" fill="#5d636e">navegador con una cámara</text>
+<text x="211.5" y="128" font-size="11.5" fill="#5d636e">común.</text>
+<line x1="368.0" y1="96.5" x2="388.0" y2="96.5" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"/>
+<rect x="393.0" y="2" width="169.5" height="189" rx="6" fill="#ffffff" stroke="#e4e1da"/>
+<text x="407.0" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#b4532a">COMPARAR</text>
+<text x="407.0" y="54" font-size="13" font-weight="600" fill="#1d1f23">Mismas elecciones,</text>
+<text x="407.0" y="71" font-size="13" font-weight="600" fill="#1d1f23">varios tamaños de</text>
+<text x="407.0" y="88" font-size="13" font-weight="600" fill="#1d1f23">pantalla</text>
+<text x="407.0" y="113" font-size="11.5" fill="#5d636e">Patrones de mirada y</text>
+<text x="407.0" y="129" font-size="11.5" fill="#5d636e">parámetros de modelos de</text>
+<text x="407.0" y="145" font-size="11.5" fill="#5d636e">elección de cada sistema.</text>
+<line x1="563.5" y1="96.5" x2="583.5" y2="96.5" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"/>
+<rect x="588.5" y="2" width="169.5" height="189" rx="6" fill="#ffffff" stroke="#1f5f8b"/>
+<text x="602.5" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">RESULTADO</text>
+<text x="602.5" y="54" font-size="13" font-weight="600" fill="#1d1f23">Bien en pantallas</text>
+<text x="602.5" y="71" font-size="13" font-weight="600" fill="#1d1f23">grandes y simples</text>
+<text x="602.5" y="96" font-size="11.5" fill="#5d636e">Menos confiable en</text>
+<text x="602.5" y="112" font-size="11.5" fill="#5d636e">pantallas pequeñas y</text>
+<text x="602.5" y="128" font-size="11.5" fill="#5d636e">elecciones complejas.</text>
+</svg>
+<figcaption>Esquema de la comparación y el resultado principal.</figcaption>
+</figure>
+```
+
+## Qué hicimos
+
+Los participantes eligieron en **experimentos de elección discreta** como los que se usan en economía y transporte, mientras su mirada se registraba con un sistema **EyeLink** de laboratorio y con **WebGazer**. Variamos el **tamaño de la pantalla** para imitar dispositivos electrónicos comunes, y la **complejidad de la matriz de elección**. Para comparar lo comparable, las muestras de mirada de WebGazer se procesaron después en fijaciones, de modo que ambos sistemas produjeran el mismo tipo de eventos. Luego comparamos los patrones de mirada y los parámetros que los modelos computacionales de elección infirieron a partir de los datos de cada sistema.
+
+## Qué encontramos
+
+- En **pantallas grandes y tareas simples**, WebGazer produjo **patrones de mirada e inferencias de modelos comparables a EyeLink**.
+- Su **confiabilidad disminuyó en pantallas pequeñas** y con **matrices de elección más complejas**.
+
+## Por qué es importante
+
+El seguimiento ocular en línea puede hacer la investigación sobre atención más barata, más grande y más representativa, pero solo si se conocen sus límites. Este artículo ofrece una guía sistemática y práctica: los datos de mirada en línea pueden reemplazar a los de laboratorio cuando la pantalla es suficientemente grande y la elección es simple, y deben tratarse con cautela en otros casos. Es la base metodológica del trabajo sobre atención de nuestro laboratorio, incluido nuestro estudio de [hábitos atencionales en la elección económica](../2026-12-nota-habitos-atencionales-eleccion/index.html).
+
+:::

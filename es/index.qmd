@@ -42,7 +42,7 @@ Investigador, Instituto Sistemas Complejos de Ingeniería ([ISCI](https://isci.c
 
 Soy Profesor Asistente del Departamento de Ingeniería Industrial de la Universidad de Chile, investigador del Instituto Sistemas Complejos de Ingeniería (ISCI) y director del [**Neuropolicy Lab**](research.qmd).
 
-Mi investigación estudia cómo las personas aprenden, prestan atención y arbitran entre acciones dirigidas a metas y hábitos. Combinando experimentos conductuales, modelamiento computacional, eye-tracking y neuroimagen, mi trabajo conecta la teoría básica del aprendizaje en psicología y neurociencia con problemas aplicados de comportamiento del consumidor, elección de transporte y políticas públicas (incluida la regulación del juego responsable).
+Mi investigación estudia cómo las personas aprenden, prestan atención y arbitran entre acciones dirigidas a metas y hábitos. Combinando experimentos conductuales, modelamiento computacional, seguimiento ocular y neuroimagen, mi trabajo conecta la teoría básica del aprendizaje en psicología y neurociencia con problemas aplicados de comportamiento del consumidor, elección de transporte y políticas públicas (incluida la regulación del juego responsable).
 
 Antes de llegar a la Universidad de Chile fui investigador postdoctoral e investigador asociado en Neurociencia en el California Institute of Technology (Caltech), en el Reward and Decision Making Lab de [John O'Doherty](https://hss.caltech.edu/people/john-p-odoherty). Soy doctor en Psicología de la Universidad de Cambridge, donde mis supervisores fueron [Anthony Dickinson](https://en.wikipedia.org/wiki/Tony_Dickinson) y [Amy Milton](https://www.psychol.cam.ac.uk/people/alm46@cam.ac.uk). También soy Magíster en Matemáticas e Ingeniero Comercial en Economía de la Universidad de Santiago de Chile.
 
@@ -90,24 +90,9 @@ Beauchef 851, Oficina 609, Santiago, Chile
 <div class="pub-title">In-lab versus web-based eye-tracking in decision-making: A systematic comparison on multiple display-size conditions mimicking common electronic devices</div>
 <div class="pub-authors">Muñoz, S., Maksimenko, V., Henríquez-Jara, B., Bansal, P., &amp; <strong>Perez, O. D.</strong></div>
 <div class="pub-venue">Behavior Research Methods, 57(12), 339</div>
-<div class="pub-actions"><a class="pub-btn" href="https://doi.org/10.3758/s13428-025-02867-0" target="_blank">DOI</a></div>
+<div class="pub-actions"><a class="pub-btn pub-note-btn" href="../posts/2026-12-nota-eye-tracking-web/index.html">Por qué importa</a><a class="pub-btn" href="https://doi.org/10.3758/s13428-025-02867-0" target="_blank">DOI</a></div>
 :::
 
-::: {.pub-item}
-[2025]{.pub-year-badge} [Journal Article]{.pub-type-badge}
-<div class="pub-title">Delayed rewards weaken human goal-directed actions</div>
-<div class="pub-authors"><strong>Perez, O. D.</strong>, &amp; Urcelay, G. P.</div>
-<div class="pub-venue">npj Science of Learning, 10(1), 36</div>
-<div class="pub-actions"><a class="pub-btn" href="https://doi.org/10.1038/s41539-025-00325-2" target="_blank">DOI</a></div>
-:::
-
-::: {.pub-item}
-[2025]{.pub-year-badge} [Journal Article]{.pub-type-badge}
-<div class="pub-title">Habits and the subexploration of better transportation options: A dual-system approach</div>
-<div class="pub-authors">Henríquez-Jara, B., Guevara, C. A., Munizaga, M., &amp; <strong>Perez, O. D.</strong></div>
-<div class="pub-venue">Travel Behaviour and Society, 38, 100877</div>
-<div class="pub-actions"><a class="pub-btn" href="https://doi.org/10.1016/j.tbs.2024.100877" target="_blank">DOI</a></div>
-:::
 
 <p style="margin-top: 1rem;"><a href="publications.html" style="font-weight: 500;">Ver todas las publicaciones &rarr;</a></p>
 

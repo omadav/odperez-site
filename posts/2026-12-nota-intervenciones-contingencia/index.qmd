@@ -1,5 +1,5 @@
 ---
-title: "Romper el vínculo entre una acción y su resultado no la convierte en hábito"
+title: "Romper el vínculo entre una acción y su consecuencia no la convierte en hábito"
 description: "Nota sobre Pérez, Oh, Dickinson, Arenas y Merlo (2026), BMC Psychology. La extinción y las recompensas no contingentes redujeron la respuesta, pero las personas siguieron actuando en función de la meta."
 author: "Omar David Pérez"
 date: "2026-12-11"
@@ -18,50 +18,51 @@ Also available in English: [Breaking the link between an action and its outcome 
 ::: {.blog-post-body}
 
 ::: {.significance}
-**Por qué importa.** Si una acción deja de producir su resultado, las personas la realizan menos. Pero ¿dejan también de hacerla *por* ese resultado? Mostramos que, aun después de debilitar el vínculo entre acción y resultado, la respuesta humana seguía dependiendo de cuánto se deseaba el resultado en ese momento. Debilitar una acción no es lo mismo que convertirla en hábito.
+**Por qué importa.** Si una acción deja de producir su consecuencia, las personas la realizan menos. Pero ¿dejan también de hacerla *por* esa consecuencia? Mostramos que, aun después de debilitar el vínculo entre acción y consecuencia, la respuesta humana seguía dependiendo de cuánto se deseaba la consecuencia en ese momento. Debilitar una acción no es lo mismo que convertirla en hábito.
 :::
 
 ## La pregunta, en simple
 
-Una acción dirigida a metas es una que realizamos porque esperamos un resultado particular, por lo que se ajusta apenas ese resultado se vuelve menos atractivo, sin necesidad de volver a probar la acción. Dos formas clásicas de debilitar una acción son la **extinción** (la acción simplemente deja de rendir) y el **entrenamiento no contingente** (la recompensa sigue llegando, pero independientemente de lo que uno haga). Ambas reducen cuánto responden las personas. Nos preguntamos si también cambian *por qué* responden: ¿siguen siendo dirigidas a metas las respuestas que quedan?
+Una acción dirigida a metas es una que realizamos porque esperamos una consecuencia particular, por lo que se ajusta apenas esa consecuencia se vuelve menos atractiva, sin necesidad de volver a probar la acción. Dos formas clásicas de debilitar una acción son la **extinción** (la acción simplemente deja de rendir) y el **entrenamiento no contingente** (la recompensa sigue llegando, pero independientemente de lo que uno haga). Ambas reducen cuánto responden las personas. Nos preguntamos si también cambian *por qué* responden: ¿siguen siendo dirigidas a metas las respuestas que quedan?
 
 ```{=html}
 <figure class="paper-figure">
-<svg viewBox="0 0 760 209" role="img" aria-label="Esquema del diseño." xmlns="http://www.w3.org/2000/svg" font-family="Inter, Helvetica, Arial, sans-serif">
+<svg viewBox="0 0 760 225" role="img" aria-label="Esquema del diseño." xmlns="http://www.w3.org/2000/svg" font-family="Inter, Helvetica, Arial, sans-serif">
 <defs><marker id="nt-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5d636e"/></marker></defs>
-<rect x="2.0" y="2" width="169.5" height="205" rx="6" fill="#ffffff" stroke="#e4e1da"/>
+<rect x="2.0" y="2" width="169.5" height="221" rx="6" fill="#ffffff" stroke="#e4e1da"/>
 <text x="16.0" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">1 · APRENDER</text>
 <text x="16.0" y="54" font-size="13" font-weight="600" fill="#1d1f23">Dos acciones, dos</text>
-<text x="16.0" y="71" font-size="13" font-weight="600" fill="#1d1f23">resultados</text>
+<text x="16.0" y="71" font-size="13" font-weight="600" fill="#1d1f23">consecuencias</text>
 <text x="16.0" y="96" font-size="11.5" fill="#5d636e">Cada acción produce su</text>
-<text x="16.0" y="112" font-size="11.5" fill="#5d636e">propio resultado.</text>
-<line x1="172.5" y1="104.5" x2="192.5" y2="104.5" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"/>
-<rect x="197.5" y="2" width="169.5" height="205" rx="6" fill="#ffffff" stroke="#e4e1da"/>
+<text x="16.0" y="112" font-size="11.5" fill="#5d636e">propia consecuencia.</text>
+<line x1="172.5" y1="112.5" x2="192.5" y2="112.5" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"/>
+<rect x="197.5" y="2" width="169.5" height="221" rx="6" fill="#ffffff" stroke="#e4e1da"/>
 <text x="211.5" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#b4532a">2 · DEBILITAR EL VÍNCULO</text>
 <text x="211.5" y="54" font-size="13" font-weight="600" fill="#1d1f23">Extinción o</text>
-<text x="211.5" y="71" font-size="13" font-weight="600" fill="#1d1f23">resultados no</text>
+<text x="211.5" y="71" font-size="13" font-weight="600" fill="#1d1f23">consecuencias no</text>
 <text x="211.5" y="88" font-size="13" font-weight="600" fill="#1d1f23">contingentes</text>
 <text x="211.5" y="113" font-size="11.5" fill="#5d636e">Un grupo: la acción deja</text>
 <text x="211.5" y="129" font-size="11.5" fill="#5d636e">de rendir. Otro grupo:</text>
-<text x="211.5" y="145" font-size="11.5" fill="#5d636e">los resultados llegan sin</text>
-<text x="211.5" y="161" font-size="11.5" fill="#5d636e">importar la respuesta.</text>
-<line x1="368.0" y1="104.5" x2="388.0" y2="104.5" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"/>
-<rect x="393.0" y="2" width="169.5" height="205" rx="6" fill="#ffffff" stroke="#e4e1da"/>
+<text x="211.5" y="145" font-size="11.5" fill="#5d636e">las consecuencias llegan</text>
+<text x="211.5" y="161" font-size="11.5" fill="#5d636e">sin importar la</text>
+<text x="211.5" y="177" font-size="11.5" fill="#5d636e">respuesta.</text>
+<line x1="368.0" y1="112.5" x2="388.0" y2="112.5" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"/>
+<rect x="393.0" y="2" width="169.5" height="221" rx="6" fill="#ffffff" stroke="#e4e1da"/>
 <text x="407.0" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">3 · DEVALUAR</text>
-<text x="407.0" y="54" font-size="13" font-weight="600" fill="#1d1f23">Un resultado se</text>
+<text x="407.0" y="54" font-size="13" font-weight="600" fill="#1d1f23">Una consecuencia se</text>
 <text x="407.0" y="71" font-size="13" font-weight="600" fill="#1d1f23">vuelve menos deseable</text>
 <text x="407.0" y="96" font-size="11.5" fill="#5d636e">La prueba se hace sin</text>
-<text x="407.0" y="112" font-size="11.5" fill="#5d636e">entregar ningún</text>
-<text x="407.0" y="128" font-size="11.5" fill="#5d636e">resultado.</text>
-<line x1="563.5" y1="104.5" x2="583.5" y2="104.5" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"/>
-<rect x="588.5" y="2" width="169.5" height="205" rx="6" fill="#ffffff" stroke="#1f5f8b"/>
+<text x="407.0" y="112" font-size="11.5" fill="#5d636e">entregar ninguna</text>
+<text x="407.0" y="128" font-size="11.5" fill="#5d636e">consecuencia.</text>
+<line x1="563.5" y1="112.5" x2="583.5" y2="112.5" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"/>
+<rect x="588.5" y="2" width="169.5" height="221" rx="6" fill="#ffffff" stroke="#1f5f8b"/>
 <text x="602.5" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">4 · RESULTADO</text>
 <text x="602.5" y="54" font-size="13" font-weight="600" fill="#1d1f23">Sigue dirigida a</text>
 <text x="602.5" y="71" font-size="13" font-weight="600" fill="#1d1f23">metas</text>
 <text x="602.5" y="96" font-size="11.5" fill="#5d636e">La respuesta bajó, pero</text>
 <text x="602.5" y="112" font-size="11.5" fill="#5d636e">las personas respondían</text>
-<text x="602.5" y="128" font-size="11.5" fill="#5d636e">menos por el resultado</text>
-<text x="602.5" y="144" font-size="11.5" fill="#5d636e">devaluado.</text>
+<text x="602.5" y="128" font-size="11.5" fill="#5d636e">menos por la consecuencia</text>
+<text x="602.5" y="144" font-size="11.5" fill="#5d636e">devaluada.</text>
 </svg>
 <figcaption>Esquema del diseño.</figcaption>
 </figure>
@@ -69,11 +70,11 @@ Una acción dirigida a metas es una que realizamos porque esperamos un resultado
 
 ## Qué hicimos
 
-Los participantes aprendieron dos acciones distintas, cada una con un resultado diferente. Luego, un grupo pasó por extinción: una acción antes recompensada dejó de producir su resultado. El otro grupo recibió entrenamiento no contingente, en que los resultados aparecían independientemente de lo que hicieran. Finalmente, hicimos que uno de los dos resultados fuera menos deseable (devaluación del resultado) y medimos la respuesta sin entregar resultados.
+Los participantes aprendieron dos acciones distintas, cada una con una consecuencia diferente. Luego, un grupo pasó por extinción: una acción antes recompensada dejó de producir su consecuencia. El otro grupo recibió entrenamiento no contingente, en que las consecuencias aparecían independientemente de lo que hicieran. Finalmente, hicimos que una de las dos consecuencias fuera menos deseable (devaluación de la consecuencia) y medimos la respuesta sin entregar consecuencias.
 
 ## Qué encontramos
 
-Ambas intervenciones redujeron claramente la respuesta. Sin embargo, en los dos grupos la respuesta siguió siendo **sensible al valor actual del resultado**: las personas respondían menos por el resultado devaluado. Debilitar la relación entre acción y resultado redujo la conducta sin volverla habitual.
+Ambas intervenciones redujeron claramente la respuesta. Sin embargo, en los dos grupos la respuesta siguió siendo **sensible al valor actual de la consecuencia**: las personas respondían menos por la consecuencia devaluada. Debilitar la relación entre acción y consecuencia redujo la conducta sin volverla habitual.
 
 ## Por qué es importante
 

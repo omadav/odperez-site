@@ -1,6 +1,6 @@
 ---
 title: "Cuando la retroalimentación llega tarde, las acciones pierden contacto con sus metas"
-description: "Nota sobre Pérez y Urcelay (2025), npj Science of Learning. Demorar el resultado de una acción hace que las personas actúen menos y que sus acciones sean menos sensibles al valor del resultado."
+description: "Nota sobre Pérez y Urcelay (2025), npj Science of Learning. Demorar la consecuencia de una acción hace que las personas actúen menos y que sus acciones sean menos sensibles al valor de la consecuencia."
 author: "Omar David Pérez"
 date: "2026-12-11"
 categories: [Español, Notas de artículos, Acciones y hábitos]
@@ -18,12 +18,12 @@ Also available in English: [When feedback comes late, actions lose touch with th
 ::: {.blog-post-body}
 
 ::: {.significance}
-**Por qué importa.** Muchas de nuestras decisiones rinden frutos solo después: ahorrar, invertir, hacer dieta, estudiar. En tres experimentos con 290 personas encontramos que demorar la retroalimentación debilitó el vínculo entre las acciones y sus resultados, justamente el vínculo que mantiene la conducta dirigida a metas. Las personas actuaron menos y se ajustaron menos cuando cambió el valor del resultado.
+**Por qué importa.** Muchas de nuestras decisiones rinden frutos solo después: ahorrar, invertir, hacer dieta, estudiar. En tres experimentos con 290 personas encontramos que demorar la retroalimentación debilitó el vínculo entre las acciones y sus consecuencias, justamente el vínculo que mantiene la conducta dirigida a metas. Las personas actuaron menos y se ajustaron menos cuando cambió el valor de la consecuencia.
 :::
 
 ## La pregunta, en simple
 
-Una acción dirigida a metas depende de dos cosas: saber que la acción causa un resultado y que ese resultado nos importe. Trabajos en animales sugerían que poner una demora entre la acción y su resultado debilita el primer ingrediente. Pusimos a prueba si ocurre lo mismo en personas.
+Una acción dirigida a metas depende de dos cosas: saber que la acción causa una consecuencia y que esa consecuencia nos importe. Trabajos en animales sugerían que poner una demora entre la acción y su consecuencia debilita el primer ingrediente. Pusimos a prueba si ocurre lo mismo en personas.
 
 ```{=html}
 <figure class="paper-figure">
@@ -40,9 +40,9 @@ Una acción dirigida a metas depende de dos cosas: saber que la acción causa un
 <text x="276.7" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">2 · NOTICIA DEL MERCADO</text>
 <text x="276.7" y="54" font-size="13" font-weight="600" fill="#1d1f23">Una empresa mejora y la otra</text>
 <text x="276.7" y="71" font-size="13" font-weight="600" fill="#1d1f23">empeora</text>
-<text x="276.7" y="96" font-size="11.5" fill="#5d636e">Una revaloración del resultado: un</text>
-<text x="276.7" y="112" font-size="11.5" fill="#5d636e">inversionista dirigido a metas</text>
-<text x="276.7" y="128" font-size="11.5" fill="#5d636e">debería cambiar.</text>
+<text x="276.7" y="96" font-size="11.5" fill="#5d636e">Una revaloración de la</text>
+<text x="276.7" y="112" font-size="11.5" fill="#5d636e">consecuencia: un inversionista</text>
+<text x="276.7" y="128" font-size="11.5" fill="#5d636e">dirigido a metas debería cambiar.</text>
 <line x1="498.3" y1="96.0" x2="518.3" y2="96.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"/>
 <rect x="523.3" y="2" width="234.7" height="188" rx="6" fill="#ffffff" stroke="#1f5f8b"/>
 <text x="537.3" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">3 · RESULTADO</text>
@@ -50,7 +50,7 @@ Una acción dirigida a metas depende de dos cosas: saber que la acción causa un
 <text x="537.3" y="71" font-size="13" font-weight="600" fill="#1d1f23">control dirigido a metas</text>
 <text x="537.3" y="96" font-size="11.5" fill="#5d636e">Menos inversión, menor ajuste a la</text>
 <text x="537.3" y="112" font-size="11.5" fill="#5d636e">noticia y menor conocimiento</text>
-<text x="537.3" y="128" font-size="11.5" fill="#5d636e">acción-resultado con</text>
+<text x="537.3" y="128" font-size="11.5" fill="#5d636e">acción-consecuencia con</text>
 <text x="537.3" y="144" font-size="11.5" fill="#5d636e">retroalimentación demorada.</text>
 </svg>
 <figcaption>Esquema del diseño.</figcaption>
@@ -59,16 +59,16 @@ Una acción dirigida a metas depende de dos cosas: saber que la acción causa un
 
 ## Qué hicimos
 
-Los participantes hacían inversiones ficticias en dos empresas. En un contexto, la retroalimentación de cada inversión llegaba de inmediato; en otro, llegaba con demora. Después del entrenamiento se les informó que las condiciones del mercado habían cambiado: una empresa había mejorado y la otra había empeorado. Esto es una revaloración del resultado: un inversionista dirigido a metas debería moverse hacia la empresa que mejoró.
+Los participantes hacían inversiones ficticias en dos empresas. En un contexto, la retroalimentación de cada inversión llegaba de inmediato; en otro, llegaba con demora. Después del entrenamiento se les informó que las condiciones del mercado habían cambiado: una empresa había mejorado y la otra había empeorado. Esto es una revaloración de la consecuencia: un inversionista dirigido a metas debería moverse hacia la empresa que mejoró.
 
 ## Qué encontramos
 
 - Las tasas de inversión fueron **menores con retroalimentación demorada**, en los tres experimentos.
-- El ajuste a la noticia del mercado (revaloración del resultado) fue **más fuerte con retroalimentación inmediata**.
-- Las personas también reportaron un **conocimiento más débil** de qué acción llevaba a qué resultado cuando la retroalimentación se demoraba.
+- El ajuste a la noticia del mercado (revaloración de la consecuencia) fue **más fuerte con retroalimentación inmediata**.
+- Las personas también reportaron un **conocimiento más débil** de qué acción llevaba a qué consecuencia cuando la retroalimentación se demoraba.
 
 ## Por qué es importante
 
-Las demoras no solo hacen menos atractivas las recompensas; hacen más difícil aprender lo que causan nuestras acciones. Esto calza con la [teoría de correlación de tasas](../2026-12-nota-teoria-acciones-habitos/index.html), en que el control dirigido a metas depende de detectar cómo los resultados covarían con nuestras acciones. También sugiere por qué las conductas cuyas consecuencias llegan tarde, como ahorrar, hacer ejercicio o tomar un medicamento, son difíciles de mantener bajo un control flexible y dirigido a metas, y por qué una retroalimentación oportuna puede ayudar.
+Las demoras no solo hacen menos atractivas las recompensas; hacen más difícil aprender lo que causan nuestras acciones. Esto calza con la [teoría de correlación de tasas](../2026-12-nota-teoria-acciones-habitos/index.html), en que el control dirigido a metas depende de detectar cómo las consecuencias covarían con nuestras acciones. También sugiere por qué las conductas cuyas consecuencias llegan tarde, como ahorrar, hacer ejercicio o tomar un medicamento, son difíciles de mantener bajo un control flexible y dirigido a metas, y por qué una retroalimentación oportuna puede ayudar.
 
 :::

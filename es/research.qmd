@@ -6,7 +6,7 @@ lang: es
 
 Mi programa de investigación aborda una pregunta fundamental para la psicología, la neurociencia y la economía: ¿por qué las personas persisten en elecciones subóptimas incluso cuando hay mejores alternativas disponibles, y qué intervenciones restablecen una conducta flexible y sensible al valor?
 
-En lugar de tratar las preferencias y la atención como datos fijos, mi trabajo estudia cómo la experiencia repetida transforma tanto el control de la conducta como la información a la que atienden quienes toman decisiones. En el **Neuropolicy Lab** (Departamento de Ingeniería Industrial, Universidad de Chile) combinamos psicología experimental, aprendizaje por refuerzo computacional, eye-tracking, electrofisiología y datos administrativos para poner a prueba teorías mecanísticas de la toma de decisiones.
+En lugar de tratar las preferencias y la atención como datos fijos, mi trabajo estudia cómo la experiencia repetida transforma tanto el control de la conducta como la información a la que atienden quienes toman decisiones. En el **Neuropolicy Lab** (Departamento de Ingeniería Industrial, Universidad de Chile) combinamos psicología experimental, aprendizaje por refuerzo computacional, seguimiento ocular, electrofisiología y datos administrativos para poner a prueba teorías mecanísticas de la toma de decisiones.
 
 ## Líneas de investigación
 
@@ -25,7 +25,7 @@ A partir de nuestra teoría de dos sistemas basada en la correlación de tasas (
 
 ### Elección de consumo y transporte
 
-Junto a ingenieros de transporte y científicos del comportamiento, aplicamos modelos de aprendizaje de dos sistemas y eye-tracking (en laboratorio y en línea) a entornos de elección discreta, mostrando cómo los hábitos dificultan la exploración de modos de transporte mejores y cómo la atención pasa de la evaluación exhaustiva a las heurísticas.
+Junto a ingenieros de transporte y científicos del comportamiento, aplicamos modelos de aprendizaje de dos sistemas y seguimiento ocular (en laboratorio y en línea) a entornos de elección discreta, mostrando cómo los hábitos dificultan la exploración de modos de transporte mejores y cómo la atención pasa de la evaluación exhaustiva a las heurísticas.
 :::
 
 ::: {.academic-card}

@@ -107,6 +107,26 @@ def post(note, lang):
     return '\n'.join(parts)
 
 
+# Notes written by hand (not generated), whose buttons are rebuilt with the rest.
+HAND_NOTES = [
+    ('Distributed activity in the human posterior putamen distinguishes goal-directed from habitual control',
+     'posts/2026-12-paper-putamen-habits/index.html'),
+    ('Value control of punishment', 'posts/2026-12-paper-value-control-of-punishment/index.html'),
+    ('A theory of actions and habits: The interaction of rate correlation and contiguity systems in free-operant behavior',
+     'posts/2026-12-paper-theory-actions-habits/index.html'),
+]
+
+
+def add_button(pubs, title_html, en_url):
+    """Insert the note button into every entry with this exact title, without crossing into the next entry."""
+    btn = f'<a class="pub-btn pub-note-btn" href="{en_url}">Why it matters</a>'
+    pat = re.compile(r'(pub-title">' + re.escape(title_html) + r'</div>(?:(?!<div class="pub-item).)*?<div class="pub-actions">)', re.S)
+    pubs, k = pat.subn(lambda mm: mm.group(1) + btn, pubs)
+    if k == 0:
+        print('WARNING: no publications entry matched', title_html[:60])
+    return pubs
+
+
 def main():
     notes = []
     for f in sorted(glob.glob(os.path.join(HERE, 'notes_data', '*.py'))):
@@ -118,6 +138,10 @@ def main():
     index = json.load(open(index_path)) if os.path.exists(index_path) else {}
     pubs_path = os.path.join(ROOT, 'publications.qmd')
     pubs = open(pubs_path).read()
+    # Rebuild every note button from scratch, so reruns never duplicate or misplace them.
+    pubs = re.sub(r'<a class="pub-btn pub-note-btn" href="[^"]*">Why it matters</a>', '', pubs)
+    for title_html, en_url in HAND_NOTES:
+        pubs = add_button(pubs, title_html, en_url)
     for note in notes:
         for lang in ('en', 'es'):
             slug = note['slug_' + lang]
@@ -127,11 +151,7 @@ def main():
         index[en_url] = f"../posts/{note['slug_es']}/index.html"
         # add the button to every publications.qmd entry whose title matches
         title_html = note['match']
-        btn = f'<a class="pub-btn pub-note-btn" href="{en_url}">Why it matters</a>'
-        pat = re.compile(r'(pub-title">' + re.escape(title_html) + r'</div>.*?<div class="pub-actions">)(?!<a class="pub-btn pub-note-btn")', re.S)
-        pubs, k = pat.subn(lambda mm: mm.group(1) + btn, pubs)
-        if k == 0 and btn not in pubs:
-            print('WARNING: no publications entry matched', note['match'][:60])
+        pubs = add_button(pubs, title_html, en_url)
     open(pubs_path, 'w').write(pubs)
     json.dump(index, open(index_path, 'w'), indent=1, ensure_ascii=False)
     print(f'{len(notes)} notes written')

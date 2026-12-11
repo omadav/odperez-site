@@ -46,7 +46,7 @@ La mayoría de las teorías actuales acepta que existen ambos tipos de control. 
   <text class="ph" x="20" y="34" fill="#1f5f8b">SISTEMA DIRIGIDO A METAS · CORRELACIÓN DE TASAS</text>
   <text class="q" x="20" y="62">"Si actúo más, ¿obtengo más?"</text>
   <text class="m" x="20" y="88">Registra cómo la tasa de la acción y la tasa</text>
-  <text class="m" x="20" y="104">del resultado suben y bajan juntas en la</text>
+  <text class="m" x="20" y="104">de la consecuencia suben y bajan juntas en la</text>
   <text class="m" x="20" y="120">experiencia reciente. Sabe qué causa la acción.</text>
   <!-- Habit system -->
   <rect class="box" x="4" y="160" width="330" height="130" rx="6" style="stroke:#b4532a"/>
@@ -54,7 +54,7 @@ La mayoría de las teorías actuales acepta que existen ambos tipos de control. 
   <text class="q" x="20" y="212">"A esa respuesta le siguió una recompensa."</text>
   <text class="m" x="20" y="238">Fortalece una respuesta cada vez que una</text>
   <text class="m" x="20" y="254">recompensa la sigue de cerca (error de predicción).</text>
-  <text class="m" x="20" y="270">No representa el resultado en sí.</text>
+  <text class="m" x="20" y="270">No representa la consecuencia en sí.</text>
   <!-- Sum -->
   <line class="ln" x1="338" y1="75" x2="420" y2="140" marker-end="url(#arr3)"/>
   <line class="ln" x1="338" y1="225" x2="420" y2="162" marker-end="url(#arr3)"/>
@@ -71,7 +71,7 @@ La mayoría de las teorías actuales acepta que existen ambos tipos de control. 
 </figure>
 ```
 
-- El **sistema dirigido a metas** registra la **correlación entre la tasa de una acción y la tasa de su resultado**. Si hacer más de algo trae de forma confiable más del resultado, el sistema aprende que la acción causa el resultado, y su aporte depende de cuánto se desea ese resultado en el momento.
+- El **sistema dirigido a metas** registra la **correlación entre la tasa de una acción y la tasa de su consecuencia**. Si hacer más de algo trae de forma confiable más de esa consecuencia, el sistema aprende que la acción la causa, y su aporte depende de cuánto se desea esa consecuencia en el momento.
 - El **sistema de hábitos** fortalece una respuesta cada vez que una recompensa la sigue de cerca en el tiempo (**contigüidad**), en proporción a cuán sorpresiva fue esa recompensa. No guarda registro de cuál fue la recompensa, y por eso los hábitos persisten cuando la recompensa pierde su valor.
 
 Los aportes de ambos sistemas **se suman** para producir la conducta. Por eso lo llamamos un modelo *cooperativo*: los sistemas no compiten por el control, contribuyen juntos.

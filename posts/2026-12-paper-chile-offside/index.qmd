@@ -1,0 +1,62 @@
+---
+title: "Chile offside: online gambling is growing faster than its rules"
+description: "Paper note on Muñoz, Sanclemente, Arenas & Pérez (2025), SSRN. A comparison of responsible gambling regulation in leading jurisdictions, a description of Chile's self-exclusion system, and what the online betting bill needs."
+author: "Omar David Pérez"
+date: "2026-12-11"
+categories: [English, Paper notes, Gambling, Public policy]
+lang: en
+---
+
+::: {.lang-switch-banner}
+También disponible en español: [Chile en offside: el juego en línea crece más rápido que sus reglas](../2026-12-nota-chile-offside/index.html)
+:::
+
+::: {.paper-ref}
+**Muñoz, P., Sanclemente, M., Arenas, J., & Pérez, O. D. (2025).** Chile offside: The urgency of a Responsible Gambling Policy. *SSRN working paper*. [doi.org/10.2139/ssrn.5563918](https://doi.org/10.2139/ssrn.5563918)
+:::
+
+::: {.blog-post-body}
+
+::: {.significance}
+**Why it matters.** Chile is one of the most developed countries in Latin America, yet it lacks a comprehensive framework to reduce the harm caused by online gambling. We compare responsible gambling regulation in leading jurisdictions, describe the self-exclusion system currently in place in Chile, and discuss what the country needs in light of the Online Betting Platforms Bill debated in Congress.
+:::
+
+## The problem, in plain words
+
+Online betting has grown quickly in Chile, much of it on platforms that operate outside local regulation. Gambling can cause serious harm to a minority of players and their families, and countries that regulate it well do more than collect taxes: they require tools that help people control or stop their gambling. Chile is debating a bill to regulate online betting platforms, and this paper asks what a responsible gambling policy should include.
+
+```{=html}
+<figure class="paper-figure">
+<svg viewBox="0 0 760 143" role="img" aria-label="The three parts of the paper." xmlns="http://www.w3.org/2000/svg" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="nt-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5d636e"/></marker></defs>
+<rect x="2.0" y="2" width="234.7" height="139" rx="6" fill="#ffffff" stroke="#e4e1da"/>
+<text x="16.0" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">1 · COMPARE</text>
+<text x="16.0" y="54" font-size="13" font-weight="600" fill="#1d1f23">Leading jurisdictions</text>
+<text x="16.0" y="79" font-size="11.5" fill="#5d636e">How responsible gambling is</text>
+<text x="16.0" y="95" font-size="11.5" fill="#5d636e">regulated elsewhere.</text>
+<line x1="237.7" y1="71.5" x2="257.7" y2="71.5" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"/>
+<rect x="262.7" y="2" width="234.7" height="139" rx="6" fill="#ffffff" stroke="#e4e1da"/>
+<text x="276.7" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">2 · DESCRIBE</text>
+<text x="276.7" y="54" font-size="13" font-weight="600" fill="#1d1f23">Chile's self-exclusion system</text>
+<text x="276.7" y="79" font-size="11.5" fill="#5d636e">The main harm-reduction tool</text>
+<text x="276.7" y="95" font-size="11.5" fill="#5d636e">already in place.</text>
+<line x1="498.3" y1="71.5" x2="518.3" y2="71.5" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"/>
+<rect x="523.3" y="2" width="234.7" height="139" rx="6" fill="#ffffff" stroke="#1f5f8b"/>
+<text x="537.3" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">3 · RECOMMEND</text>
+<text x="537.3" y="54" font-size="13" font-weight="600" fill="#1d1f23">What the bill needs</text>
+<text x="537.3" y="79" font-size="11.5" fill="#5d636e">Regulatory needs for the Online</text>
+<text x="537.3" y="95" font-size="11.5" fill="#5d636e">Betting Platforms Bill.</text>
+</svg>
+<figcaption>The three parts of the paper.</figcaption>
+</figure>
+```
+
+## What we did
+
+We **compared regulatory approaches in leading jurisdictions** to place Chile's responsible gambling context in perspective. We then **described and characterized the self-exclusion system** currently implemented in Chile, which lets people ask to be barred from gambling venues. Finally, we **discussed Chile's regulatory needs** in light of the Online Betting Platforms Bill.
+
+## Why this is important
+
+Regulation of online gambling in Chile is being decided now, and evidence on what works elsewhere, and on how Chile's existing tools are used, can shape that law. The paper connects with our empirical analysis of [who uses self-exclusion in Chile and what predicts leaving it](../2026-12-paper-self-exclusion-sponsors/index.html), part of the gambling research in the Neuropolicy Lab.
+
+:::

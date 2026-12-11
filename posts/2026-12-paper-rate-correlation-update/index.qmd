@@ -1,0 +1,63 @@
+---
+title: "Knowing what your actions do: an old idea about rates, updated"
+description: "Paper note on Pérez (2024), book chapter. An update of the rate-correlation theory, which explains goal-directed behavior by the correlation between how often we act and how often we are rewarded."
+author: "Omar David Pérez"
+date: "2026-12-11"
+categories: [English, Paper notes, Actions & Habits, Theory]
+lang: en
+---
+
+::: {.lang-switch-banner}
+También disponible en español: [Saber qué hacen nuestras acciones: una vieja idea sobre tasas, actualizada](../2026-12-nota-correlacion-tasas-actualizacion/index.html)
+:::
+
+::: {.paper-ref}
+**Pérez, O. D. (2024).** The Rate-Correlation Theory of Goal-Directed Behavior: An Update. *In Habits: Their Definition, Neurobiology, and Role in Addiction (pp. 69-86). Springer*. [doi.org/10.1007/978-3-031-55889-4_4](https://doi.org/10.1007/978-3-031-55889-4_4)
+:::
+
+::: {.blog-post-body}
+
+::: {.significance}
+**Why it matters.** More than half a century ago, William Baum proposed analysing behavior in terms of **rates** of activity over time rather than single responses. This chapter reviews evidence that such a framework could underlie goal-directed control: actions are performed more often, and are more sensitive to changes in the value of their outcome, when the rate of acting is strongly correlated with the rate of reward. Combined with a reinforcement-learning account of habits, the theory explains a wide range of animal data.
+:::
+
+## The idea, in plain words
+
+How does an animal, or a person, know that its actions matter? One answer is moment by moment: an action is followed closely by a reward, and the link between them is strengthened. The rate-correlation answer is different. Over a period of time, the learner compares **how often it acts** with **how often rewards arrive**. If periods of more acting go with periods of more reward, the action is experienced as causing the reward, and it is controlled by the value of that reward: it is **goal-directed**.
+
+```{=html}
+<figure class="paper-figure">
+<svg viewBox="0 0 760 160" role="img" aria-label="The two systems of the theory." xmlns="http://www.w3.org/2000/svg" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="nt-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5d636e"/></marker></defs>
+<rect x="2.0" y="2" width="234.7" height="156" rx="6" fill="#ffffff" stroke="#e4e1da"/>
+<text x="16.0" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">RATE CORRELATION</text>
+<text x="16.0" y="54" font-size="13" font-weight="600" fill="#1d1f23">More acting, more reward?</text>
+<text x="16.0" y="79" font-size="11.5" fill="#5d636e">Response rate and reward rate</text>
+<text x="16.0" y="95" font-size="11.5" fill="#5d636e">compared over time.</text>
+<line x1="237.7" y1="80.0" x2="257.7" y2="80.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"/>
+<rect x="262.7" y="2" width="234.7" height="156" rx="6" fill="#ffffff" stroke="#1f5f8b"/>
+<text x="276.7" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">GOAL-DIRECTED</text>
+<text x="276.7" y="54" font-size="13" font-weight="600" fill="#1d1f23">Strong correlation</text>
+<text x="276.7" y="79" font-size="11.5" fill="#5d636e">Frequent actions, sensitive to the</text>
+<text x="276.7" y="95" font-size="11.5" fill="#5d636e">value of the outcome.</text>
+<line x1="498.3" y1="80.0" x2="518.3" y2="80.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"/>
+<rect x="523.3" y="2" width="234.7" height="156" rx="6" fill="#ffffff" stroke="#e4e1da"/>
+<text x="537.3" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#b4532a">HABIT SYSTEM</text>
+<text x="537.3" y="54" font-size="13" font-weight="600" fill="#1d1f23">Contiguity and reinforcement</text>
+<text x="537.3" y="71" font-size="13" font-weight="600" fill="#1d1f23">learning</text>
+<text x="537.3" y="96" font-size="11.5" fill="#5d636e">Builds up with training,</text>
+<text x="537.3" y="112" font-size="11.5" fill="#5d636e">insensitive to outcome value.</text>
+</svg>
+<figcaption>The two systems of the theory.</figcaption>
+</figure>
+```
+
+## What the chapter does
+
+The chapter traces the idea back to Baum's molar analysis of behavior and reviews the animal experiments suggesting that the correlation between response rate and reward rate controls goal-directed behavior. It then presents the current version of the theory, in which this **rate-correlation system** works alongside a **habit system** learned by a reinforcement-learning algorithm based on contiguity between responses and rewards, as developed in our [theory of actions and habits](../2026-12-paper-theory-actions-habits/index.html).
+
+## Why this is important
+
+Many theories explain habits, but fewer explain what makes an action goal-directed in the first place. The rate-correlation theory offers a concrete, testable answer, and accounts for findings such as the greater goal-directed control on ratio schedules than on interval schedules. We have since tested its predictions in humans, for example in [rate correlation in human instrumental behavior](../2026-12-paper-rate-correlation-humans/index.html) and in experiments on [delayed rewards](../2026-12-paper-delayed-rewards/index.html).
+
+:::
