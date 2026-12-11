@@ -41,7 +41,7 @@ website:
   page-footer:
     border: true
     left: "© 2026 Omar David Pérez · Department of Industrial Engineering, University of Chile"
-    center: "Neuropolicy Lab · ISCI"
+    center: "[Neuropolicy Lab](https://neuropolicylab.com) · [ISCI](https://isci.cl/)"
     right:
       - text: "RSS"
         href: blog.xml

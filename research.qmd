@@ -5,7 +5,7 @@ subtitle: "How learning, habits, and attention shape human choice across the lab
 
 My research program examines a foundational question across psychology, neuroscience, and economics: why do people persist in suboptimal choices even when better alternatives are available, and what interventions restore flexible, value-sensitive behavior?
 
-Rather than treating preferences and attention as fixed inputs, my work studies how repeated experience reshapes both behavioral control and the information decision makers attend to. At the **Neuropolicy Lab** (Department of Industrial Engineering, University of Chile), we combine experimental psychology, computational reinforcement learning, eye-tracking, electrophysiology, and administrative data to test mechanistic theories of decision making.
+Rather than treating preferences and attention as fixed inputs, my work studies how repeated experience reshapes both behavioral control and the information decision makers attend to. At the [**Neuropolicy Lab**](https://neuropolicylab.com) (Department of Industrial Engineering, University of Chile), we combine experimental psychology, computational reinforcement learning, eye-tracking, electrophysiology, and administrative data to test mechanistic theories of decision making.
 
 ## Core Research Lines
 

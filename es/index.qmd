@@ -24,7 +24,7 @@ listing:
 
 ::: {.role}
 Profesor Asistente, Departamento de Ingeniería Industrial, Universidad de Chile  
-Investigador, Instituto Sistemas Complejos de Ingeniería ([ISCI](https://isci.cl/)) · Director, [Neuropolicy Lab](research.qmd)
+Investigador, Instituto Sistemas Complejos de Ingeniería ([ISCI](https://isci.cl/)) · Director, [Neuropolicy Lab](https://neuropolicylab.com)
 :::
 
 ::: {.links}
@@ -40,7 +40,7 @@ Investigador, Instituto Sistemas Complejos de Ingeniería ([ISCI](https://isci.c
 
 ## Sobre mí
 
-Soy Profesor Asistente del Departamento de Ingeniería Industrial de la Universidad de Chile, investigador del Instituto Sistemas Complejos de Ingeniería (ISCI) y director del [**Neuropolicy Lab**](research.qmd).
+Soy Profesor Asistente del Departamento de Ingeniería Industrial de la Universidad de Chile, investigador del Instituto Sistemas Complejos de Ingeniería (ISCI) y director del [**Neuropolicy Lab**](https://neuropolicylab.com).
 
 Mi investigación estudia cómo las personas aprenden, prestan atención y arbitran entre acciones dirigidas a metas y hábitos. Combinando experimentos conductuales, modelamiento computacional, seguimiento ocular y neuroimagen, mi trabajo conecta la teoría básica del aprendizaje en psicología y neurociencia con problemas aplicados de comportamiento del consumidor, elección de transporte y políticas públicas (incluida la regulación del juego responsable).
 

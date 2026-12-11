@@ -22,7 +22,7 @@ listing:
 
 ::: {.role}
 Assistant Professor, Department of Industrial Engineering, University of Chile  
-Researcher, Complex Engineering Systems Institute ([ISCI](https://isci.cl/)) · Director, [Neuropolicy Lab](research.qmd)
+Researcher, Complex Engineering Systems Institute ([ISCI](https://isci.cl/)) · Director, [Neuropolicy Lab](https://neuropolicylab.com)
 :::
 
 ::: {.links}
@@ -38,7 +38,7 @@ Researcher, Complex Engineering Systems Institute ([ISCI](https://isci.cl/)) · 
 
 ## About
 
-I am an Assistant Professor in the Department of Industrial Engineering at the University of Chile, a Researcher at the Complex Engineering Systems Institute (ISCI), and Director of the [**Neuropolicy Lab**](research.qmd).
+I am an Assistant Professor in the Department of Industrial Engineering at the University of Chile, a Researcher at the Complex Engineering Systems Institute (ISCI), and Director of the [**Neuropolicy Lab**](https://neuropolicylab.com).
 
 My research investigates how people learn, pay attention, and arbitrate between goal-directed actions and habits. Combining behavioral experiments, computational modeling, eye-tracking, and neuroimaging, my work bridges basic learning theory in psychology and neuroscience with applied problems in consumer behavior, transportation choice, and public policy (including responsible gambling regulation).
 

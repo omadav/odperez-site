@@ -146,7 +146,7 @@ Online betting has grown quickly in Chile, much of it on platforms that operate 
 We **compared regulatory approaches in leading jurisdictions** to place Chile's responsible gambling context in perspective. We then **described and characterized the self-exclusion system** currently implemented in Chile, which lets people ask to be barred from gambling venues. Finally, we **discussed Chile's regulatory needs** in light of the Online Betting Platforms Bill.
 '''),
             ('Why this is important', '''
-Regulation of online gambling in Chile is being decided now, and evidence on what works elsewhere, and on how Chile's existing tools are used, can shape that law. The paper connects with our empirical analysis of [who uses self-exclusion in Chile and what predicts leaving it](../2026-12-paper-self-exclusion-sponsors/index.html), part of the gambling research in the Neuropolicy Lab.
+Regulation of online gambling in Chile is being decided now, and evidence on what works elsewhere, and on how Chile's existing tools are used, can shape that law. The paper connects with our empirical analysis of [who uses self-exclusion in Chile and what predicts leaving it](../2026-12-paper-self-exclusion-sponsors/index.html), part of the gambling research in the [Neuropolicy Lab](https://neuropolicylab.com).
 '''),
         ]),
     es=dict(
@@ -164,7 +164,7 @@ Las apuestas en línea han crecido rápidamente en Chile, gran parte en platafor
 **Comparamos los enfoques regulatorios de jurisdicciones líderes** para poner en perspectiva el contexto chileno de juego responsable. Luego **describimos y caracterizamos el sistema de autoexclusión** que hoy existe en Chile, que permite a las personas pedir que se les prohíba la entrada a los recintos de juego. Por último, **discutimos las necesidades regulatorias de Chile** a la luz del proyecto de ley de plataformas de apuestas en línea.
 '''),
             ('Por qué es importante', '''
-La regulación del juego en línea en Chile se está decidiendo ahora, y la evidencia sobre lo que funciona en otros países, y sobre cómo se usan las herramientas que ya existen en Chile, puede dar forma a esa ley. El artículo se conecta con nuestro análisis empírico de [quiénes usan la autoexclusión en Chile y qué predice que la abandonen](../2026-12-nota-autoexclusion-patrocinadores/index.html), parte de la investigación sobre juego del Neuropolicy Lab.
+La regulación del juego en línea en Chile se está decidiendo ahora, y la evidencia sobre lo que funciona en otros países, y sobre cómo se usan las herramientas que ya existen en Chile, puede dar forma a esa ley. El artículo se conecta con nuestro análisis empírico de [quiénes usan la autoexclusión en Chile y qué predice que la abandonen](../2026-12-nota-autoexclusion-patrocinadores/index.html), parte de la investigación sobre juego del [Neuropolicy Lab](https://neuropolicylab.com).
 '''),
         ]),
     diagram=dict(

@@ -6,7 +6,7 @@ lang: es
 
 Mi programa de investigación aborda una pregunta fundamental para la psicología, la neurociencia y la economía: ¿por qué las personas persisten en elecciones subóptimas incluso cuando hay mejores alternativas disponibles, y qué intervenciones restablecen una conducta flexible y sensible al valor?
 
-En lugar de tratar las preferencias y la atención como datos fijos, mi trabajo estudia cómo la experiencia repetida transforma tanto el control de la conducta como la información a la que atienden quienes toman decisiones. En el **Neuropolicy Lab** (Departamento de Ingeniería Industrial, Universidad de Chile) combinamos psicología experimental, aprendizaje por refuerzo computacional, seguimiento ocular, electrofisiología y datos administrativos para poner a prueba teorías mecanísticas de la toma de decisiones.
+En lugar de tratar las preferencias y la atención como datos fijos, mi trabajo estudia cómo la experiencia repetida transforma tanto el control de la conducta como la información a la que atienden quienes toman decisiones. En el [**Neuropolicy Lab**](https://neuropolicylab.com) (Departamento de Ingeniería Industrial, Universidad de Chile) combinamos psicología experimental, aprendizaje por refuerzo computacional, seguimiento ocular, electrofisiología y datos administrativos para poner a prueba teorías mecanísticas de la toma de decisiones.
 
 ## Líneas de investigación
 
