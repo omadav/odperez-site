@@ -601,3 +601,33 @@ h2 + .media-item { border-top: 0; }
   border-radius: 2px;
   display: block;
 }
+
+/* Blog: numbered post list, table of contents, related posts */
+.blog-intro { font-family: var(--sans); font-size: 0.9rem; color: var(--muted); margin-bottom: 0.5rem; }
+.colada-list { margin-top: 0.5rem; }
+.colada-item { padding: 1.35rem 0 1.4rem; border-bottom: 1px solid var(--line); }
+.colada-item:first-child { border-top: 1px solid var(--line); }
+.colada-title { font-family: var(--sans); font-size: 1.28rem; font-weight: 600; line-height: 1.3; margin: 0 0 0.3rem; border: 0; padding: 0; }
+.colada-title a { color: var(--text); text-decoration: none; }
+.colada-title a:hover { color: var(--accent); }
+.colada-byline { font-family: var(--sans); font-size: 0.82rem; color: var(--subtle); margin: 0 0 0.6rem; }
+.colada-excerpt { margin: 0 0 0.45rem; line-height: 1.6; }
+.colada-more { font-family: var(--sans); font-size: 0.85rem; font-weight: 500; text-decoration: none; }
+.colada-more:hover { text-decoration: underline; }
+.quarto-listing .pagination { font-family: var(--sans); font-size: 0.85rem; margin-top: 1.5rem; }
+
+.blog-toc h2 { font-family: var(--sans); font-size: 1rem; font-weight: 600; margin: 2rem 0 0.5rem; padding-bottom: 0.3rem; border-bottom: 1px solid var(--line); }
+.blog-toc ul { list-style: none; padding-left: 0; margin: 0; }
+.blog-toc li { padding: 0.18rem 0; line-height: 1.45; }
+
+.colada-related { margin-top: 3rem; padding-top: 1.25rem; border-top: 1px solid var(--line); }
+.colada-related h2 { font-family: var(--sans); font-size: 0.78rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--subtle); margin: 0 0 0.6rem; border: 0; }
+.colada-related ul { list-style: none; padding-left: 0; margin: 0 0 0.6rem; }
+.colada-related li { padding: 0.15rem 0; }
+.colada-toc-link { font-family: var(--sans); font-size: 0.85rem; margin: 0; }
+.blog-intro p { font-family: var(--sans); font-size: 0.9rem; color: var(--muted); margin: 0; }
+.colada-byline .listing-date, .colada-byline .listing-author { color: inherit; font-size: inherit; font-family: inherit; }
+.blog-toc a, .colada-related a { text-decoration: none; }
+.blog-toc a:hover, .colada-related a:hover { text-decoration: underline; }
+.quarto-listing .pagination .page-item.active .page-link { background: var(--accent); border-color: var(--accent); }
+.quarto-listing .pagination .page-link { color: var(--accent); border-color: var(--line); }

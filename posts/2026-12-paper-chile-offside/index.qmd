@@ -1,10 +1,11 @@
 ---
-title: "Chile offside: online gambling is growing faster than its rules"
+title: "[15] Chile offside: online gambling is growing faster than its rules"
 description: "Paper note on Muñoz, Sanclemente, Arenas & Pérez (2025), SSRN. A comparison of responsible gambling regulation in leading jurisdictions, a description of Chile's self-exclusion system, and what the online betting bill needs."
 author: "Omar David Pérez"
 date: "2026-12-11"
 categories: [English, Paper notes, Gambling, Public policy]
 lang: en
+number: 15
 ---
 
 ::: {.lang-switch-banner}

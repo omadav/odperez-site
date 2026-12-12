@@ -1,10 +1,11 @@
 ---
-title: "El aprendiz promedio podría no existir: curvas individuales en la habituación"
+title: "[22] El aprendiz promedio podría no existir: curvas individuales en la habituación"
 description: "Nota sobre Pérez, Cancino, Hermosilla, Soto y Vogel (2026), bioRxiv. Ajustar curvas de habituación persona por persona muestra que la forma del promedio grupal no describe al individuo típico."
 author: "Omar David Pérez"
 date: "2026-12-11"
 categories: [Español, Notas de artículos, Teoría del aprendizaje, Métodos]
 lang: es
+number: 22
 ---
 
 ::: {.lang-switch-banner}

@@ -1,10 +1,11 @@
 ---
-title: "Hábitos sin recompensas: la repetición por sí sola estrecha la elección y la atención"
+title: "[20] Hábitos sin recompensas: la repetición por sí sola estrecha la elección y la atención"
 description: "Nota sobre Pérez, Henríquez-Jara y Muñoz (2026), SSRN. En un experimento de elección sin ninguna retroalimentación, las decisiones repetidas en una pantalla estable produjeron elección habitual y una atención visual más estrecha."
 author: "Omar David Pérez"
 date: "2026-12-11"
 categories: [Español, Notas de artículos, Acciones y hábitos, Atención, Modelos de elección]
 lang: es
+number: 20
 ---
 
 ::: {.lang-switch-banner}

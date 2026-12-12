@@ -1,10 +1,11 @@
 ---
-title: "¿Crea hábitos la práctica en humanos? Una prueba en cuatro laboratorios"
+title: "[10] ¿Crea hábitos la práctica en humanos? Una prueba en cuatro laboratorios"
 description: "Nota sobre Pool, Gera, Fransen, Pérez et al. (2022), Learning & Memory. Un estudio preregistrado en consorcio no encontró un efecto general de la duración del entrenamiento sobre los hábitos, pero el estrés pareció moderarlo."
 author: "Omar David Pérez"
 date: "2026-12-11"
 categories: [Español, Notas de artículos, Acciones y hábitos]
 lang: es
+number: 10
 ---
 
 ::: {.lang-switch-banner}

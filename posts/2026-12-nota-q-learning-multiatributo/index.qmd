@@ -1,10 +1,11 @@
 ---
-title: "Enseñar a un modelo de aprendizaje a valorar el tiempo y el costo de viaje"
+title: "[23] Enseñar a un modelo de aprendizaje a valorar el tiempo y el costo de viaje"
 description: "Nota sobre Henríquez-Jara, Balbontín y Pérez (2026), SSRN. Extendemos Q-learning para que las recompensas tengan varios atributos valorados según gustos subjetivos, y lo ponemos a prueba en un experimento de elección de ruta."
 author: "Omar David Pérez"
 date: "2026-12-11"
 categories: [Español, Notas de artículos, Modelos de elección, Aprendizaje por refuerzo, Transporte]
 lang: es
+number: 23
 ---
 
 ::: {.lang-switch-banner}

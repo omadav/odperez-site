@@ -1,10 +1,11 @@
 ---
-title: "Las personas se esfuerzan más cuando hacer más trae más"
+title: "[7] Las personas se esfuerzan más cuando hacer más trae más"
 description: "Nota sobre Pérez (2021), Psychonomic Bulletin & Review. Aun igualando la probabilidad y la tasa de recompensa, las personas respondieron más cuando su tasa de respuesta y su tasa de recompensa estaban correlacionadas."
 author: "Omar David Pérez"
 date: "2026-12-11"
 categories: [Español, Notas de artículos, Acciones y hábitos]
 lang: es
+number: 7
 ---
 
 ::: {.lang-switch-banner}

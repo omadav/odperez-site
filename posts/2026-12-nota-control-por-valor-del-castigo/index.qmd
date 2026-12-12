@@ -1,10 +1,11 @@
 ---
-title: "¿Evitamos las acciones castigadas por lo que causan?"
+title: "[4] ¿Evitamos las acciones castigadas por lo que causan?"
 description: "Nota sobre Varas, Dickinson y Pérez (2026), Psychonomic Bulletin & Review. La conducta castigada depende de cuán malo es el castigo ahora, igual que la búsqueda de recompensas dirigida a metas."
 author: "Omar David Pérez"
 date: "2026-12-10"
 categories: [Español, Notas de artículos, Acciones y hábitos]
 lang: es
+number: 4
 ---
 
 ::: {.lang-switch-banner}

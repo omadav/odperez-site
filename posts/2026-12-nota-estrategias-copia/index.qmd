@@ -1,10 +1,11 @@
 ---
-title: "Copiar a otros: metas, hábitos y aquello a lo que atendemos"
+title: "[8] Copiar a otros: metas, hábitos y aquello a lo que atendemos"
 description: "Nota sobre Pérez (2022), Behavioral and Brain Sciences. Un comentario que vincula la teoría de la postura bifocal del aprendizaje cultural con las teorías de dos sistemas de la conducta dirigida a metas y habitual."
 author: "Omar David Pérez"
 date: "2026-12-11"
 categories: [Español, Notas de artículos, Acciones y hábitos, Comentario]
 lang: es
+number: 8
 ---
 
 ::: {.lang-switch-banner}

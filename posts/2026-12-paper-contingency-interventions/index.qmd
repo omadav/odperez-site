@@ -1,10 +1,11 @@
 ---
-title: "Breaking the link between an action and its outcome does not make it a habit"
+title: "[21] Breaking the link between an action and its outcome does not make it a habit"
 description: "Paper note on Pérez, Oh, Dickinson, Arenas & Merlo (2026), BMC Psychology. Extinction and non-contingent rewards reduced responding, but people kept acting with the goal in mind."
 author: "Omar David Pérez"
 date: "2026-12-11"
 categories: [English, Paper notes, Actions & Habits]
 lang: en
+number: 21
 ---
 
 ::: {.lang-switch-banner}

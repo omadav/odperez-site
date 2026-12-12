@@ -1,10 +1,11 @@
 ---
-title: "Detectar un hábito en el cerebro antes de que aparezca en la conducta"
+title: "[3] Detectar un hábito en el cerebro antes de que aparezca en la conducta"
 description: "Nota sobre Johri et al. (2026), Current Biology. En una tarea con fichas en vez de comida, con el mismo entrenamiento algunas personas se volvieron habituales y otras siguieron dirigidas a metas. La actividad del putamen posterior izquierdo durante el aprendizaje predice quién es quién."
 author: "Omar David Pérez"
 date: "2026-12-10"
 categories: [Español, Notas de artículos, Acciones y hábitos, Neurociencia]
 lang: es
+number: 3
 ---
 
 ::: {.lang-switch-banner}

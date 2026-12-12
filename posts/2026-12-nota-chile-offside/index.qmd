@@ -1,10 +1,11 @@
 ---
-title: "Chile en offside: el juego en línea crece más rápido que sus reglas"
+title: "[15] Chile en offside: el juego en línea crece más rápido que sus reglas"
 description: "Nota sobre Muñoz, Sanclemente, Arenas y Pérez (2025), SSRN. Una comparación de la regulación del juego responsable en jurisdicciones líderes, una descripción del sistema de autoexclusión chileno y lo que necesita el proyecto de ley de apuestas en línea."
 author: "Omar David Pérez"
 date: "2026-12-11"
 categories: [Español, Notas de artículos, Juego y apuestas, Políticas públicas]
 lang: es
+number: 15
 ---
 
 ::: {.lang-switch-banner}

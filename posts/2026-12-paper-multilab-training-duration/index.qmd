@@ -1,10 +1,11 @@
 ---
-title: "Does more practice create habits in humans? A four-lab test"
+title: "[10] Does more practice create habits in humans? A four-lab test"
 description: "Paper note on Pool, Gera, Fransen, Pérez et al. (2022), Learning & Memory. A preregistered consortium study found no overall effect of training length on habits, but stress appeared to moderate it."
 author: "Omar David Pérez"
 date: "2026-12-11"
 categories: [English, Paper notes, Actions & Habits]
 lang: en
+number: 10
 ---
 
 ::: {.lang-switch-banner}

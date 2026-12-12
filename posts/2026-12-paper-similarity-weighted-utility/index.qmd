@@ -1,10 +1,11 @@
 ---
-title: "Why adding an option changes what we prefer: a lesson from animal learning"
+title: "[25] Why adding an option changes what we prefer: a lesson from animal learning"
 description: "Paper note on Pérez (2026), Zenodo. The Similarity-Weighted Utility model brings stimulus generalization into random utility theory and explains attraction, compromise and similarity effects, plus new predictions."
 author: "Omar David Pérez"
 date: "2026-12-11"
 categories: [English, Paper notes, Choice modeling, Theory]
 lang: en
+number: 25
 ---
 
 ::: {.lang-switch-banner}

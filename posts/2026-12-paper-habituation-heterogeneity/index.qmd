@@ -1,10 +1,11 @@
 ---
-title: "The average learner may not exist: individual curves in habituation"
+title: "[22] The average learner may not exist: individual curves in habituation"
 description: "Paper note on Pérez, Cancino, Hermosilla, Soto & Vogel (2026), bioRxiv. Fitting habituation curves person by person shows that the shape of the group average does not describe the typical individual."
 author: "Omar David Pérez"
 date: "2026-12-11"
 categories: [English, Paper notes, Learning theory, Methods]
 lang: en
+number: 22
 ---
 
 ::: {.lang-switch-banner}

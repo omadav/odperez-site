@@ -1,10 +1,11 @@
 ---
-title: "Copying others: goals, habits and what we pay attention to"
+title: "[8] Copying others: goals, habits and what we pay attention to"
 description: "Paper note on Pérez (2022), Behavioral and Brain Sciences. A commentary linking the bifocal stance theory of cultural learning to dual-system theories of goal-directed and habitual behavior."
 author: "Omar David Pérez"
 date: "2026-12-11"
 categories: [English, Paper notes, Actions & Habits, Commentary]
 lang: en
+number: 8
 ---
 
 ::: {.lang-switch-banner}

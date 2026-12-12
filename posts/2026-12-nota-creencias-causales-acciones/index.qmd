@@ -1,10 +1,11 @@
 ---
-title: "Lo que creemos sobre nuestras acciones y lo que hacemos puede separarse"
+title: "[5] Lo que creemos sobre nuestras acciones y lo que hacemos puede separarse"
 description: "Nota sobre Pérez y Soto (2020), Quarterly Journal of Experimental Psychology. Las personas respondían más en programas de razón que de intervalo, pero juzgaban ambos como igualmente efectivos."
 author: "Omar David Pérez"
 date: "2026-12-11"
 categories: [Español, Notas de artículos, Acciones y hábitos, Aprendizaje causal]
 lang: es
+number: 5
 ---
 
 ::: {.lang-switch-banner}

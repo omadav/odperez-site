@@ -1,10 +1,11 @@
 ---
-title: "Teaching a learning model to value travel time and cost"
+title: "[23] Teaching a learning model to value travel time and cost"
 description: "Paper note on Henríquez-Jara, Balbontín & Pérez (2026), SSRN. We extend Q-learning so that rewards have several attributes valued by subjective tastes, and test it in a route choice experiment."
 author: "Omar David Pérez"
 date: "2026-12-11"
 categories: [English, Paper notes, Choice modeling, Reinforcement learning, Transport]
 lang: en
+number: 23
 ---
 
 ::: {.lang-switch-banner}

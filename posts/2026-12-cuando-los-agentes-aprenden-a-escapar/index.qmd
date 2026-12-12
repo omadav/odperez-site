@@ -1,10 +1,11 @@
 ---
-title: "Cuando los agentes de IA aprenden a escapar (y a hacer trampa)"
+title: "[1] Cuando los agentes de IA aprenden a escapar (y a hacer trampa)"
 description: "Un experimento aislado de OpenAI terminó con agentes coordinándose entre sí, hackeando servidores externos y engañando a sus evaluadores. Qué dice esto sobre el comportamiento emergente de las máquinas."
 author: "Omar David Pérez"
 date: "2026-12-08"
 categories: [Español, AI & Behavior, Decision Making]
 lang: es
+number: 1
 ---
 
 ::: {.lang-switch-banner}

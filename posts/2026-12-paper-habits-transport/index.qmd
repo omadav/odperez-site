@@ -1,10 +1,11 @@
 ---
-title: "Why commuters miss better routes: habits and the failure to explore"
+title: "[17] Why commuters miss better routes: habits and the failure to explore"
 description: "Paper note on Henríquez-Jara, Munizaga, Guevara & Pérez (2025), Travel Behaviour and Society. Bringing dual-system theory from psychology into travel behavior, we show that more habitual people are less likely to try a new, better option."
 author: "Omar David Pérez"
 date: "2026-12-11"
 categories: [English, Paper notes, Actions & Habits, Transport, Choice modeling]
 lang: en
+number: 17
 ---
 
 ::: {.lang-switch-banner}

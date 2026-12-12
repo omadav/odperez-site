@@ -1,10 +1,11 @@
 ---
-title: "If the context is hard to notice, people learn that the signal is unreliable"
+title: "[18] If the context is hard to notice, people learn that the signal is unreliable"
 description: "Paper note on Barnes-Horowitz, Pérez, Chalkia, Craske, Bois & Zbozinek (2025), JEAB. A salient occasion setter is learned as such; a faint one is not, and the cue is learned as partially reinforced instead."
 author: "Omar David Pérez"
 date: "2026-12-11"
 categories: [English, Paper notes, Pavlovian learning]
 lang: en
+number: 18
 ---
 
 ::: {.lang-switch-banner}

@@ -1,10 +1,11 @@
 ---
-title: "Avoiding danger with goals and with habits"
+title: "[13] Avoiding danger with goals and with habits"
 description: "Paper note on Pérez & Dickinson (2024), JEP: Animal Learning and Cognition. We extend our dual-system theory of rewarded behavior to avoidance, where actions prevent something bad."
 author: "Omar David Pérez"
 date: "2026-12-11"
 categories: [English, Paper notes, Actions & Habits, Theory]
 lang: en
+number: 13
 ---
 
 ::: {.lang-switch-banner}

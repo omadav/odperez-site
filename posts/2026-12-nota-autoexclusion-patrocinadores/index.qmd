@@ -1,10 +1,11 @@
 ---
-title: "¿Quién ayuda a los jugadores a mantenerse autoexcluidos? El papel de la familia en el sistema chileno"
+title: "[24] ¿Quién ayuda a los jugadores a mantenerse autoexcluidos? El papel de la familia en el sistema chileno"
 description: "Nota sobre Pérez, Arenas, Sanclemente y Sharman (2026), documento de trabajo. En Chile, salir de la autoexclusión requiere el consentimiento de un patrocinador; tener a un familiar cercano como patrocinador se asocia con exclusiones mucho más largas."
 author: "Omar David Pérez"
 date: "2026-12-11"
 categories: [Español, Notas de artículos, Políticas conductuales, Juego]
 lang: es
+number: 24
 ---
 
 ::: {.lang-switch-banner}

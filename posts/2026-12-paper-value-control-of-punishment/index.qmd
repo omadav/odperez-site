@@ -1,10 +1,11 @@
 ---
-title: "Do we avoid punished actions because of what they cause?"
+title: "[4] Do we avoid punished actions because of what they cause?"
 description: "Paper note on Varas, Dickinson & Pérez (2026), Psychonomic Bulletin & Review. Punished behavior turns out to depend on how bad the punisher is right now, just like goal-directed reward seeking."
 author: "Omar David Pérez"
 date: "2026-12-10"
 categories: [English, Paper notes, Actions & Habits]
 lang: en
+number: 4
 ---
 
 ::: {.lang-switch-banner}

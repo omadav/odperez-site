@@ -1,10 +1,11 @@
 ---
-title: "When feedback comes late, actions lose touch with their goals"
+title: "[16] When feedback comes late, actions lose touch with their goals"
 description: "Paper note on Pérez & Urcelay (2025), npj Science of Learning. Delaying the outcome of an action makes people act less and makes their actions less sensitive to what the outcome is worth."
 author: "Omar David Pérez"
 date: "2026-12-11"
 categories: [English, Paper notes, Actions & Habits]
 lang: en
+number: 16
 ---
 
 ::: {.lang-switch-banner}

@@ -1,10 +1,11 @@
 ---
-title: "Por qué una regla de aprendizaje simple marcó medio siglo de ciencia"
+title: "[12] Por qué una regla de aprendizaje simple marcó medio siglo de ciencia"
 description: "Nota sobre Soto, Vogel, Uribe-Bahamonde y Pérez (2023), Neurobiology of Learning and Memory. Una revisión de por qué el modelo de Rescorla-Wagner llegó a ser tan influyente pese a sus limitaciones conocidas."
 author: "Omar David Pérez"
 date: "2026-12-11"
 categories: [Español, Notas de artículos, Teoría del aprendizaje, Revisión]
 lang: es
+number: 12
 ---
 
 ::: {.lang-switch-banner}

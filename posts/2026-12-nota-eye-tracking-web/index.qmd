@@ -1,10 +1,11 @@
 ---
-title: "¿Puede una cámara web reemplazar a un equipo de seguimiento ocular de laboratorio para estudiar decisiones?"
+title: "[19] ¿Puede una cámara web reemplazar a un equipo de seguimiento ocular de laboratorio para estudiar decisiones?"
 description: "Nota sobre Muñoz, Maksimenko, Henríquez-Jara, Bansal y Pérez (2025), Behavior Research Methods. Comparamos un equipo de seguimiento ocular de investigación con el seguimiento ocular por cámara web, en tamaños de pantalla que imitan dispositivos comunes."
 author: "Omar David Pérez"
 date: "2026-12-11"
 categories: [Español, Notas de artículos, Métodos, Atención, Modelos de elección]
 lang: es
+number: 19
 ---
 
 ::: {.lang-switch-banner}

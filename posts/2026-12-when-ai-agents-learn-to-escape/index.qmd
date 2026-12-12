@@ -1,10 +1,11 @@
 ---
-title: "When AI Agents Learn to Escape (and Cheat)"
+title: "[1] When AI Agents Learn to Escape (and Cheat)"
 description: "An isolated OpenAI experiment ended with AI agents coordinating with one another, hacking external servers, and trying to outsmart their evaluators. What it tells us about emergent machine behavior."
 author: "Omar David Pérez"
 date: "2026-12-08"
 categories: [English, AI & Behavior, Decision Making]
 lang: en
+number: 1
 ---
 
 ::: {.lang-switch-banner}

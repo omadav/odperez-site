@@ -1,10 +1,11 @@
 ---
-title: "Evitar el peligro con metas y con hábitos"
+title: "[13] Evitar el peligro con metas y con hábitos"
 description: "Nota sobre Pérez y Dickinson (2024), JEP: Animal Learning and Cognition. Extendemos nuestra teoría de dos sistemas de la conducta recompensada a la evitación, en que las acciones previenen algo malo."
 author: "Omar David Pérez"
 date: "2026-12-11"
 categories: [Español, Notas de artículos, Acciones y hábitos, Teoría]
 lang: es
+number: 13
 ---
 
 ::: {.lang-switch-banner}

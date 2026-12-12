@@ -1,10 +1,11 @@
 ---
-title: "Saber qué hacen nuestras acciones: una vieja idea sobre tasas, actualizada"
+title: "[14] Saber qué hacen nuestras acciones: una vieja idea sobre tasas, actualizada"
 description: "Nota sobre Pérez (2024), capítulo de libro. Una actualización de la teoría de correlación de tasas, que explica la conducta dirigida a metas por la correlación entre cuán a menudo actuamos y cuán a menudo somos recompensados."
 author: "Omar David Pérez"
 date: "2026-12-11"
 categories: [Español, Notas de artículos, Acciones y hábitos, Teoría]
 lang: es
+number: 14
 ---
 
 ::: {.lang-switch-banner}

@@ -1,10 +1,11 @@
 ---
-title: "A theory of actions and habits"
+title: "[2] A theory of actions and habits"
 description: "Paper note on Pérez & Dickinson (2020), Psychological Review. Two learning systems, one asking whether acting more brings more reward and one simply strengthening rewarded responses, work together to produce behavior."
 author: "Omar David Pérez"
 date: "2026-12-10"
 categories: [English, Paper notes, Actions & Habits, Theory]
 lang: en
+number: 2
 ---
 
 ::: {.lang-switch-banner}

@@ -1,10 +1,11 @@
 ---
-title: "What we believe about our actions and what we do can come apart"
+title: "[5] What we believe about our actions and what we do can come apart"
 description: "Paper note on Pérez & Soto (2020), Quarterly Journal of Experimental Psychology. People responded more on ratio than interval schedules, yet judged both as equally effective."
 author: "Omar David Pérez"
 date: "2026-12-11"
 categories: [English, Paper notes, Actions & Habits, Causal learning]
 lang: en
+number: 5
 ---
 
 ::: {.lang-switch-banner}

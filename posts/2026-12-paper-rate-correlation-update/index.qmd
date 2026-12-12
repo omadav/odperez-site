@@ -1,10 +1,11 @@
 ---
-title: "Knowing what your actions do: an old idea about rates, updated"
+title: "[14] Knowing what your actions do: an old idea about rates, updated"
 description: "Paper note on Pérez (2024), book chapter. An update of the rate-correlation theory, which explains goal-directed behavior by the correlation between how often we act and how often we are rewarded."
 author: "Omar David Pérez"
 date: "2026-12-11"
 categories: [English, Paper notes, Actions & Habits, Theory]
 lang: en
+number: 14
 ---
 
 ::: {.lang-switch-banner}

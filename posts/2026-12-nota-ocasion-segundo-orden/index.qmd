@@ -1,10 +1,11 @@
 ---
-title: "Aprender qué señales indican cuándo importan otras señales"
+title: "[9] Aprender qué señales indican cuándo importan otras señales"
 description: "Nota sobre Zbozinek, Pérez, Wise, Fanselow y Mobbs (2022), PLOS Computational Biology. Las personas pueden aprender el establecimiento de la ocasión de segundo orden, y un nuevo modelo computacional trata la ambigüedad como el gatillo de este aprendizaje de orden superior."
 author: "Omar David Pérez"
 date: "2026-12-11"
 categories: [Español, Notas de artículos, Aprendizaje pavloviano, Modelamiento computacional]
 lang: es
+number: 9
 ---
 
 ::: {.lang-switch-banner}

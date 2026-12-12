@@ -1,10 +1,11 @@
 ---
-title: "Spotting a habit in the brain before it shows in behavior"
+title: "[3] Spotting a habit in the brain before it shows in behavior"
 description: "Paper note on Johri et al. (2026), Current Biology. In a task that used tokens instead of food, some people became habitual and others stayed goal-directed after the same training. Activity in the left posterior putamen during learning predicts which is which."
 author: "Omar David Pérez"
 date: "2026-12-10"
 categories: [English, Paper notes, Actions & Habits, Neuroscience]
 lang: en
+number: 3
 ---
 
 ::: {.lang-switch-banner}

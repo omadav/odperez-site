@@ -1,10 +1,11 @@
 ---
-title: "People work harder when doing more brings more"
+title: "[7] People work harder when doing more brings more"
 description: "Paper note on Pérez (2021), Psychonomic Bulletin & Review. Even with reward probabilities and reward rates matched, people responded more when their response rate and reward rate were correlated."
 author: "Omar David Pérez"
 date: "2026-12-11"
 categories: [English, Paper notes, Actions & Habits]
 lang: en
+number: 7
 ---
 
 ::: {.lang-switch-banner}

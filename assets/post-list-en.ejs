@@ -1,0 +1,10 @@
+<div class="colada-list list">
+<% for (const item of items) { %>
+<article class="colada-item" <%= metadataAttrs(item) %>>
+  <h2 class="colada-title"><a href="<%- item.path %>" class="listing-title"><%= item.title %></a></h2>
+  <p class="colada-byline">Posted on <span class="listing-date"><%= item.date %></span> by <span class="listing-author"><%= Array.isArray(item.author) ? item.author.join(', ') : item.author %></span></p>
+  <% if (item.description) { %><p class="colada-excerpt listing-description"><%= item.description %></p><% } %>
+  <a class="colada-more" href="<%- item.path %>">Read more &rarr;</a>
+</article>
+<% } %>
+</div>

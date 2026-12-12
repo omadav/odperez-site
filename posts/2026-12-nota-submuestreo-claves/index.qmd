@@ -1,10 +1,11 @@
 ---
-title: "Cuando dos buenas señales no se suman: atender a una clave a la vez"
+title: "[11] Cuando dos buenas señales no se suman: atender a una clave a la vez"
 description: "Nota sobre Pérez, Vogel, Narasiwodeyar y Soto (2022), Learning & Memory. La sumación desaparece cuando las personas muestrean solo la clave más saliente, y una regla formal de submuestreo lo explica."
 author: "Omar David Pérez"
 date: "2026-12-11"
 categories: [Español, Notas de artículos, Teoría del aprendizaje, Atención]
 lang: es
+number: 11
 ---
 
 ::: {.lang-switch-banner}

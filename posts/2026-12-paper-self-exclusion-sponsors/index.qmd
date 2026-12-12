@@ -1,10 +1,11 @@
 ---
-title: "Who helps gamblers stay excluded? The role of family in Chile's self-exclusion system"
+title: "[24] Who helps gamblers stay excluded? The role of family in Chile's self-exclusion system"
 description: "Paper note on Pérez, Arenas, Sanclemente & Sharman (2026), working paper. In Chile, leaving self-exclusion requires a sponsor's consent; having a close family member as sponsor is associated with much longer exclusions."
 author: "Omar David Pérez"
 date: "2026-12-11"
 categories: [English, Paper notes, Behavioral policy, Gambling]
 lang: en
+number: 24
 ---
 
 ::: {.lang-switch-banner}

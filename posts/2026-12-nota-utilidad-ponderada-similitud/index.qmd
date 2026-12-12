@@ -1,10 +1,11 @@
 ---
-title: "Por qué agregar una opción cambia lo que preferimos: una lección del aprendizaje animal"
+title: "[25] Por qué agregar una opción cambia lo que preferimos: una lección del aprendizaje animal"
 description: "Nota sobre Pérez (2026), Zenodo. El modelo de Utilidad Ponderada por Similitud lleva la generalización de estímulos a la teoría de utilidad aleatoria y explica los efectos de atracción, compromiso y similitud, además de nuevas predicciones."
 author: "Omar David Pérez"
 date: "2026-12-11"
 categories: [Español, Notas de artículos, Modelos de elección, Teoría]
 lang: es
+number: 25
 ---
 
 ::: {.lang-switch-banner}

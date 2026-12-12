@@ -1,16 +1,20 @@
 ---
 title: "Blog"
-subtitle: "Essays and notes on behavioral science, AI, habits, decision making, and public policy (in English and Spanish)."
+subtitle: "Essays and notes on behavioral science, habits, decision making, AI and public policy, including plain-language notes on our papers."
 listing:
   contents: posts
   exclude:
     categories: "Español"
-  sort: "date desc"
-  type: default
-  categories: true
+  template: assets/post-list-en.ejs
+  sort: "number desc"
+  page-size: 10
   sort-ui: false
   filter-ui: true
   feed: true
-  fields: [date, title, description, categories, reading-time]
-  date-format: "MMM D, YYYY"
+  fields: [number, date, title, author, description, categories]
+  date-format: "MMMM D, YYYY"
 ---
+
+::: {.blog-intro}
+Posts are numbered in the order they were published. To browse by topic, see the [Table of Contents](toc.qmd).
+:::

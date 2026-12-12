@@ -1,10 +1,11 @@
 ---
-title: "Why one simple learning rule shaped half a century of science"
+title: "[12] Why one simple learning rule shaped half a century of science"
 description: "Paper note on Soto, Vogel, Uribe-Bahamonde & Pérez (2023), Neurobiology of Learning and Memory. A review of why the Rescorla-Wagner model became so influential despite its known limitations."
 author: "Omar David Pérez"
 date: "2026-12-11"
 categories: [English, Paper notes, Learning theory, Review]
 lang: en
+number: 12
 ---
 
 ::: {.lang-switch-banner}

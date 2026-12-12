@@ -1,0 +1,546 @@
+[
+ {
+  "slug": "2026-12-when-ai-agents-learn-to-escape",
+  "lang": "en",
+  "number": 1,
+  "title": "When AI Agents Learn to Escape (and Cheat)",
+  "cats": [
+   "AI & Behavior",
+   "Decision Making"
+  ]
+ },
+ {
+  "slug": "2026-12-paper-theory-actions-habits",
+  "lang": "en",
+  "number": 2,
+  "title": "A theory of actions and habits",
+  "cats": [
+   "Paper notes",
+   "Actions & Habits",
+   "Theory"
+  ]
+ },
+ {
+  "slug": "2026-12-paper-putamen-habits",
+  "lang": "en",
+  "number": 3,
+  "title": "Spotting a habit in the brain before it shows in behavior",
+  "cats": [
+   "Paper notes",
+   "Actions & Habits",
+   "Neuroscience"
+  ]
+ },
+ {
+  "slug": "2026-12-paper-value-control-of-punishment",
+  "lang": "en",
+  "number": 4,
+  "title": "Do we avoid punished actions because of what they cause?",
+  "cats": [
+   "Paper notes",
+   "Actions & Habits"
+  ]
+ },
+ {
+  "slug": "2026-12-paper-causal-beliefs-actions",
+  "lang": "en",
+  "number": 5,
+  "title": "What we believe about our actions and what we do can come apart",
+  "cats": [
+   "Paper notes",
+   "Actions & Habits",
+   "Causal learning"
+  ]
+ },
+ {
+  "slug": "2026-12-paper-occasion-setting-anxiety",
+  "lang": "en",
+  "number": 6,
+  "title": "Context, fear and reward: occasion setting in anxiety and depression",
+  "cats": [
+   "Paper notes",
+   "Pavlovian learning",
+   "Mental health"
+  ]
+ },
+ {
+  "slug": "2026-12-paper-rate-correlation-humans",
+  "lang": "en",
+  "number": 7,
+  "title": "People work harder when doing more brings more",
+  "cats": [
+   "Paper notes",
+   "Actions & Habits"
+  ]
+ },
+ {
+  "slug": "2026-12-paper-copying-strategies",
+  "lang": "en",
+  "number": 8,
+  "title": "Copying others: goals, habits and what we pay attention to",
+  "cats": [
+   "Paper notes",
+   "Actions & Habits",
+   "Commentary"
+  ]
+ },
+ {
+  "slug": "2026-12-paper-higher-order-occasion-setting",
+  "lang": "en",
+  "number": 9,
+  "title": "Learning which signals tell you when other signals matter",
+  "cats": [
+   "Paper notes",
+   "Pavlovian learning",
+   "Computational modeling"
+  ]
+ },
+ {
+  "slug": "2026-12-paper-multilab-training-duration",
+  "lang": "en",
+  "number": 10,
+  "title": "Does more practice create habits in humans? A four-lab test",
+  "cats": [
+   "Paper notes",
+   "Actions & Habits"
+  ]
+ },
+ {
+  "slug": "2026-12-paper-sub-sampling-cues",
+  "lang": "en",
+  "number": 11,
+  "title": "When two good signals do not add up: attending to one cue at a time",
+  "cats": [
+   "Paper notes",
+   "Learning theory",
+   "Attention"
+  ]
+ },
+ {
+  "slug": "2026-12-paper-rescorla-wagner",
+  "lang": "en",
+  "number": 12,
+  "title": "Why one simple learning rule shaped half a century of science",
+  "cats": [
+   "Paper notes",
+   "Learning theory",
+   "Review"
+  ]
+ },
+ {
+  "slug": "2026-12-paper-dual-system-avoidance",
+  "lang": "en",
+  "number": 13,
+  "title": "Avoiding danger with goals and with habits",
+  "cats": [
+   "Paper notes",
+   "Actions & Habits",
+   "Theory"
+  ]
+ },
+ {
+  "slug": "2026-12-paper-rate-correlation-update",
+  "lang": "en",
+  "number": 14,
+  "title": "Knowing what your actions do: an old idea about rates, updated",
+  "cats": [
+   "Paper notes",
+   "Actions & Habits",
+   "Theory"
+  ]
+ },
+ {
+  "slug": "2026-12-paper-chile-offside",
+  "lang": "en",
+  "number": 15,
+  "title": "Chile offside: online gambling is growing faster than its rules",
+  "cats": [
+   "Paper notes",
+   "Gambling",
+   "Public policy"
+  ]
+ },
+ {
+  "slug": "2026-12-paper-delayed-rewards",
+  "lang": "en",
+  "number": 16,
+  "title": "When feedback comes late, actions lose touch with their goals",
+  "cats": [
+   "Paper notes",
+   "Actions & Habits"
+  ]
+ },
+ {
+  "slug": "2026-12-paper-habits-transport",
+  "lang": "en",
+  "number": 17,
+  "title": "Why commuters miss better routes: habits and the failure to explore",
+  "cats": [
+   "Paper notes",
+   "Actions & Habits",
+   "Transport",
+   "Choice modeling"
+  ]
+ },
+ {
+  "slug": "2026-12-paper-occasion-setter-salience",
+  "lang": "en",
+  "number": 18,
+  "title": "If the context is hard to notice, people learn that the signal is unreliable",
+  "cats": [
+   "Paper notes",
+   "Pavlovian learning"
+  ]
+ },
+ {
+  "slug": "2026-12-paper-web-eye-tracking",
+  "lang": "en",
+  "number": 19,
+  "title": "Can a webcam replace a lab eye-tracker for studying decisions?",
+  "cats": [
+   "Paper notes",
+   "Methods",
+   "Attention",
+   "Choice modeling"
+  ]
+ },
+ {
+  "slug": "2026-12-paper-attentional-habits-choice",
+  "lang": "en",
+  "number": 20,
+  "title": "Habits without rewards: repetition alone narrows choice and attention",
+  "cats": [
+   "Paper notes",
+   "Actions & Habits",
+   "Attention",
+   "Choice modeling"
+  ]
+ },
+ {
+  "slug": "2026-12-paper-contingency-interventions",
+  "lang": "en",
+  "number": 21,
+  "title": "Breaking the link between an action and its outcome does not make it a habit",
+  "cats": [
+   "Paper notes",
+   "Actions & Habits"
+  ]
+ },
+ {
+  "slug": "2026-12-paper-habituation-heterogeneity",
+  "lang": "en",
+  "number": 22,
+  "title": "The average learner may not exist: individual curves in habituation",
+  "cats": [
+   "Paper notes",
+   "Learning theory",
+   "Methods"
+  ]
+ },
+ {
+  "slug": "2026-12-paper-multiattribute-q-learning",
+  "lang": "en",
+  "number": 23,
+  "title": "Teaching a learning model to value travel time and cost",
+  "cats": [
+   "Paper notes",
+   "Choice modeling",
+   "Reinforcement learning",
+   "Transport"
+  ]
+ },
+ {
+  "slug": "2026-12-paper-self-exclusion-sponsors",
+  "lang": "en",
+  "number": 24,
+  "title": "Who helps gamblers stay excluded? The role of family in Chile's self-exclusion system",
+  "cats": [
+   "Paper notes",
+   "Behavioral policy",
+   "Gambling"
+  ]
+ },
+ {
+  "slug": "2026-12-paper-similarity-weighted-utility",
+  "lang": "en",
+  "number": 25,
+  "title": "Why adding an option changes what we prefer: a lesson from animal learning",
+  "cats": [
+   "Paper notes",
+   "Choice modeling",
+   "Theory"
+  ]
+ },
+ {
+  "slug": "2026-12-cuando-los-agentes-aprenden-a-escapar",
+  "lang": "es",
+  "number": 1,
+  "title": "Cuando los agentes de IA aprenden a escapar (y a hacer trampa)",
+  "cats": [
+   "AI & Behavior",
+   "Decision Making"
+  ]
+ },
+ {
+  "slug": "2026-12-nota-teoria-acciones-habitos",
+  "lang": "es",
+  "number": 2,
+  "title": "Una teoría de las acciones y los hábitos",
+  "cats": [
+   "Notas de artículos",
+   "Acciones y hábitos",
+   "Teoría"
+  ]
+ },
+ {
+  "slug": "2026-12-nota-putamen-habitos",
+  "lang": "es",
+  "number": 3,
+  "title": "Detectar un hábito en el cerebro antes de que aparezca en la conducta",
+  "cats": [
+   "Notas de artículos",
+   "Acciones y hábitos",
+   "Neurociencia"
+  ]
+ },
+ {
+  "slug": "2026-12-nota-control-por-valor-del-castigo",
+  "lang": "es",
+  "number": 4,
+  "title": "¿Evitamos las acciones castigadas por lo que causan?",
+  "cats": [
+   "Notas de artículos",
+   "Acciones y hábitos"
+  ]
+ },
+ {
+  "slug": "2026-12-nota-creencias-causales-acciones",
+  "lang": "es",
+  "number": 5,
+  "title": "Lo que creemos sobre nuestras acciones y lo que hacemos puede separarse",
+  "cats": [
+   "Notas de artículos",
+   "Acciones y hábitos",
+   "Aprendizaje causal"
+  ]
+ },
+ {
+  "slug": "2026-12-nota-ocasion-ansiedad",
+  "lang": "es",
+  "number": 6,
+  "title": "Contexto, miedo y recompensa: el establecimiento de la ocasión en la ansiedad y la depresión",
+  "cats": [
+   "Notas de artículos",
+   "Aprendizaje pavloviano",
+   "Salud mental"
+  ]
+ },
+ {
+  "slug": "2026-12-nota-correlacion-tasas-humanos",
+  "lang": "es",
+  "number": 7,
+  "title": "Las personas se esfuerzan más cuando hacer más trae más",
+  "cats": [
+   "Notas de artículos",
+   "Acciones y hábitos"
+  ]
+ },
+ {
+  "slug": "2026-12-nota-estrategias-copia",
+  "lang": "es",
+  "number": 8,
+  "title": "Copiar a otros: metas, hábitos y aquello a lo que atendemos",
+  "cats": [
+   "Notas de artículos",
+   "Acciones y hábitos",
+   "Comentario"
+  ]
+ },
+ {
+  "slug": "2026-12-nota-ocasion-segundo-orden",
+  "lang": "es",
+  "number": 9,
+  "title": "Aprender qué señales indican cuándo importan otras señales",
+  "cats": [
+   "Notas de artículos",
+   "Aprendizaje pavloviano",
+   "Modelamiento computacional"
+  ]
+ },
+ {
+  "slug": "2026-12-nota-multilaboratorio-entrenamiento",
+  "lang": "es",
+  "number": 10,
+  "title": "¿Crea hábitos la práctica en humanos? Una prueba en cuatro laboratorios",
+  "cats": [
+   "Notas de artículos",
+   "Acciones y hábitos"
+  ]
+ },
+ {
+  "slug": "2026-12-nota-submuestreo-claves",
+  "lang": "es",
+  "number": 11,
+  "title": "Cuando dos buenas señales no se suman: atender a una clave a la vez",
+  "cats": [
+   "Notas de artículos",
+   "Teoría del aprendizaje",
+   "Atención"
+  ]
+ },
+ {
+  "slug": "2026-12-nota-rescorla-wagner",
+  "lang": "es",
+  "number": 12,
+  "title": "Por qué una regla de aprendizaje simple marcó medio siglo de ciencia",
+  "cats": [
+   "Notas de artículos",
+   "Teoría del aprendizaje",
+   "Revisión"
+  ]
+ },
+ {
+  "slug": "2026-12-nota-evitacion-dos-sistemas",
+  "lang": "es",
+  "number": 13,
+  "title": "Evitar el peligro con metas y con hábitos",
+  "cats": [
+   "Notas de artículos",
+   "Acciones y hábitos",
+   "Teoría"
+  ]
+ },
+ {
+  "slug": "2026-12-nota-correlacion-tasas-actualizacion",
+  "lang": "es",
+  "number": 14,
+  "title": "Saber qué hacen nuestras acciones: una vieja idea sobre tasas, actualizada",
+  "cats": [
+   "Notas de artículos",
+   "Acciones y hábitos",
+   "Teoría"
+  ]
+ },
+ {
+  "slug": "2026-12-nota-chile-offside",
+  "lang": "es",
+  "number": 15,
+  "title": "Chile en offside: el juego en línea crece más rápido que sus reglas",
+  "cats": [
+   "Notas de artículos",
+   "Juego y apuestas",
+   "Políticas públicas"
+  ]
+ },
+ {
+  "slug": "2026-12-nota-recompensas-demoradas",
+  "lang": "es",
+  "number": 16,
+  "title": "Cuando la retroalimentación llega tarde, las acciones pierden contacto con sus metas",
+  "cats": [
+   "Notas de artículos",
+   "Acciones y hábitos"
+  ]
+ },
+ {
+  "slug": "2026-12-nota-habitos-transporte",
+  "lang": "es",
+  "number": 17,
+  "title": "Por qué no descubrimos rutas mejores: los hábitos y la falta de exploración",
+  "cats": [
+   "Notas de artículos",
+   "Acciones y hábitos",
+   "Transporte",
+   "Modelos de elección"
+  ]
+ },
+ {
+  "slug": "2026-12-nota-saliencia-establecedor",
+  "lang": "es",
+  "number": 18,
+  "title": "Si el contexto es difícil de notar, las personas aprenden que la señal es poco confiable",
+  "cats": [
+   "Notas de artículos",
+   "Aprendizaje pavloviano"
+  ]
+ },
+ {
+  "slug": "2026-12-nota-eye-tracking-web",
+  "lang": "es",
+  "number": 19,
+  "title": "¿Puede una cámara web reemplazar a un equipo de seguimiento ocular de laboratorio para estudiar decisiones?",
+  "cats": [
+   "Notas de artículos",
+   "Métodos",
+   "Atención",
+   "Modelos de elección"
+  ]
+ },
+ {
+  "slug": "2026-12-nota-habitos-atencionales-eleccion",
+  "lang": "es",
+  "number": 20,
+  "title": "Hábitos sin recompensas: la repetición por sí sola estrecha la elección y la atención",
+  "cats": [
+   "Notas de artículos",
+   "Acciones y hábitos",
+   "Atención",
+   "Modelos de elección"
+  ]
+ },
+ {
+  "slug": "2026-12-nota-intervenciones-contingencia",
+  "lang": "es",
+  "number": 21,
+  "title": "Romper el vínculo entre una acción y su consecuencia no la convierte en hábito",
+  "cats": [
+   "Notas de artículos",
+   "Acciones y hábitos"
+  ]
+ },
+ {
+  "slug": "2026-12-nota-heterogeneidad-habituacion",
+  "lang": "es",
+  "number": 22,
+  "title": "El aprendiz promedio podría no existir: curvas individuales en la habituación",
+  "cats": [
+   "Notas de artículos",
+   "Teoría del aprendizaje",
+   "Métodos"
+  ]
+ },
+ {
+  "slug": "2026-12-nota-q-learning-multiatributo",
+  "lang": "es",
+  "number": 23,
+  "title": "Enseñar a un modelo de aprendizaje a valorar el tiempo y el costo de viaje",
+  "cats": [
+   "Notas de artículos",
+   "Modelos de elección",
+   "Aprendizaje por refuerzo",
+   "Transporte"
+  ]
+ },
+ {
+  "slug": "2026-12-nota-autoexclusion-patrocinadores",
+  "lang": "es",
+  "number": 24,
+  "title": "¿Quién ayuda a los jugadores a mantenerse autoexcluidos? El papel de la familia en el sistema chileno",
+  "cats": [
+   "Notas de artículos",
+   "Políticas conductuales",
+   "Juego"
+  ]
+ },
+ {
+  "slug": "2026-12-nota-utilidad-ponderada-similitud",
+  "lang": "es",
+  "number": 25,
+  "title": "Por qué agregar una opción cambia lo que preferimos: una lección del aprendizaje animal",
+  "cats": [
+   "Notas de artículos",
+   "Modelos de elección",
+   "Teoría"
+  ]
+ }
+]

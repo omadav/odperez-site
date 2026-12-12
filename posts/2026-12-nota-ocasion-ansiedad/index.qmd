@@ -1,10 +1,11 @@
 ---
-title: "Contexto, miedo y recompensa: el establecimiento de la ocasión en la ansiedad y la depresión"
+title: "[6] Contexto, miedo y recompensa: el establecimiento de la ocasión en la ansiedad y la depresión"
 description: "Nota sobre Zbozinek, Wise, Pérez, Qi, Fanselow y Mobbs (2021), Behaviour Research and Therapy. Las personas aprenden el establecimiento de la ocasión tanto con descargas eléctricas como con dinero, y los rasgos de ansiedad y depresión moldean lo que esperan."
 author: "Omar David Pérez"
 date: "2026-12-11"
 categories: [Español, Notas de artículos, Aprendizaje pavloviano, Salud mental]
 lang: es
+number: 6
 ---
 
 ::: {.lang-switch-banner}

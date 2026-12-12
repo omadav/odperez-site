@@ -82,9 +82,10 @@ ul.task-list li input[type="checkbox"] {
     }
 
     const options = {
-      valueNames: ['listing-date','listing-title','listing-description','listing-categories','listing-reading-time',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
-      
-      searchColumns: ["listing-date","listing-title","listing-author","listing-image","listing-description","listing-categories"],
+      valueNames: ['listing-number','listing-date','listing-title','listing-author','listing-description','listing-categories',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-date-modified-sort'] },{ data: ['listing-file-modified-sort'] },{ data: ['listing-reading-time-sort'] },{ data: ['listing-word-count-sort'] }],
+      page: 10,
+    pagination: { item: "<li class='page-item'><a class='page page-link' href='#'></a></li>" },
+      searchColumns: ["listing-project","listing-website","listing-format","listing-engines","listing-language","listing-title","listing-description","listing-author","listing-date","listing-categories","listing-lang","listing-number","listing-path","listing-outputHref","listing-date-modified","listing-filename","listing-file-modified","listing-reading-time","listing-word-count"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
@@ -139,7 +140,7 @@ window.Quarto = {
 <link rel="stylesheet" href="../styles.css">
 </head>
 
-<body class="nav-fixed quarto-light">
+<body class="nav-fixed fullcontent quarto-light">
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
@@ -207,15 +208,14 @@ window.Quarto = {
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-    <h5 class="quarto-listing-category-title">Categorías</h5><div class="quarto-listing-category category-default"><div class="category" data-category="">Todas <span class="quarto-category-count">(25)</span></div><div class="category" data-category="QWNjaW9uZXMlMjB5JTIwaCVDMyVBMWJpdG9z">Acciones y hábitos <span class="quarto-category-count">(13)</span></div><div class="category" data-category="QUklMjAlMjYlMjBCZWhhdmlvcg==">AI &amp; Behavior <span class="quarto-category-count">(1)</span></div><div class="category" data-category="QXByZW5kaXphamUlMjBjYXVzYWw=">Aprendizaje causal <span class="quarto-category-count">(1)</span></div><div class="category" data-category="QXByZW5kaXphamUlMjBwYXZsb3ZpYW5v">Aprendizaje pavloviano <span class="quarto-category-count">(3)</span></div><div class="category" data-category="QXByZW5kaXphamUlMjBwb3IlMjByZWZ1ZXJ6bw==">Aprendizaje por refuerzo <span class="quarto-category-count">(1)</span></div><div class="category" data-category="QXRlbmNpJUMzJUIzbg==">Atención <span class="quarto-category-count">(3)</span></div><div class="category" data-category="Q29tZW50YXJpbw==">Comentario <span class="quarto-category-count">(1)</span></div><div class="category" data-category="RGVjaXNpb24lMjBNYWtpbmc=">Decision Making <span class="quarto-category-count">(1)</span></div><div class="category" data-category="RXNwYSVDMyVCMW9s">Español <span class="quarto-category-count">(25)</span></div><div class="category" data-category="SnVlZ28=">Juego <span class="quarto-category-count">(1)</span></div><div class="category" data-category="SnVlZ28lMjB5JTIwYXB1ZXN0YXM=">Juego y apuestas <span class="quarto-category-count">(1)</span></div><div class="category" data-category="TSVDMyVBOXRvZG9z">Métodos <span class="quarto-category-count">(2)</span></div><div class="category" data-category="TW9kZWxhbWllbnRvJTIwY29tcHV0YWNpb25hbA==">Modelamiento computacional <span class="quarto-category-count">(1)</span></div><div class="category" data-category="TW9kZWxvcyUyMGRlJTIwZWxlY2NpJUMzJUIzbg==">Modelos de elección <span class="quarto-category-count">(5)</span></div><div class="category" data-category="TmV1cm9jaWVuY2lh">Neurociencia <span class="quarto-category-count">(1)</span></div><div class="category" data-category="Tm90YXMlMjBkZSUyMGFydCVDMyVBRGN1bG9z">Notas de artículos <span class="quarto-category-count">(24)</span></div><div class="category" data-category="UG9sJUMzJUFEdGljYXMlMjBjb25kdWN0dWFsZXM=">Políticas conductuales <span class="quarto-category-count">(1)</span></div><div class="category" data-category="UG9sJUMzJUFEdGljYXMlMjBwJUMzJUJBYmxpY2Fz">Políticas públicas <span class="quarto-category-count">(1)</span></div><div class="category" data-category="UmV2aXNpJUMzJUIzbg==">Revisión <span class="quarto-category-count">(1)</span></div><div class="category" data-category="U2FsdWQlMjBtZW50YWw=">Salud mental <span class="quarto-category-count">(1)</span></div><div class="category" data-category="VGVvciVDMyVBRGE=">Teoría <span class="quarto-category-count">(4)</span></div><div class="category" data-category="VGVvciVDMyVBRGElMjBkZWwlMjBhcHJlbmRpemFqZQ==">Teoría del aprendizaje <span class="quarto-category-count">(3)</span></div><div class="category" data-category="VHJhbnNwb3J0ZQ==">Transporte <span class="quarto-category-count">(2)</span></div></div></div>
+    
 <!-- main -->
 <main class="content" id="quarto-document-content">
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
 <h1 class="title">Blog</h1>
-<p class="subtitle lead">Ensayos, notas sobre mis artículos y reflexiones sobre ciencias del comportamiento, IA, hábitos, toma de decisiones y políticas públicas.</p>
+<p class="subtitle lead">Ensayos y notas sobre ciencias del comportamiento, hábitos, toma de decisiones, IA y políticas públicas, incluidas notas en lenguaje simple sobre nuestros artículos.</p>
 </div>
 
 
@@ -232,739 +232,326 @@ window.Quarto = {
 </header>
 
 
+<div class="blog-intro">
+<p>Las entradas están numeradas en el orden en que se publicaron. Para buscar por tema, revisa el <a href="../es/toc.html">Índice</a>.</p>
+</div>
 
 
 
 
-<div class="quarto-listing quarto-listing-container-default" id="listing-listing">
+<div class="quarto-listing quarto-listing-container-custom" id="listing-listing">
 <div class="listing-actions-group">
     <div class="input-group input-group-sm quarto-listing-filter">
       <span class="input-group-text"><i class="bi bi-search"></i></span>
       <input type="text" class="search form-control" placeholder="Filtro">
     </div>
 </div>
-<div class="list quarto-listing-default">
-<div class="quarto-post image-right" data-index="0" data-categories="RXNwYSVDMyVCMW9sJTJDTm90YXMlMjBkZSUyMGFydCVDMyVBRGN1bG9zJTJDUG9sJUMzJUFEdGljYXMlMjBjb25kdWN0dWFsZXMlMkNKdWVnbw==" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797010036248" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="4" data-listing-word-count-sort="683">
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="../posts/2026-12-nota-autoexclusion-patrocinadores/index.html" class="no-external">¿Quién ayuda a los jugadores a mantenerse autoexcluidos? El papel de la familia en el sistema chileno</a>
-</h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('RXNwYSVDMyVCMW9s'); return false;">Español</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('Tm90YXMlMjBkZSUyMGFydCVDMyVBRGN1bG9z'); return false;">Notas de artículos</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('UG9sJUMzJUFEdGljYXMlMjBjb25kdWN0dWFsZXM='); return false;">Políticas conductuales</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('SnVlZ28='); return false;">Juego</div>
-
-</div>
-<div class="delink listing-description"><a href="../posts/2026-12-nota-autoexclusion-patrocinadores/index.html" class="no-external">
-<p>Nota sobre Pérez, Arenas, Sanclemente y Sharman (2026), documento de trabajo. En Chile, salir de la autoexclusión requiere el consentimiento de un patrocinador; tener a un familiar cercano como patrocinador se asocia con exclusiones mucho más largas.</p>
-</a></div>
-</div>
-<div class="metadata">
-<a href="../posts/2026-12-nota-autoexclusion-patrocinadores/index.html" class="no-external">
-<div class="listing-date">
-11 dic 2026
-</div>
-<div class="listing-reading-time">4 minutos</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="1" data-categories="RXNwYSVDMyVCMW9sJTJDTm90YXMlMjBkZSUyMGFydCVDMyVBRGN1bG9zJTJDSnVlZ28lMjB5JTIwYXB1ZXN0YXMlMkNQb2wlQzMlQUR0aWNhcyUyMHAlQzMlQkFibGljYXM=" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797010036249" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="515">
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="../posts/2026-12-nota-chile-offside/index.html" class="no-external">Chile en offside: el juego en línea crece más rápido que sus reglas</a>
-</h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('RXNwYSVDMyVCMW9s'); return false;">Español</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('Tm90YXMlMjBkZSUyMGFydCVDMyVBRGN1bG9z'); return false;">Notas de artículos</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('SnVlZ28lMjB5JTIwYXB1ZXN0YXM='); return false;">Juego y apuestas</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('UG9sJUMzJUFEdGljYXMlMjBwJUMzJUJBYmxpY2Fz'); return false;">Políticas públicas</div>
-
-</div>
-<div class="delink listing-description"><a href="../posts/2026-12-nota-chile-offside/index.html" class="no-external">
-<p>Nota sobre Muñoz, Sanclemente, Arenas y Pérez (2025), SSRN. Una comparación de la regulación del juego responsable en jurisdicciones líderes, una descripción del sistema de autoexclusión chileno y lo que necesita el proyecto de ley de apuestas en línea.</p>
-</a></div>
-</div>
-<div class="metadata">
-<a href="../posts/2026-12-nota-chile-offside/index.html" class="no-external">
-<div class="listing-date">
-11 dic 2026
-</div>
-<div class="listing-reading-time">3 minutos</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="2" data-categories="RXNwYSVDMyVCMW9sJTJDTm90YXMlMjBkZSUyMGFydCVDMyVBRGN1bG9zJTJDQWNjaW9uZXMlMjB5JTIwaCVDMyVBMWJpdG9zJTJDVGVvciVDMyVBRGE=" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797010036250" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="591">
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="../posts/2026-12-nota-correlacion-tasas-actualizacion/index.html" class="no-external">Saber qué hacen nuestras acciones: una vieja idea sobre tasas, actualizada</a>
-</h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('RXNwYSVDMyVCMW9s'); return false;">Español</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('Tm90YXMlMjBkZSUyMGFydCVDMyVBRGN1bG9z'); return false;">Notas de artículos</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('QWNjaW9uZXMlMjB5JTIwaCVDMyVBMWJpdG9z'); return false;">Acciones y hábitos</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('VGVvciVDMyVBRGE='); return false;">Teoría</div>
-
-</div>
-<div class="delink listing-description"><a href="../posts/2026-12-nota-correlacion-tasas-actualizacion/index.html" class="no-external">
-<p>Nota sobre Pérez (2024), capítulo de libro. Una actualización de la teoría de correlación de tasas, que explica la conducta dirigida a metas por la correlación entre cuán a menudo actuamos y cuán a menudo somos recompensados.</p>
-</a></div>
-</div>
-<div class="metadata">
-<a href="../posts/2026-12-nota-correlacion-tasas-actualizacion/index.html" class="no-external">
-<div class="listing-date">
-11 dic 2026
-</div>
-<div class="listing-reading-time">3 minutos</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="3" data-categories="RXNwYSVDMyVCMW9sJTJDTm90YXMlMjBkZSUyMGFydCVDMyVBRGN1bG9zJTJDQWNjaW9uZXMlMjB5JTIwaCVDMyVBMWJpdG9z" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797010036240" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="524">
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="../posts/2026-12-nota-correlacion-tasas-humanos/index.html" class="no-external">Las personas se esfuerzan más cuando hacer más trae más</a>
-</h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('RXNwYSVDMyVCMW9s'); return false;">Español</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('Tm90YXMlMjBkZSUyMGFydCVDMyVBRGN1bG9z'); return false;">Notas de artículos</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('QWNjaW9uZXMlMjB5JTIwaCVDMyVBMWJpdG9z'); return false;">Acciones y hábitos</div>
-
-</div>
-<div class="delink listing-description"><a href="../posts/2026-12-nota-correlacion-tasas-humanos/index.html" class="no-external">
-<p>Nota sobre Pérez (2021), Psychonomic Bulletin &amp; Review. Aun igualando la probabilidad y la tasa de recompensa, las personas respondieron más cuando su tasa de respuesta y su tasa de recompensa estaban correlacionadas.</p>
-</a></div>
-</div>
-<div class="metadata">
-<a href="../posts/2026-12-nota-correlacion-tasas-humanos/index.html" class="no-external">
-<div class="listing-date">
-11 dic 2026
-</div>
-<div class="listing-reading-time">3 minutos</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="4" data-categories="RXNwYSVDMyVCMW9sJTJDTm90YXMlMjBkZSUyMGFydCVDMyVBRGN1bG9zJTJDQWNjaW9uZXMlMjB5JTIwaCVDMyVBMWJpdG9zJTJDQXByZW5kaXphamUlMjBjYXVzYWw=" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797010036240" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="483">
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="../posts/2026-12-nota-creencias-causales-acciones/index.html" class="no-external">Lo que creemos sobre nuestras acciones y lo que hacemos puede separarse</a>
-</h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('RXNwYSVDMyVCMW9s'); return false;">Español</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('Tm90YXMlMjBkZSUyMGFydCVDMyVBRGN1bG9z'); return false;">Notas de artículos</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('QWNjaW9uZXMlMjB5JTIwaCVDMyVBMWJpdG9z'); return false;">Acciones y hábitos</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('QXByZW5kaXphamUlMjBjYXVzYWw='); return false;">Aprendizaje causal</div>
-
-</div>
-<div class="delink listing-description"><a href="../posts/2026-12-nota-creencias-causales-acciones/index.html" class="no-external">
-<p>Nota sobre Pérez y Soto (2020), Quarterly Journal of Experimental Psychology. Las personas respondían más en programas de razón que de intervalo, pero juzgaban ambos como igualmente efectivos.</p>
-</a></div>
-</div>
-<div class="metadata">
-<a href="../posts/2026-12-nota-creencias-causales-acciones/index.html" class="no-external">
-<div class="listing-date">
-11 dic 2026
-</div>
-<div class="listing-reading-time">3 minutos</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="5" data-categories="RXNwYSVDMyVCMW9sJTJDTm90YXMlMjBkZSUyMGFydCVDMyVBRGN1bG9zJTJDQWNjaW9uZXMlMjB5JTIwaCVDMyVBMWJpdG9zJTJDQ29tZW50YXJpbw==" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797010036246" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="470">
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="../posts/2026-12-nota-estrategias-copia/index.html" class="no-external">Copiar a otros: metas, hábitos y aquello a lo que atendemos</a>
-</h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('RXNwYSVDMyVCMW9s'); return false;">Español</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('Tm90YXMlMjBkZSUyMGFydCVDMyVBRGN1bG9z'); return false;">Notas de artículos</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('QWNjaW9uZXMlMjB5JTIwaCVDMyVBMWJpdG9z'); return false;">Acciones y hábitos</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('Q29tZW50YXJpbw=='); return false;">Comentario</div>
-
-</div>
-<div class="delink listing-description"><a href="../posts/2026-12-nota-estrategias-copia/index.html" class="no-external">
-<p>Nota sobre Pérez (2022), Behavioral and Brain Sciences. Un comentario que vincula la teoría de la postura bifocal del aprendizaje cultural con las teorías de dos sistemas de la conducta dirigida a metas y habitual.</p>
-</a></div>
-</div>
-<div class="metadata">
-<a href="../posts/2026-12-nota-estrategias-copia/index.html" class="no-external">
-<div class="listing-date">
-11 dic 2026
-</div>
-<div class="listing-reading-time">3 minutos</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="6" data-categories="RXNwYSVDMyVCMW9sJTJDTm90YXMlMjBkZSUyMGFydCVDMyVBRGN1bG9zJTJDQWNjaW9uZXMlMjB5JTIwaCVDMyVBMWJpdG9zJTJDVGVvciVDMyVBRGE=" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797010036239" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="532">
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="../posts/2026-12-nota-evitacion-dos-sistemas/index.html" class="no-external">Evitar el peligro con metas y con hábitos</a>
-</h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('RXNwYSVDMyVCMW9s'); return false;">Español</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('Tm90YXMlMjBkZSUyMGFydCVDMyVBRGN1bG9z'); return false;">Notas de artículos</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('QWNjaW9uZXMlMjB5JTIwaCVDMyVBMWJpdG9z'); return false;">Acciones y hábitos</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('VGVvciVDMyVBRGE='); return false;">Teoría</div>
-
-</div>
-<div class="delink listing-description"><a href="../posts/2026-12-nota-evitacion-dos-sistemas/index.html" class="no-external">
-<p>Nota sobre Pérez y Dickinson (2024), JEP: Animal Learning and Cognition. Extendemos nuestra teoría de dos sistemas de la conducta recompensada a la evitación, en que las acciones previenen algo malo.</p>
-</a></div>
-</div>
-<div class="metadata">
-<a href="../posts/2026-12-nota-evitacion-dos-sistemas/index.html" class="no-external">
-<div class="listing-date">
-11 dic 2026
-</div>
-<div class="listing-reading-time">3 minutos</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="7" data-categories="RXNwYSVDMyVCMW9sJTJDTm90YXMlMjBkZSUyMGFydCVDMyVBRGN1bG9zJTJDTSVDMyVBOXRvZG9zJTJDQXRlbmNpJUMzJUIzbiUyQ01vZGVsb3MlMjBkZSUyMGVsZWNjaSVDMyVCM24=" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797010036249" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="4" data-listing-word-count-sort="717">
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="../posts/2026-12-nota-eye-tracking-web/index.html" class="no-external">¿Puede una cámara web reemplazar a un equipo de seguimiento ocular de laboratorio para estudiar decisiones?</a>
-</h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('RXNwYSVDMyVCMW9s'); return false;">Español</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('Tm90YXMlMjBkZSUyMGFydCVDMyVBRGN1bG9z'); return false;">Notas de artículos</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('TSVDMyVBOXRvZG9z'); return false;">Métodos</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('QXRlbmNpJUMzJUIzbg=='); return false;">Atención</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('TW9kZWxvcyUyMGRlJTIwZWxlY2NpJUMzJUIzbg=='); return false;">Modelos de elección</div>
-
-</div>
-<div class="delink listing-description"><a href="../posts/2026-12-nota-eye-tracking-web/index.html" class="no-external">
-<p>Nota sobre Muñoz, Maksimenko, Henríquez-Jara, Bansal y Pérez (2025), Behavior Research Methods. Comparamos un equipo de seguimiento ocular de investigación con el seguimiento ocular por cámara web, en tamaños de pantalla que imitan dispositivos comunes.</p>
-</a></div>
-</div>
-<div class="metadata">
-<a href="../posts/2026-12-nota-eye-tracking-web/index.html" class="no-external">
-<div class="listing-date">
-11 dic 2026
-</div>
-<div class="listing-reading-time">4 minutos</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="8" data-categories="RXNwYSVDMyVCMW9sJTJDTm90YXMlMjBkZSUyMGFydCVDMyVBRGN1bG9zJTJDQWNjaW9uZXMlMjB5JTIwaCVDMyVBMWJpdG9zJTJDQXRlbmNpJUMzJUIzbiUyQ01vZGVsb3MlMjBkZSUyMGVsZWNjaSVDMyVCM24=" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797010036247" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="4" data-listing-word-count-sort="697">
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="../posts/2026-12-nota-habitos-atencionales-eleccion/index.html" class="no-external">Hábitos sin recompensas: la repetición por sí sola estrecha la elección y la atención</a>
-</h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('RXNwYSVDMyVCMW9s'); return false;">Español</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('Tm90YXMlMjBkZSUyMGFydCVDMyVBRGN1bG9z'); return false;">Notas de artículos</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('QWNjaW9uZXMlMjB5JTIwaCVDMyVBMWJpdG9z'); return false;">Acciones y hábitos</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('QXRlbmNpJUMzJUIzbg=='); return false;">Atención</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('TW9kZWxvcyUyMGRlJTIwZWxlY2NpJUMzJUIzbg=='); return false;">Modelos de elección</div>
-
-</div>
-<div class="delink listing-description"><a href="../posts/2026-12-nota-habitos-atencionales-eleccion/index.html" class="no-external">
-<p>Nota sobre Pérez, Henríquez-Jara y Muñoz (2026), SSRN. En un experimento de elección sin ninguna retroalimentación, las decisiones repetidas en una pantalla estable produjeron elección habitual y una atención visual más estrecha.</p>
-</a></div>
-</div>
-<div class="metadata">
-<a href="../posts/2026-12-nota-habitos-atencionales-eleccion/index.html" class="no-external">
-<div class="listing-date">
-11 dic 2026
-</div>
-<div class="listing-reading-time">4 minutos</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="9" data-categories="RXNwYSVDMyVCMW9sJTJDTm90YXMlMjBkZSUyMGFydCVDMyVBRGN1bG9zJTJDQWNjaW9uZXMlMjB5JTIwaCVDMyVBMWJpdG9zJTJDVHJhbnNwb3J0ZSUyQ01vZGVsb3MlMjBkZSUyMGVsZWNjaSVDMyVCM24=" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797010036249" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="573">
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="../posts/2026-12-nota-habitos-transporte/index.html" class="no-external">Por qué no descubrimos rutas mejores: los hábitos y la falta de exploración</a>
-</h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('RXNwYSVDMyVCMW9s'); return false;">Español</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('Tm90YXMlMjBkZSUyMGFydCVDMyVBRGN1bG9z'); return false;">Notas de artículos</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('QWNjaW9uZXMlMjB5JTIwaCVDMyVBMWJpdG9z'); return false;">Acciones y hábitos</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('VHJhbnNwb3J0ZQ=='); return false;">Transporte</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('TW9kZWxvcyUyMGRlJTIwZWxlY2NpJUMzJUIzbg=='); return false;">Modelos de elección</div>
-
-</div>
-<div class="delink listing-description"><a href="../posts/2026-12-nota-habitos-transporte/index.html" class="no-external">
-<p>Nota sobre Henríquez-Jara, Munizaga, Guevara y Pérez (2025), Travel Behaviour and Society. Llevando la teoría del sistema dual de la psicología al comportamiento de viaje, mostramos que las personas más habituales tienen menos probabilidad de probar una opción nueva y mejor.</p>
-</a></div>
-</div>
-<div class="metadata">
-<a href="../posts/2026-12-nota-habitos-transporte/index.html" class="no-external">
-<div class="listing-date">
-11 dic 2026
-</div>
-<div class="listing-reading-time">3 minutos</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="10" data-categories="RXNwYSVDMyVCMW9sJTJDTm90YXMlMjBkZSUyMGFydCVDMyVBRGN1bG9zJTJDVGVvciVDMyVBRGElMjBkZWwlMjBhcHJlbmRpemFqZSUyQ00lQzMlQTl0b2Rvcw==" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797010036248" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="566">
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="../posts/2026-12-nota-heterogeneidad-habituacion/index.html" class="no-external">El aprendiz promedio podría no existir: curvas individuales en la habituación</a>
-</h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('RXNwYSVDMyVCMW9s'); return false;">Español</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('Tm90YXMlMjBkZSUyMGFydCVDMyVBRGN1bG9z'); return false;">Notas de artículos</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('VGVvciVDMyVBRGElMjBkZWwlMjBhcHJlbmRpemFqZQ=='); return false;">Teoría del aprendizaje</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('TSVDMyVBOXRvZG9z'); return false;">Métodos</div>
-
-</div>
-<div class="delink listing-description"><a href="../posts/2026-12-nota-heterogeneidad-habituacion/index.html" class="no-external">
-<p>Nota sobre Pérez, Cancino, Hermosilla, Soto y Vogel (2026), bioRxiv. Ajustar curvas de habituación persona por persona muestra que la forma del promedio grupal no describe al individuo típico.</p>
-</a></div>
-</div>
-<div class="metadata">
-<a href="../posts/2026-12-nota-heterogeneidad-habituacion/index.html" class="no-external">
-<div class="listing-date">
-11 dic 2026
-</div>
-<div class="listing-reading-time">3 minutos</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="11" data-categories="RXNwYSVDMyVCMW9sJTJDTm90YXMlMjBkZSUyMGFydCVDMyVBRGN1bG9zJTJDQWNjaW9uZXMlMjB5JTIwaCVDMyVBMWJpdG9z" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797010036234" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="4" data-listing-word-count-sort="651">
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="../posts/2026-12-nota-intervenciones-contingencia/index.html" class="no-external">Romper el vínculo entre una acción y su consecuencia no la convierte en hábito</a>
-</h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('RXNwYSVDMyVCMW9s'); return false;">Español</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('Tm90YXMlMjBkZSUyMGFydCVDMyVBRGN1bG9z'); return false;">Notas de artículos</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('QWNjaW9uZXMlMjB5JTIwaCVDMyVBMWJpdG9z'); return false;">Acciones y hábitos</div>
-
-</div>
-<div class="delink listing-description"><a href="../posts/2026-12-nota-intervenciones-contingencia/index.html" class="no-external">
-<p>Nota sobre Pérez, Oh, Dickinson, Arenas y Merlo (2026), BMC Psychology. La extinción y las recompensas no contingentes redujeron la respuesta, pero las personas siguieron actuando en función de la meta.</p>
-</a></div>
-</div>
-<div class="metadata">
-<a href="../posts/2026-12-nota-intervenciones-contingencia/index.html" class="no-external">
-<div class="listing-date">
-11 dic 2026
-</div>
-<div class="listing-reading-time">4 minutos</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="12" data-categories="RXNwYSVDMyVCMW9sJTJDTm90YXMlMjBkZSUyMGFydCVDMyVBRGN1bG9zJTJDQWNjaW9uZXMlMjB5JTIwaCVDMyVBMWJpdG9z" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797010036241" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="521">
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="../posts/2026-12-nota-multilaboratorio-entrenamiento/index.html" class="no-external">¿Crea hábitos la práctica en humanos? Una prueba en cuatro laboratorios</a>
-</h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('RXNwYSVDMyVCMW9s'); return false;">Español</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('Tm90YXMlMjBkZSUyMGFydCVDMyVBRGN1bG9z'); return false;">Notas de artículos</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('QWNjaW9uZXMlMjB5JTIwaCVDMyVBMWJpdG9z'); return false;">Acciones y hábitos</div>
-
-</div>
-<div class="delink listing-description"><a href="../posts/2026-12-nota-multilaboratorio-entrenamiento/index.html" class="no-external">
-<p>Nota sobre Pool, Gera, Fransen, Pérez et al.&nbsp;(2022), Learning &amp; Memory. Un estudio preregistrado en consorcio no encontró un efecto general de la duración del entrenamiento sobre los hábitos, pero el estrés pareció moderarlo.</p>
-</a></div>
-</div>
-<div class="metadata">
-<a href="../posts/2026-12-nota-multilaboratorio-entrenamiento/index.html" class="no-external">
-<div class="listing-date">
-11 dic 2026
-</div>
-<div class="listing-reading-time">3 minutos</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="13" data-categories="RXNwYSVDMyVCMW9sJTJDTm90YXMlMjBkZSUyMGFydCVDMyVBRGN1bG9zJTJDQXByZW5kaXphamUlMjBwYXZsb3ZpYW5vJTJDU2FsdWQlMjBtZW50YWw=" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797010036244" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="537">
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="../posts/2026-12-nota-ocasion-ansiedad/index.html" class="no-external">Contexto, miedo y recompensa: el establecimiento de la ocasión en la ansiedad y la depresión</a>
-</h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('RXNwYSVDMyVCMW9s'); return false;">Español</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('Tm90YXMlMjBkZSUyMGFydCVDMyVBRGN1bG9z'); return false;">Notas de artículos</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('QXByZW5kaXphamUlMjBwYXZsb3ZpYW5v'); return false;">Aprendizaje pavloviano</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('U2FsdWQlMjBtZW50YWw='); return false;">Salud mental</div>
-
-</div>
-<div class="delink listing-description"><a href="../posts/2026-12-nota-ocasion-ansiedad/index.html" class="no-external">
-<p>Nota sobre Zbozinek, Wise, Pérez, Qi, Fanselow y Mobbs (2021), Behaviour Research and Therapy. Las personas aprenden el establecimiento de la ocasión tanto con descargas eléctricas como con dinero, y los rasgos de ansiedad y depresión moldean lo que esperan.</p>
-</a></div>
-</div>
-<div class="metadata">
-<a href="../posts/2026-12-nota-ocasion-ansiedad/index.html" class="no-external">
-<div class="listing-date">
-11 dic 2026
-</div>
-<div class="listing-reading-time">3 minutos</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="14" data-categories="RXNwYSVDMyVCMW9sJTJDTm90YXMlMjBkZSUyMGFydCVDMyVBRGN1bG9zJTJDQXByZW5kaXphamUlMjBwYXZsb3ZpYW5vJTJDTW9kZWxhbWllbnRvJTIwY29tcHV0YWNpb25hbA==" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797010036242" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="515">
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="../posts/2026-12-nota-ocasion-segundo-orden/index.html" class="no-external">Aprender qué señales indican cuándo importan otras señales</a>
-</h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('RXNwYSVDMyVCMW9s'); return false;">Español</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('Tm90YXMlMjBkZSUyMGFydCVDMyVBRGN1bG9z'); return false;">Notas de artículos</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('QXByZW5kaXphamUlMjBwYXZsb3ZpYW5v'); return false;">Aprendizaje pavloviano</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('TW9kZWxhbWllbnRvJTIwY29tcHV0YWNpb25hbA=='); return false;">Modelamiento computacional</div>
-
-</div>
-<div class="delink listing-description"><a href="../posts/2026-12-nota-ocasion-segundo-orden/index.html" class="no-external">
-<p>Nota sobre Zbozinek, Pérez, Wise, Fanselow y Mobbs (2022), PLOS Computational Biology. Las personas pueden aprender el establecimiento de la ocasión de segundo orden, y un nuevo modelo computacional trata la ambigüedad como el gatillo de este aprendizaje de orden superior.</p>
-</a></div>
-</div>
-<div class="metadata">
-<a href="../posts/2026-12-nota-ocasion-segundo-orden/index.html" class="no-external">
-<div class="listing-date">
-11 dic 2026
-</div>
-<div class="listing-reading-time">3 minutos</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="15" data-categories="RXNwYSVDMyVCMW9sJTJDTm90YXMlMjBkZSUyMGFydCVDMyVBRGN1bG9zJTJDTW9kZWxvcyUyMGRlJTIwZWxlY2NpJUMzJUIzbiUyQ0FwcmVuZGl6YWplJTIwcG9yJTIwcmVmdWVyem8lMkNUcmFuc3BvcnRl" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797010036247" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="535">
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="../posts/2026-12-nota-q-learning-multiatributo/index.html" class="no-external">Enseñar a un modelo de aprendizaje a valorar el tiempo y el costo de viaje</a>
-</h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('RXNwYSVDMyVCMW9s'); return false;">Español</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('Tm90YXMlMjBkZSUyMGFydCVDMyVBRGN1bG9z'); return false;">Notas de artículos</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('TW9kZWxvcyUyMGRlJTIwZWxlY2NpJUMzJUIzbg=='); return false;">Modelos de elección</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('QXByZW5kaXphamUlMjBwb3IlMjByZWZ1ZXJ6bw=='); return false;">Aprendizaje por refuerzo</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('VHJhbnNwb3J0ZQ=='); return false;">Transporte</div>
-
-</div>
-<div class="delink listing-description"><a href="../posts/2026-12-nota-q-learning-multiatributo/index.html" class="no-external">
-<p>Nota sobre Henríquez-Jara, Balbontín y Pérez (2026), SSRN. Extendemos Q-learning para que las recompensas tengan varios atributos valorados según gustos subjetivos, y lo ponemos a prueba en un experimento de elección de ruta.</p>
-</a></div>
-</div>
-<div class="metadata">
-<a href="../posts/2026-12-nota-q-learning-multiatributo/index.html" class="no-external">
-<div class="listing-date">
-11 dic 2026
-</div>
-<div class="listing-reading-time">3 minutos</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="16" data-categories="RXNwYSVDMyVCMW9sJTJDTm90YXMlMjBkZSUyMGFydCVDMyVBRGN1bG9zJTJDQWNjaW9uZXMlMjB5JTIwaCVDMyVBMWJpdG9z" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797010036239" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="549">
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="../posts/2026-12-nota-recompensas-demoradas/index.html" class="no-external">Cuando la retroalimentación llega tarde, las acciones pierden contacto con sus metas</a>
-</h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('RXNwYSVDMyVCMW9s'); return false;">Español</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('Tm90YXMlMjBkZSUyMGFydCVDMyVBRGN1bG9z'); return false;">Notas de artículos</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('QWNjaW9uZXMlMjB5JTIwaCVDMyVBMWJpdG9z'); return false;">Acciones y hábitos</div>
-
-</div>
-<div class="delink listing-description"><a href="../posts/2026-12-nota-recompensas-demoradas/index.html" class="no-external">
-<p>Nota sobre Pérez y Urcelay (2025), npj Science of Learning. Demorar la consecuencia de una acción hace que las personas actúen menos y que sus acciones sean menos sensibles al valor de la consecuencia.</p>
-</a></div>
-</div>
-<div class="metadata">
-<a href="../posts/2026-12-nota-recompensas-demoradas/index.html" class="no-external">
-<div class="listing-date">
-11 dic 2026
-</div>
-<div class="listing-reading-time">3 minutos</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="17" data-categories="RXNwYSVDMyVCMW9sJTJDTm90YXMlMjBkZSUyMGFydCVDMyVBRGN1bG9zJTJDVGVvciVDMyVBRGElMjBkZWwlMjBhcHJlbmRpemFqZSUyQ1JldmlzaSVDMyVCM24=" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797010036241" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="571">
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="../posts/2026-12-nota-rescorla-wagner/index.html" class="no-external">Por qué una regla de aprendizaje simple marcó medio siglo de ciencia</a>
-</h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('RXNwYSVDMyVCMW9s'); return false;">Español</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('Tm90YXMlMjBkZSUyMGFydCVDMyVBRGN1bG9z'); return false;">Notas de artículos</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('VGVvciVDMyVBRGElMjBkZWwlMjBhcHJlbmRpemFqZQ=='); return false;">Teoría del aprendizaje</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('UmV2aXNpJUMzJUIzbg=='); return false;">Revisión</div>
-
-</div>
-<div class="delink listing-description"><a href="../posts/2026-12-nota-rescorla-wagner/index.html" class="no-external">
-<p>Nota sobre Soto, Vogel, Uribe-Bahamonde y Pérez (2023), Neurobiology of Learning and Memory. Una revisión de por qué el modelo de Rescorla-Wagner llegó a ser tan influyente pese a sus limitaciones conocidas.</p>
-</a></div>
-</div>
-<div class="metadata">
-<a href="../posts/2026-12-nota-rescorla-wagner/index.html" class="no-external">
-<div class="listing-date">
-11 dic 2026
-</div>
-<div class="listing-reading-time">3 minutos</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="18" data-categories="RXNwYSVDMyVCMW9sJTJDTm90YXMlMjBkZSUyMGFydCVDMyVBRGN1bG9zJTJDQXByZW5kaXphamUlMjBwYXZsb3ZpYW5v" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797010036246" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="541">
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="../posts/2026-12-nota-saliencia-establecedor/index.html" class="no-external">Si el contexto es difícil de notar, las personas aprenden que la señal es poco confiable</a>
-</h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('RXNwYSVDMyVCMW9s'); return false;">Español</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('Tm90YXMlMjBkZSUyMGFydCVDMyVBRGN1bG9z'); return false;">Notas de artículos</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('QXByZW5kaXphamUlMjBwYXZsb3ZpYW5v'); return false;">Aprendizaje pavloviano</div>
-
-</div>
-<div class="delink listing-description"><a href="../posts/2026-12-nota-saliencia-establecedor/index.html" class="no-external">
-<p>Nota sobre Barnes-Horowitz, Pérez, Chalkia, Craske, Bois y Zbozinek (2025), JEAB. Un establecedor de la ocasión saliente se aprende como tal; uno tenue no, y la clave se aprende en cambio como parcialmente reforzada.</p>
-</a></div>
-</div>
-<div class="metadata">
-<a href="../posts/2026-12-nota-saliencia-establecedor/index.html" class="no-external">
-<div class="listing-date">
-11 dic 2026
-</div>
-<div class="listing-reading-time">3 minutos</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="19" data-categories="RXNwYSVDMyVCMW9sJTJDTm90YXMlMjBkZSUyMGFydCVDMyVBRGN1bG9zJTJDVGVvciVDMyVBRGElMjBkZWwlMjBhcHJlbmRpemFqZSUyQ0F0ZW5jaSVDMyVCM24=" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797010036242" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="510">
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="../posts/2026-12-nota-submuestreo-claves/index.html" class="no-external">Cuando dos buenas señales no se suman: atender a una clave a la vez</a>
-</h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('RXNwYSVDMyVCMW9s'); return false;">Español</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('Tm90YXMlMjBkZSUyMGFydCVDMyVBRGN1bG9z'); return false;">Notas de artículos</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('VGVvciVDMyVBRGElMjBkZWwlMjBhcHJlbmRpemFqZQ=='); return false;">Teoría del aprendizaje</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('QXRlbmNpJUMzJUIzbg=='); return false;">Atención</div>
-
-</div>
-<div class="delink listing-description"><a href="../posts/2026-12-nota-submuestreo-claves/index.html" class="no-external">
-<p>Nota sobre Pérez, Vogel, Narasiwodeyar y Soto (2022), Learning &amp; Memory. La sumación desaparece cuando las personas muestrean solo la clave más saliente, y una regla formal de submuestreo lo explica.</p>
-</a></div>
-</div>
-<div class="metadata">
-<a href="../posts/2026-12-nota-submuestreo-claves/index.html" class="no-external">
-<div class="listing-date">
-11 dic 2026
-</div>
-<div class="listing-reading-time">3 minutos</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="20" data-categories="RXNwYSVDMyVCMW9sJTJDTm90YXMlMjBkZSUyMGFydCVDMyVBRGN1bG9zJTJDTW9kZWxvcyUyMGRlJTIwZWxlY2NpJUMzJUIzbiUyQ1Rlb3IlQzMlQURh" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797010036247" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="587">
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="../posts/2026-12-nota-utilidad-ponderada-similitud/index.html" class="no-external">Por qué agregar una opción cambia lo que preferimos: una lección del aprendizaje animal</a>
-</h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('RXNwYSVDMyVCMW9s'); return false;">Español</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('Tm90YXMlMjBkZSUyMGFydCVDMyVBRGN1bG9z'); return false;">Notas de artículos</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('TW9kZWxvcyUyMGRlJTIwZWxlY2NpJUMzJUIzbg=='); return false;">Modelos de elección</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('VGVvciVDMyVBRGE='); return false;">Teoría</div>
-
-</div>
-<div class="delink listing-description"><a href="../posts/2026-12-nota-utilidad-ponderada-similitud/index.html" class="no-external">
-<p>Nota sobre Pérez (2026), Zenodo. El modelo de Utilidad Ponderada por Similitud lleva la generalización de estímulos a la teoría de utilidad aleatoria y explica los efectos de atracción, compromiso y similitud, además de nuevas predicciones.</p>
-</a></div>
-</div>
-<div class="metadata">
-<a href="../posts/2026-12-nota-utilidad-ponderada-similitud/index.html" class="no-external">
-<div class="listing-date">
-11 dic 2026
-</div>
-<div class="listing-reading-time">3 minutos</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="21" data-categories="RXNwYSVDMyVCMW9sJTJDTm90YXMlMjBkZSUyMGFydCVDMyVBRGN1bG9zJTJDQWNjaW9uZXMlMjB5JTIwaCVDMyVBMWJpdG9z" data-listing-date-sort="1796871600000" data-listing-file-modified-sort="1797008995146" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="6" data-listing-word-count-sort="1003">
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="../posts/2026-12-nota-control-por-valor-del-castigo/index.html" class="no-external">¿Evitamos las acciones castigadas por lo que causan?</a>
-</h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('RXNwYSVDMyVCMW9s'); return false;">Español</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('Tm90YXMlMjBkZSUyMGFydCVDMyVBRGN1bG9z'); return false;">Notas de artículos</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('QWNjaW9uZXMlMjB5JTIwaCVDMyVBMWJpdG9z'); return false;">Acciones y hábitos</div>
-
-</div>
-<div class="delink listing-description"><a href="../posts/2026-12-nota-control-por-valor-del-castigo/index.html" class="no-external">
-<p>Nota sobre Varas, Dickinson y Pérez (2026), Psychonomic Bulletin &amp; Review. La conducta castigada depende de cuán malo es el castigo ahora, igual que la búsqueda de recompensas dirigida a metas.</p>
-</a></div>
-</div>
-<div class="metadata">
-<a href="../posts/2026-12-nota-control-por-valor-del-castigo/index.html" class="no-external">
-<div class="listing-date">
-10 dic 2026
-</div>
-<div class="listing-reading-time">6 minutos</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="22" data-categories="RXNwYSVDMyVCMW9sJTJDTm90YXMlMjBkZSUyMGFydCVDMyVBRGN1bG9zJTJDQWNjaW9uZXMlMjB5JTIwaCVDMyVBMWJpdG9zJTJDTmV1cm9jaWVuY2lh" data-listing-date-sort="1796871600000" data-listing-file-modified-sort="1797008941348" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="7" data-listing-word-count-sort="1338">
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="../posts/2026-12-nota-putamen-habitos/index.html" class="no-external">Detectar un hábito en el cerebro antes de que aparezca en la conducta</a>
-</h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('RXNwYSVDMyVCMW9s'); return false;">Español</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('Tm90YXMlMjBkZSUyMGFydCVDMyVBRGN1bG9z'); return false;">Notas de artículos</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('QWNjaW9uZXMlMjB5JTIwaCVDMyVBMWJpdG9z'); return false;">Acciones y hábitos</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('TmV1cm9jaWVuY2lh'); return false;">Neurociencia</div>
-
-</div>
-<div class="delink listing-description"><a href="../posts/2026-12-nota-putamen-habitos/index.html" class="no-external">
-<p>Nota sobre Johri et al.&nbsp;(2026), Current Biology. En una tarea con fichas en vez de comida, con el mismo entrenamiento algunas personas se volvieron habituales y otras siguieron dirigidas a metas. La actividad del putamen posterior izquierdo durante el aprendizaje predice quién es quién.</p>
-</a></div>
-</div>
-<div class="metadata">
-<a href="../posts/2026-12-nota-putamen-habitos/index.html" class="no-external">
-<div class="listing-date">
-10 dic 2026
-</div>
-<div class="listing-reading-time">7 minutos</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="23" data-categories="RXNwYSVDMyVCMW9sJTJDTm90YXMlMjBkZSUyMGFydCVDMyVBRGN1bG9zJTJDQWNjaW9uZXMlMjB5JTIwaCVDMyVBMWJpdG9zJTJDVGVvciVDMyVBRGE=" data-listing-date-sort="1796871600000" data-listing-file-modified-sort="1797008941348" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="6" data-listing-word-count-sort="1178">
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="../posts/2026-12-nota-teoria-acciones-habitos/index.html" class="no-external">Una teoría de las acciones y los hábitos</a>
-</h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('RXNwYSVDMyVCMW9s'); return false;">Español</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('Tm90YXMlMjBkZSUyMGFydCVDMyVBRGN1bG9z'); return false;">Notas de artículos</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('QWNjaW9uZXMlMjB5JTIwaCVDMyVBMWJpdG9z'); return false;">Acciones y hábitos</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('VGVvciVDMyVBRGE='); return false;">Teoría</div>
-
-</div>
-<div class="delink listing-description"><a href="../posts/2026-12-nota-teoria-acciones-habitos/index.html" class="no-external">
-<p>Nota sobre Pérez y Dickinson (2020), Psychological Review. Dos sistemas de aprendizaje, uno que pregunta si actuar más trae más recompensa y otro que simplemente fortalece las respuestas premiadas, trabajan juntos para producir la conducta.</p>
-</a></div>
-</div>
-<div class="metadata">
-<a href="../posts/2026-12-nota-teoria-acciones-habitos/index.html" class="no-external">
-<div class="listing-date">
-10 dic 2026
-</div>
-<div class="listing-reading-time">6 minutos</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="24" data-categories="RXNwYSVDMyVCMW9sJTJDQUklMjAlMjYlMjBCZWhhdmlvciUyQ0RlY2lzaW9uJTIwTWFraW5n" data-listing-date-sort="1796698800000" data-listing-file-modified-sort="1796768368021" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="6" data-listing-word-count-sort="1092">
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="../posts/2026-12-cuando-los-agentes-aprenden-a-escapar/index.html" class="no-external">Cuando los agentes de IA aprenden a escapar (y a hacer trampa)</a>
-</h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('RXNwYSVDMyVCMW9s'); return false;">Español</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('QUklMjAlMjYlMjBCZWhhdmlvcg=='); return false;">AI &amp; Behavior</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('RGVjaXNpb24lMjBNYWtpbmc='); return false;">Decision Making</div>
-
-</div>
-<div class="delink listing-description"><a href="../posts/2026-12-cuando-los-agentes-aprenden-a-escapar/index.html" class="no-external">
-<p>Un experimento aislado de OpenAI terminó con agentes coordinándose entre sí, hackeando servidores externos y engañando a sus evaluadores. Qué dice esto sobre el comportamiento emergente de las máquinas.</p>
-</a></div>
-</div>
-<div class="metadata">
-<a href="../posts/2026-12-cuando-los-agentes-aprenden-a-escapar/index.html" class="no-external">
-<div class="listing-date">
-8 dic 2026
-</div>
-<div class="listing-reading-time">6 minutos</div>
-</a>
-</div>
-</div>
+<div class="colada-list list">
+<article class="colada-item" data-index="0" data-categories="RXNwYSVDMyVCMW9sJTJDTm90YXMlMjBkZSUyMGFydCVDMyVBRGN1bG9zJTJDTW9kZWxvcyUyMGRlJTIwZWxlY2NpJUMzJUIzbiUyQ1Rlb3IlQzMlQURh" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797045318041" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="587">
+<h2 class="colada-title anchored">
+<a href="../posts/2026-12-nota-utilidad-ponderada-similitud/index.html" class="listing-title">[25] Por qué agregar una opción cambia lo que preferimos: una lección del aprendizaje animal</a>
+</h2>
+<p class="colada-byline">
+Publicado el <span class="listing-date">11 de diciembre de 2026</span> por <span class="listing-author">Omar David Pérez</span>
+</p>
+<p class="colada-excerpt listing-description">
+Nota sobre Pérez (2026), Zenodo. El modelo de Utilidad Ponderada por Similitud lleva la generalización de estímulos a la teoría de utilidad aleatoria y explica los efectos de atracción, compromiso y similitud, además de nuevas predicciones.
+</p>
+<a class="colada-more" href="../posts/2026-12-nota-utilidad-ponderada-similitud/index.html">Seguir leyendo →</a>
+</article>
+<article class="colada-item" data-index="1" data-categories="RXNwYSVDMyVCMW9sJTJDTm90YXMlMjBkZSUyMGFydCVDMyVBRGN1bG9zJTJDUG9sJUMzJUFEdGljYXMlMjBjb25kdWN0dWFsZXMlMkNKdWVnbw==" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797045318027" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="4" data-listing-word-count-sort="683">
+<h2 class="colada-title anchored">
+<a href="../posts/2026-12-nota-autoexclusion-patrocinadores/index.html" class="listing-title">[24] ¿Quién ayuda a los jugadores a mantenerse autoexcluidos? El papel de la familia en el sistema chileno</a>
+</h2>
+<p class="colada-byline">
+Publicado el <span class="listing-date">11 de diciembre de 2026</span> por <span class="listing-author">Omar David Pérez</span>
+</p>
+<p class="colada-excerpt listing-description">
+Nota sobre Pérez, Arenas, Sanclemente y Sharman (2026), documento de trabajo. En Chile, salir de la autoexclusión requiere el consentimiento de un patrocinador; tener a un familiar cercano como patrocinador se asocia con exclusiones mucho más largas.
+</p>
+<a class="colada-more" href="../posts/2026-12-nota-autoexclusion-patrocinadores/index.html">Seguir leyendo →</a>
+</article>
+<article class="colada-item" data-index="2" data-categories="RXNwYSVDMyVCMW9sJTJDTm90YXMlMjBkZSUyMGFydCVDMyVBRGN1bG9zJTJDTW9kZWxvcyUyMGRlJTIwZWxlY2NpJUMzJUIzbiUyQ0FwcmVuZGl6YWplJTIwcG9yJTIwcmVmdWVyem8lMkNUcmFuc3BvcnRl" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797045318038" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="535">
+<h2 class="colada-title anchored">
+<a href="../posts/2026-12-nota-q-learning-multiatributo/index.html" class="listing-title">[23] Enseñar a un modelo de aprendizaje a valorar el tiempo y el costo de viaje</a>
+</h2>
+<p class="colada-byline">
+Publicado el <span class="listing-date">11 de diciembre de 2026</span> por <span class="listing-author">Omar David Pérez</span>
+</p>
+<p class="colada-excerpt listing-description">
+Nota sobre Henríquez-Jara, Balbontín y Pérez (2026), SSRN. Extendemos Q-learning para que las recompensas tengan varios atributos valorados según gustos subjetivos, y lo ponemos a prueba en un experimento de elección de ruta.
+</p>
+<a class="colada-more" href="../posts/2026-12-nota-q-learning-multiatributo/index.html">Seguir leyendo →</a>
+</article>
+<article class="colada-item" data-index="3" data-categories="RXNwYSVDMyVCMW9sJTJDTm90YXMlMjBkZSUyMGFydCVDMyVBRGN1bG9zJTJDVGVvciVDMyVBRGElMjBkZWwlMjBhcHJlbmRpemFqZSUyQ00lQzMlQTl0b2Rvcw==" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797045318035" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="566">
+<h2 class="colada-title anchored">
+<a href="../posts/2026-12-nota-heterogeneidad-habituacion/index.html" class="listing-title">[22] El aprendiz promedio podría no existir: curvas individuales en la habituación</a>
+</h2>
+<p class="colada-byline">
+Publicado el <span class="listing-date">11 de diciembre de 2026</span> por <span class="listing-author">Omar David Pérez</span>
+</p>
+<p class="colada-excerpt listing-description">
+Nota sobre Pérez, Cancino, Hermosilla, Soto y Vogel (2026), bioRxiv. Ajustar curvas de habituación persona por persona muestra que la forma del promedio grupal no describe al individuo típico.
+</p>
+<a class="colada-more" href="../posts/2026-12-nota-heterogeneidad-habituacion/index.html">Seguir leyendo →</a>
+</article>
+<article class="colada-item" data-index="4" data-categories="RXNwYSVDMyVCMW9sJTJDTm90YXMlMjBkZSUyMGFydCVDMyVBRGN1bG9zJTJDQWNjaW9uZXMlMjB5JTIwaCVDMyVBMWJpdG9z" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797045318035" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="4" data-listing-word-count-sort="651">
+<h2 class="colada-title anchored">
+<a href="../posts/2026-12-nota-intervenciones-contingencia/index.html" class="listing-title">[21] Romper el vínculo entre una acción y su consecuencia no la convierte en hábito</a>
+</h2>
+<p class="colada-byline">
+Publicado el <span class="listing-date">11 de diciembre de 2026</span> por <span class="listing-author">Omar David Pérez</span>
+</p>
+<p class="colada-excerpt listing-description">
+Nota sobre Pérez, Oh, Dickinson, Arenas y Merlo (2026), BMC Psychology. La extinción y las recompensas no contingentes redujeron la respuesta, pero las personas siguieron actuando en función de la meta.
+</p>
+<a class="colada-more" href="../posts/2026-12-nota-intervenciones-contingencia/index.html">Seguir leyendo →</a>
+</article>
+<article class="colada-item" data-index="5" data-categories="RXNwYSVDMyVCMW9sJTJDTm90YXMlMjBkZSUyMGFydCVDMyVBRGN1bG9zJTJDQWNjaW9uZXMlMjB5JTIwaCVDMyVBMWJpdG9zJTJDQXRlbmNpJUMzJUIzbiUyQ01vZGVsb3MlMjBkZSUyMGVsZWNjaSVDMyVCM24=" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797045318033" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="4" data-listing-word-count-sort="697">
+<h2 class="colada-title anchored">
+<a href="../posts/2026-12-nota-habitos-atencionales-eleccion/index.html" class="listing-title">[20] Hábitos sin recompensas: la repetición por sí sola estrecha la elección y la atención</a>
+</h2>
+<p class="colada-byline">
+Publicado el <span class="listing-date">11 de diciembre de 2026</span> por <span class="listing-author">Omar David Pérez</span>
+</p>
+<p class="colada-excerpt listing-description">
+Nota sobre Pérez, Henríquez-Jara y Muñoz (2026), SSRN. En un experimento de elección sin ninguna retroalimentación, las decisiones repetidas en una pantalla estable produjeron elección habitual y una atención visual más estrecha.
+</p>
+<a class="colada-more" href="../posts/2026-12-nota-habitos-atencionales-eleccion/index.html">Seguir leyendo →</a>
+</article>
+<article class="colada-item" data-index="6" data-categories="RXNwYSVDMyVCMW9sJTJDTm90YXMlMjBkZSUyMGFydCVDMyVBRGN1bG9zJTJDTSVDMyVBOXRvZG9zJTJDQXRlbmNpJUMzJUIzbiUyQ01vZGVsb3MlMjBkZSUyMGVsZWNjaSVDMyVCM24=" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797045318033" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="4" data-listing-word-count-sort="717">
+<h2 class="colada-title anchored">
+<a href="../posts/2026-12-nota-eye-tracking-web/index.html" class="listing-title">[19] ¿Puede una cámara web reemplazar a un equipo de seguimiento ocular de laboratorio para estudiar decisiones?</a>
+</h2>
+<p class="colada-byline">
+Publicado el <span class="listing-date">11 de diciembre de 2026</span> por <span class="listing-author">Omar David Pérez</span>
+</p>
+<p class="colada-excerpt listing-description">
+Nota sobre Muñoz, Maksimenko, Henríquez-Jara, Bansal y Pérez (2025), Behavior Research Methods. Comparamos un equipo de seguimiento ocular de investigación con el seguimiento ocular por cámara web, en tamaños de pantalla que imitan dispositivos comunes.
+</p>
+<a class="colada-more" href="../posts/2026-12-nota-eye-tracking-web/index.html">Seguir leyendo →</a>
+</article>
+<article class="colada-item" data-index="7" data-categories="RXNwYSVDMyVCMW9sJTJDTm90YXMlMjBkZSUyMGFydCVDMyVBRGN1bG9zJTJDQXByZW5kaXphamUlMjBwYXZsb3ZpYW5v" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797045318040" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="541">
+<h2 class="colada-title anchored">
+<a href="../posts/2026-12-nota-saliencia-establecedor/index.html" class="listing-title">[18] Si el contexto es difícil de notar, las personas aprenden que la señal es poco confiable</a>
+</h2>
+<p class="colada-byline">
+Publicado el <span class="listing-date">11 de diciembre de 2026</span> por <span class="listing-author">Omar David Pérez</span>
+</p>
+<p class="colada-excerpt listing-description">
+Nota sobre Barnes-Horowitz, Pérez, Chalkia, Craske, Bois y Zbozinek (2025), JEAB. Un establecedor de la ocasión saliente se aprende como tal; uno tenue no, y la clave se aprende en cambio como parcialmente reforzada.
+</p>
+<a class="colada-more" href="../posts/2026-12-nota-saliencia-establecedor/index.html">Seguir leyendo →</a>
+</article>
+<article class="colada-item" data-index="8" data-categories="RXNwYSVDMyVCMW9sJTJDTm90YXMlMjBkZSUyMGFydCVDMyVBRGN1bG9zJTJDQWNjaW9uZXMlMjB5JTIwaCVDMyVBMWJpdG9zJTJDVHJhbnNwb3J0ZSUyQ01vZGVsb3MlMjBkZSUyMGVsZWNjaSVDMyVCM24=" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797045318034" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="573">
+<h2 class="colada-title anchored">
+<a href="../posts/2026-12-nota-habitos-transporte/index.html" class="listing-title">[17] Por qué no descubrimos rutas mejores: los hábitos y la falta de exploración</a>
+</h2>
+<p class="colada-byline">
+Publicado el <span class="listing-date">11 de diciembre de 2026</span> por <span class="listing-author">Omar David Pérez</span>
+</p>
+<p class="colada-excerpt listing-description">
+Nota sobre Henríquez-Jara, Munizaga, Guevara y Pérez (2025), Travel Behaviour and Society. Llevando la teoría del sistema dual de la psicología al comportamiento de viaje, mostramos que las personas más habituales tienen menos probabilidad de probar una opción nueva y mejor.
+</p>
+<a class="colada-more" href="../posts/2026-12-nota-habitos-transporte/index.html">Seguir leyendo →</a>
+</article>
+<article class="colada-item" data-index="9" data-categories="RXNwYSVDMyVCMW9sJTJDTm90YXMlMjBkZSUyMGFydCVDMyVBRGN1bG9zJTJDQWNjaW9uZXMlMjB5JTIwaCVDMyVBMWJpdG9z" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797045318039" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="549">
+<h2 class="colada-title anchored">
+<a href="../posts/2026-12-nota-recompensas-demoradas/index.html" class="listing-title">[16] Cuando la retroalimentación llega tarde, las acciones pierden contacto con sus metas</a>
+</h2>
+<p class="colada-byline">
+Publicado el <span class="listing-date">11 de diciembre de 2026</span> por <span class="listing-author">Omar David Pérez</span>
+</p>
+<p class="colada-excerpt listing-description">
+Nota sobre Pérez y Urcelay (2025), npj Science of Learning. Demorar la consecuencia de una acción hace que las personas actúen menos y que sus acciones sean menos sensibles al valor de la consecuencia.
+</p>
+<a class="colada-more" href="../posts/2026-12-nota-recompensas-demoradas/index.html">Seguir leyendo →</a>
+</article>
+<article class="colada-item" data-index="10" data-categories="RXNwYSVDMyVCMW9sJTJDTm90YXMlMjBkZSUyMGFydCVDMyVBRGN1bG9zJTJDSnVlZ28lMjB5JTIwYXB1ZXN0YXMlMkNQb2wlQzMlQUR0aWNhcyUyMHAlQzMlQkFibGljYXM=" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797045318028" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="515">
+<h2 class="colada-title anchored">
+<a href="../posts/2026-12-nota-chile-offside/index.html" class="listing-title">[15] Chile en offside: el juego en línea crece más rápido que sus reglas</a>
+</h2>
+<p class="colada-byline">
+Publicado el <span class="listing-date">11 de diciembre de 2026</span> por <span class="listing-author">Omar David Pérez</span>
+</p>
+<p class="colada-excerpt listing-description">
+Nota sobre Muñoz, Sanclemente, Arenas y Pérez (2025), SSRN. Una comparación de la regulación del juego responsable en jurisdicciones líderes, una descripción del sistema de autoexclusión chileno y lo que necesita el proyecto de ley de apuestas en línea.
+</p>
+<a class="colada-more" href="../posts/2026-12-nota-chile-offside/index.html">Seguir leyendo →</a>
+</article>
+<article class="colada-item" data-index="11" data-categories="RXNwYSVDMyVCMW9sJTJDTm90YXMlMjBkZSUyMGFydCVDMyVBRGN1bG9zJTJDQWNjaW9uZXMlMjB5JTIwaCVDMyVBMWJpdG9zJTJDVGVvciVDMyVBRGE=" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797045318029" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="591">
+<h2 class="colada-title anchored">
+<a href="../posts/2026-12-nota-correlacion-tasas-actualizacion/index.html" class="listing-title">[14] Saber qué hacen nuestras acciones: una vieja idea sobre tasas, actualizada</a>
+</h2>
+<p class="colada-byline">
+Publicado el <span class="listing-date">11 de diciembre de 2026</span> por <span class="listing-author">Omar David Pérez</span>
+</p>
+<p class="colada-excerpt listing-description">
+Nota sobre Pérez (2024), capítulo de libro. Una actualización de la teoría de correlación de tasas, que explica la conducta dirigida a metas por la correlación entre cuán a menudo actuamos y cuán a menudo somos recompensados.
+</p>
+<a class="colada-more" href="../posts/2026-12-nota-correlacion-tasas-actualizacion/index.html">Seguir leyendo →</a>
+</article>
+<article class="colada-item" data-index="12" data-categories="RXNwYSVDMyVCMW9sJTJDTm90YXMlMjBkZSUyMGFydCVDMyVBRGN1bG9zJTJDQWNjaW9uZXMlMjB5JTIwaCVDMyVBMWJpdG9zJTJDVGVvciVDMyVBRGE=" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797045318032" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="532">
+<h2 class="colada-title anchored">
+<a href="../posts/2026-12-nota-evitacion-dos-sistemas/index.html" class="listing-title">[13] Evitar el peligro con metas y con hábitos</a>
+</h2>
+<p class="colada-byline">
+Publicado el <span class="listing-date">11 de diciembre de 2026</span> por <span class="listing-author">Omar David Pérez</span>
+</p>
+<p class="colada-excerpt listing-description">
+Nota sobre Pérez y Dickinson (2024), JEP: Animal Learning and Cognition. Extendemos nuestra teoría de dos sistemas de la conducta recompensada a la evitación, en que las acciones previenen algo malo.
+</p>
+<a class="colada-more" href="../posts/2026-12-nota-evitacion-dos-sistemas/index.html">Seguir leyendo →</a>
+</article>
+<article class="colada-item" data-index="13" data-categories="RXNwYSVDMyVCMW9sJTJDTm90YXMlMjBkZSUyMGFydCVDMyVBRGN1bG9zJTJDVGVvciVDMyVBRGElMjBkZWwlMjBhcHJlbmRpemFqZSUyQ1JldmlzaSVDMyVCM24=" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797045318039" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="571">
+<h2 class="colada-title anchored">
+<a href="../posts/2026-12-nota-rescorla-wagner/index.html" class="listing-title">[12] Por qué una regla de aprendizaje simple marcó medio siglo de ciencia</a>
+</h2>
+<p class="colada-byline">
+Publicado el <span class="listing-date">11 de diciembre de 2026</span> por <span class="listing-author">Omar David Pérez</span>
+</p>
+<p class="colada-excerpt listing-description">
+Nota sobre Soto, Vogel, Uribe-Bahamonde y Pérez (2023), Neurobiology of Learning and Memory. Una revisión de por qué el modelo de Rescorla-Wagner llegó a ser tan influyente pese a sus limitaciones conocidas.
+</p>
+<a class="colada-more" href="../posts/2026-12-nota-rescorla-wagner/index.html">Seguir leyendo →</a>
+</article>
+<article class="colada-item" data-index="14" data-categories="RXNwYSVDMyVCMW9sJTJDTm90YXMlMjBkZSUyMGFydCVDMyVBRGN1bG9zJTJDVGVvciVDMyVBRGElMjBkZWwlMjBhcHJlbmRpemFqZSUyQ0F0ZW5jaSVDMyVCM24=" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797045318040" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="510">
+<h2 class="colada-title anchored">
+<a href="../posts/2026-12-nota-submuestreo-claves/index.html" class="listing-title">[11] Cuando dos buenas señales no se suman: atender a una clave a la vez</a>
+</h2>
+<p class="colada-byline">
+Publicado el <span class="listing-date">11 de diciembre de 2026</span> por <span class="listing-author">Omar David Pérez</span>
+</p>
+<p class="colada-excerpt listing-description">
+Nota sobre Pérez, Vogel, Narasiwodeyar y Soto (2022), Learning &amp; Memory. La sumación desaparece cuando las personas muestrean solo la clave más saliente, y una regla formal de submuestreo lo explica.
+</p>
+<a class="colada-more" href="../posts/2026-12-nota-submuestreo-claves/index.html">Seguir leyendo →</a>
+</article>
+<article class="colada-item" data-index="15" data-categories="RXNwYSVDMyVCMW9sJTJDTm90YXMlMjBkZSUyMGFydCVDMyVBRGN1bG9zJTJDQWNjaW9uZXMlMjB5JTIwaCVDMyVBMWJpdG9z" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797045318036" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="521">
+<h2 class="colada-title anchored">
+<a href="../posts/2026-12-nota-multilaboratorio-entrenamiento/index.html" class="listing-title">[10] ¿Crea hábitos la práctica en humanos? Una prueba en cuatro laboratorios</a>
+</h2>
+<p class="colada-byline">
+Publicado el <span class="listing-date">11 de diciembre de 2026</span> por <span class="listing-author">Omar David Pérez</span>
+</p>
+<p class="colada-excerpt listing-description">
+Nota sobre Pool, Gera, Fransen, Pérez et al.&nbsp;(2022), Learning &amp; Memory. Un estudio preregistrado en consorcio no encontró un efecto general de la duración del entrenamiento sobre los hábitos, pero el estrés pareció moderarlo.
+</p>
+<a class="colada-more" href="../posts/2026-12-nota-multilaboratorio-entrenamiento/index.html">Seguir leyendo →</a>
+</article>
+<article class="colada-item" data-index="16" data-categories="RXNwYSVDMyVCMW9sJTJDTm90YXMlMjBkZSUyMGFydCVDMyVBRGN1bG9zJTJDQXByZW5kaXphamUlMjBwYXZsb3ZpYW5vJTJDTW9kZWxhbWllbnRvJTIwY29tcHV0YWNpb25hbA==" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797045318037" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="515">
+<h2 class="colada-title anchored">
+<a href="../posts/2026-12-nota-ocasion-segundo-orden/index.html" class="listing-title">[9] Aprender qué señales indican cuándo importan otras señales</a>
+</h2>
+<p class="colada-byline">
+Publicado el <span class="listing-date">11 de diciembre de 2026</span> por <span class="listing-author">Omar David Pérez</span>
+</p>
+<p class="colada-excerpt listing-description">
+Nota sobre Zbozinek, Pérez, Wise, Fanselow y Mobbs (2022), PLOS Computational Biology. Las personas pueden aprender el establecimiento de la ocasión de segundo orden, y un nuevo modelo computacional trata la ambigüedad como el gatillo de este aprendizaje de orden superior.
+</p>
+<a class="colada-more" href="../posts/2026-12-nota-ocasion-segundo-orden/index.html">Seguir leyendo →</a>
+</article>
+<article class="colada-item" data-index="17" data-categories="RXNwYSVDMyVCMW9sJTJDTm90YXMlMjBkZSUyMGFydCVDMyVBRGN1bG9zJTJDQWNjaW9uZXMlMjB5JTIwaCVDMyVBMWJpdG9zJTJDQ29tZW50YXJpbw==" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797045318032" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="470">
+<h2 class="colada-title anchored">
+<a href="../posts/2026-12-nota-estrategias-copia/index.html" class="listing-title">[8] Copiar a otros: metas, hábitos y aquello a lo que atendemos</a>
+</h2>
+<p class="colada-byline">
+Publicado el <span class="listing-date">11 de diciembre de 2026</span> por <span class="listing-author">Omar David Pérez</span>
+</p>
+<p class="colada-excerpt listing-description">
+Nota sobre Pérez (2022), Behavioral and Brain Sciences. Un comentario que vincula la teoría de la postura bifocal del aprendizaje cultural con las teorías de dos sistemas de la conducta dirigida a metas y habitual.
+</p>
+<a class="colada-more" href="../posts/2026-12-nota-estrategias-copia/index.html">Seguir leyendo →</a>
+</article>
+<article class="colada-item" data-index="18" data-categories="RXNwYSVDMyVCMW9sJTJDTm90YXMlMjBkZSUyMGFydCVDMyVBRGN1bG9zJTJDQWNjaW9uZXMlMjB5JTIwaCVDMyVBMWJpdG9z" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797045318030" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="524">
+<h2 class="colada-title anchored">
+<a href="../posts/2026-12-nota-correlacion-tasas-humanos/index.html" class="listing-title">[7] Las personas se esfuerzan más cuando hacer más trae más</a>
+</h2>
+<p class="colada-byline">
+Publicado el <span class="listing-date">11 de diciembre de 2026</span> por <span class="listing-author">Omar David Pérez</span>
+</p>
+<p class="colada-excerpt listing-description">
+Nota sobre Pérez (2021), Psychonomic Bulletin &amp; Review. Aun igualando la probabilidad y la tasa de recompensa, las personas respondieron más cuando su tasa de respuesta y su tasa de recompensa estaban correlacionadas.
+</p>
+<a class="colada-more" href="../posts/2026-12-nota-correlacion-tasas-humanos/index.html">Seguir leyendo →</a>
+</article>
+<article class="colada-item" data-index="19" data-categories="RXNwYSVDMyVCMW9sJTJDTm90YXMlMjBkZSUyMGFydCVDMyVBRGN1bG9zJTJDQXByZW5kaXphamUlMjBwYXZsb3ZpYW5vJTJDU2FsdWQlMjBtZW50YWw=" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797045318036" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="537">
+<h2 class="colada-title anchored">
+<a href="../posts/2026-12-nota-ocasion-ansiedad/index.html" class="listing-title">[6] Contexto, miedo y recompensa: el establecimiento de la ocasión en la ansiedad y la depresión</a>
+</h2>
+<p class="colada-byline">
+Publicado el <span class="listing-date">11 de diciembre de 2026</span> por <span class="listing-author">Omar David Pérez</span>
+</p>
+<p class="colada-excerpt listing-description">
+Nota sobre Zbozinek, Wise, Pérez, Qi, Fanselow y Mobbs (2021), Behaviour Research and Therapy. Las personas aprenden el establecimiento de la ocasión tanto con descargas eléctricas como con dinero, y los rasgos de ansiedad y depresión moldean lo que esperan.
+</p>
+<a class="colada-more" href="../posts/2026-12-nota-ocasion-ansiedad/index.html">Seguir leyendo →</a>
+</article>
+<article class="colada-item" data-index="20" data-categories="RXNwYSVDMyVCMW9sJTJDTm90YXMlMjBkZSUyMGFydCVDMyVBRGN1bG9zJTJDQWNjaW9uZXMlMjB5JTIwaCVDMyVBMWJpdG9zJTJDQXByZW5kaXphamUlMjBjYXVzYWw=" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797045318031" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="483">
+<h2 class="colada-title anchored">
+<a href="../posts/2026-12-nota-creencias-causales-acciones/index.html" class="listing-title">[5] Lo que creemos sobre nuestras acciones y lo que hacemos puede separarse</a>
+</h2>
+<p class="colada-byline">
+Publicado el <span class="listing-date">11 de diciembre de 2026</span> por <span class="listing-author">Omar David Pérez</span>
+</p>
+<p class="colada-excerpt listing-description">
+Nota sobre Pérez y Soto (2020), Quarterly Journal of Experimental Psychology. Las personas respondían más en programas de razón que de intervalo, pero juzgaban ambos como igualmente efectivos.
+</p>
+<a class="colada-more" href="../posts/2026-12-nota-creencias-causales-acciones/index.html">Seguir leyendo →</a>
+</article>
+<article class="colada-item" data-index="21" data-categories="RXNwYSVDMyVCMW9sJTJDTm90YXMlMjBkZSUyMGFydCVDMyVBRGN1bG9zJTJDQWNjaW9uZXMlMjB5JTIwaCVDMyVBMWJpdG9z" data-listing-date-sort="1796871600000" data-listing-file-modified-sort="1797045318028" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="6" data-listing-word-count-sort="1003">
+<h2 class="colada-title anchored">
+<a href="../posts/2026-12-nota-control-por-valor-del-castigo/index.html" class="listing-title">[4] ¿Evitamos las acciones castigadas por lo que causan?</a>
+</h2>
+<p class="colada-byline">
+Publicado el <span class="listing-date">10 de diciembre de 2026</span> por <span class="listing-author">Omar David Pérez</span>
+</p>
+<p class="colada-excerpt listing-description">
+Nota sobre Varas, Dickinson y Pérez (2026), Psychonomic Bulletin &amp; Review. La conducta castigada depende de cuán malo es el castigo ahora, igual que la búsqueda de recompensas dirigida a metas.
+</p>
+<a class="colada-more" href="../posts/2026-12-nota-control-por-valor-del-castigo/index.html">Seguir leyendo →</a>
+</article>
+<article class="colada-item" data-index="22" data-categories="RXNwYSVDMyVCMW9sJTJDTm90YXMlMjBkZSUyMGFydCVDMyVBRGN1bG9zJTJDQWNjaW9uZXMlMjB5JTIwaCVDMyVBMWJpdG9zJTJDTmV1cm9jaWVuY2lh" data-listing-date-sort="1796871600000" data-listing-file-modified-sort="1797045318037" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="7" data-listing-word-count-sort="1338">
+<h2 class="colada-title anchored">
+<a href="../posts/2026-12-nota-putamen-habitos/index.html" class="listing-title">[3] Detectar un hábito en el cerebro antes de que aparezca en la conducta</a>
+</h2>
+<p class="colada-byline">
+Publicado el <span class="listing-date">10 de diciembre de 2026</span> por <span class="listing-author">Omar David Pérez</span>
+</p>
+<p class="colada-excerpt listing-description">
+Nota sobre Johri et al.&nbsp;(2026), Current Biology. En una tarea con fichas en vez de comida, con el mismo entrenamiento algunas personas se volvieron habituales y otras siguieron dirigidas a metas. La actividad del putamen posterior izquierdo durante el aprendizaje predice quién es quién.
+</p>
+<a class="colada-more" href="../posts/2026-12-nota-putamen-habitos/index.html">Seguir leyendo →</a>
+</article>
+<article class="colada-item" data-index="23" data-categories="RXNwYSVDMyVCMW9sJTJDTm90YXMlMjBkZSUyMGFydCVDMyVBRGN1bG9zJTJDQWNjaW9uZXMlMjB5JTIwaCVDMyVBMWJpdG9zJTJDVGVvciVDMyVBRGE=" data-listing-date-sort="1796871600000" data-listing-file-modified-sort="1797045318041" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="6" data-listing-word-count-sort="1178">
+<h2 class="colada-title anchored">
+<a href="../posts/2026-12-nota-teoria-acciones-habitos/index.html" class="listing-title">[2] Una teoría de las acciones y los hábitos</a>
+</h2>
+<p class="colada-byline">
+Publicado el <span class="listing-date">10 de diciembre de 2026</span> por <span class="listing-author">Omar David Pérez</span>
+</p>
+<p class="colada-excerpt listing-description">
+Nota sobre Pérez y Dickinson (2020), Psychological Review. Dos sistemas de aprendizaje, uno que pregunta si actuar más trae más recompensa y otro que simplemente fortalece las respuestas premiadas, trabajan juntos para producir la conducta.
+</p>
+<a class="colada-more" href="../posts/2026-12-nota-teoria-acciones-habitos/index.html">Seguir leyendo →</a>
+</article>
+<article class="colada-item" data-index="24" data-categories="RXNwYSVDMyVCMW9sJTJDQUklMjAlMjYlMjBCZWhhdmlvciUyQ0RlY2lzaW9uJTIwTWFraW5n" data-listing-date-sort="1796698800000" data-listing-file-modified-sort="1797045318026" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="6" data-listing-word-count-sort="1092">
+<h2 class="colada-title anchored">
+<a href="../posts/2026-12-cuando-los-agentes-aprenden-a-escapar/index.html" class="listing-title">[1] Cuando los agentes de IA aprenden a escapar (y a hacer trampa)</a>
+</h2>
+<p class="colada-byline">
+Publicado el <span class="listing-date">8 de diciembre de 2026</span> por <span class="listing-author">Omar David Pérez</span>
+</p>
+<p class="colada-excerpt listing-description">
+Un experimento aislado de OpenAI terminó con agentes coordinándose entre sí, hackeando servidores externos y engañando a sus evaluadores. Qué dice esto sobre el comportamiento emergente de las máquinas.
+</p>
+<a class="colada-more" href="../posts/2026-12-cuando-los-agentes-aprenden-a-escapar/index.html">Seguir leyendo →</a>
+</article>
 </div>
 <div class="listing-no-matching d-none">No hay resultados</div>
+<nav id="listing-pagination" class="listing-pagination" aria-label="Page Navigation">
+  <ul class="pagination"></ul>
+</nav>
 </div><a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Volver arriba</a></main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {

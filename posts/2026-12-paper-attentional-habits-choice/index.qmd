@@ -1,10 +1,11 @@
 ---
-title: "Habits without rewards: repetition alone narrows choice and attention"
+title: "[20] Habits without rewards: repetition alone narrows choice and attention"
 description: "Paper note on Pérez, Henríquez-Jara & Muñoz (2026), SSRN. In a choice experiment with no feedback at all, repeated decisions in a stable display produced habitual choice and narrower visual attention."
 author: "Omar David Pérez"
 date: "2026-12-11"
 categories: [English, Paper notes, Actions & Habits, Attention, Choice modeling]
 lang: en
+number: 20
 ---
 
 ::: {.lang-switch-banner}

@@ -6,13 +6,13 @@ their labels and the footer are translated. Every page gets a flag that links to
 same page in the other language. No JavaScript is involved, so the switch cannot be
 lost to caching, slow loading or blocked scripts. The script is idempotent.
 """
-import glob, os, re
+import glob, html, json, os, re
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.environ.get('QUARTO_PROJECT_OUTPUT_DIR') or os.path.join(HERE, '..', 'docs')
 OUT = os.path.abspath(OUT)
 
-PAGES = ['index.html', 'research.html', 'publications.html', 'blog.html', 'teaching.html', 'media.html', 'cv.html']
+PAGES = ['index.html', 'research.html', 'publications.html', 'blog.html', 'teaching.html', 'media.html', 'cv.html', 'toc.html']
 NAV_ES = {'Research': 'Investigación', 'Publications': 'Publicaciones', 'Blog': 'Blog',
           'Teaching': 'Docencia', 'Media': 'Medios', 'CV': 'CV'}
 FOOTER = ('Department of Industrial Engineering, University of Chile',
@@ -26,6 +26,39 @@ FLAG_GB = ('<svg viewBox="0 0 60 30" width="22" height="15" aria-hidden="true"><
            '<path d="M0,0 v30 h60 v-30 z" fill="#012169"/><path d="M0,0 L60,30 M60,0 L0,30" stroke="#fff" stroke-width="6"/>'
            '<path d="M0,0 L60,30 M60,0 L0,30" clip-path="url(#gbT)" stroke="#C8102E" stroke-width="4"/>'
            '<path d="M30,0 v30 M0,15 h60" stroke="#fff" stroke-width="10"/><path d="M30,0 v30 M0,15 h60" stroke="#C8102E" stroke-width="6"/></g></svg>')
+
+
+BROAD = {'Paper notes', 'Notas de artículos'}
+INDEX_PATH = os.path.join(HERE, 'blog_index.json')
+BLOG = json.load(open(INDEX_PATH, encoding='utf-8')) if os.path.exists(INDEX_PATH) else []
+
+
+def related_block(rel):
+    """'Posts on similar topics' for a post page: up to 5 posts in the same language sharing a topic."""
+    m = re.match(r'posts/([^/]+)/index\.html$', rel)
+    if not m:
+        return ''
+    me = next((d for d in BLOG if d['slug'] == m.group(1)), None)
+    if not me:
+        return ''
+    mine = set(me['cats']) - BROAD
+    scored = []
+    for d in BLOG:
+        if d['lang'] != me['lang'] or d['slug'] == me['slug']:
+            continue
+        shared = len(mine & set(d['cats']))
+        if shared:
+            scored.append((shared, d['number'], d))
+    scored.sort(key=lambda t: (-t[0], -t[1]))
+    if not scored:
+        return ''
+    head = 'Entradas sobre temas similares' if me['lang'] == 'es' else 'Posts on similar topics'
+    toc = '../../es/toc.html' if me['lang'] == 'es' else '../../toc.html'
+    more = 'Ver todas por tema' if me['lang'] == 'es' else 'All posts by topic'
+    items = ''.join(f'<li><a href="../{d["slug"]}/index.html">[{d["number"]}] {html.escape(d["title"])}</a></li>'
+                    for _, _, d in scored[:5])
+    return (f'<section class="colada-related"><h2>{head}</h2><ul>{items}</ul>'
+            f'<p class="colada-toc-link"><a href="{toc}">{more} &rarr;</a></p></section>\n')
 
 
 def process(path):
@@ -65,6 +98,14 @@ def process(path):
         nav = nav[:j] + flag + nav[j:]
 
     s = s[:a] + nav + s[b:]
+    if 'colada-related' not in s:
+        block = related_block(rel)
+        if block:
+            k = s.find('<a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top">')
+            if k == -1:
+                k = s.find('</main>')
+            if k != -1:
+                s = s[:k] + block + s[k:]
     if s != orig:
         open(path, 'w', encoding='utf-8').write(s)
         return True

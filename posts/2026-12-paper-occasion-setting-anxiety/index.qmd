@@ -1,10 +1,11 @@
 ---
-title: "Context, fear and reward: occasion setting in anxiety and depression"
+title: "[6] Context, fear and reward: occasion setting in anxiety and depression"
 description: "Paper note on Zbozinek, Wise, Pérez, Qi, Fanselow & Mobbs (2021), Behaviour Research and Therapy. People learn occasion setting for both shocks and money, and trait anxiety and depression shape what they expect."
 author: "Omar David Pérez"
 date: "2026-12-11"
 categories: [English, Paper notes, Pavlovian learning, Mental health]
 lang: en
+number: 6
 ---
 
 ::: {.lang-switch-banner}

@@ -1,10 +1,11 @@
 ---
-title: "When two good signals do not add up: attending to one cue at a time"
+title: "[11] When two good signals do not add up: attending to one cue at a time"
 description: "Paper note on Pérez, Vogel, Narasiwodeyar & Soto (2022), Learning & Memory. Summation disappears when people sample only the most salient cue, and a formal sub-sampling rule explains it."
 author: "Omar David Pérez"
 date: "2026-12-11"
 categories: [English, Paper notes, Learning theory, Attention]
 lang: en
+number: 11
 ---
 
 ::: {.lang-switch-banner}

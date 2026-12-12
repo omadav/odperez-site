@@ -1,10 +1,11 @@
 ---
-title: "Una teoría de las acciones y los hábitos"
+title: "[2] Una teoría de las acciones y los hábitos"
 description: "Nota sobre Pérez y Dickinson (2020), Psychological Review. Dos sistemas de aprendizaje, uno que pregunta si actuar más trae más recompensa y otro que simplemente fortalece las respuestas premiadas, trabajan juntos para producir la conducta."
 author: "Omar David Pérez"
 date: "2026-12-10"
 categories: [Español, Notas de artículos, Acciones y hábitos, Teoría]
 lang: es
+number: 2
 ---
 
 ::: {.lang-switch-banner}

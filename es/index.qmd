@@ -7,7 +7,7 @@ listing:
   contents: "../posts/*/index.qmd"
   include:
     categories: "Español"
-  sort: "date desc"
+  sort: "number desc"
   type: default
   max-items: 3
   fields: [date, title, description, categories, reading-time]

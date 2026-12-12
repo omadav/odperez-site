@@ -1,10 +1,11 @@
 ---
-title: "Si el contexto es difícil de notar, las personas aprenden que la señal es poco confiable"
+title: "[18] Si el contexto es difícil de notar, las personas aprenden que la señal es poco confiable"
 description: "Nota sobre Barnes-Horowitz, Pérez, Chalkia, Craske, Bois y Zbozinek (2025), JEAB. Un establecedor de la ocasión saliente se aprende como tal; uno tenue no, y la clave se aprende en cambio como parcialmente reforzada."
 author: "Omar David Pérez"
 date: "2026-12-11"
 categories: [Español, Notas de artículos, Aprendizaje pavloviano]
 lang: es
+number: 18
 ---
 
 ::: {.lang-switch-banner}

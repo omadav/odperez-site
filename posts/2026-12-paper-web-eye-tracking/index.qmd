@@ -1,10 +1,11 @@
 ---
-title: "Can a webcam replace a lab eye-tracker for studying decisions?"
+title: "[19] Can a webcam replace a lab eye-tracker for studying decisions?"
 description: "Paper note on Muñoz, Maksimenko, Henríquez-Jara, Bansal & Pérez (2025), Behavior Research Methods. We compared a research-grade eye-tracker with webcam-based tracking across screen sizes that mimic common devices."
 author: "Omar David Pérez"
 date: "2026-12-11"
 categories: [English, Paper notes, Methods, Attention, Choice modeling]
 lang: en
+number: 19
 ---
 
 ::: {.lang-switch-banner}

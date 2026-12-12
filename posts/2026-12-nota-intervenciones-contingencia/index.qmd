@@ -1,10 +1,11 @@
 ---
-title: "Romper el vínculo entre una acción y su consecuencia no la convierte en hábito"
+title: "[21] Romper el vínculo entre una acción y su consecuencia no la convierte en hábito"
 description: "Nota sobre Pérez, Oh, Dickinson, Arenas y Merlo (2026), BMC Psychology. La extinción y las recompensas no contingentes redujeron la respuesta, pero las personas siguieron actuando en función de la meta."
 author: "Omar David Pérez"
 date: "2026-12-11"
 categories: [Español, Notas de artículos, Acciones y hábitos]
 lang: es
+number: 21
 ---
 
 ::: {.lang-switch-banner}

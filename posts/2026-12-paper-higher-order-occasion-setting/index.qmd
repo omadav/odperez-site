@@ -1,10 +1,11 @@
 ---
-title: "Learning which signals tell you when other signals matter"
+title: "[9] Learning which signals tell you when other signals matter"
 description: "Paper note on Zbozinek, Pérez, Wise, Fanselow & Mobbs (2022), PLOS Computational Biology. People can learn second-order occasion setting, and a new computational model treats ambiguity as the trigger for this higher-order learning."
 author: "Omar David Pérez"
 date: "2026-12-11"
 categories: [English, Paper notes, Pavlovian learning, Computational modeling]
 lang: en
+number: 9
 ---
 
 ::: {.lang-switch-banner}

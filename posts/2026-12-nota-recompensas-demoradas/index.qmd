@@ -1,10 +1,11 @@
 ---
-title: "Cuando la retroalimentación llega tarde, las acciones pierden contacto con sus metas"
+title: "[16] Cuando la retroalimentación llega tarde, las acciones pierden contacto con sus metas"
 description: "Nota sobre Pérez y Urcelay (2025), npj Science of Learning. Demorar la consecuencia de una acción hace que las personas actúen menos y que sus acciones sean menos sensibles al valor de la consecuencia."
 author: "Omar David Pérez"
 date: "2026-12-11"
 categories: [Español, Notas de artículos, Acciones y hábitos]
 lang: es
+number: 16
 ---
 
 ::: {.lang-switch-banner}

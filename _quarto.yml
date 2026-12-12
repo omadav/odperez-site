@@ -1,6 +1,7 @@
 project:
   type: website
   output-dir: docs
+  pre-render: tools/blog_meta.py
   post-render: tools/postrender_lang.py
   resources:
     - CNAME
