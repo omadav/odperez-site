@@ -1,12 +1,12 @@
 ---
 title: "Investigación y Neuropolicy Lab"
-subtitle: "Cómo el aprendizaje, los hábitos y la atención moldean la elección humana, en el laboratorio y en el mundo real."
+subtitle: "Ciencia básica del comportamiento sobre el aprendizaje y la toma de decisiones, desde los humanos y otros animales hasta las elecciones en transporte, mercados, juego y salud mental."
 lang: es
 ---
 
-Mi programa de investigación aborda una pregunta fundamental para la psicología, la neurociencia y la economía: ¿por qué las personas persisten en elecciones subóptimas incluso cuando hay mejores alternativas disponibles, y qué intervenciones restablecen una conducta flexible y sensible al valor?
+Mi investigación es ciencia básica del comportamiento. Estudio cómo aprenden y toman decisiones los humanos, los animales y otros organismos, y combino este trabajo con modelamiento computacional, neurociencia y modelos económicos y econométricos para entender las decisiones en distintos contextos, desde la elección de consumo y de transporte hasta la salud mental y las adicciones.
 
-En lugar de tratar las preferencias y la atención como datos fijos, mi trabajo estudia cómo la experiencia repetida transforma tanto el control de la conducta como la información a la que atienden quienes toman decisiones. En el [**Neuropolicy Lab**](https://neuropolicylab.com) (Departamento de Ingeniería Industrial, Universidad de Chile) combinamos psicología experimental, aprendizaje por refuerzo computacional, seguimiento ocular, electrofisiología y datos administrativos para poner a prueba teorías mecanísticas de la toma de decisiones.
+Una pregunta que recorre este trabajo es por qué las personas persisten en elecciones subóptimas incluso cuando hay mejores alternativas disponibles, y qué intervenciones restablecen una conducta flexible y sensible al valor. En el [**Neuropolicy Lab**](https://neuropolicylab.com) (Departamento de Ingeniería Industrial, Universidad de Chile) combinamos experimentos conductuales, aprendizaje por refuerzo computacional, seguimiento ocular, electrofisiología y datos administrativos para poner a prueba teorías mecanísticas de la toma de decisiones.
 
 ## Líneas de investigación
 
@@ -40,4 +40,53 @@ Mediante una colaboración formal entre el ISCI y la Superintendencia de Casinos
 
 ## Colaboradores
 
-Mantengo colaboraciones activas con colegas de la **University of Cambridge** ([Anthony Dickinson](https://en.wikipedia.org/wiki/Tony_Dickinson)), **Caltech** ([John O'Doherty](https://hss.caltech.edu/people/john-p-odoherty)), **UCLA** ([Tomislav Zbozinek](https://anxietydepression.psych.ucla.edu/people/tomislav-zbozinek-ph-d)), **National University of Singapore** ([Prateek Bansal](https://cde.nus.edu.sg/cee/staff/prateek-bansal/)), **University of Nottingham** ([Gonzalo Urcelay](https://www.nottingham.ac.uk/psychology/people/gonzalo.urcelay)), **University of Sussex** ([Emiliano Merlo](https://www.sussex.ac.uk/research/centres/sussex-neuroscience/phd/4yearphd/supervisors/cellular-projects/emiliano-merlo-project)), **Florida International University** ([Fabián Soto](https://case.fiu.edu/about/directory/profiles/soto-caro-fabian.html)), **Loughborough University** ([Steve Sharman](https://www.lboro.ac.uk/schools/sport-exercise-health-sciences/people/steve-sharman/)), **University of British Columbia** ([Luke Clark](https://psych.ubc.ca/profile/luke-clark)), la **Universidad de Talca** ([Edgar Vogel](https://investigadores.anid.cl/es/public_search/researcher?id=4986)) y la **Universidad de Chile** ([Bastián Henríquez-Jara](https://investigadores.anid.cl/es/public_search/researcher?id=43536), [Marcela Munizaga](https://ingenieria.uchile.cl/english/faculty/authorities/marcela-munizaga-munoz) y [Ángelo Guevara](https://investigadores.anid.cl/es/public_search/researcher?id=27169)).
+Trabajo con colegas de la psicología, la neurociencia, la ingeniería, la economía, el marketing y las políticas públicas, agrupados aquí según el área del trabajo conjunto.
+
+::: {.collab-groups}
+
+::: {.collab-group}
+### Procesos conductuales y psicológicos
+
+- [Anthony Dickinson](https://en.wikipedia.org/wiki/Tony_Dickinson), University of Cambridge
+- [John O'Doherty](https://hss.caltech.edu/people/john-p-odoherty), Caltech
+- [Tomislav Zbozinek](https://anxietydepression.psych.ucla.edu/people/tomislav-zbozinek-ph-d), UCLA
+- [Emiliano Merlo](https://www.sussex.ac.uk/research/centres/sussex-neuroscience/phd/4yearphd/supervisors/cellular-projects/emiliano-merlo-project), University of Sussex
+- [Gonzalo Urcelay](https://www.nottingham.ac.uk/psychology/people/gonzalo.urcelay), University of Nottingham
+- [Fabián Soto](https://case.fiu.edu/about/directory/profiles/soto-caro-fabian.html), Florida International University
+- [Edgar Vogel](https://investigadores.anid.cl/es/public_search/researcher?id=4986), Universidad de Talca
+:::
+
+::: {.collab-group}
+### Conducta de viaje y transporte
+
+- [Marcela Munizaga](https://ingenieria.uchile.cl/english/faculty/authorities/marcela-munizaga-munoz), Universidad de Chile
+- [Ángelo Guevara](https://investigadores.anid.cl/es/public_search/researcher?id=27169), Universidad de Chile
+:::
+
+::: {.collab-group}
+### Decisiones económicas
+
+- [Prateek Bansal](https://cde.nus.edu.sg/cee/staff/prateek-bansal/), National University of Singapore
+- [Bastián Henríquez-Jara](https://investigadores.anid.cl/es/public_search/researcher?id=43536), Universidad de Chile
+:::
+
+::: {.collab-group}
+### Juego y apuestas
+
+- [Luke Clark](https://psych.ubc.ca/profile/luke-clark), University of British Columbia
+- [Steve Sharman](https://www.lboro.ac.uk/schools/sport-exercise-health-sciences/people/steve-sharman/), Loughborough University
+- [Mario Sanclemente](https://www.scj.gob.cl/), Superintendencia de Casinos de Juego (SCJ)
+:::
+
+::: {.collab-group}
+### Marketing
+
+- [Andrés Musalem](https://www.dii.uchile.cl/quien/amusalem/), Universidad de Chile
+:::
+
+::: {.collab-group}
+### Salud mental
+
+- [Tomislav Zbozinek](https://anxietydepression.psych.ucla.edu/people/tomislav-zbozinek-ph-d), UCLA
+:::
+:::

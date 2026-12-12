@@ -1,11 +1,11 @@
 ---
 title: "Research & Neuropolicy Lab"
-subtitle: "How learning, habits, and attention shape human choice across the lab and the real world."
+subtitle: "Basic behavioral science of learning and decision making, from humans and other animals to choices in transport, markets, gambling and mental health."
 ---
 
-My research program examines a foundational question across psychology, neuroscience, and economics: why do people persist in suboptimal choices even when better alternatives are available, and what interventions restore flexible, value-sensitive behavior?
+My research is basic behavioral science. I study how humans, animals and other organisms learn and make decisions, and I combine this work with computational modeling, neuroscience, and economic and econometric modeling to understand decisions in different contexts, from consumer and transportation choices to mental health and addiction.
 
-Rather than treating preferences and attention as fixed inputs, my work studies how repeated experience reshapes both behavioral control and the information decision makers attend to. At the [**Neuropolicy Lab**](https://neuropolicylab.com) (Department of Industrial Engineering, University of Chile), we combine experimental psychology, computational reinforcement learning, eye-tracking, electrophysiology, and administrative data to test mechanistic theories of decision making.
+A question that runs through this work is why people persist in suboptimal choices even when better alternatives are available, and what interventions restore flexible, value-sensitive behavior. At the [**Neuropolicy Lab**](https://neuropolicylab.com) (Department of Industrial Engineering, University of Chile), we combine behavioral experiments, computational reinforcement learning, eye-tracking, electrophysiology, and administrative data to test mechanistic theories of decision making.
 
 ## Core Research Lines
 
@@ -39,4 +39,53 @@ Through a formal collaboration between ISCI and Chile's Superintendencia de Casi
 
 ## Collaborators
 
-I maintain active research collaborations with colleagues at the **University of Cambridge** ([Anthony Dickinson](https://en.wikipedia.org/wiki/Tony_Dickinson)), **Caltech** ([John O'Doherty](https://hss.caltech.edu/people/john-p-odoherty)), **UCLA** ([Tomislav Zbozinek](https://anxietydepression.psych.ucla.edu/people/tomislav-zbozinek-ph-d)), **National University of Singapore** ([Prateek Bansal](https://cde.nus.edu.sg/cee/staff/prateek-bansal/)), **University of Nottingham** ([Gonzalo Urcelay](https://www.nottingham.ac.uk/psychology/people/gonzalo.urcelay)), **University of Sussex** ([Emiliano Merlo](https://www.sussex.ac.uk/research/centres/sussex-neuroscience/phd/4yearphd/supervisors/cellular-projects/emiliano-merlo-project)), **Florida International University** ([Fabián Soto](https://case.fiu.edu/about/directory/profiles/soto-caro-fabian.html)), **Loughborough University** ([Steve Sharman](https://www.lboro.ac.uk/schools/sport-exercise-health-sciences/people/steve-sharman/)), **University of British Columbia** ([Luke Clark](https://psych.ubc.ca/profile/luke-clark)), **University of Talca** ([Edgar Vogel](https://investigadores.anid.cl/en/public_search/researcher?id=4986)), and the **University of Chile** ([Bastián Henríquez-Jara](https://investigadores.anid.cl/en/public_search/researcher?id=43536), [Marcela Munizaga](https://ingenieria.uchile.cl/english/faculty/authorities/marcela-munizaga-munoz), and [Ángelo Guevara](https://investigadores.anid.cl/en/public_search/researcher?id=27169)).
+I work with colleagues in psychology, neuroscience, engineering, economics, marketing and public policy, grouped here by the area of our joint work.
+
+::: {.collab-groups}
+
+::: {.collab-group}
+### Behavioral and psychological processes
+
+- [Anthony Dickinson](https://en.wikipedia.org/wiki/Tony_Dickinson), University of Cambridge
+- [John O'Doherty](https://hss.caltech.edu/people/john-p-odoherty), Caltech
+- [Tomislav Zbozinek](https://anxietydepression.psych.ucla.edu/people/tomislav-zbozinek-ph-d), UCLA
+- [Emiliano Merlo](https://www.sussex.ac.uk/research/centres/sussex-neuroscience/phd/4yearphd/supervisors/cellular-projects/emiliano-merlo-project), University of Sussex
+- [Gonzalo Urcelay](https://www.nottingham.ac.uk/psychology/people/gonzalo.urcelay), University of Nottingham
+- [Fabián Soto](https://case.fiu.edu/about/directory/profiles/soto-caro-fabian.html), Florida International University
+- [Edgar Vogel](https://investigadores.anid.cl/en/public_search/researcher?id=4986), Universidad de Talca
+:::
+
+::: {.collab-group}
+### Transportation behavior
+
+- [Marcela Munizaga](https://ingenieria.uchile.cl/english/faculty/authorities/marcela-munizaga-munoz), University of Chile
+- [Ángelo Guevara](https://investigadores.anid.cl/en/public_search/researcher?id=27169), University of Chile
+:::
+
+::: {.collab-group}
+### Economic decisions
+
+- [Prateek Bansal](https://cde.nus.edu.sg/cee/staff/prateek-bansal/), National University of Singapore
+- [Bastián Henríquez-Jara](https://investigadores.anid.cl/en/public_search/researcher?id=43536), University of Chile
+:::
+
+::: {.collab-group}
+### Gambling
+
+- [Luke Clark](https://psych.ubc.ca/profile/luke-clark), University of British Columbia
+- [Steve Sharman](https://www.lboro.ac.uk/schools/sport-exercise-health-sciences/people/steve-sharman/), Loughborough University
+- [Mario Sanclemente](https://www.scj.gob.cl/), Superintendencia de Casinos de Juego (SCJ)
+:::
+
+::: {.collab-group}
+### Marketing
+
+- [Andrés Musalem](https://www.dii.uchile.cl/quien/amusalem/), University of Chile
+:::
+
+::: {.collab-group}
+### Mental health
+
+- [Tomislav Zbozinek](https://anxietydepression.psych.ucla.edu/people/tomislav-zbozinek-ph-d), UCLA
+:::
+:::
