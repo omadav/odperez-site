@@ -15,6 +15,8 @@ listing:
   date-format: "D [de] MMMM [de] YYYY"
 ---
 
+{{< include ../assets/_cloud-es.qmd >}}
+
 {{< include ../assets/_rmap-es.qmd >}}
 
 ::: {.blog-intro}

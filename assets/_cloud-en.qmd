@@ -1,0 +1,52 @@
+```{=html}
+<figure class="wcloud">
+<svg viewBox="24 3 734 435" role="img" xmlns="http://www.w3.org/2000/svg" font-family="Inter, Helvetica, Arial, sans-serif" letter-spacing="-0.01em" aria-label="Word cloud of the blog">
+<text x="380.0" y="220.0" text-anchor="middle" dominant-baseline="central" font-size="50.0" font-weight="700" fill="#2f7d6d" style="--d:0ms"><title>learning: 86 mentions</title>learning</text>
+<text x="384.8" y="271.8" text-anchor="middle" dominant-baseline="central" font-size="49.6" font-weight="700" fill="#1f5f8b" style="--d:35ms"><title>habits: 84 mentions</title>habits</text>
+<text x="362.5" y="169.5" text-anchor="middle" dominant-baseline="central" font-size="47.0" font-weight="700" fill="#1f5f8b" style="--d:70ms"><title>actions: 73 mentions</title>actions</text>
+<text x="342.4" y="119.8" text-anchor="middle" dominant-baseline="central" font-size="46.3" font-weight="700" fill="#2f7d6d" style="--d:105ms"><title>rewards: 70 mentions</title>rewards</text>
+<text x="409.2" y="319.4" text-anchor="middle" dominant-baseline="central" font-size="40.4" font-weight="700" fill="#1f5f8b" style="--d:140ms"><title>goal-directed: 48 mentions</title>goal-directed</text>
+<text x="531.5" y="166.7" text-anchor="middle" dominant-baseline="central" font-size="39.8" font-weight="700" fill="#b4532a" style="--d:175ms"><title>choice: 46 mentions</title>choice</text>
+<text x="204.4" y="266.6" text-anchor="middle" dominant-baseline="central" font-size="38.6" font-weight="700" fill="#2f7d6d" style="--d:210ms"><title>outcomes: 42 mentions</title>outcomes</text>
+<text x="393.7" y="360.5" text-anchor="middle" dominant-baseline="central" font-size="38.2" font-weight="700" fill="#2f7d6d" style="--d:245ms"><title>computational models: 41 mentions</title>computational models</text>
+<text x="199.7" y="226.7" text-anchor="middle" dominant-baseline="central" font-size="35.5" font-weight="700" fill="#1f5f8b" style="--d:280ms"><title>theory: 33 mentions</title>theory</text>
+<text x="577.8" y="269.2" text-anchor="middle" dominant-baseline="central" font-size="35.2" font-weight="700" fill="#2f7d6d" style="--d:315ms"><title>prediction: 32 mentions</title>prediction</text>
+<text x="597.6" y="207.5" text-anchor="middle" dominant-baseline="central" font-size="34.4" font-weight="700" fill="#1f5f8b" style="--d:350ms"><title>repetition: 30 mentions</title>repetition</text>
+<text x="217.4" y="188.2" text-anchor="middle" dominant-baseline="central" font-size="33.3" font-weight="600" fill="#2f7d6d" style="--d:385ms"><title>cues: 27 mentions</title>cues</text>
+<text x="326.6" y="78.6" text-anchor="middle" dominant-baseline="central" font-size="32.5" font-weight="600" fill="#2f7d6d" style="--d:420ms"><title>occasion setting: 25 mentions</title>occasion setting</text>
+<text x="507.2" y="124.7" text-anchor="middle" dominant-baseline="central" font-size="31.2" font-weight="600" fill="#1f5f8b" style="--d:455ms"><title>control: 22 mentions</title>control</text>
+<text x="151.0" y="154.0" text-anchor="middle" dominant-baseline="central" font-size="30.3" font-weight="600" fill="#b4532a" style="--d:490ms"><title>AI agents: 20 mentions</title>AI agents</text>
+<text x="620.2" y="138.9" text-anchor="middle" dominant-baseline="central" font-size="30.3" font-weight="600" fill="#1f5f8b" transform="rotate(-90 620.2 138.9)" style="--d:525ms"><title>value: 20 mentions</title>value</text>
+<text x="95.6" y="255.8" text-anchor="middle" dominant-baseline="central" font-size="27.3" font-weight="600" fill="#b4532a" transform="rotate(-90 95.6 255.8)" style="--d:560ms"><title>similarity: 14 mentions</title>similarity</text>
+<text x="182.2" y="309.3" text-anchor="middle" dominant-baseline="central" font-size="26.8" font-weight="600" fill="#1f5f8b" style="--d:595ms"><title>attention: 13 mentions</title>attention</text>
+<text x="176.7" y="123.3" text-anchor="middle" dominant-baseline="central" font-size="26.8" font-weight="600" fill="#b4532a" style="--d:630ms"><title>gambling: 13 mentions</title>gambling</text>
+<text x="356.4" y="47.3" text-anchor="middle" dominant-baseline="central" font-size="26.8" font-weight="600" fill="#b4532a" style="--d:665ms"><title>public policy: 13 mentions</title>public policy</text>
+<text x="649.6" y="302.6" text-anchor="middle" dominant-baseline="central" font-size="26.8" font-weight="600" fill="#1f5f8b" style="--d:700ms"><title>punishment: 13 mentions</title>punishment</text>
+<text x="550.4" y="78.5" text-anchor="middle" dominant-baseline="central" font-size="26.8" font-weight="600" fill="#b4532a" style="--d:735ms"><title>transport: 13 mentions</title>transport</text>
+<text x="680.3" y="174.0" text-anchor="middle" dominant-baseline="central" font-size="26.2" font-weight="600" fill="#1f5f8b" style="--d:770ms"><title>brain: 12 mentions</title>brain</text>
+<text x="439.2" y="394.7" text-anchor="middle" dominant-baseline="central" font-size="26.2" font-weight="600" fill="#2f7d6d" style="--d:805ms"><title>causal beliefs: 12 mentions</title>causal beliefs</text>
+<text x="248.2" y="396.7" text-anchor="middle" dominant-baseline="central" font-size="25.6" font-weight="600" fill="#1f5f8b" style="--d:840ms"><title>devaluation: 11 mentions</title>devaluation</text>
+<text x="64.3" y="240.8" text-anchor="middle" dominant-baseline="central" font-size="25.6" font-weight="600" fill="#2f7d6d" transform="rotate(-90 64.3 240.8)" style="--d:875ms"><title>feedback: 11 mentions</title>feedback</text>
+<text x="692.9" y="146.7" text-anchor="middle" dominant-baseline="central" font-size="25.0" font-weight="600" fill="#b4532a" style="--d:910ms"><title>anxiety: 10 mentions</title>anxiety</text>
+<text x="540.2" y="45.1" text-anchor="middle" dominant-baseline="central" font-size="24.3" font-weight="600" fill="#2f7d6d" style="--d:945ms"><title>habituation: 9 mentions</title>habituation</text>
+<text x="306.7" y="19.9" text-anchor="middle" dominant-baseline="central" font-size="24.3" font-weight="600" fill="#1f5f8b" style="--d:980ms"><title>rate correlation: 9 mentions</title>rate correlation</text>
+<text x="638.5" y="238.1" text-anchor="middle" dominant-baseline="central" font-size="23.6" font-weight="600" fill="#1f5f8b" style="--d:1015ms"><title>avoidance: 8 mentions</title>avoidance</text>
+<text x="117.3" y="92.1" text-anchor="middle" dominant-baseline="central" font-size="23.6" font-weight="600" fill="#2f7d6d" style="--d:1050ms"><title>context: 8 mentions</title>context</text>
+<text x="654.2" y="333.9" text-anchor="middle" dominant-baseline="central" font-size="23.6" font-weight="600" fill="#2f7d6d" style="--d:1085ms"><title>delay: 8 mentions</title>delay</text>
+<text x="445.2" y="421.5" text-anchor="middle" dominant-baseline="central" font-size="23.6" font-weight="600" fill="#b4532a" style="--d:1120ms"><title>self-exclusion: 8 mentions</title>self-exclusion</text>
+<text x="96.4" y="352.6" text-anchor="middle" dominant-baseline="central" font-size="22.8" font-weight="600" fill="#2f7d6d" style="--d:1155ms"><title>experience: 7 mentions</title>experience</text>
+<text x="192.6" y="423.0" text-anchor="middle" dominant-baseline="central" font-size="22.8" font-weight="600" fill="#2f7d6d" style="--d:1190ms"><title>reinforcement learning: 7 mentions</title>reinforcement learning</text>
+<text x="694.1" y="121.3" text-anchor="middle" dominant-baseline="central" font-size="22.8" font-weight="600" fill="#b4532a" style="--d:1225ms"><title>utility: 7 mentions</title>utility</text>
+<text x="155.0" y="48.2" text-anchor="middle" dominant-baseline="central" font-size="21.2" font-weight="600" fill="#b4532a" style="--d:1260ms"><title>decision making: 5 mentions</title>decision making</text>
+<text x="491.2" y="21.3" text-anchor="middle" dominant-baseline="central" font-size="20.2" font-weight="600" fill="#2f7d6d" style="--d:1295ms"><title>Pavlovian: 4 mentions</title>Pavlovian</text>
+<text x="688.9" y="80.1" text-anchor="middle" dominant-baseline="central" font-size="20.2" font-weight="600" fill="#2f7d6d" style="--d:1330ms"><title>contingency: 4 mentions</title>contingency</text>
+<text x="38.0" y="239.4" text-anchor="middle" dominant-baseline="central" font-size="20.2" font-weight="600" fill="#1f5f8b" transform="rotate(-90 38.0 239.4)" style="--d:1365ms"><title>eye-tracking: 4 mentions</title>eye-tracking</text>
+<text x="634.6" y="394.6" text-anchor="middle" dominant-baseline="central" font-size="20.2" font-weight="600" fill="#2f7d6d" style="--d:1400ms"><title>generalization: 4 mentions</title>generalization</text>
+<text x="638.2" y="417.0" text-anchor="middle" dominant-baseline="central" font-size="19.1" font-weight="500" fill="#2f7d6d" style="--d:1435ms"><title>Rescorla-Wagner: 3 mentions</title>Rescorla-Wagner</text>
+<text x="686.7" y="359.4" text-anchor="middle" dominant-baseline="central" font-size="19.1" font-weight="500" fill="#b4532a" style="--d:1470ms"><title>exploration: 3 mentions</title>exploration</text>
+<text x="101.2" y="377.0" text-anchor="middle" dominant-baseline="central" font-size="17.8" font-weight="500" fill="#1f5f8b" style="--d:1505ms"><title>flexibility: 2 mentions</title>flexibility</text>
+<text x="632.6" y="20.5" text-anchor="middle" dominant-baseline="central" font-size="17.8" font-weight="500" fill="#2f7d6d" style="--d:1540ms"><title>prediction error: 2 mentions</title>prediction error</text>
+</svg>
+<figcaption>The terms that come up most often in the blog posts: the bigger the word, the more often it appears. Colours follow the three themes of the map.</figcaption>
+</figure>
+```

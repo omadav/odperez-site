@@ -699,3 +699,13 @@ figure.rmap figcaption, figure.timeline figcaption { font-family: var(--sans); f
 .blog-toc h2 .anchorjs-link { order: 3; }
 .rm-node, .rm-node:hover, .tl-dot, .tl-dot:hover { text-decoration: none !important; }
 figure.rmap svg a text, figure.timeline svg a text { text-decoration: none; }
+
+/* Word cloud */
+figure.wcloud { margin: 0.25rem 0 1.25rem; padding: 1.4rem 1.2rem 0.9rem; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; }
+figure.wcloud svg { display: block; width: 100%; height: auto; }
+figure.wcloud text { cursor: default; transition: opacity 0.2s ease; animation: wc-in 0.6s ease both; animation-delay: var(--d); }
+figure.wcloud svg:hover text { opacity: 0.3; }
+figure.wcloud svg:hover text:hover { opacity: 1; }
+figure.wcloud figcaption { font-family: var(--sans); font-size: 0.8rem; color: var(--subtle); line-height: 1.5; margin-top: 0.8rem; }
+@keyframes wc-in { from { opacity: 0; } to { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { figure.wcloud text { animation: none; } }

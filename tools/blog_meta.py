@@ -8,11 +8,13 @@
 - Writes tools/blog_index.json, used by postrender_lang.py for "Posts on similar topics".
 - Writes `theme:` (learn / control / world) and `image: thumb.svg` into each post's front matter;
   thumb.svg is the post's first schematic figure, shown in the blog listings.
-- Writes assets/_rmap-{en,es}.qmd (map of topics) and assets/_timeline-{en,es}.qmd (papers by
+- Writes assets/_cloud-{en,es}.qmd (word cloud of the terms in tools/cloud_terms.py),
+  assets/_rmap-{en,es}.qmd (map of topics) and assets/_timeline-{en,es}.qmd (papers by
   year), included in blog.qmd and toc.qmd.
 The script is idempotent.
 """
-import glob, html, json, os, re
+import glob, html, json, os, re, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
@@ -255,6 +257,73 @@ def timeline(posts, lang):
             f'\n<div class="viz-legend">{legend}</div>\n<figcaption>{esc(cap)}</figcaption>\n</figure>\n```\n')
 
 
+
+# ---------------------------------------------------------------- word cloud
+def post_body(text):
+    s = re.sub(r'^---\n.*?\n---\n', '', text, flags=re.S)
+    s = re.sub(r'```\{=html\}.*?```', '', s, flags=re.S)
+    s = re.sub(r'\]\([^)]*\)', ']', s)
+    return re.sub(r'https?://\S+', '', s)
+
+
+def word_cloud(posts, lang):
+    """Key terms from tools/cloud_terms.py, sized by how often they appear in the posts."""
+    import math, zlib
+    from cloud_terms import TERMS
+    es = lang == 'es'
+    text = '\n'.join(post_body(p['text']) for p in posts)
+    words = []
+    for en_l, en_re, es_l, es_re, th in TERMS:
+        n = len(re.findall(es_re if es else en_re, text, re.I))
+        if n:
+            words.append((es_l if es else en_l, n, th))
+    words.sort(key=lambda w: (-w[1], w[0]))
+    top = words[0][1]
+    W, H, cx, cy = 760, 440, 380, 220
+    placed, out = [], []
+
+    def width(word, fs):
+        wide = sum(1 for ch in word if ch.isupper() or ch in 'mwMW')
+        return fs * (0.56 * len(word) + 0.12 * wide) + 6
+
+    for i, (word, n, th) in enumerate(words):
+        fs = round(12 + 38 * math.sqrt(n / top), 1)
+        w, h = width(word, fs), fs * 1.02
+        h_ = zlib.crc32(word.encode())
+        vertical = i >= 4 and n < top * 0.35 and len(word) <= 12 and h_ % 4 == 0
+        bw, bh = (h, w) if vertical else (w, h)
+        start = (h_ % 628) / 100
+        t = 0
+        while t < 700:
+            a = start + t
+            x = cx + 0.55 * t * 1.9 * math.cos(a)
+            y = cy + 0.55 * t * math.sin(a)
+            box = (x - bw / 2, y - bh / 2, x + bw / 2, y + bh / 2)
+            if box[0] >= 0 and box[2] <= W and box[1] >= 0 and box[3] <= H and all(
+                    box[2] + 2 < b[0] or box[0] - 2 > b[2] or box[3] + 1 < b[1] or box[1] - 1 > b[3] for b in placed):
+                break
+            t += 0.05
+        else:
+            continue
+        placed.append(box)
+        rot = f' transform="rotate(-90 {x:.1f} {y:.1f})"' if vertical else ''
+        unit = ('menciones' if n != 1 else 'mención') if es else ('mentions' if n != 1 else 'mention')
+        weight = 700 if fs >= 34 else 600 if fs >= 20 else 500
+        out.append(f'<text x="{x:.1f}" y="{y:.1f}" text-anchor="middle" dominant-baseline="central" '
+                   f'font-size="{fs}" font-weight="{weight}" fill="{COLOR[th]}"{rot} style="--d:{i * 35}ms">'
+                   f'<title>{esc(word)}: {n} {unit}</title>{esc(word)}</text>')
+    x0 = min(b[0] for b in placed) - 4; y0 = min(b[1] for b in placed) - 4
+    x1 = max(b[2] for b in placed) + 4; y1 = max(b[3] for b in placed) + 4
+    svg = (f'<svg viewBox="{x0:.0f} {y0:.0f} {x1 - x0:.0f} {y1 - y0:.0f}" role="img" xmlns="http://www.w3.org/2000/svg" '
+           'font-family="Inter, Helvetica, Arial, sans-serif" letter-spacing="-0.01em" aria-label="'
+           + ('Nube de palabras del blog' if es else 'Word cloud of the blog') + '">\n' + '\n'.join(out) + '\n</svg>')
+    cap = ('Los términos que más aparecen en las entradas del blog: mientras más grande la palabra, más veces aparece. '
+           'Los colores siguen los tres temas del mapa.') if es else (
+           'The terms that come up most often in the blog posts: the bigger the word, the more often it appears. '
+           'Colours follow the three themes of the map.')
+    return f'```{{=html}}\n<figure class="wcloud">\n{svg}\n<figcaption>{esc(cap)}</figcaption>\n</figure>\n```\n'
+
+
 def toc_page(posts, lang):
     groups = {}
     for p in posts:
@@ -325,6 +394,8 @@ def main():
     en_posts = [p for p in posts if p['lang'] == 'en']
     for lang in ('en', 'es'):
         write_if_changed(os.path.join(ROOT, 'assets', f'_rmap-{lang}.qmd'), research_map(en_posts, lang))
+        write_if_changed(os.path.join(ROOT, 'assets', f'_cloud-{lang}.qmd'),
+                         word_cloud([p for p in posts if p['lang'] == lang], lang))
         write_if_changed(os.path.join(ROOT, 'assets', f'_timeline-{lang}.qmd'),
                          timeline([p for p in posts if p['lang'] == lang], lang))
     print(f'blog_meta: {len(keys)} numbered posts ({len(new)} new)')
