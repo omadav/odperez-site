@@ -1,16 +1,16 @@
-<svg viewBox="0 0 760 300" role="img" aria-label="Cuatro fases del experimento: aprender, castigar, revalorar, prueba" xmlns="http://www.w3.org/2000/svg" font-family="Inter, Helvetica, Arial, sans-serif">
+<svg viewBox="0 0 760 300" role="img" aria-label="Cuatro fases del experimento: aprender, castigar, revalorar, prueba" xmlns="http://www.w3.org/2000/svg" font-family="IBM Plex Sans, Helvetica, Arial, sans-serif">
   <defs>
-    <marker id="arr1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5d636e"/></marker>
-    <symbol id="bolt" viewBox="0 0 20 30"><path d="M12 0 L2 17 H9 L6 30 L18 11 H11 Z" fill="#b4532a"/></symbol>
+    <marker id="arr1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a3aab4"/></marker>
+    <symbol id="bolt" viewBox="0 0 20 30"><path d="M12 0 L2 17 H9 L6 30 L18 11 H11 Z" fill="#e8915f"/></symbol>
   </defs>
   <style>
-    .ph{font-size:12px;font-weight:600;fill:#1f5f8b;letter-spacing:.05em}
-    .t{font-size:12.5px;fill:#1d1f23}
-    .m{font-size:11.5px;fill:#5d636e}
-    .box{fill:#ffffff;stroke:#e4e1da}
-    .lev{fill:#e8f0f6;stroke:#1f5f8b;stroke-width:1.2}
+    .ph{font-size:12px;font-weight:600;fill:#6cb0e0;letter-spacing:.05em}
+    .t{font-size:12.5px;fill:#e6e8eb}
+    .m{font-size:11.5px;fill:#a3aab4}
+    .box{fill:#181c22;stroke:#2a3038}
+    .lev{fill:#1c2a36;stroke:#6cb0e0;stroke-width:1.2}
     .food{fill:#c9a227}
-    .ln{stroke:#5d636e;stroke-width:1.2;fill:none}
+    .ln{stroke:#a3aab4;stroke-width:1.2;fill:none}
   </style>
 
   <!-- Panel 1 -->
@@ -52,7 +52,7 @@
   <text class="m" x="398" y="242">aversivo.</text>
 
   <!-- Panel 4 -->
-  <rect class="box" x="574" y="4" width="182" height="292" rx="6" style="stroke:#1f5f8b"/>
+  <rect class="box" x="574" y="4" width="182" height="292" rx="6" style="stroke:#6cb0e0"/>
   <text class="ph" x="588" y="28">4 · PRUEBA</text>
   <text class="m" x="588" y="46">Sin descargas ni comida</text>
   <rect class="lev" x="592" y="80" width="56" height="26" rx="4"/><text class="t" x="620" y="97" text-anchor="middle">A</text>

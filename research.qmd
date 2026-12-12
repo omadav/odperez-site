@@ -56,6 +56,12 @@ I work with colleagues in psychology, neuroscience, engineering, economics, mark
 :::
 
 ::: {.collab-group}
+### Decision neuroscience
+
+- [John O'Doherty](https://hss.caltech.edu/people/john-p-odoherty), Caltech
+:::
+
+::: {.collab-group}
 ### Transportation behavior
 
 - [Marcela Munizaga](https://ingenieria.uchile.cl/english/faculty/authorities/marcela-munizaga-munoz), University of Chile

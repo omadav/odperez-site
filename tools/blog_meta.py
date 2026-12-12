@@ -60,9 +60,9 @@ def write_front_matter(p, number):
 # ---------------------------------------------------------------- topics and themes
 # Three themes, drawn as the columns of the research map (left to right).
 THEMES = [
-    ('learn', 'How we learn', 'Cómo aprendemos', '#2f7d6d'),
-    ('control', 'How behavior is controlled', 'Cómo se controla la conducta', '#1f5f8b'),
-    ('world', 'Where it matters', 'Dónde importa', '#b4532a'),
+    ('learn', 'How we learn', 'Cómo aprendemos', '#5cc0a3'),
+    ('control', 'How behavior is controlled', 'Cómo se controla la conducta', '#6cb0e0'),
+    ('world', 'Where it matters', 'Dónde importa', '#e8915f'),
 ]
 COLOR = {t[0]: t[3] for t in THEMES}
 # Topics shown on the map: English category, theme, Spanish label, short description (en, es).
@@ -116,6 +116,15 @@ def theme_of(cats):
 def first_svg(text):
     m = re.search(r'<svg\b.*?</svg>', text, re.S)
     return m.group(0) if m else None
+
+
+# The site is dark; figures inside posts are written with the light palette and recoloured
+# by styles.css, but thumbnails are <img> files, so they are recoloured here.
+DARK = {'#fbfaf7': '#111418', '#ffffff': '#181c22', '#1d1f23': '#e6e8eb', '#5d636e': '#a3aab4', '#8a8f98': '#7b838e', '#e4e1da': '#2a3038', '#d6d2c9': '#2a3038', '#1f5f8b': '#6cb0e0', '#174a6d': '#8fc4ea', '#e8f0f6': '#1c2a36', '#2f7d6d': '#5cc0a3', '#b4532a': '#e8915f', '#f4f2ed': '#1d2229', '#eeebe4': '#232932', '#f1efea': '#222831', '#f7f5f0': '#20262e'}
+
+
+def dark(s):
+    return re.sub(r'#[0-9a-fA-F]{6}\b', lambda m: DARK.get(m.group(0).lower(), m.group(0)), s)
 
 
 def write_if_changed(path, content):
@@ -381,7 +390,8 @@ def main():
             svg = first_svg(p['text'])
             p['thumb'] = bool(svg)
             if svg:
-                write_if_changed(os.path.join(os.path.dirname(p['path']), 'thumb.svg'), svg + '\n')
+                write_if_changed(os.path.join(os.path.dirname(p['path']), 'thumb.svg'),
+                                 dark(svg).replace('Inter, Helvetica', 'IBM Plex Sans, Helvetica') + '\n')
             write_front_matter(p, p['number'])
             index.append(dict(slug=p['slug'], lang=p['lang'], number=p['number'], title=p['title'],
                               cats=[c for c in p['cats'] if c not in SKIP_CATS]))
@@ -393,11 +403,11 @@ def main():
             open(target, 'w', encoding='utf-8').write(page)
     en_posts = [p for p in posts if p['lang'] == 'en']
     for lang in ('en', 'es'):
-        write_if_changed(os.path.join(ROOT, 'assets', f'_rmap-{lang}.qmd'), research_map(en_posts, lang))
+        write_if_changed(os.path.join(ROOT, 'assets', f'_rmap-{lang}.qmd'), dark(research_map(en_posts, lang)))
         write_if_changed(os.path.join(ROOT, 'assets', f'_cloud-{lang}.qmd'),
-                         word_cloud([p for p in posts if p['lang'] == lang], lang))
+                         dark(word_cloud([p for p in posts if p['lang'] == lang], lang)))
         write_if_changed(os.path.join(ROOT, 'assets', f'_timeline-{lang}.qmd'),
-                         timeline([p for p in posts if p['lang'] == lang], lang))
+                         dark(timeline([p for p in posts if p['lang'] == lang], lang)))
     print(f'blog_meta: {len(keys)} numbered posts ({len(new)} new)')
 
 

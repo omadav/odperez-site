@@ -57,6 +57,12 @@ Trabajo con colegas de la psicología, la neurociencia, la ingeniería, la econo
 :::
 
 ::: {.collab-group}
+### Neurociencia de la decisión
+
+- [John O'Doherty](https://hss.caltech.edu/people/john-p-odoherty), Caltech
+:::
+
+::: {.collab-group}
 ### Conducta de viaje y transporte
 
 - [Marcela Munizaga](https://ingenieria.uchile.cl/english/faculty/authorities/marcela-munizaga-munoz), Universidad de Chile
