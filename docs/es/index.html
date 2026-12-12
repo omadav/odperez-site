@@ -82,9 +82,9 @@ ul.task-list li input[type="checkbox"] {
     }
 
     const options = {
-      valueNames: ['listing-date','listing-title','listing-description','listing-categories','listing-reading-time',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
+      valueNames: ['listing-number','listing-theme','listing-image','listing-date','listing-title','listing-author','listing-description','listing-categories',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-date-modified-sort'] },{ data: ['listing-file-modified-sort'] },{ data: ['listing-reading-time-sort'] },{ data: ['listing-word-count-sort'] }],
       
-      searchColumns: ["listing-date","listing-title","listing-author","listing-image","listing-description"],
+      searchColumns: ["listing-project","listing-website","listing-format","listing-engines","listing-language","listing-title","listing-description","listing-author","listing-date","listing-categories","listing-lang","listing-number","listing-theme","listing-image","listing-path","listing-outputHref","listing-date-modified","listing-filename","listing-file-modified","listing-reading-time","listing-word-count"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
@@ -307,97 +307,68 @@ Behavior Research Methods, 57(12), 339
 </section>
 <section id="lo-último-del-blog" class="level2">
 <h2 class="anchored" data-anchor-id="lo-último-del-blog">Lo último del blog</h2>
-<div id="listing-latest-posts" class="quarto-listing quarto-listing-container-default">
-<div class="list quarto-listing-default">
-<div class="quarto-post image-right" data-index="0" data-categories="RXNwYSVDMyVCMW9sJTJDTm90YXMlMjBkZSUyMGFydCVDMyVBRGN1bG9zJTJDTW9kZWxvcyUyMGRlJTIwZWxlY2NpJUMzJUIzbiUyQ1Rlb3IlQzMlQURh" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797045318041" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="587">
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="../posts/2026-12-nota-utilidad-ponderada-similitud/index.html" class="no-external">[25] Por qué agregar una opción cambia lo que preferimos: una lección del aprendizaje animal</a>
-</h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('RXNwYSVDMyVCMW9s'); return false;">Español</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('Tm90YXMlMjBkZSUyMGFydCVDMyVBRGN1bG9z'); return false;">Notas de artículos</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('TW9kZWxvcyUyMGRlJTIwZWxlY2NpJUMzJUIzbg=='); return false;">Modelos de elección</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('VGVvciVDMyVBRGE='); return false;">Teoría</div>
-
-</div>
-<div class="delink listing-description"><a href="../posts/2026-12-nota-utilidad-ponderada-similitud/index.html" class="no-external">
-<p>Nota sobre Pérez (2026), Zenodo. El modelo de Utilidad Ponderada por Similitud lleva la generalización de estímulos a la teoría de utilidad aleatoria y explica los efectos de atracción, compromiso y similitud, además de nuevas predicciones.</p>
-</a></div>
-</div>
-<div class="metadata">
-<a href="../posts/2026-12-nota-utilidad-ponderada-similitud/index.html" class="no-external">
-<div class="listing-date">
-11 dic 2026
-</div>
-<div class="listing-reading-time">3 minutos</div>
-</a>
+<div id="listing-latest-posts" class="quarto-listing quarto-listing-container-custom">
+<div class="colada-list list">
+<article class="colada-item theme-world" data-index="0" data-categories="RXNwYSVDMyVCMW9sJTJDTm90YXMlMjBkZSUyMGFydCVDMyVBRGN1bG9zJTJDTW9kZWxvcyUyMGRlJTIwZWxlY2NpJUMzJUIzbiUyQ1Rlb3IlQzMlQURh" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797101363005" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="587">
+<div class="colada-head">
+<a class="colada-num" href="../posts/2026-12-nota-utilidad-ponderada-similitud/index.html" aria-hidden="true" tabindex="-1">25</a>
+<div class="colada-headtext">
+<h2 class="colada-title anchored">
+<a href="../posts/2026-12-nota-utilidad-ponderada-similitud/index.html" class="listing-title">Por qué agregar una opción cambia lo que preferimos: una lección del aprendizaje animal</a>
+</h2>
+<p class="colada-byline">
+Publicado el <span class="listing-date">11 de diciembre de 2026</span> por <span class="listing-author">Omar David Pérez</span>
+</p>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="1" data-categories="RXNwYSVDMyVCMW9sJTJDTm90YXMlMjBkZSUyMGFydCVDMyVBRGN1bG9zJTJDUG9sJUMzJUFEdGljYXMlMjBjb25kdWN0dWFsZXMlMkNKdWVnbw==" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797045318027" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="4" data-listing-word-count-sort="683">
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="../posts/2026-12-nota-autoexclusion-patrocinadores/index.html" class="no-external">[24] ¿Quién ayuda a los jugadores a mantenerse autoexcluidos? El papel de la familia en el sistema chileno</a>
-</h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('RXNwYSVDMyVCMW9s'); return false;">Español</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('Tm90YXMlMjBkZSUyMGFydCVDMyVBRGN1bG9z'); return false;">Notas de artículos</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('UG9sJUMzJUFEdGljYXMlMjBjb25kdWN0dWFsZXM='); return false;">Políticas conductuales</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('SnVlZ28='); return false;">Juego</div>
-
+<a class="colada-figure" href="../posts/2026-12-nota-utilidad-ponderada-similitud/index.html" tabindex="-1"><img src="../posts/2026-12-nota-utilidad-ponderada-similitud/thumb.svg" alt="" loading="lazy"></a>
+<p class="colada-excerpt listing-description">
+Nota sobre Pérez (2026), Zenodo. El modelo de Utilidad Ponderada por Similitud lleva la generalización de estímulos a la teoría de utilidad aleatoria y explica los efectos de atracción, compromiso y similitud, además de nuevas predicciones.
+</p>
+<div class="colada-foot">
+<p><a class="colada-more" href="../posts/2026-12-nota-utilidad-ponderada-similitud/index.html">Seguir leyendo →</a> <span class="colada-tags"><span class="colada-tag">Modelos de elección</span><span class="colada-tag">Teoría</span></span></p>
 </div>
-<div class="delink listing-description"><a href="../posts/2026-12-nota-autoexclusion-patrocinadores/index.html" class="no-external">
-<p>Nota sobre Pérez, Arenas, Sanclemente y Sharman (2026), documento de trabajo. En Chile, salir de la autoexclusión requiere el consentimiento de un patrocinador; tener a un familiar cercano como patrocinador se asocia con exclusiones mucho más largas.</p>
-</a></div>
-</div>
-<div class="metadata">
-<a href="../posts/2026-12-nota-autoexclusion-patrocinadores/index.html" class="no-external">
-<div class="listing-date">
-11 dic 2026
-</div>
-<div class="listing-reading-time">4 minutos</div>
-</a>
+</article>
+<article class="colada-item theme-world" data-index="1" data-categories="RXNwYSVDMyVCMW9sJTJDTm90YXMlMjBkZSUyMGFydCVDMyVBRGN1bG9zJTJDUG9sJUMzJUFEdGljYXMlMjBwJUMzJUJBYmxpY2FzJTJDSnVlZ28lMjB5JTIwYXB1ZXN0YXM=" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797101362989" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="4" data-listing-word-count-sort="683">
+<div class="colada-head">
+<a class="colada-num" href="../posts/2026-12-nota-autoexclusion-patrocinadores/index.html" aria-hidden="true" tabindex="-1">24</a>
+<div class="colada-headtext">
+<h2 class="colada-title anchored">
+<a href="../posts/2026-12-nota-autoexclusion-patrocinadores/index.html" class="listing-title">¿Quién ayuda a los jugadores a mantenerse autoexcluidos? El papel de la familia en el sistema chileno</a>
+</h2>
+<p class="colada-byline">
+Publicado el <span class="listing-date">11 de diciembre de 2026</span> por <span class="listing-author">Omar David Pérez</span>
+</p>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="2" data-categories="RXNwYSVDMyVCMW9sJTJDTm90YXMlMjBkZSUyMGFydCVDMyVBRGN1bG9zJTJDTW9kZWxvcyUyMGRlJTIwZWxlY2NpJUMzJUIzbiUyQ0FwcmVuZGl6YWplJTIwcG9yJTIwcmVmdWVyem8lMkNUcmFuc3BvcnRl" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797045318038" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="535">
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="../posts/2026-12-nota-q-learning-multiatributo/index.html" class="no-external">[23] Enseñar a un modelo de aprendizaje a valorar el tiempo y el costo de viaje</a>
-</h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('RXNwYSVDMyVCMW9s'); return false;">Español</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('Tm90YXMlMjBkZSUyMGFydCVDMyVBRGN1bG9z'); return false;">Notas de artículos</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('TW9kZWxvcyUyMGRlJTIwZWxlY2NpJUMzJUIzbg=='); return false;">Modelos de elección</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('QXByZW5kaXphamUlMjBwb3IlMjByZWZ1ZXJ6bw=='); return false;">Aprendizaje por refuerzo</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('VHJhbnNwb3J0ZQ=='); return false;">Transporte</div>
-
+<a class="colada-figure" href="../posts/2026-12-nota-autoexclusion-patrocinadores/index.html" tabindex="-1"><img src="../posts/2026-12-nota-autoexclusion-patrocinadores/thumb.svg" alt="" loading="lazy"></a>
+<p class="colada-excerpt listing-description">
+Nota sobre Pérez, Arenas, Sanclemente y Sharman (2026), documento de trabajo. En Chile, salir de la autoexclusión requiere el consentimiento de un patrocinador; tener a un familiar cercano como patrocinador se asocia con exclusiones mucho más largas.
+</p>
+<div class="colada-foot">
+<p><a class="colada-more" href="../posts/2026-12-nota-autoexclusion-patrocinadores/index.html">Seguir leyendo →</a> <span class="colada-tags"><span class="colada-tag">Políticas públicas</span><span class="colada-tag">Juego y apuestas</span></span></p>
 </div>
-<div class="delink listing-description"><a href="../posts/2026-12-nota-q-learning-multiatributo/index.html" class="no-external">
-<p>Nota sobre Henríquez-Jara, Balbontín y Pérez (2026), SSRN. Extendemos Q-learning para que las recompensas tengan varios atributos valorados según gustos subjetivos, y lo ponemos a prueba en un experimento de elección de ruta.</p>
-</a></div>
-</div>
-<div class="metadata">
-<a href="../posts/2026-12-nota-q-learning-multiatributo/index.html" class="no-external">
-<div class="listing-date">
-11 dic 2026
-</div>
-<div class="listing-reading-time">3 minutos</div>
-</a>
+</article>
+<article class="colada-item theme-world" data-index="2" data-categories="RXNwYSVDMyVCMW9sJTJDTm90YXMlMjBkZSUyMGFydCVDMyVBRGN1bG9zJTJDTW9kZWxvcyUyMGRlJTIwZWxlY2NpJUMzJUIzbiUyQ0FwcmVuZGl6YWplJTIwcG9yJTIwcmVmdWVyem8lMkNUcmFuc3BvcnRl" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797101363001" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="535">
+<div class="colada-head">
+<a class="colada-num" href="../posts/2026-12-nota-q-learning-multiatributo/index.html" aria-hidden="true" tabindex="-1">23</a>
+<div class="colada-headtext">
+<h2 class="colada-title anchored">
+<a href="../posts/2026-12-nota-q-learning-multiatributo/index.html" class="listing-title">Enseñar a un modelo de aprendizaje a valorar el tiempo y el costo de viaje</a>
+</h2>
+<p class="colada-byline">
+Publicado el <span class="listing-date">11 de diciembre de 2026</span> por <span class="listing-author">Omar David Pérez</span>
+</p>
 </div>
 </div>
+<a class="colada-figure" href="../posts/2026-12-nota-q-learning-multiatributo/index.html" tabindex="-1"><img src="../posts/2026-12-nota-q-learning-multiatributo/thumb.svg" alt="" loading="lazy"></a>
+<p class="colada-excerpt listing-description">
+Nota sobre Henríquez-Jara, Balbontín y Pérez (2026), SSRN. Extendemos Q-learning para que las recompensas tengan varios atributos valorados según gustos subjetivos, y lo ponemos a prueba en un experimento de elección de ruta.
+</p>
+<div class="colada-foot">
+<p><a class="colada-more" href="../posts/2026-12-nota-q-learning-multiatributo/index.html">Seguir leyendo →</a> <span class="colada-tags"><span class="colada-tag">Modelos de elección</span><span class="colada-tag">Aprendizaje por refuerzo</span><span class="colada-tag">Transporte</span></span></p>
+</div>
+</article>
 </div>
 <div class="listing-no-matching d-none">No hay resultados</div>
 </div>

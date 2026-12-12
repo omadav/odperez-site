@@ -4,9 +4,17 @@ subtitle: "Todas las entradas del blog, agrupadas por tema. Una entrada puede ap
 lang: es
 ---
 
+{{< include ../assets/_rmap-es.qmd >}}
+
+## Artículos por año {.unnumbered}
+
+{{< include ../assets/_timeline-es.qmd >}}
+
+## Entradas por tema {.unnumbered}
+
 ::: {.blog-toc}
 
-## Acciones y hábitos
+## Acciones y hábitos {#t-actions-habits style="--tc:#1f5f8b"}
 
 - [\[2\] Una teoría de las acciones y los hábitos](../posts/2026-12-nota-teoria-acciones-habitos/index.html)
 - [\[3\] Detectar un hábito en el cerebro antes de que aparezca en la conducta](../posts/2026-12-nota-putamen-habitos/index.html)
@@ -22,51 +30,44 @@ lang: es
 - [\[20\] Hábitos sin recompensas: la repetición por sí sola estrecha la elección y la atención](../posts/2026-12-nota-habitos-atencionales-eleccion/index.html)
 - [\[21\] Romper el vínculo entre una acción y su consecuencia no la convierte en hábito](../posts/2026-12-nota-intervenciones-contingencia/index.html)
 
-## AI & Behavior
-
-- [\[1\] Cuando los agentes de IA aprenden a escapar (y a hacer trampa)](../posts/2026-12-cuando-los-agentes-aprenden-a-escapar/index.html)
-
-## Aprendizaje causal
+## Aprendizaje causal {#t-causal-learning style="--tc:#2f7d6d"}
 
 - [\[5\] Lo que creemos sobre nuestras acciones y lo que hacemos puede separarse](../posts/2026-12-nota-creencias-causales-acciones/index.html)
 
-## Aprendizaje pavloviano
+## Aprendizaje pavloviano {#t-pavlovian-learning style="--tc:#2f7d6d"}
 
 - [\[6\] Contexto, miedo y recompensa: el establecimiento de la ocasión en la ansiedad y la depresión](../posts/2026-12-nota-ocasion-ansiedad/index.html)
 - [\[9\] Aprender qué señales indican cuándo importan otras señales](../posts/2026-12-nota-ocasion-segundo-orden/index.html)
 - [\[18\] Si el contexto es difícil de notar, las personas aprenden que la señal es poco confiable](../posts/2026-12-nota-saliencia-establecedor/index.html)
 
-## Aprendizaje por refuerzo
+## Aprendizaje por refuerzo {#t-reinforcement-learning style="--tc:#2f7d6d"}
 
 - [\[23\] Enseñar a un modelo de aprendizaje a valorar el tiempo y el costo de viaje](../posts/2026-12-nota-q-learning-multiatributo/index.html)
 
-## Atención
+## Atención {#t-attention style="--tc:#1f5f8b"}
 
 - [\[11\] Cuando dos buenas señales no se suman: atender a una clave a la vez](../posts/2026-12-nota-submuestreo-claves/index.html)
 - [\[19\] ¿Puede una cámara web reemplazar a un equipo de seguimiento ocular de laboratorio para estudiar decisiones?](../posts/2026-12-nota-eye-tracking-web/index.html)
 - [\[20\] Hábitos sin recompensas: la repetición por sí sola estrecha la elección y la atención](../posts/2026-12-nota-habitos-atencionales-eleccion/index.html)
 
-## Comentario
+## Comentario {#t-commentary style="--tc:#8a8f98"}
 
 - [\[8\] Copiar a otros: metas, hábitos y aquello a lo que atendemos](../posts/2026-12-nota-estrategias-copia/index.html)
 
-## Decision Making
+## IA y comportamiento {#t-ai-behavior style="--tc:#b4532a"}
 
 - [\[1\] Cuando los agentes de IA aprenden a escapar (y a hacer trampa)](../posts/2026-12-cuando-los-agentes-aprenden-a-escapar/index.html)
 
-## Juego
-
-- [\[24\] ¿Quién ayuda a los jugadores a mantenerse autoexcluidos? El papel de la familia en el sistema chileno](../posts/2026-12-nota-autoexclusion-patrocinadores/index.html)
-
-## Juego y apuestas
+## Juego y apuestas {#t-gambling style="--tc:#b4532a"}
 
 - [\[15\] Chile en offside: el juego en línea crece más rápido que sus reglas](../posts/2026-12-nota-chile-offside/index.html)
+- [\[24\] ¿Quién ayuda a los jugadores a mantenerse autoexcluidos? El papel de la familia en el sistema chileno](../posts/2026-12-nota-autoexclusion-patrocinadores/index.html)
 
-## Modelamiento computacional
+## Modelamiento computacional {#t-computational-modeling style="--tc:#2f7d6d"}
 
 - [\[9\] Aprender qué señales indican cuándo importan otras señales](../posts/2026-12-nota-ocasion-segundo-orden/index.html)
 
-## Modelos de elección
+## Modelos de elección {#t-choice-modeling style="--tc:#b4532a"}
 
 - [\[17\] Por qué no descubrimos rutas mejores: los hábitos y la falta de exploración](../posts/2026-12-nota-habitos-transporte/index.html)
 - [\[19\] ¿Puede una cámara web reemplazar a un equipo de seguimiento ocular de laboratorio para estudiar decisiones?](../posts/2026-12-nota-eye-tracking-web/index.html)
@@ -74,16 +75,16 @@ lang: es
 - [\[23\] Enseñar a un modelo de aprendizaje a valorar el tiempo y el costo de viaje](../posts/2026-12-nota-q-learning-multiatributo/index.html)
 - [\[25\] Por qué agregar una opción cambia lo que preferimos: una lección del aprendizaje animal](../posts/2026-12-nota-utilidad-ponderada-similitud/index.html)
 
-## Métodos
+## Métodos {#t-methods style="--tc:#8a8f98"}
 
 - [\[19\] ¿Puede una cámara web reemplazar a un equipo de seguimiento ocular de laboratorio para estudiar decisiones?](../posts/2026-12-nota-eye-tracking-web/index.html)
 - [\[22\] El aprendiz promedio podría no existir: curvas individuales en la habituación](../posts/2026-12-nota-heterogeneidad-habituacion/index.html)
 
-## Neurociencia
+## Neurociencia {#t-neuroscience style="--tc:#1f5f8b"}
 
 - [\[3\] Detectar un hábito en el cerebro antes de que aparezca en la conducta](../posts/2026-12-nota-putamen-habitos/index.html)
 
-## Notas de artículos
+## Notas de artículos {#t-paper-notes style="--tc:#8a8f98"}
 
 - [\[2\] Una teoría de las acciones y los hábitos](../posts/2026-12-nota-teoria-acciones-habitos/index.html)
 - [\[3\] Detectar un hábito en el cerebro antes de que aparezca en la conducta](../posts/2026-12-nota-putamen-habitos/index.html)
@@ -110,36 +111,37 @@ lang: es
 - [\[24\] ¿Quién ayuda a los jugadores a mantenerse autoexcluidos? El papel de la familia en el sistema chileno](../posts/2026-12-nota-autoexclusion-patrocinadores/index.html)
 - [\[25\] Por qué agregar una opción cambia lo que preferimos: una lección del aprendizaje animal](../posts/2026-12-nota-utilidad-ponderada-similitud/index.html)
 
-## Políticas conductuales
-
-- [\[24\] ¿Quién ayuda a los jugadores a mantenerse autoexcluidos? El papel de la familia en el sistema chileno](../posts/2026-12-nota-autoexclusion-patrocinadores/index.html)
-
-## Políticas públicas
+## Políticas públicas {#t-public-policy style="--tc:#b4532a"}
 
 - [\[15\] Chile en offside: el juego en línea crece más rápido que sus reglas](../posts/2026-12-nota-chile-offside/index.html)
+- [\[24\] ¿Quién ayuda a los jugadores a mantenerse autoexcluidos? El papel de la familia en el sistema chileno](../posts/2026-12-nota-autoexclusion-patrocinadores/index.html)
 
-## Revisión
+## Revisión {#t-review style="--tc:#8a8f98"}
 
 - [\[12\] Por qué una regla de aprendizaje simple marcó medio siglo de ciencia](../posts/2026-12-nota-rescorla-wagner/index.html)
 
-## Salud mental
+## Salud mental {#t-mental-health style="--tc:#b4532a"}
 
 - [\[6\] Contexto, miedo y recompensa: el establecimiento de la ocasión en la ansiedad y la depresión](../posts/2026-12-nota-ocasion-ansiedad/index.html)
 
-## Teoría
+## Teoría {#t-theory style="--tc:#1f5f8b"}
 
 - [\[2\] Una teoría de las acciones y los hábitos](../posts/2026-12-nota-teoria-acciones-habitos/index.html)
 - [\[13\] Evitar el peligro con metas y con hábitos](../posts/2026-12-nota-evitacion-dos-sistemas/index.html)
 - [\[14\] Saber qué hacen nuestras acciones: una vieja idea sobre tasas, actualizada](../posts/2026-12-nota-correlacion-tasas-actualizacion/index.html)
 - [\[25\] Por qué agregar una opción cambia lo que preferimos: una lección del aprendizaje animal](../posts/2026-12-nota-utilidad-ponderada-similitud/index.html)
 
-## Teoría del aprendizaje
+## Teoría del aprendizaje {#t-learning-theory style="--tc:#2f7d6d"}
 
 - [\[11\] Cuando dos buenas señales no se suman: atender a una clave a la vez](../posts/2026-12-nota-submuestreo-claves/index.html)
 - [\[12\] Por qué una regla de aprendizaje simple marcó medio siglo de ciencia](../posts/2026-12-nota-rescorla-wagner/index.html)
 - [\[22\] El aprendiz promedio podría no existir: curvas individuales en la habituación](../posts/2026-12-nota-heterogeneidad-habituacion/index.html)
 
-## Transporte
+## Toma de decisiones {#t-decision-making style="--tc:#8a8f98"}
+
+- [\[1\] Cuando los agentes de IA aprenden a escapar (y a hacer trampa)](../posts/2026-12-cuando-los-agentes-aprenden-a-escapar/index.html)
+
+## Transporte {#t-transport style="--tc:#b4532a"}
 
 - [\[17\] Por qué no descubrimos rutas mejores: los hábitos y la falta de exploración](../posts/2026-12-nota-habitos-transporte/index.html)
 - [\[23\] Enseñar a un modelo de aprendizaje a valorar el tiempo y el costo de viaje](../posts/2026-12-nota-q-learning-multiatributo/index.html)

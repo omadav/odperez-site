@@ -6,6 +6,8 @@ date: "2026-12-11"
 categories: [English, Paper notes, Actions & Habits, Transport, Choice modeling]
 lang: en
 number: 17
+theme: control
+image: thumb.svg
 ---
 
 ::: {.lang-switch-banner}

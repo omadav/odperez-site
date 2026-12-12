@@ -6,6 +6,8 @@ date: "2026-12-10"
 categories: [Español, Notas de artículos, Acciones y hábitos, Neurociencia]
 lang: es
 number: 3
+theme: control
+image: thumb.svg
 ---
 
 ::: {.lang-switch-banner}

@@ -1,0 +1,80 @@
+<svg viewBox="0 0 760 330" role="img" aria-label="Study pipeline: learning in the scanner, devaluation test, and a classifier trained on posterior putamen activity" xmlns="http://www.w3.org/2000/svg" font-family="Inter, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="arr2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5d636e"/></marker>
+  </defs>
+  <style>
+    .ph{font-size:12px;font-weight:600;fill:#1f5f8b;letter-spacing:.05em}
+    .t{font-size:12.5px;fill:#1d1f23}
+    .m{font-size:11.5px;fill:#5d636e}
+    .box{fill:#ffffff;stroke:#e4e1da}
+    .ln{stroke:#5d636e;stroke-width:1.2;fill:none}
+    .gd{fill:#1f5f8b}
+    .hb{fill:#b4532a}
+  </style>
+
+  <!-- Panel 1: learning in scanner -->
+  <rect class="box" x="4" y="4" width="236" height="322" rx="6"/>
+  <text class="ph" x="18" y="28">1 · LEARN (fMRI)</text>
+  <text class="m" x="18" y="46">Actions earn tokens, not food</text>
+  <!-- schematic brain, axial view -->
+  <g transform="translate(122,150)">
+    <ellipse cx="0" cy="0" rx="78" ry="92" fill="#f4f2ec" stroke="#c9c4b8"/>
+    <line x1="0" y1="-90" x2="0" y2="90" stroke="#d8d3c7"/>
+    <ellipse cx="-30" cy="0" rx="13" ry="30" fill="#e8f0f6" stroke="#9db7cc"/>
+    <ellipse cx="30" cy="0" rx="13" ry="30" fill="#e8f0f6" stroke="#9db7cc"/>
+    <ellipse cx="-30" cy="17" rx="11" ry="12" fill="#1f5f8b" opacity="0.85"/>
+    <text class="m" x="0" y="-70" text-anchor="middle">front</text>
+    <text class="m" x="0" y="82" text-anchor="middle">back</text>
+  </g>
+  <line class="ln" x1="80" y1="250" x2="88" y2="172"/>
+  <text class="t" x="18" y="270" font-weight="600">Left posterior putamen</text>
+  <text class="m" x="18" y="288">Linked to habits in the original</text>
+  <text class="m" x="18" y="304">version of this task (2009).</text>
+
+  <!-- Panel 2: devaluation test -->
+  <rect class="box" x="262" y="4" width="236" height="322" rx="6"/>
+  <text class="ph" x="276" y="28">2 · DEVALUATION TEST</text>
+  <text class="m" x="276" y="46">One kind of token is devalued</text>
+  <text class="t" x="276" y="92" font-weight="600">Goal-directed</text>
+  <text class="m" x="276" y="110">Stops working for the</text>
+  <text class="m" x="276" y="126">devalued token</text>
+  <g transform="translate(412,78)">
+    <rect x="0" y="40" width="22" height="10" class="gd" opacity="0.35"/>
+    <rect x="30" y="8" width="22" height="42" class="gd"/>
+    <line x1="-4" y1="50" x2="58" y2="50" stroke="#c9c4b8"/>
+  </g>
+  <text class="t" x="276" y="196" font-weight="600">Habitual</text>
+  <text class="m" x="276" y="214">Keeps responding</text>
+  <text class="m" x="276" y="230">as before</text>
+  <g transform="translate(412,182)">
+    <rect x="0" y="12" width="22" height="38" class="hb" opacity="0.35"/>
+    <rect x="30" y="10" width="22" height="40" class="hb"/>
+    <line x1="-4" y1="50" x2="58" y2="50" stroke="#c9c4b8"/>
+  </g>
+  <text class="m" x="404" y="246">devalued</text>
+  <text class="m" x="404" y="262">vs. valued</text>
+  <text class="m" x="276" y="300">Schematic, not data.</text>
+
+  <!-- Panel 3: classifier -->
+  <rect class="box" x="520" y="4" width="236" height="322" rx="6" style="stroke:#1f5f8b"/>
+  <text class="ph" x="534" y="28">3 · PREDICT</text>
+  <text class="m" x="534" y="46">Machine-learning classifier</text>
+  <g transform="translate(546,70)">
+    <g fill="#1f5f8b">
+      <rect x="0" y="0" width="12" height="12" opacity=".9"/><rect x="14" y="0" width="12" height="12" opacity=".3"/><rect x="28" y="0" width="12" height="12" opacity=".6"/><rect x="42" y="0" width="12" height="12" opacity=".2"/>
+      <rect x="0" y="14" width="12" height="12" opacity=".4"/><rect x="14" y="14" width="12" height="12" opacity=".8"/><rect x="28" y="14" width="12" height="12" opacity=".25"/><rect x="42" y="14" width="12" height="12" opacity=".7"/>
+      <rect x="0" y="28" width="12" height="12" opacity=".6"/><rect x="14" y="28" width="12" height="12" opacity=".2"/><rect x="28" y="28" width="12" height="12" opacity=".9"/><rect x="42" y="28" width="12" height="12" opacity=".5"/>
+    </g>
+  </g>
+  <text class="m" x="612" y="82">Activity pattern</text>
+  <text class="m" x="612" y="98">during learning</text>
+  <line class="ln" x1="574" y1="120" x2="574" y2="150" marker-end="url(#arr2)"/>
+  <rect x="534" y="156" width="208" height="34" rx="4" fill="#e8f0f6"/>
+  <text class="t" x="638" y="178" text-anchor="middle">Goal-directed or habitual?</text>
+  <line class="ln" x1="574" y1="196" x2="574" y2="222" marker-end="url(#arr2)"/>
+  <text class="t" x="534" y="244" font-weight="600">Tested on new people</text>
+  <text class="m" x="534" y="262">A held-out group of healthy</text>
+  <text class="m" x="534" y="278">adults and psychiatric patients.</text>
+  <text class="m" x="534" y="300">Prediction comes before the</text>
+  <text class="m" x="534" y="316">behavior is expressed.</text>
+</svg>

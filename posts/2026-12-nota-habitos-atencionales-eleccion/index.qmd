@@ -6,6 +6,8 @@ date: "2026-12-11"
 categories: [Español, Notas de artículos, Acciones y hábitos, Atención, Modelos de elección]
 lang: es
 number: 20
+theme: control
+image: thumb.svg
 ---
 
 ::: {.lang-switch-banner}

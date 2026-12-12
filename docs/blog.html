@@ -82,10 +82,10 @@ ul.task-list li input[type="checkbox"] {
     }
 
     const options = {
-      valueNames: ['listing-number','listing-date','listing-title','listing-author','listing-description','listing-categories',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-date-modified-sort'] },{ data: ['listing-file-modified-sort'] },{ data: ['listing-reading-time-sort'] },{ data: ['listing-word-count-sort'] }],
+      valueNames: ['listing-number','listing-theme','listing-image','listing-date','listing-title','listing-author','listing-description','listing-categories',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-date-modified-sort'] },{ data: ['listing-file-modified-sort'] },{ data: ['listing-reading-time-sort'] },{ data: ['listing-word-count-sort'] }],
       page: 10,
     pagination: { item: "<li class='page-item'><a class='page page-link' href='#'></a></li>" },
-      searchColumns: ["listing-project","listing-website","listing-format","listing-engines","listing-language","listing-title","listing-description","listing-author","listing-date","listing-categories","listing-lang","listing-number","listing-path","listing-outputHref","listing-date-modified","listing-filename","listing-file-modified","listing-reading-time","listing-word-count"],
+      searchColumns: ["listing-project","listing-website","listing-format","listing-engines","listing-language","listing-title","listing-description","listing-author","listing-date","listing-categories","listing-lang","listing-number","listing-theme","listing-image","listing-path","listing-outputHref","listing-date-modified","listing-filename","listing-file-modified","listing-reading-time","listing-word-count"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
@@ -232,8 +232,50 @@ window.Quarto = {
 </header>
 
 
+<figure class="rmap figure">
+<svg viewbox="0 0 760 326" role="img" xmlns="http://www.w3.org/2000/svg" font-family="Inter, Helvetica, Arial, sans-serif" aria-label="Map of the topics on this blog">
+<defs><marker id="rm-arr" viewbox="0 0 10 10" refx="9" refy="5" markerwidth="7" markerheight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#8a8f98"></path></marker></defs>
+<text x="111.0" y="18" text-anchor="middle" font-size="11" font-weight="600" letter-spacing=".07em" fill="#2f7d6d">HOW WE LEARN</text>
+<line x1="20.0" y1="30" x2="202.0" y2="30" stroke="#2f7d6d" stroke-width="2.5" stroke-linecap="round"></line>
+<line x1="230.0" y1="30" x2="261.0" y2="30" stroke="#8a8f98" stroke-width="1.2" marker-end="url(#rm-arr)"></line>
+<text x="380.0" y="18" text-anchor="middle" font-size="11" font-weight="600" letter-spacing=".07em" fill="#1f5f8b">HOW BEHAVIOR IS CONTROLLED</text>
+<line x1="289.0" y1="30" x2="471.0" y2="30" stroke="#1f5f8b" stroke-width="2.5" stroke-linecap="round"></line>
+<line x1="499.0" y1="30" x2="530.0" y2="30" stroke="#8a8f98" stroke-width="1.2" marker-end="url(#rm-arr)"></line>
+<text x="649.0" y="18" text-anchor="middle" font-size="11" font-weight="600" letter-spacing=".07em" fill="#b4532a">WHERE IT MATTERS</text>
+<line x1="558.0" y1="30" x2="740.0" y2="30" stroke="#b4532a" stroke-width="2.5" stroke-linecap="round"></line>
+<g class="rm-links" fill="none">
+<path class="rm-link" data-a="causal-learning" data-b="actions-habits" d="M222.0,185.0 C245.5,185.0 245.5,119.0 269.0,119.0" stroke="#2f7d6d" stroke-width="1.4"><title>1</title></path>
+<path class="rm-link" data-a="actions-habits" data-b="transport" d="M491.0,119.0 C514.5,119.0 514.5,119.0 538.0,119.0" stroke="#1f5f8b" stroke-width="1.4"><title>1</title></path>
+<path class="rm-link" data-a="reinforcement-learning" data-b="choice-modeling" d="M222.0,229.0 C380.0,229.0 380.0,75.0 538.0,75.0" stroke="#2f7d6d" stroke-width="1.4"><title>1</title></path>
+<path class="rm-link" data-a="reinforcement-learning" data-b="transport" d="M222.0,229.0 C380.0,229.0 380.0,119.0 538.0,119.0" stroke="#2f7d6d" stroke-width="1.4"><title>1</title></path>
+<path class="rm-link" data-a="pavlovian-learning" data-b="mental-health" d="M222.0,97.0 C380.0,97.0 380.0,251.0 538.0,251.0" stroke="#2f7d6d" stroke-width="1.4"><title>1</title></path>
+<path class="rm-link" data-a="theory" data-b="choice-modeling" d="M491.0,207.0 C514.5,207.0 514.5,75.0 538.0,75.0" stroke="#1f5f8b" stroke-width="1.4"><title>1</title></path>
+<path class="rm-link" data-a="learning-theory" data-b="attention" d="M222.0,141.0 C245.5,141.0 245.5,163.0 269.0,163.0" stroke="#2f7d6d" stroke-width="1.4"><title>1</title></path>
+<path class="rm-link" data-a="actions-habits" data-b="choice-modeling" d="M491.0,119.0 C514.5,119.0 514.5,75.0 538.0,75.0" stroke="#1f5f8b" stroke-width="2.9"><title>2</title></path>
+<path class="rm-link" data-a="attention" data-b="choice-modeling" d="M491.0,163.0 C514.5,163.0 514.5,75.0 538.0,75.0" stroke="#1f5f8b" stroke-width="2.9"><title>2</title></path>
+</g>
+<a class="rm-node" data-t="pavlovian-learning" href="toc.html#t-pavlovian-learning"><title>Pavlovian learning: Cues, contexts and occasion setting (3 posts)</title><rect x="0.0" y="80.0" width="222" height="34" rx="17" fill="#ffffff" stroke="#2f7d6d" stroke-width="1.3"></rect><circle cx="17.0" cy="97.0" r="4.5" fill="#2f7d6d"></circle><text x="30.0" y="101.3" font-size="12.5" font-weight="600" fill="#1d1f23">Pavlovian learning</text><text x="208.0" y="101.3" text-anchor="end" font-size="12" font-weight="600" fill="#2f7d6d">3</text></a>
+<a class="rm-node" data-t="learning-theory" href="toc.html#t-learning-theory"><title>Learning theory: Error-correction models and their limits (3 posts)</title><rect x="0.0" y="124.0" width="222" height="34" rx="17" fill="#ffffff" stroke="#2f7d6d" stroke-width="1.3"></rect><circle cx="17.0" cy="141.0" r="4.5" fill="#2f7d6d"></circle><text x="30.0" y="145.3" font-size="12.5" font-weight="600" fill="#1d1f23">Learning theory</text><text x="208.0" y="145.3" text-anchor="end" font-size="12" font-weight="600" fill="#2f7d6d">3</text></a>
+<a class="rm-node" data-t="causal-learning" href="toc.html#t-causal-learning"><title>Causal learning: What we believe our actions cause (1 post)</title><rect x="0.0" y="168.0" width="222" height="34" rx="17" fill="#ffffff" stroke="#2f7d6d" stroke-width="1.3"></rect><circle cx="17.0" cy="185.0" r="4.5" fill="#2f7d6d"></circle><text x="30.0" y="189.3" font-size="12.5" font-weight="600" fill="#1d1f23">Causal learning</text><text x="208.0" y="189.3" text-anchor="end" font-size="12" font-weight="600" fill="#2f7d6d">1</text></a>
+<a class="rm-node" data-t="reinforcement-learning" href="toc.html#t-reinforcement-learning"><title>Reinforcement learning: Learning values from rewards (1 post)</title><rect x="0.0" y="212.0" width="222" height="34" rx="17" fill="#ffffff" stroke="#2f7d6d" stroke-width="1.3"></rect><circle cx="17.0" cy="229.0" r="4.5" fill="#2f7d6d"></circle><text x="30.0" y="233.3" font-size="12.5" font-weight="600" fill="#1d1f23">Reinforcement learning</text><text x="208.0" y="233.3" text-anchor="end" font-size="12" font-weight="600" fill="#2f7d6d">1</text></a>
+<a class="rm-node" data-t="computational-modeling" href="toc.html#t-computational-modeling"><title>Computational modeling: Formal models of learning (1 post)</title><rect x="0.0" y="256.0" width="222" height="34" rx="17" fill="#ffffff" stroke="#2f7d6d" stroke-width="1.3"></rect><circle cx="17.0" cy="273.0" r="4.5" fill="#2f7d6d"></circle><text x="30.0" y="277.3" font-size="12.5" font-weight="600" fill="#1d1f23">Computational modeling</text><text x="208.0" y="277.3" text-anchor="end" font-size="12" font-weight="600" fill="#2f7d6d">1</text></a>
+<a class="rm-node" data-t="actions-habits" href="toc.html#t-actions-habits"><title>Actions &amp; Habits: Goal-directed control versus habits (13 posts)</title><rect x="269.0" y="102.0" width="222" height="34" rx="17" fill="#ffffff" stroke="#1f5f8b" stroke-width="1.3"></rect><circle cx="286.0" cy="119.0" r="4.5" fill="#1f5f8b"></circle><text x="299.0" y="123.3" font-size="12.5" font-weight="600" fill="#1d1f23">Actions &amp; Habits</text><text x="477.0" y="123.3" text-anchor="end" font-size="12" font-weight="600" fill="#1f5f8b">13</text></a>
+<a class="rm-node" data-t="attention" href="toc.html#t-attention"><title>Attention: What we look at, and what we ignore (3 posts)</title><rect x="269.0" y="146.0" width="222" height="34" rx="17" fill="#ffffff" stroke="#1f5f8b" stroke-width="1.3"></rect><circle cx="286.0" cy="163.0" r="4.5" fill="#1f5f8b"></circle><text x="299.0" y="167.3" font-size="12.5" font-weight="600" fill="#1d1f23">Attention</text><text x="477.0" y="167.3" text-anchor="end" font-size="12" font-weight="600" fill="#1f5f8b">3</text></a>
+<a class="rm-node" data-t="theory" href="toc.html#t-theory"><title>Theory: Formal theories of behavioral control (4 posts)</title><rect x="269.0" y="190.0" width="222" height="34" rx="17" fill="#ffffff" stroke="#1f5f8b" stroke-width="1.3"></rect><circle cx="286.0" cy="207.0" r="4.5" fill="#1f5f8b"></circle><text x="299.0" y="211.3" font-size="12.5" font-weight="600" fill="#1d1f23">Theory</text><text x="477.0" y="211.3" text-anchor="end" font-size="12" font-weight="600" fill="#1f5f8b">4</text></a>
+<a class="rm-node" data-t="neuroscience" href="toc.html#t-neuroscience"><title>Neuroscience: Habits and goals in the brain (1 post)</title><rect x="269.0" y="234.0" width="222" height="34" rx="17" fill="#ffffff" stroke="#1f5f8b" stroke-width="1.3"></rect><circle cx="286.0" cy="251.0" r="4.5" fill="#1f5f8b"></circle><text x="299.0" y="255.3" font-size="12.5" font-weight="600" fill="#1d1f23">Neuroscience</text><text x="477.0" y="255.3" text-anchor="end" font-size="12" font-weight="600" fill="#1f5f8b">1</text></a>
+<a class="rm-node" data-t="choice-modeling" href="toc.html#t-choice-modeling"><title>Choice modeling: Discrete choice, utility and heuristics (5 posts)</title><rect x="538.0" y="58.0" width="222" height="34" rx="17" fill="#ffffff" stroke="#b4532a" stroke-width="1.3"></rect><circle cx="555.0" cy="75.0" r="4.5" fill="#b4532a"></circle><text x="568.0" y="79.3" font-size="12.5" font-weight="600" fill="#1d1f23">Choice modeling</text><text x="746.0" y="79.3" text-anchor="end" font-size="12" font-weight="600" fill="#b4532a">5</text></a>
+<a class="rm-node" data-t="transport" href="toc.html#t-transport"><title>Transport: Habits in travel and mode choice (2 posts)</title><rect x="538.0" y="102.0" width="222" height="34" rx="17" fill="#ffffff" stroke="#b4532a" stroke-width="1.3"></rect><circle cx="555.0" cy="119.0" r="4.5" fill="#b4532a"></circle><text x="568.0" y="123.3" font-size="12.5" font-weight="600" fill="#1d1f23">Transport</text><text x="746.0" y="123.3" text-anchor="end" font-size="12" font-weight="600" fill="#b4532a">2</text></a>
+<a class="rm-node" data-t="gambling" href="toc.html#t-gambling"><title>Gambling: Self-exclusion and gambling persistence (2 posts)</title><rect x="538.0" y="146.0" width="222" height="34" rx="17" fill="#ffffff" stroke="#b4532a" stroke-width="1.3"></rect><circle cx="555.0" cy="163.0" r="4.5" fill="#b4532a"></circle><text x="568.0" y="167.3" font-size="12.5" font-weight="600" fill="#1d1f23">Gambling</text><text x="746.0" y="167.3" text-anchor="end" font-size="12" font-weight="600" fill="#b4532a">2</text></a>
+<a class="rm-node" data-t="public-policy" href="toc.html#t-public-policy"><title>Public policy: Evidence for regulation and design (2 posts)</title><rect x="538.0" y="190.0" width="222" height="34" rx="17" fill="#ffffff" stroke="#b4532a" stroke-width="1.3"></rect><circle cx="555.0" cy="207.0" r="4.5" fill="#b4532a"></circle><text x="568.0" y="211.3" font-size="12.5" font-weight="600" fill="#1d1f23">Public policy</text><text x="746.0" y="211.3" text-anchor="end" font-size="12" font-weight="600" fill="#b4532a">2</text></a>
+<a class="rm-node" data-t="mental-health" href="toc.html#t-mental-health"><title>Mental health: Learning processes in anxiety (1 post)</title><rect x="538.0" y="234.0" width="222" height="34" rx="17" fill="#ffffff" stroke="#b4532a" stroke-width="1.3"></rect><circle cx="555.0" cy="251.0" r="4.5" fill="#b4532a"></circle><text x="568.0" y="255.3" font-size="12.5" font-weight="600" fill="#1d1f23">Mental health</text><text x="746.0" y="255.3" text-anchor="end" font-size="12" font-weight="600" fill="#b4532a">1</text></a>
+<a class="rm-node" data-t="ai-behavior" href="toc.html#t-ai-behavior"><title>AI &amp; Behavior: What AI agents learn to do (1 post)</title><rect x="538.0" y="278.0" width="222" height="34" rx="17" fill="#ffffff" stroke="#b4532a" stroke-width="1.3"></rect><circle cx="555.0" cy="295.0" r="4.5" fill="#b4532a"></circle><text x="568.0" y="299.3" font-size="12.5" font-weight="600" fill="#1d1f23">AI &amp; Behavior</text><text x="746.0" y="299.3" text-anchor="end" font-size="12" font-weight="600" fill="#b4532a">1</text></a>
+</svg>
+<div class="rmap-list"><div class="rmap-list-col" style="--tc:#2f7d6d"><p class="rmap-list-head">How we learn</p><a href="toc.html#t-pavlovian-learning">Pavlovian learning <span>3</span></a><a href="toc.html#t-learning-theory">Learning theory <span>3</span></a><a href="toc.html#t-causal-learning">Causal learning <span>1</span></a><a href="toc.html#t-reinforcement-learning">Reinforcement learning <span>1</span></a><a href="toc.html#t-computational-modeling">Computational modeling <span>1</span></a></div><div class="rmap-list-col" style="--tc:#1f5f8b"><p class="rmap-list-head">How behavior is controlled</p><a href="toc.html#t-actions-habits">Actions &amp; Habits <span>13</span></a><a href="toc.html#t-attention">Attention <span>3</span></a><a href="toc.html#t-theory">Theory <span>4</span></a><a href="toc.html#t-neuroscience">Neuroscience <span>1</span></a></div><div class="rmap-list-col" style="--tc:#b4532a"><p class="rmap-list-head">Where it matters</p><a href="toc.html#t-choice-modeling">Choice modeling <span>5</span></a><a href="toc.html#t-transport">Transport <span>2</span></a><a href="toc.html#t-gambling">Gambling <span>2</span></a><a href="toc.html#t-public-policy">Public policy <span>2</span></a><a href="toc.html#t-mental-health">Mental health <span>1</span></a><a href="toc.html#t-ai-behavior">AI &amp; Behavior <span>1</span></a></div></div>
+<figcaption>The topics on this blog, from basic learning to its applications. Lines join topics that appear together in a post (thicker lines, more posts). Hover over a topic to see its links, or click it to see its posts.</figcaption>
+</figure>
+<script>document.querySelectorAll(".rmap svg").forEach(function(s){s.querySelectorAll(".rm-node").forEach(function(n){var t=n.getAttribute("data-t");n.addEventListener("mouseenter",function(){s.classList.add("rm-focus");n.classList.add("on");s.querySelectorAll(".rm-link").forEach(function(l){var a=l.getAttribute("data-a"),b=l.getAttribute("data-b");if(a===t||b===t){l.classList.add("on");var m=s.querySelector('.rm-node[data-t="'+(a===t?b:a)+'"]');if(m)m.classList.add("on");}});});n.addEventListener("mouseleave",function(){s.classList.remove("rm-focus");s.querySelectorAll(".on").forEach(function(e){e.classList.remove("on");});});});});</script>
 <div class="blog-intro">
-<p>Posts are numbered in the order they were published. To browse by topic, see the <a href="./toc.html">Table of Contents</a>.</p>
+<p>Posts are numbered in the order they were published. Most come with a diagram of the study. To browse by topic or by year, see the <a href="./toc.html">Table of Contents</a>.</p>
 </div>
 
 
@@ -247,305 +289,505 @@ window.Quarto = {
     </div>
 </div>
 <div class="colada-list list">
-<article class="colada-item" data-index="0" data-categories="RW5nbGlzaCUyQ1BhcGVyJTIwbm90ZXMlMkNDaG9pY2UlMjBtb2RlbGluZyUyQ1RoZW9yeQ==" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797045318042" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="518">
+<article class="colada-item theme-world" data-index="0" data-categories="RW5nbGlzaCUyQ1BhcGVyJTIwbm90ZXMlMkNDaG9pY2UlMjBtb2RlbGluZyUyQ1RoZW9yeQ==" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797101363005" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="518">
+<div class="colada-head">
+<a class="colada-num" href="./posts/2026-12-paper-similarity-weighted-utility/index.html" aria-hidden="true" tabindex="-1">25</a>
+<div class="colada-headtext">
 <h2 class="colada-title anchored">
-<a href="./posts/2026-12-paper-similarity-weighted-utility/index.html" class="listing-title">[25] Why adding an option changes what we prefer: a lesson from animal learning</a>
+<a href="./posts/2026-12-paper-similarity-weighted-utility/index.html" class="listing-title">Why adding an option changes what we prefer: a lesson from animal learning</a>
 </h2>
 <p class="colada-byline">
 Posted on <span class="listing-date">December 11, 2026</span> by <span class="listing-author">Omar David Pérez</span>
 </p>
+</div>
+</div>
+<a class="colada-figure" href="./posts/2026-12-paper-similarity-weighted-utility/index.html" tabindex="-1"><img src="./posts/2026-12-paper-similarity-weighted-utility/thumb.svg" alt="" loading="lazy"></a>
 <p class="colada-excerpt listing-description">
 Paper note on Pérez (2026), Zenodo. The Similarity-Weighted Utility model brings stimulus generalization into random utility theory and explains attraction, compromise and similarity effects, plus new predictions.
 </p>
-<a class="colada-more" href="./posts/2026-12-paper-similarity-weighted-utility/index.html">Read more →</a>
+<div class="colada-foot">
+<p><a class="colada-more" href="./posts/2026-12-paper-similarity-weighted-utility/index.html">Read more →</a> <span class="colada-tags"><span class="colada-tag">Choice modeling</span><span class="colada-tag">Theory</span></span></p>
+</div>
 </article>
-<article class="colada-item" data-index="1" data-categories="RW5nbGlzaCUyQ1BhcGVyJTIwbm90ZXMlMkNCZWhhdmlvcmFsJTIwcG9saWN5JTJDR2FtYmxpbmc=" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797045318027" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="4" data-listing-word-count-sort="627">
+<article class="colada-item theme-world" data-index="1" data-categories="RW5nbGlzaCUyQ1BhcGVyJTIwbm90ZXMlMkNQdWJsaWMlMjBwb2xpY3klMkNHYW1ibGluZw==" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797101362989" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="4" data-listing-word-count-sort="627">
+<div class="colada-head">
+<a class="colada-num" href="./posts/2026-12-paper-self-exclusion-sponsors/index.html" aria-hidden="true" tabindex="-1">24</a>
+<div class="colada-headtext">
 <h2 class="colada-title anchored">
-<a href="./posts/2026-12-paper-self-exclusion-sponsors/index.html" class="listing-title">[24] Who helps gamblers stay excluded? The role of family in Chile’s self-exclusion system</a>
+<a href="./posts/2026-12-paper-self-exclusion-sponsors/index.html" class="listing-title">Who helps gamblers stay excluded? The role of family in Chile’s self-exclusion system</a>
 </h2>
 <p class="colada-byline">
 Posted on <span class="listing-date">December 11, 2026</span> by <span class="listing-author">Omar David Pérez</span>
 </p>
+</div>
+</div>
+<a class="colada-figure" href="./posts/2026-12-paper-self-exclusion-sponsors/index.html" tabindex="-1"><img src="./posts/2026-12-paper-self-exclusion-sponsors/thumb.svg" alt="" loading="lazy"></a>
 <p class="colada-excerpt listing-description">
 Paper note on Pérez, Arenas, Sanclemente &amp; Sharman (2026), working paper. In Chile, leaving self-exclusion requires a sponsor’s consent; having a close family member as sponsor is associated with much longer exclusions.
 </p>
-<a class="colada-more" href="./posts/2026-12-paper-self-exclusion-sponsors/index.html">Read more →</a>
+<div class="colada-foot">
+<p><a class="colada-more" href="./posts/2026-12-paper-self-exclusion-sponsors/index.html">Read more →</a> <span class="colada-tags"><span class="colada-tag">Public policy</span><span class="colada-tag">Gambling</span></span></p>
+</div>
 </article>
-<article class="colada-item" data-index="2" data-categories="RW5nbGlzaCUyQ1BhcGVyJTIwbm90ZXMlMkNDaG9pY2UlMjBtb2RlbGluZyUyQ1JlaW5mb3JjZW1lbnQlMjBsZWFybmluZyUyQ1RyYW5zcG9ydA==" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797045318039" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="492">
+<article class="colada-item theme-world" data-index="2" data-categories="RW5nbGlzaCUyQ1BhcGVyJTIwbm90ZXMlMkNDaG9pY2UlMjBtb2RlbGluZyUyQ1JlaW5mb3JjZW1lbnQlMjBsZWFybmluZyUyQ1RyYW5zcG9ydA==" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797101363001" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="492">
+<div class="colada-head">
+<a class="colada-num" href="./posts/2026-12-paper-multiattribute-q-learning/index.html" aria-hidden="true" tabindex="-1">23</a>
+<div class="colada-headtext">
 <h2 class="colada-title anchored">
-<a href="./posts/2026-12-paper-multiattribute-q-learning/index.html" class="listing-title">[23] Teaching a learning model to value travel time and cost</a>
+<a href="./posts/2026-12-paper-multiattribute-q-learning/index.html" class="listing-title">Teaching a learning model to value travel time and cost</a>
 </h2>
 <p class="colada-byline">
 Posted on <span class="listing-date">December 11, 2026</span> by <span class="listing-author">Omar David Pérez</span>
 </p>
+</div>
+</div>
+<a class="colada-figure" href="./posts/2026-12-paper-multiattribute-q-learning/index.html" tabindex="-1"><img src="./posts/2026-12-paper-multiattribute-q-learning/thumb.svg" alt="" loading="lazy"></a>
 <p class="colada-excerpt listing-description">
 Paper note on Henríquez-Jara, Balbontín &amp; Pérez (2026), SSRN. We extend Q-learning so that rewards have several attributes valued by subjective tastes, and test it in a route choice experiment.
 </p>
-<a class="colada-more" href="./posts/2026-12-paper-multiattribute-q-learning/index.html">Read more →</a>
+<div class="colada-foot">
+<p><a class="colada-more" href="./posts/2026-12-paper-multiattribute-q-learning/index.html">Read more →</a> <span class="colada-tags"><span class="colada-tag">Choice modeling</span><span class="colada-tag">Reinforcement learning</span><span class="colada-tag">Transport</span></span></p>
+</div>
 </article>
-<article class="colada-item" data-index="3" data-categories="RW5nbGlzaCUyQ1BhcGVyJTIwbm90ZXMlMkNMZWFybmluZyUyMHRoZW9yeSUyQ01ldGhvZHM=" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797045318035" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="514">
+<article class="colada-item theme-learn" data-index="3" data-categories="RW5nbGlzaCUyQ1BhcGVyJTIwbm90ZXMlMkNMZWFybmluZyUyMHRoZW9yeSUyQ01ldGhvZHM=" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797101362998" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="514">
+<div class="colada-head">
+<a class="colada-num" href="./posts/2026-12-paper-habituation-heterogeneity/index.html" aria-hidden="true" tabindex="-1">22</a>
+<div class="colada-headtext">
 <h2 class="colada-title anchored">
-<a href="./posts/2026-12-paper-habituation-heterogeneity/index.html" class="listing-title">[22] The average learner may not exist: individual curves in habituation</a>
+<a href="./posts/2026-12-paper-habituation-heterogeneity/index.html" class="listing-title">The average learner may not exist: individual curves in habituation</a>
 </h2>
 <p class="colada-byline">
 Posted on <span class="listing-date">December 11, 2026</span> by <span class="listing-author">Omar David Pérez</span>
 </p>
+</div>
+</div>
+<a class="colada-figure" href="./posts/2026-12-paper-habituation-heterogeneity/index.html" tabindex="-1"><img src="./posts/2026-12-paper-habituation-heterogeneity/thumb.svg" alt="" loading="lazy"></a>
 <p class="colada-excerpt listing-description">
 Paper note on Pérez, Cancino, Hermosilla, Soto &amp; Vogel (2026), bioRxiv. Fitting habituation curves person by person shows that the shape of the group average does not describe the typical individual.
 </p>
-<a class="colada-more" href="./posts/2026-12-paper-habituation-heterogeneity/index.html">Read more →</a>
+<div class="colada-foot">
+<p><a class="colada-more" href="./posts/2026-12-paper-habituation-heterogeneity/index.html">Read more →</a> <span class="colada-tags"><span class="colada-tag">Learning theory</span><span class="colada-tag">Methods</span></span></p>
+</div>
 </article>
-<article class="colada-item" data-index="4" data-categories="RW5nbGlzaCUyQ1BhcGVyJTIwbm90ZXMlMkNBY3Rpb25zJTIwJTI2JTIwSGFiaXRz" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797045318035" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="597">
+<article class="colada-item theme-control" data-index="4" data-categories="RW5nbGlzaCUyQ1BhcGVyJTIwbm90ZXMlMkNBY3Rpb25zJTIwJTI2JTIwSGFiaXRz" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797101362998" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="597">
+<div class="colada-head">
+<a class="colada-num" href="./posts/2026-12-paper-contingency-interventions/index.html" aria-hidden="true" tabindex="-1">21</a>
+<div class="colada-headtext">
 <h2 class="colada-title anchored">
-<a href="./posts/2026-12-paper-contingency-interventions/index.html" class="listing-title">[21] Breaking the link between an action and its outcome does not make it a habit</a>
+<a href="./posts/2026-12-paper-contingency-interventions/index.html" class="listing-title">Breaking the link between an action and its outcome does not make it a habit</a>
 </h2>
 <p class="colada-byline">
 Posted on <span class="listing-date">December 11, 2026</span> by <span class="listing-author">Omar David Pérez</span>
 </p>
+</div>
+</div>
+<a class="colada-figure" href="./posts/2026-12-paper-contingency-interventions/index.html" tabindex="-1"><img src="./posts/2026-12-paper-contingency-interventions/thumb.svg" alt="" loading="lazy"></a>
 <p class="colada-excerpt listing-description">
 Paper note on Pérez, Oh, Dickinson, Arenas &amp; Merlo (2026), BMC Psychology. Extinction and non-contingent rewards reduced responding, but people kept acting with the goal in mind.
 </p>
-<a class="colada-more" href="./posts/2026-12-paper-contingency-interventions/index.html">Read more →</a>
+<div class="colada-foot">
+<p><a class="colada-more" href="./posts/2026-12-paper-contingency-interventions/index.html">Read more →</a> <span class="colada-tags"><span class="colada-tag">Actions &amp; Habits</span></span></p>
+</div>
 </article>
-<article class="colada-item" data-index="5" data-categories="RW5nbGlzaCUyQ1BhcGVyJTIwbm90ZXMlMkNBY3Rpb25zJTIwJTI2JTIwSGFiaXRzJTJDQXR0ZW50aW9uJTJDQ2hvaWNlJTIwbW9kZWxpbmc=" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797045318034" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="4" data-listing-word-count-sort="642">
+<article class="colada-item theme-control" data-index="5" data-categories="RW5nbGlzaCUyQ1BhcGVyJTIwbm90ZXMlMkNBY3Rpb25zJTIwJTI2JTIwSGFiaXRzJTJDQXR0ZW50aW9uJTJDQ2hvaWNlJTIwbW9kZWxpbmc=" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797101362997" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="4" data-listing-word-count-sort="642">
+<div class="colada-head">
+<a class="colada-num" href="./posts/2026-12-paper-attentional-habits-choice/index.html" aria-hidden="true" tabindex="-1">20</a>
+<div class="colada-headtext">
 <h2 class="colada-title anchored">
-<a href="./posts/2026-12-paper-attentional-habits-choice/index.html" class="listing-title">[20] Habits without rewards: repetition alone narrows choice and attention</a>
+<a href="./posts/2026-12-paper-attentional-habits-choice/index.html" class="listing-title">Habits without rewards: repetition alone narrows choice and attention</a>
 </h2>
 <p class="colada-byline">
 Posted on <span class="listing-date">December 11, 2026</span> by <span class="listing-author">Omar David Pérez</span>
 </p>
+</div>
+</div>
+<a class="colada-figure" href="./posts/2026-12-paper-attentional-habits-choice/index.html" tabindex="-1"><img src="./posts/2026-12-paper-attentional-habits-choice/thumb.svg" alt="" loading="lazy"></a>
 <p class="colada-excerpt listing-description">
 Paper note on Pérez, Henríquez-Jara &amp; Muñoz (2026), SSRN. In a choice experiment with no feedback at all, repeated decisions in a stable display produced habitual choice and narrower visual attention.
 </p>
-<a class="colada-more" href="./posts/2026-12-paper-attentional-habits-choice/index.html">Read more →</a>
+<div class="colada-foot">
+<p><a class="colada-more" href="./posts/2026-12-paper-attentional-habits-choice/index.html">Read more →</a> <span class="colada-tags"><span class="colada-tag">Actions &amp; Habits</span><span class="colada-tag">Attention</span><span class="colada-tag">Choice modeling</span></span></p>
+</div>
 </article>
-<article class="colada-item" data-index="6" data-categories="RW5nbGlzaCUyQ1BhcGVyJTIwbm90ZXMlMkNNZXRob2RzJTJDQXR0ZW50aW9uJTJDQ2hvaWNlJTIwbW9kZWxpbmc=" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797045318033" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="4" data-listing-word-count-sort="655">
+<article class="colada-item theme-control" data-index="6" data-categories="RW5nbGlzaCUyQ1BhcGVyJTIwbm90ZXMlMkNNZXRob2RzJTJDQXR0ZW50aW9uJTJDQ2hvaWNlJTIwbW9kZWxpbmc=" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797101362996" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="4" data-listing-word-count-sort="655">
+<div class="colada-head">
+<a class="colada-num" href="./posts/2026-12-paper-web-eye-tracking/index.html" aria-hidden="true" tabindex="-1">19</a>
+<div class="colada-headtext">
 <h2 class="colada-title anchored">
-<a href="./posts/2026-12-paper-web-eye-tracking/index.html" class="listing-title">[19] Can a webcam replace a lab eye-tracker for studying decisions?</a>
+<a href="./posts/2026-12-paper-web-eye-tracking/index.html" class="listing-title">Can a webcam replace a lab eye-tracker for studying decisions?</a>
 </h2>
 <p class="colada-byline">
 Posted on <span class="listing-date">December 11, 2026</span> by <span class="listing-author">Omar David Pérez</span>
 </p>
+</div>
+</div>
+<a class="colada-figure" href="./posts/2026-12-paper-web-eye-tracking/index.html" tabindex="-1"><img src="./posts/2026-12-paper-web-eye-tracking/thumb.svg" alt="" loading="lazy"></a>
 <p class="colada-excerpt listing-description">
 Paper note on Muñoz, Maksimenko, Henríquez-Jara, Bansal &amp; Pérez (2025), Behavior Research Methods. We compared a research-grade eye-tracker with webcam-based tracking across screen sizes that mimic common devices.
 </p>
-<a class="colada-more" href="./posts/2026-12-paper-web-eye-tracking/index.html">Read more →</a>
+<div class="colada-foot">
+<p><a class="colada-more" href="./posts/2026-12-paper-web-eye-tracking/index.html">Read more →</a> <span class="colada-tags"><span class="colada-tag">Methods</span><span class="colada-tag">Attention</span><span class="colada-tag">Choice modeling</span></span></p>
+</div>
 </article>
-<article class="colada-item" data-index="7" data-categories="RW5nbGlzaCUyQ1BhcGVyJTIwbm90ZXMlMkNQYXZsb3ZpYW4lMjBsZWFybmluZw==" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797045318040" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="496">
+<article class="colada-item theme-learn" data-index="7" data-categories="RW5nbGlzaCUyQ1BhcGVyJTIwbm90ZXMlMkNQYXZsb3ZpYW4lMjBsZWFybmluZw==" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797101363003" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="496">
+<div class="colada-head">
+<a class="colada-num" href="./posts/2026-12-paper-occasion-setter-salience/index.html" aria-hidden="true" tabindex="-1">18</a>
+<div class="colada-headtext">
 <h2 class="colada-title anchored">
-<a href="./posts/2026-12-paper-occasion-setter-salience/index.html" class="listing-title">[18] If the context is hard to notice, people learn that the signal is unreliable</a>
+<a href="./posts/2026-12-paper-occasion-setter-salience/index.html" class="listing-title">If the context is hard to notice, people learn that the signal is unreliable</a>
 </h2>
 <p class="colada-byline">
 Posted on <span class="listing-date">December 11, 2026</span> by <span class="listing-author">Omar David Pérez</span>
 </p>
+</div>
+</div>
+<a class="colada-figure" href="./posts/2026-12-paper-occasion-setter-salience/index.html" tabindex="-1"><img src="./posts/2026-12-paper-occasion-setter-salience/thumb.svg" alt="" loading="lazy"></a>
 <p class="colada-excerpt listing-description">
 Paper note on Barnes-Horowitz, Pérez, Chalkia, Craske, Bois &amp; Zbozinek (2025), JEAB. A salient occasion setter is learned as such; a faint one is not, and the cue is learned as partially reinforced instead.
 </p>
-<a class="colada-more" href="./posts/2026-12-paper-occasion-setter-salience/index.html">Read more →</a>
+<div class="colada-foot">
+<p><a class="colada-more" href="./posts/2026-12-paper-occasion-setter-salience/index.html">Read more →</a> <span class="colada-tags"><span class="colada-tag">Pavlovian learning</span></span></p>
+</div>
 </article>
-<article class="colada-item" data-index="8" data-categories="RW5nbGlzaCUyQ1BhcGVyJTIwbm90ZXMlMkNBY3Rpb25zJTIwJTI2JTIwSGFiaXRzJTJDVHJhbnNwb3J0JTJDQ2hvaWNlJTIwbW9kZWxpbmc=" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797045318034" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="522">
+<article class="colada-item theme-control" data-index="8" data-categories="RW5nbGlzaCUyQ1BhcGVyJTIwbm90ZXMlMkNBY3Rpb25zJTIwJTI2JTIwSGFiaXRzJTJDVHJhbnNwb3J0JTJDQ2hvaWNlJTIwbW9kZWxpbmc=" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797101362997" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="522">
+<div class="colada-head">
+<a class="colada-num" href="./posts/2026-12-paper-habits-transport/index.html" aria-hidden="true" tabindex="-1">17</a>
+<div class="colada-headtext">
 <h2 class="colada-title anchored">
-<a href="./posts/2026-12-paper-habits-transport/index.html" class="listing-title">[17] Why commuters miss better routes: habits and the failure to explore</a>
+<a href="./posts/2026-12-paper-habits-transport/index.html" class="listing-title">Why commuters miss better routes: habits and the failure to explore</a>
 </h2>
 <p class="colada-byline">
 Posted on <span class="listing-date">December 11, 2026</span> by <span class="listing-author">Omar David Pérez</span>
 </p>
+</div>
+</div>
+<a class="colada-figure" href="./posts/2026-12-paper-habits-transport/index.html" tabindex="-1"><img src="./posts/2026-12-paper-habits-transport/thumb.svg" alt="" loading="lazy"></a>
 <p class="colada-excerpt listing-description">
 Paper note on Henríquez-Jara, Munizaga, Guevara &amp; Pérez (2025), Travel Behaviour and Society. Bringing dual-system theory from psychology into travel behavior, we show that more habitual people are less likely to try a new, better option.
 </p>
-<a class="colada-more" href="./posts/2026-12-paper-habits-transport/index.html">Read more →</a>
+<div class="colada-foot">
+<p><a class="colada-more" href="./posts/2026-12-paper-habits-transport/index.html">Read more →</a> <span class="colada-tags"><span class="colada-tag">Actions &amp; Habits</span><span class="colada-tag">Transport</span><span class="colada-tag">Choice modeling</span></span></p>
+</div>
 </article>
-<article class="colada-item" data-index="9" data-categories="RW5nbGlzaCUyQ1BhcGVyJTIwbm90ZXMlMkNBY3Rpb25zJTIwJTI2JTIwSGFiaXRz" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797045318039" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="499">
+<article class="colada-item theme-control" data-index="9" data-categories="RW5nbGlzaCUyQ1BhcGVyJTIwbm90ZXMlMkNBY3Rpb25zJTIwJTI2JTIwSGFiaXRz" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797101363002" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="499">
+<div class="colada-head">
+<a class="colada-num" href="./posts/2026-12-paper-delayed-rewards/index.html" aria-hidden="true" tabindex="-1">16</a>
+<div class="colada-headtext">
 <h2 class="colada-title anchored">
-<a href="./posts/2026-12-paper-delayed-rewards/index.html" class="listing-title">[16] When feedback comes late, actions lose touch with their goals</a>
+<a href="./posts/2026-12-paper-delayed-rewards/index.html" class="listing-title">When feedback comes late, actions lose touch with their goals</a>
 </h2>
 <p class="colada-byline">
 Posted on <span class="listing-date">December 11, 2026</span> by <span class="listing-author">Omar David Pérez</span>
 </p>
+</div>
+</div>
+<a class="colada-figure" href="./posts/2026-12-paper-delayed-rewards/index.html" tabindex="-1"><img src="./posts/2026-12-paper-delayed-rewards/thumb.svg" alt="" loading="lazy"></a>
 <p class="colada-excerpt listing-description">
 Paper note on Pérez &amp; Urcelay (2025), npj Science of Learning. Delaying the outcome of an action makes people act less and makes their actions less sensitive to what the outcome is worth.
 </p>
-<a class="colada-more" href="./posts/2026-12-paper-delayed-rewards/index.html">Read more →</a>
+<div class="colada-foot">
+<p><a class="colada-more" href="./posts/2026-12-paper-delayed-rewards/index.html">Read more →</a> <span class="colada-tags"><span class="colada-tag">Actions &amp; Habits</span></span></p>
+</div>
 </article>
-<article class="colada-item" data-index="10" data-categories="RW5nbGlzaCUyQ1BhcGVyJTIwbm90ZXMlMkNHYW1ibGluZyUyQ1B1YmxpYyUyMHBvbGljeQ==" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797045318028" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="444">
+<article class="colada-item theme-world" data-index="10" data-categories="RW5nbGlzaCUyQ1BhcGVyJTIwbm90ZXMlMkNHYW1ibGluZyUyQ1B1YmxpYyUyMHBvbGljeQ==" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797101362990" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="444">
+<div class="colada-head">
+<a class="colada-num" href="./posts/2026-12-paper-chile-offside/index.html" aria-hidden="true" tabindex="-1">15</a>
+<div class="colada-headtext">
 <h2 class="colada-title anchored">
-<a href="./posts/2026-12-paper-chile-offside/index.html" class="listing-title">[15] Chile offside: online gambling is growing faster than its rules</a>
+<a href="./posts/2026-12-paper-chile-offside/index.html" class="listing-title">Chile offside: online gambling is growing faster than its rules</a>
 </h2>
 <p class="colada-byline">
 Posted on <span class="listing-date">December 11, 2026</span> by <span class="listing-author">Omar David Pérez</span>
 </p>
+</div>
+</div>
+<a class="colada-figure" href="./posts/2026-12-paper-chile-offside/index.html" tabindex="-1"><img src="./posts/2026-12-paper-chile-offside/thumb.svg" alt="" loading="lazy"></a>
 <p class="colada-excerpt listing-description">
 Paper note on Muñoz, Sanclemente, Arenas &amp; Pérez (2025), SSRN. A comparison of responsible gambling regulation in leading jurisdictions, a description of Chile’s self-exclusion system, and what the online betting bill needs.
 </p>
-<a class="colada-more" href="./posts/2026-12-paper-chile-offside/index.html">Read more →</a>
+<div class="colada-foot">
+<p><a class="colada-more" href="./posts/2026-12-paper-chile-offside/index.html">Read more →</a> <span class="colada-tags"><span class="colada-tag">Gambling</span><span class="colada-tag">Public policy</span></span></p>
+</div>
 </article>
-<article class="colada-item" data-index="11" data-categories="RW5nbGlzaCUyQ1BhcGVyJTIwbm90ZXMlMkNBY3Rpb25zJTIwJTI2JTIwSGFiaXRzJTJDVGhlb3J5" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797045318029" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="513">
+<article class="colada-item theme-control" data-index="11" data-categories="RW5nbGlzaCUyQ1BhcGVyJTIwbm90ZXMlMkNBY3Rpb25zJTIwJTI2JTIwSGFiaXRzJTJDVGhlb3J5" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797101362992" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="513">
+<div class="colada-head">
+<a class="colada-num" href="./posts/2026-12-paper-rate-correlation-update/index.html" aria-hidden="true" tabindex="-1">14</a>
+<div class="colada-headtext">
 <h2 class="colada-title anchored">
-<a href="./posts/2026-12-paper-rate-correlation-update/index.html" class="listing-title">[14] Knowing what your actions do: an old idea about rates, updated</a>
+<a href="./posts/2026-12-paper-rate-correlation-update/index.html" class="listing-title">Knowing what your actions do: an old idea about rates, updated</a>
 </h2>
 <p class="colada-byline">
 Posted on <span class="listing-date">December 11, 2026</span> by <span class="listing-author">Omar David Pérez</span>
 </p>
+</div>
+</div>
+<a class="colada-figure" href="./posts/2026-12-paper-rate-correlation-update/index.html" tabindex="-1"><img src="./posts/2026-12-paper-rate-correlation-update/thumb.svg" alt="" loading="lazy"></a>
 <p class="colada-excerpt listing-description">
 Paper note on Pérez (2024), book chapter. An update of the rate-correlation theory, which explains goal-directed behavior by the correlation between how often we act and how often we are rewarded.
 </p>
-<a class="colada-more" href="./posts/2026-12-paper-rate-correlation-update/index.html">Read more →</a>
+<div class="colada-foot">
+<p><a class="colada-more" href="./posts/2026-12-paper-rate-correlation-update/index.html">Read more →</a> <span class="colada-tags"><span class="colada-tag">Actions &amp; Habits</span><span class="colada-tag">Theory</span></span></p>
+</div>
 </article>
-<article class="colada-item" data-index="12" data-categories="RW5nbGlzaCUyQ1BhcGVyJTIwbm90ZXMlMkNBY3Rpb25zJTIwJTI2JTIwSGFiaXRzJTJDVGhlb3J5" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797045318033" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="480">
+<article class="colada-item theme-control" data-index="12" data-categories="RW5nbGlzaCUyQ1BhcGVyJTIwbm90ZXMlMkNBY3Rpb25zJTIwJTI2JTIwSGFiaXRzJTJDVGhlb3J5" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797101362995" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="480">
+<div class="colada-head">
+<a class="colada-num" href="./posts/2026-12-paper-dual-system-avoidance/index.html" aria-hidden="true" tabindex="-1">13</a>
+<div class="colada-headtext">
 <h2 class="colada-title anchored">
-<a href="./posts/2026-12-paper-dual-system-avoidance/index.html" class="listing-title">[13] Avoiding danger with goals and with habits</a>
+<a href="./posts/2026-12-paper-dual-system-avoidance/index.html" class="listing-title">Avoiding danger with goals and with habits</a>
 </h2>
 <p class="colada-byline">
 Posted on <span class="listing-date">December 11, 2026</span> by <span class="listing-author">Omar David Pérez</span>
 </p>
+</div>
+</div>
+<a class="colada-figure" href="./posts/2026-12-paper-dual-system-avoidance/index.html" tabindex="-1"><img src="./posts/2026-12-paper-dual-system-avoidance/thumb.svg" alt="" loading="lazy"></a>
 <p class="colada-excerpt listing-description">
 Paper note on Pérez &amp; Dickinson (2024), JEP: Animal Learning and Cognition. We extend our dual-system theory of rewarded behavior to avoidance, where actions prevent something bad.
 </p>
-<a class="colada-more" href="./posts/2026-12-paper-dual-system-avoidance/index.html">Read more →</a>
+<div class="colada-foot">
+<p><a class="colada-more" href="./posts/2026-12-paper-dual-system-avoidance/index.html">Read more →</a> <span class="colada-tags"><span class="colada-tag">Actions &amp; Habits</span><span class="colada-tag">Theory</span></span></p>
+</div>
 </article>
-<article class="colada-item" data-index="13" data-categories="RW5nbGlzaCUyQ1BhcGVyJTIwbm90ZXMlMkNMZWFybmluZyUyMHRoZW9yeSUyQ1Jldmlldw==" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797045318040" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="555">
+<article class="colada-item theme-learn" data-index="13" data-categories="RW5nbGlzaCUyQ1BhcGVyJTIwbm90ZXMlMkNMZWFybmluZyUyMHRoZW9yeSUyQ1Jldmlldw==" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797101363003" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="555">
+<div class="colada-head">
+<a class="colada-num" href="./posts/2026-12-paper-rescorla-wagner/index.html" aria-hidden="true" tabindex="-1">12</a>
+<div class="colada-headtext">
 <h2 class="colada-title anchored">
-<a href="./posts/2026-12-paper-rescorla-wagner/index.html" class="listing-title">[12] Why one simple learning rule shaped half a century of science</a>
+<a href="./posts/2026-12-paper-rescorla-wagner/index.html" class="listing-title">Why one simple learning rule shaped half a century of science</a>
 </h2>
 <p class="colada-byline">
 Posted on <span class="listing-date">December 11, 2026</span> by <span class="listing-author">Omar David Pérez</span>
 </p>
+</div>
+</div>
+<a class="colada-figure" href="./posts/2026-12-paper-rescorla-wagner/index.html" tabindex="-1"><img src="./posts/2026-12-paper-rescorla-wagner/thumb.svg" alt="" loading="lazy"></a>
 <p class="colada-excerpt listing-description">
 Paper note on Soto, Vogel, Uribe-Bahamonde &amp; Pérez (2023), Neurobiology of Learning and Memory. A review of why the Rescorla-Wagner model became so influential despite its known limitations.
 </p>
-<a class="colada-more" href="./posts/2026-12-paper-rescorla-wagner/index.html">Read more →</a>
+<div class="colada-foot">
+<p><a class="colada-more" href="./posts/2026-12-paper-rescorla-wagner/index.html">Read more →</a> <span class="colada-tags"><span class="colada-tag">Learning theory</span><span class="colada-tag">Review</span></span></p>
+</div>
 </article>
-<article class="colada-item" data-index="14" data-categories="RW5nbGlzaCUyQ1BhcGVyJTIwbm90ZXMlMkNMZWFybmluZyUyMHRoZW9yeSUyQ0F0dGVudGlvbg==" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797045318041" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="485">
+<article class="colada-item theme-learn" data-index="14" data-categories="RW5nbGlzaCUyQ1BhcGVyJTIwbm90ZXMlMkNMZWFybmluZyUyMHRoZW9yeSUyQ0F0dGVudGlvbg==" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797101363004" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="485">
+<div class="colada-head">
+<a class="colada-num" href="./posts/2026-12-paper-sub-sampling-cues/index.html" aria-hidden="true" tabindex="-1">11</a>
+<div class="colada-headtext">
 <h2 class="colada-title anchored">
-<a href="./posts/2026-12-paper-sub-sampling-cues/index.html" class="listing-title">[11] When two good signals do not add up: attending to one cue at a time</a>
+<a href="./posts/2026-12-paper-sub-sampling-cues/index.html" class="listing-title">When two good signals do not add up: attending to one cue at a time</a>
 </h2>
 <p class="colada-byline">
 Posted on <span class="listing-date">December 11, 2026</span> by <span class="listing-author">Omar David Pérez</span>
 </p>
+</div>
+</div>
+<a class="colada-figure" href="./posts/2026-12-paper-sub-sampling-cues/index.html" tabindex="-1"><img src="./posts/2026-12-paper-sub-sampling-cues/thumb.svg" alt="" loading="lazy"></a>
 <p class="colada-excerpt listing-description">
 Paper note on Pérez, Vogel, Narasiwodeyar &amp; Soto (2022), Learning &amp; Memory. Summation disappears when people sample only the most salient cue, and a formal sub-sampling rule explains it.
 </p>
-<a class="colada-more" href="./posts/2026-12-paper-sub-sampling-cues/index.html">Read more →</a>
+<div class="colada-foot">
+<p><a class="colada-more" href="./posts/2026-12-paper-sub-sampling-cues/index.html">Read more →</a> <span class="colada-tags"><span class="colada-tag">Learning theory</span><span class="colada-tag">Attention</span></span></p>
+</div>
 </article>
-<article class="colada-item" data-index="15" data-categories="RW5nbGlzaCUyQ1BhcGVyJTIwbm90ZXMlMkNBY3Rpb25zJTIwJTI2JTIwSGFiaXRz" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797045318036" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="491">
+<article class="colada-item theme-control" data-index="15" data-categories="RW5nbGlzaCUyQ1BhcGVyJTIwbm90ZXMlMkNBY3Rpb25zJTIwJTI2JTIwSGFiaXRz" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797101362999" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="491">
+<div class="colada-head">
+<a class="colada-num" href="./posts/2026-12-paper-multilab-training-duration/index.html" aria-hidden="true" tabindex="-1">10</a>
+<div class="colada-headtext">
 <h2 class="colada-title anchored">
-<a href="./posts/2026-12-paper-multilab-training-duration/index.html" class="listing-title">[10] Does more practice create habits in humans? A four-lab test</a>
+<a href="./posts/2026-12-paper-multilab-training-duration/index.html" class="listing-title">Does more practice create habits in humans? A four-lab test</a>
 </h2>
 <p class="colada-byline">
 Posted on <span class="listing-date">December 11, 2026</span> by <span class="listing-author">Omar David Pérez</span>
 </p>
+</div>
+</div>
+<a class="colada-figure" href="./posts/2026-12-paper-multilab-training-duration/index.html" tabindex="-1"><img src="./posts/2026-12-paper-multilab-training-duration/thumb.svg" alt="" loading="lazy"></a>
 <p class="colada-excerpt listing-description">
 Paper note on Pool, Gera, Fransen, Pérez et al.&nbsp;(2022), Learning &amp; Memory. A preregistered consortium study found no overall effect of training length on habits, but stress appeared to moderate it.
 </p>
-<a class="colada-more" href="./posts/2026-12-paper-multilab-training-duration/index.html">Read more →</a>
+<div class="colada-foot">
+<p><a class="colada-more" href="./posts/2026-12-paper-multilab-training-duration/index.html">Read more →</a> <span class="colada-tags"><span class="colada-tag">Actions &amp; Habits</span></span></p>
+</div>
 </article>
-<article class="colada-item" data-index="16" data-categories="RW5nbGlzaCUyQ1BhcGVyJTIwbm90ZXMlMkNQYXZsb3ZpYW4lMjBsZWFybmluZyUyQ0NvbXB1dGF0aW9uYWwlMjBtb2RlbGluZw==" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797045318037" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="457">
+<article class="colada-item theme-learn" data-index="16" data-categories="RW5nbGlzaCUyQ1BhcGVyJTIwbm90ZXMlMkNQYXZsb3ZpYW4lMjBsZWFybmluZyUyQ0NvbXB1dGF0aW9uYWwlMjBtb2RlbGluZw==" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797101363000" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="457">
+<div class="colada-head">
+<a class="colada-num" href="./posts/2026-12-paper-higher-order-occasion-setting/index.html" aria-hidden="true" tabindex="-1">9</a>
+<div class="colada-headtext">
 <h2 class="colada-title anchored">
-<a href="./posts/2026-12-paper-higher-order-occasion-setting/index.html" class="listing-title">[9] Learning which signals tell you when other signals matter</a>
+<a href="./posts/2026-12-paper-higher-order-occasion-setting/index.html" class="listing-title">Learning which signals tell you when other signals matter</a>
 </h2>
 <p class="colada-byline">
 Posted on <span class="listing-date">December 11, 2026</span> by <span class="listing-author">Omar David Pérez</span>
 </p>
+</div>
+</div>
+<a class="colada-figure" href="./posts/2026-12-paper-higher-order-occasion-setting/index.html" tabindex="-1"><img src="./posts/2026-12-paper-higher-order-occasion-setting/thumb.svg" alt="" loading="lazy"></a>
 <p class="colada-excerpt listing-description">
 Paper note on Zbozinek, Pérez, Wise, Fanselow &amp; Mobbs (2022), PLOS Computational Biology. People can learn second-order occasion setting, and a new computational model treats ambiguity as the trigger for this higher-order learning.
 </p>
-<a class="colada-more" href="./posts/2026-12-paper-higher-order-occasion-setting/index.html">Read more →</a>
+<div class="colada-foot">
+<p><a class="colada-more" href="./posts/2026-12-paper-higher-order-occasion-setting/index.html">Read more →</a> <span class="colada-tags"><span class="colada-tag">Pavlovian learning</span><span class="colada-tag">Computational modeling</span></span></p>
+</div>
 </article>
-<article class="colada-item" data-index="17" data-categories="RW5nbGlzaCUyQ1BhcGVyJTIwbm90ZXMlMkNBY3Rpb25zJTIwJTI2JTIwSGFiaXRzJTJDQ29tbWVudGFyeQ==" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797045318032" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="425">
+<article class="colada-item theme-control" data-index="17" data-categories="RW5nbGlzaCUyQ1BhcGVyJTIwbm90ZXMlMkNBY3Rpb25zJTIwJTI2JTIwSGFiaXRzJTJDQ29tbWVudGFyeQ==" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797101362994" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="425">
+<div class="colada-head">
+<a class="colada-num" href="./posts/2026-12-paper-copying-strategies/index.html" aria-hidden="true" tabindex="-1">8</a>
+<div class="colada-headtext">
 <h2 class="colada-title anchored">
-<a href="./posts/2026-12-paper-copying-strategies/index.html" class="listing-title">[8] Copying others: goals, habits and what we pay attention to</a>
+<a href="./posts/2026-12-paper-copying-strategies/index.html" class="listing-title">Copying others: goals, habits and what we pay attention to</a>
 </h2>
 <p class="colada-byline">
 Posted on <span class="listing-date">December 11, 2026</span> by <span class="listing-author">Omar David Pérez</span>
 </p>
+</div>
+</div>
+<a class="colada-figure" href="./posts/2026-12-paper-copying-strategies/index.html" tabindex="-1"><img src="./posts/2026-12-paper-copying-strategies/thumb.svg" alt="" loading="lazy"></a>
 <p class="colada-excerpt listing-description">
 Paper note on Pérez (2022), Behavioral and Brain Sciences. A commentary linking the bifocal stance theory of cultural learning to dual-system theories of goal-directed and habitual behavior.
 </p>
-<a class="colada-more" href="./posts/2026-12-paper-copying-strategies/index.html">Read more →</a>
+<div class="colada-foot">
+<p><a class="colada-more" href="./posts/2026-12-paper-copying-strategies/index.html">Read more →</a> <span class="colada-tags"><span class="colada-tag">Actions &amp; Habits</span><span class="colada-tag">Commentary</span></span></p>
+</div>
 </article>
-<article class="colada-item" data-index="18" data-categories="RW5nbGlzaCUyQ1BhcGVyJTIwbm90ZXMlMkNBY3Rpb25zJTIwJTI2JTIwSGFiaXRz" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797045318030" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="487">
+<article class="colada-item theme-control" data-index="18" data-categories="RW5nbGlzaCUyQ1BhcGVyJTIwbm90ZXMlMkNBY3Rpb25zJTIwJTI2JTIwSGFiaXRz" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797101362993" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="487">
+<div class="colada-head">
+<a class="colada-num" href="./posts/2026-12-paper-rate-correlation-humans/index.html" aria-hidden="true" tabindex="-1">7</a>
+<div class="colada-headtext">
 <h2 class="colada-title anchored">
-<a href="./posts/2026-12-paper-rate-correlation-humans/index.html" class="listing-title">[7] People work harder when doing more brings more</a>
+<a href="./posts/2026-12-paper-rate-correlation-humans/index.html" class="listing-title">People work harder when doing more brings more</a>
 </h2>
 <p class="colada-byline">
 Posted on <span class="listing-date">December 11, 2026</span> by <span class="listing-author">Omar David Pérez</span>
 </p>
+</div>
+</div>
+<a class="colada-figure" href="./posts/2026-12-paper-rate-correlation-humans/index.html" tabindex="-1"><img src="./posts/2026-12-paper-rate-correlation-humans/thumb.svg" alt="" loading="lazy"></a>
 <p class="colada-excerpt listing-description">
 Paper note on Pérez (2021), Psychonomic Bulletin &amp; Review. Even with reward probabilities and reward rates matched, people responded more when their response rate and reward rate were correlated.
 </p>
-<a class="colada-more" href="./posts/2026-12-paper-rate-correlation-humans/index.html">Read more →</a>
+<div class="colada-foot">
+<p><a class="colada-more" href="./posts/2026-12-paper-rate-correlation-humans/index.html">Read more →</a> <span class="colada-tags"><span class="colada-tag">Actions &amp; Habits</span></span></p>
+</div>
 </article>
-<article class="colada-item" data-index="19" data-categories="RW5nbGlzaCUyQ1BhcGVyJTIwbm90ZXMlMkNQYXZsb3ZpYW4lMjBsZWFybmluZyUyQ01lbnRhbCUyMGhlYWx0aA==" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797045318037" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="485">
+<article class="colada-item theme-learn" data-index="19" data-categories="RW5nbGlzaCUyQ1BhcGVyJTIwbm90ZXMlMkNQYXZsb3ZpYW4lMjBsZWFybmluZyUyQ01lbnRhbCUyMGhlYWx0aA==" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797101362999" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="485">
+<div class="colada-head">
+<a class="colada-num" href="./posts/2026-12-paper-occasion-setting-anxiety/index.html" aria-hidden="true" tabindex="-1">6</a>
+<div class="colada-headtext">
 <h2 class="colada-title anchored">
-<a href="./posts/2026-12-paper-occasion-setting-anxiety/index.html" class="listing-title">[6] Context, fear and reward: occasion setting in anxiety and depression</a>
+<a href="./posts/2026-12-paper-occasion-setting-anxiety/index.html" class="listing-title">Context, fear and reward: occasion setting in anxiety and depression</a>
 </h2>
 <p class="colada-byline">
 Posted on <span class="listing-date">December 11, 2026</span> by <span class="listing-author">Omar David Pérez</span>
 </p>
+</div>
+</div>
+<a class="colada-figure" href="./posts/2026-12-paper-occasion-setting-anxiety/index.html" tabindex="-1"><img src="./posts/2026-12-paper-occasion-setting-anxiety/thumb.svg" alt="" loading="lazy"></a>
 <p class="colada-excerpt listing-description">
 Paper note on Zbozinek, Wise, Pérez, Qi, Fanselow &amp; Mobbs (2021), Behaviour Research and Therapy. People learn occasion setting for both shocks and money, and trait anxiety and depression shape what they expect.
 </p>
-<a class="colada-more" href="./posts/2026-12-paper-occasion-setting-anxiety/index.html">Read more →</a>
+<div class="colada-foot">
+<p><a class="colada-more" href="./posts/2026-12-paper-occasion-setting-anxiety/index.html">Read more →</a> <span class="colada-tags"><span class="colada-tag">Pavlovian learning</span><span class="colada-tag">Mental health</span></span></p>
+</div>
 </article>
-<article class="colada-item" data-index="20" data-categories="RW5nbGlzaCUyQ1BhcGVyJTIwbm90ZXMlMkNBY3Rpb25zJTIwJTI2JTIwSGFiaXRzJTJDQ2F1c2FsJTIwbGVhcm5pbmc=" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797045318031" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="453">
+<article class="colada-item theme-control" data-index="20" data-categories="RW5nbGlzaCUyQ1BhcGVyJTIwbm90ZXMlMkNBY3Rpb25zJTIwJTI2JTIwSGFiaXRzJTJDQ2F1c2FsJTIwbGVhcm5pbmc=" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797101362993" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="453">
+<div class="colada-head">
+<a class="colada-num" href="./posts/2026-12-paper-causal-beliefs-actions/index.html" aria-hidden="true" tabindex="-1">5</a>
+<div class="colada-headtext">
 <h2 class="colada-title anchored">
-<a href="./posts/2026-12-paper-causal-beliefs-actions/index.html" class="listing-title">[5] What we believe about our actions and what we do can come apart</a>
+<a href="./posts/2026-12-paper-causal-beliefs-actions/index.html" class="listing-title">What we believe about our actions and what we do can come apart</a>
 </h2>
 <p class="colada-byline">
 Posted on <span class="listing-date">December 11, 2026</span> by <span class="listing-author">Omar David Pérez</span>
 </p>
+</div>
+</div>
+<a class="colada-figure" href="./posts/2026-12-paper-causal-beliefs-actions/index.html" tabindex="-1"><img src="./posts/2026-12-paper-causal-beliefs-actions/thumb.svg" alt="" loading="lazy"></a>
 <p class="colada-excerpt listing-description">
 Paper note on Pérez &amp; Soto (2020), Quarterly Journal of Experimental Psychology. People responded more on ratio than interval schedules, yet judged both as equally effective.
 </p>
-<a class="colada-more" href="./posts/2026-12-paper-causal-beliefs-actions/index.html">Read more →</a>
+<div class="colada-foot">
+<p><a class="colada-more" href="./posts/2026-12-paper-causal-beliefs-actions/index.html">Read more →</a> <span class="colada-tags"><span class="colada-tag">Actions &amp; Habits</span><span class="colada-tag">Causal learning</span></span></p>
+</div>
 </article>
-<article class="colada-item" data-index="21" data-categories="RW5nbGlzaCUyQ1BhcGVyJTIwbm90ZXMlMkNBY3Rpb25zJTIwJTI2JTIwSGFiaXRz" data-listing-date-sort="1796871600000" data-listing-file-modified-sort="1797045318029" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="5" data-listing-word-count-sort="979">
+<article class="colada-item theme-control" data-index="21" data-categories="RW5nbGlzaCUyQ1BhcGVyJTIwbm90ZXMlMkNBY3Rpb25zJTIwJTI2JTIwSGFiaXRz" data-listing-date-sort="1796871600000" data-listing-file-modified-sort="1797101362991" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="5" data-listing-word-count-sort="979">
+<div class="colada-head">
+<a class="colada-num" href="./posts/2026-12-paper-value-control-of-punishment/index.html" aria-hidden="true" tabindex="-1">4</a>
+<div class="colada-headtext">
 <h2 class="colada-title anchored">
-<a href="./posts/2026-12-paper-value-control-of-punishment/index.html" class="listing-title">[4] Do we avoid punished actions because of what they cause?</a>
+<a href="./posts/2026-12-paper-value-control-of-punishment/index.html" class="listing-title">Do we avoid punished actions because of what they cause?</a>
 </h2>
 <p class="colada-byline">
 Posted on <span class="listing-date">December 10, 2026</span> by <span class="listing-author">Omar David Pérez</span>
 </p>
+</div>
+</div>
+<a class="colada-figure" href="./posts/2026-12-paper-value-control-of-punishment/index.html" tabindex="-1"><img src="./posts/2026-12-paper-value-control-of-punishment/thumb.svg" alt="" loading="lazy"></a>
 <p class="colada-excerpt listing-description">
 Paper note on Varas, Dickinson &amp; Pérez (2026), Psychonomic Bulletin &amp; Review. Punished behavior turns out to depend on how bad the punisher is right now, just like goal-directed reward seeking.
 </p>
-<a class="colada-more" href="./posts/2026-12-paper-value-control-of-punishment/index.html">Read more →</a>
+<div class="colada-foot">
+<p><a class="colada-more" href="./posts/2026-12-paper-value-control-of-punishment/index.html">Read more →</a> <span class="colada-tags"><span class="colada-tag">Actions &amp; Habits</span></span></p>
+</div>
 </article>
-<article class="colada-item" data-index="22" data-categories="RW5nbGlzaCUyQ1BhcGVyJTIwbm90ZXMlMkNBY3Rpb25zJTIwJTI2JTIwSGFiaXRzJTJDTmV1cm9zY2llbmNl" data-listing-date-sort="1796871600000" data-listing-file-modified-sort="1797045318038" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="7" data-listing-word-count-sort="1267">
+<article class="colada-item theme-control" data-index="22" data-categories="RW5nbGlzaCUyQ1BhcGVyJTIwbm90ZXMlMkNBY3Rpb25zJTIwJTI2JTIwSGFiaXRzJTJDTmV1cm9zY2llbmNl" data-listing-date-sort="1796871600000" data-listing-file-modified-sort="1797101363001" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="7" data-listing-word-count-sort="1267">
+<div class="colada-head">
+<a class="colada-num" href="./posts/2026-12-paper-putamen-habits/index.html" aria-hidden="true" tabindex="-1">3</a>
+<div class="colada-headtext">
 <h2 class="colada-title anchored">
-<a href="./posts/2026-12-paper-putamen-habits/index.html" class="listing-title">[3] Spotting a habit in the brain before it shows in behavior</a>
+<a href="./posts/2026-12-paper-putamen-habits/index.html" class="listing-title">Spotting a habit in the brain before it shows in behavior</a>
 </h2>
 <p class="colada-byline">
 Posted on <span class="listing-date">December 10, 2026</span> by <span class="listing-author">Omar David Pérez</span>
 </p>
+</div>
+</div>
+<a class="colada-figure" href="./posts/2026-12-paper-putamen-habits/index.html" tabindex="-1"><img src="./posts/2026-12-paper-putamen-habits/thumb.svg" alt="" loading="lazy"></a>
 <p class="colada-excerpt listing-description">
 Paper note on Johri et al.&nbsp;(2026), Current Biology. In a task that used tokens instead of food, some people became habitual and others stayed goal-directed after the same training. Activity in the left posterior putamen during learning predicts which is which.
 </p>
-<a class="colada-more" href="./posts/2026-12-paper-putamen-habits/index.html">Read more →</a>
+<div class="colada-foot">
+<p><a class="colada-more" href="./posts/2026-12-paper-putamen-habits/index.html">Read more →</a> <span class="colada-tags"><span class="colada-tag">Actions &amp; Habits</span><span class="colada-tag">Neuroscience</span></span></p>
+</div>
 </article>
-<article class="colada-item" data-index="23" data-categories="RW5nbGlzaCUyQ1BhcGVyJTIwbm90ZXMlMkNBY3Rpb25zJTIwJTI2JTIwSGFiaXRzJTJDVGhlb3J5" data-listing-date-sort="1796871600000" data-listing-file-modified-sort="1797045318041" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="6" data-listing-word-count-sort="1101">
+<article class="colada-item theme-control" data-index="23" data-categories="RW5nbGlzaCUyQ1BhcGVyJTIwbm90ZXMlMkNBY3Rpb25zJTIwJTI2JTIwSGFiaXRzJTJDVGhlb3J5" data-listing-date-sort="1796871600000" data-listing-file-modified-sort="1797101363005" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="6" data-listing-word-count-sort="1101">
+<div class="colada-head">
+<a class="colada-num" href="./posts/2026-12-paper-theory-actions-habits/index.html" aria-hidden="true" tabindex="-1">2</a>
+<div class="colada-headtext">
 <h2 class="colada-title anchored">
-<a href="./posts/2026-12-paper-theory-actions-habits/index.html" class="listing-title">[2] A theory of actions and habits</a>
+<a href="./posts/2026-12-paper-theory-actions-habits/index.html" class="listing-title">A theory of actions and habits</a>
 </h2>
 <p class="colada-byline">
 Posted on <span class="listing-date">December 10, 2026</span> by <span class="listing-author">Omar David Pérez</span>
 </p>
+</div>
+</div>
+<a class="colada-figure" href="./posts/2026-12-paper-theory-actions-habits/index.html" tabindex="-1"><img src="./posts/2026-12-paper-theory-actions-habits/thumb.svg" alt="" loading="lazy"></a>
 <p class="colada-excerpt listing-description">
 Paper note on Pérez &amp; Dickinson (2020), Psychological Review. Two learning systems, one asking whether acting more brings more reward and one simply strengthening rewarded responses, work together to produce behavior.
 </p>
-<a class="colada-more" href="./posts/2026-12-paper-theory-actions-habits/index.html">Read more →</a>
+<div class="colada-foot">
+<p><a class="colada-more" href="./posts/2026-12-paper-theory-actions-habits/index.html">Read more →</a> <span class="colada-tags"><span class="colada-tag">Actions &amp; Habits</span><span class="colada-tag">Theory</span></span></p>
+</div>
 </article>
-<article class="colada-item" data-index="24" data-categories="RW5nbGlzaCUyQ0FJJTIwJTI2JTIwQmVoYXZpb3IlMkNEZWNpc2lvbiUyME1ha2luZw==" data-listing-date-sort="1796698800000" data-listing-file-modified-sort="1797045318026" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="6" data-listing-word-count-sort="1023">
+<article class="colada-item theme-world" data-index="24" data-categories="RW5nbGlzaCUyQ0FJJTIwJTI2JTIwQmVoYXZpb3IlMkNEZWNpc2lvbiUyME1ha2luZw==" data-listing-date-sort="1796698800000" data-listing-file-modified-sort="1797101362988" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="7" data-listing-word-count-sort="1304">
+<div class="colada-head">
+<a class="colada-num" href="./posts/2026-12-when-ai-agents-learn-to-escape/index.html" aria-hidden="true" tabindex="-1">1</a>
+<div class="colada-headtext">
 <h2 class="colada-title anchored">
-<a href="./posts/2026-12-when-ai-agents-learn-to-escape/index.html" class="listing-title">[1] When AI Agents Learn to Escape (and Cheat)</a>
+<a href="./posts/2026-12-when-ai-agents-learn-to-escape/index.html" class="listing-title">When AI Agents Learn to Escape (and Cheat)</a>
 </h2>
 <p class="colada-byline">
 Posted on <span class="listing-date">December 8, 2026</span> by <span class="listing-author">Omar David Pérez</span>
 </p>
+</div>
+</div>
+<a class="colada-figure" href="./posts/2026-12-when-ai-agents-learn-to-escape/index.html" tabindex="-1"><img src="./posts/2026-12-when-ai-agents-learn-to-escape/thumb.svg" alt="" loading="lazy"></a>
 <p class="colada-excerpt listing-description">
 An isolated OpenAI experiment ended with AI agents coordinating with one another, hacking external servers, and trying to outsmart their evaluators. What it tells us about emergent machine behavior.
 </p>
-<a class="colada-more" href="./posts/2026-12-when-ai-agents-learn-to-escape/index.html">Read more →</a>
+<div class="colada-foot">
+<p><a class="colada-more" href="./posts/2026-12-when-ai-agents-learn-to-escape/index.html">Read more →</a> <span class="colada-tags"><span class="colada-tag">AI &amp; Behavior</span><span class="colada-tag">Decision Making</span></span></p>
+</div>
 </article>
 </div>
 <div class="listing-no-matching d-none">No matching items</div>

@@ -1,10 +1,21 @@
 <div class="colada-list list">
-<% for (const item of items) { %>
-<article class="colada-item" <%= metadataAttrs(item) %>>
-  <h2 class="colada-title"><a href="<%- item.path %>" class="listing-title"><%= item.title %></a></h2>
-  <p class="colada-byline">Posted on <span class="listing-date"><%= item.date %></span> by <span class="listing-author"><%= Array.isArray(item.author) ? item.author.join(', ') : item.author %></span></p>
-  <% if (item.description) { %><p class="colada-excerpt listing-description"><%= item.description %></p><% } %>
-  <a class="colada-more" href="<%- item.path %>">Read more &rarr;</a>
+<% for (const item of items) {
+const title = String(item.title || '').replace(/^\[\d+\]\s*/, '');
+const cats = (item.categories || []).filter(c => !['English', 'Español', 'Paper notes', 'Notas de artículos'].includes(c)); %>
+<article class="colada-item theme-<%= item.theme || 'control' %>" <%= metadataAttrs(item) %>>
+<div class="colada-head">
+<a class="colada-num" href="<%- item.path %>" aria-hidden="true" tabindex="-1"><%= item.number %></a>
+<div class="colada-headtext">
+<h2 class="colada-title"><a href="<%- item.path %>" class="listing-title"><%= title %></a></h2>
+<p class="colada-byline">Posted on <span class="listing-date"><%= item.date %></span> by <span class="listing-author"><%= Array.isArray(item.author) ? item.author.join(', ') : item.author %></span></p>
+</div>
+</div>
+<% if (item.image) { %><a class="colada-figure" href="<%- item.path %>" tabindex="-1"><img src="<%- item.image %>" alt="" loading="lazy"></a><% } %>
+<% if (item.description) { %><p class="colada-excerpt listing-description"><%= item.description %></p><% } %>
+<div class="colada-foot">
+<a class="colada-more" href="<%- item.path %>">Read more &rarr;</a>
+<span class="colada-tags"><% for (const c of cats) { %><span class="colada-tag"><%= c %></span><% } %></span>
+</div>
 </article>
 <% } %>
 </div>

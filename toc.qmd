@@ -3,9 +3,17 @@ title: "Table of Contents"
 subtitle: "All blog posts, grouped by topic. A post can appear under more than one topic."
 ---
 
+{{< include assets/_rmap-en.qmd >}}
+
+## Papers by year {.unnumbered}
+
+{{< include assets/_timeline-en.qmd >}}
+
+## Posts by topic {.unnumbered}
+
 ::: {.blog-toc}
 
-## Actions & Habits
+## Actions & Habits {#t-actions-habits style="--tc:#1f5f8b"}
 
 - [\[2\] A theory of actions and habits](posts/2026-12-paper-theory-actions-habits/index.html)
 - [\[3\] Spotting a habit in the brain before it shows in behavior](posts/2026-12-paper-putamen-habits/index.html)
@@ -21,25 +29,21 @@ subtitle: "All blog posts, grouped by topic. A post can appear under more than o
 - [\[20\] Habits without rewards: repetition alone narrows choice and attention](posts/2026-12-paper-attentional-habits-choice/index.html)
 - [\[21\] Breaking the link between an action and its outcome does not make it a habit](posts/2026-12-paper-contingency-interventions/index.html)
 
-## AI & Behavior
+## AI & Behavior {#t-ai-behavior style="--tc:#b4532a"}
 
 - [\[1\] When AI Agents Learn to Escape (and Cheat)](posts/2026-12-when-ai-agents-learn-to-escape/index.html)
 
-## Attention
+## Attention {#t-attention style="--tc:#1f5f8b"}
 
 - [\[11\] When two good signals do not add up: attending to one cue at a time](posts/2026-12-paper-sub-sampling-cues/index.html)
 - [\[19\] Can a webcam replace a lab eye-tracker for studying decisions?](posts/2026-12-paper-web-eye-tracking/index.html)
 - [\[20\] Habits without rewards: repetition alone narrows choice and attention](posts/2026-12-paper-attentional-habits-choice/index.html)
 
-## Behavioral policy
-
-- [\[24\] Who helps gamblers stay excluded? The role of family in Chile's self-exclusion system](posts/2026-12-paper-self-exclusion-sponsors/index.html)
-
-## Causal learning
+## Causal learning {#t-causal-learning style="--tc:#2f7d6d"}
 
 - [\[5\] What we believe about our actions and what we do can come apart](posts/2026-12-paper-causal-beliefs-actions/index.html)
 
-## Choice modeling
+## Choice modeling {#t-choice-modeling style="--tc:#b4532a"}
 
 - [\[17\] Why commuters miss better routes: habits and the failure to explore](posts/2026-12-paper-habits-transport/index.html)
 - [\[19\] Can a webcam replace a lab eye-tracker for studying decisions?](posts/2026-12-paper-web-eye-tracking/index.html)
@@ -47,43 +51,43 @@ subtitle: "All blog posts, grouped by topic. A post can appear under more than o
 - [\[23\] Teaching a learning model to value travel time and cost](posts/2026-12-paper-multiattribute-q-learning/index.html)
 - [\[25\] Why adding an option changes what we prefer: a lesson from animal learning](posts/2026-12-paper-similarity-weighted-utility/index.html)
 
-## Commentary
+## Commentary {#t-commentary style="--tc:#8a8f98"}
 
 - [\[8\] Copying others: goals, habits and what we pay attention to](posts/2026-12-paper-copying-strategies/index.html)
 
-## Computational modeling
+## Computational modeling {#t-computational-modeling style="--tc:#2f7d6d"}
 
 - [\[9\] Learning which signals tell you when other signals matter](posts/2026-12-paper-higher-order-occasion-setting/index.html)
 
-## Decision Making
+## Decision Making {#t-decision-making style="--tc:#8a8f98"}
 
 - [\[1\] When AI Agents Learn to Escape (and Cheat)](posts/2026-12-when-ai-agents-learn-to-escape/index.html)
 
-## Gambling
+## Gambling {#t-gambling style="--tc:#b4532a"}
 
 - [\[15\] Chile offside: online gambling is growing faster than its rules](posts/2026-12-paper-chile-offside/index.html)
 - [\[24\] Who helps gamblers stay excluded? The role of family in Chile's self-exclusion system](posts/2026-12-paper-self-exclusion-sponsors/index.html)
 
-## Learning theory
+## Learning theory {#t-learning-theory style="--tc:#2f7d6d"}
 
 - [\[11\] When two good signals do not add up: attending to one cue at a time](posts/2026-12-paper-sub-sampling-cues/index.html)
 - [\[12\] Why one simple learning rule shaped half a century of science](posts/2026-12-paper-rescorla-wagner/index.html)
 - [\[22\] The average learner may not exist: individual curves in habituation](posts/2026-12-paper-habituation-heterogeneity/index.html)
 
-## Mental health
+## Mental health {#t-mental-health style="--tc:#b4532a"}
 
 - [\[6\] Context, fear and reward: occasion setting in anxiety and depression](posts/2026-12-paper-occasion-setting-anxiety/index.html)
 
-## Methods
+## Methods {#t-methods style="--tc:#8a8f98"}
 
 - [\[19\] Can a webcam replace a lab eye-tracker for studying decisions?](posts/2026-12-paper-web-eye-tracking/index.html)
 - [\[22\] The average learner may not exist: individual curves in habituation](posts/2026-12-paper-habituation-heterogeneity/index.html)
 
-## Neuroscience
+## Neuroscience {#t-neuroscience style="--tc:#1f5f8b"}
 
 - [\[3\] Spotting a habit in the brain before it shows in behavior](posts/2026-12-paper-putamen-habits/index.html)
 
-## Paper notes
+## Paper notes {#t-paper-notes style="--tc:#8a8f98"}
 
 - [\[2\] A theory of actions and habits](posts/2026-12-paper-theory-actions-habits/index.html)
 - [\[3\] Spotting a habit in the brain before it shows in behavior](posts/2026-12-paper-putamen-habits/index.html)
@@ -110,32 +114,33 @@ subtitle: "All blog posts, grouped by topic. A post can appear under more than o
 - [\[24\] Who helps gamblers stay excluded? The role of family in Chile's self-exclusion system](posts/2026-12-paper-self-exclusion-sponsors/index.html)
 - [\[25\] Why adding an option changes what we prefer: a lesson from animal learning](posts/2026-12-paper-similarity-weighted-utility/index.html)
 
-## Pavlovian learning
+## Pavlovian learning {#t-pavlovian-learning style="--tc:#2f7d6d"}
 
 - [\[6\] Context, fear and reward: occasion setting in anxiety and depression](posts/2026-12-paper-occasion-setting-anxiety/index.html)
 - [\[9\] Learning which signals tell you when other signals matter](posts/2026-12-paper-higher-order-occasion-setting/index.html)
 - [\[18\] If the context is hard to notice, people learn that the signal is unreliable](posts/2026-12-paper-occasion-setter-salience/index.html)
 
-## Public policy
+## Public policy {#t-public-policy style="--tc:#b4532a"}
 
 - [\[15\] Chile offside: online gambling is growing faster than its rules](posts/2026-12-paper-chile-offside/index.html)
+- [\[24\] Who helps gamblers stay excluded? The role of family in Chile's self-exclusion system](posts/2026-12-paper-self-exclusion-sponsors/index.html)
 
-## Reinforcement learning
+## Reinforcement learning {#t-reinforcement-learning style="--tc:#2f7d6d"}
 
 - [\[23\] Teaching a learning model to value travel time and cost](posts/2026-12-paper-multiattribute-q-learning/index.html)
 
-## Review
+## Review {#t-review style="--tc:#8a8f98"}
 
 - [\[12\] Why one simple learning rule shaped half a century of science](posts/2026-12-paper-rescorla-wagner/index.html)
 
-## Theory
+## Theory {#t-theory style="--tc:#1f5f8b"}
 
 - [\[2\] A theory of actions and habits](posts/2026-12-paper-theory-actions-habits/index.html)
 - [\[13\] Avoiding danger with goals and with habits](posts/2026-12-paper-dual-system-avoidance/index.html)
 - [\[14\] Knowing what your actions do: an old idea about rates, updated](posts/2026-12-paper-rate-correlation-update/index.html)
 - [\[25\] Why adding an option changes what we prefer: a lesson from animal learning](posts/2026-12-paper-similarity-weighted-utility/index.html)
 
-## Transport
+## Transport {#t-transport style="--tc:#b4532a"}
 
 - [\[17\] Why commuters miss better routes: habits and the failure to explore](posts/2026-12-paper-habits-transport/index.html)
 - [\[23\] Teaching a learning model to value travel time and cost](posts/2026-12-paper-multiattribute-q-learning/index.html)

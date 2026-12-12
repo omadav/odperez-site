@@ -1,0 +1,38 @@
+<svg viewBox="0 0 760 300" role="img" aria-label="Two systems, rate correlation and contiguity, summate into a total response strength" xmlns="http://www.w3.org/2000/svg" font-family="Inter, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="arr3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5d636e"/></marker>
+  </defs>
+  <style>
+    .ph{font-size:12px;font-weight:600;letter-spacing:.05em}
+    .t{font-size:12.5px;fill:#1d1f23}
+    .m{font-size:11.5px;fill:#5d636e}
+    .q{font-size:13px;fill:#1d1f23;font-style:italic}
+    .box{fill:#ffffff;stroke:#e4e1da}
+    .ln{stroke:#5d636e;stroke-width:1.2;fill:none}
+  </style>
+  <!-- Goal-directed system -->
+  <rect class="box" x="4" y="10" width="330" height="130" rx="6" style="stroke:#1f5f8b"/>
+  <text class="ph" x="20" y="34" fill="#1f5f8b">GOAL-DIRECTED SYSTEM · RATE CORRELATION</text>
+  <text class="q" x="20" y="62">"When I act more, do I get more?"</text>
+  <text class="m" x="20" y="88">Tracks how the rate of the action and the rate</text>
+  <text class="m" x="20" y="104">of the outcome go up and down together over</text>
+  <text class="m" x="20" y="120">recent experience. Knows what the action causes.</text>
+  <!-- Habit system -->
+  <rect class="box" x="4" y="160" width="330" height="130" rx="6" style="stroke:#b4532a"/>
+  <text class="ph" x="20" y="184" fill="#b4532a">HABIT SYSTEM · CONTIGUITY</text>
+  <text class="q" x="20" y="212">"That response was just followed by a reward."</text>
+  <text class="m" x="20" y="238">Strengthens a response each time a reward</text>
+  <text class="m" x="20" y="254">follows it closely, driven by prediction errors.</text>
+  <text class="m" x="20" y="270">Does not represent the outcome itself.</text>
+  <!-- Sum -->
+  <line class="ln" x1="338" y1="75" x2="420" y2="140" marker-end="url(#arr3)"/>
+  <line class="ln" x1="338" y1="225" x2="420" y2="162" marker-end="url(#arr3)"/>
+  <circle cx="440" cy="150" r="20" fill="#e8f0f6" stroke="#1f5f8b"/>
+  <text x="440" y="157" text-anchor="middle" font-size="20" fill="#1f5f8b">+</text>
+  <line class="ln" x1="462" y1="150" x2="520" y2="150" marker-end="url(#arr3)"/>
+  <rect class="box" x="526" y="100" width="230" height="100" rx="6"/>
+  <text class="t" x="542" y="128" font-weight="600">Total response strength</text>
+  <text class="m" x="542" y="150">The two outputs add up.</text>
+  <text class="m" x="542" y="166">Their balance determines how</text>
+  <text class="m" x="542" y="182">flexible behavior is.</text>
+</svg>

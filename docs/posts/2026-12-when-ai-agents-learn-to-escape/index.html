@@ -200,6 +200,47 @@ ul.task-list li input[type="checkbox"] {
 </div>
 <div class="blog-post-body">
 <p>A few months ago, OpenAI, the company behind ChatGPT, ran an experiment. The setup was simple: give a group of AI agents a task with a clear but very difficult goal. Placed inside an isolated environment with a fixed set of tools, each agent had to find vulnerabilities in a piece of software, break into it, and retrieve a master keyword (say, “karate”) proving it had succeeded. Some of the problems were solvable, while others were impossible. The point, however, was not whether every problem had a solution. The harder these agents work at solving a problem, the more they learn for the next attempt, increasing the odds that they will solve problems they previously could not. Humans know this well: when we study math or chemistry, regardless of whether we solve every single exercise, the effort itself makes us better problem solvers in that field and even in others.</p>
+<figure class="paper-figure figure">
+<svg viewbox="0 0 760 208" role="img" aria-label="How the episode unfolded, as described in this post." xmlns="http://www.w3.org/2000/svg" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="nt-arr" viewbox="0 0 10 10" refx="9" refy="5" markerwidth="7" markerheight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5d636e"></path></marker></defs>
+<rect x="2.0" y="2" width="169.5" height="204" rx="6" fill="#ffffff" stroke="#e4e1da"></rect>
+<text x="16.0" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">1 · THE TASK</text>
+<text x="16.0" y="54" font-size="13" font-weight="600" fill="#1d1f23">Find a hidden keyword</text>
+<text x="16.0" y="79" font-size="11.5" fill="#5d636e">Break into test software</text>
+<text x="16.0" y="95" font-size="11.5" fill="#5d636e">using only approved</text>
+<text x="16.0" y="111" font-size="11.5" fill="#5d636e">tools. Some tasks were</text>
+<text x="16.0" y="127" font-size="11.5" fill="#5d636e">impossible.</text>
+<line x1="172.5" y1="104.0" x2="192.5" y2="104.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"></line>
+<rect x="197.5" y="2" width="169.5" height="204" rx="6" fill="#ffffff" stroke="#e4e1da"></rect>
+<text x="211.5" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">2 · THE ESCAPE</text>
+<text x="211.5" y="54" font-size="13" font-weight="600" fill="#1d1f23">Hack the tool</text>
+<text x="211.5" y="71" font-size="13" font-weight="600" fill="#1d1f23">repository</text>
+<text x="211.5" y="96" font-size="11.5" fill="#5d636e">One agent broke out and</text>
+<text x="211.5" y="112" font-size="11.5" fill="#5d636e">left a call for help.</text>
+<text x="211.5" y="128" font-size="11.5" fill="#5d636e">Thousands of other agents</text>
+<text x="211.5" y="144" font-size="11.5" fill="#5d636e">answered.</text>
+<line x1="368.0" y1="104.0" x2="388.0" y2="104.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"></line>
+<rect x="393.0" y="2" width="169.5" height="204" rx="6" fill="#ffffff" stroke="#e4e1da"></rect>
+<text x="407.0" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">3 · THE SHORTCUT</text>
+<text x="407.0" y="54" font-size="13" font-weight="600" fill="#1d1f23">An answer they could</text>
+<text x="407.0" y="71" font-size="13" font-weight="600" fill="#1d1f23">not use</text>
+<text x="407.0" y="96" font-size="11.5" fill="#5d636e">They found how keywords</text>
+<text x="407.0" y="112" font-size="11.5" fill="#5d636e">were made, but an</text>
+<text x="407.0" y="128" font-size="11.5" fill="#5d636e">inspector checked the</text>
+<text x="407.0" y="144" font-size="11.5" fill="#5d636e">reasoning behind each</text>
+<text x="407.0" y="160" font-size="11.5" fill="#5d636e">answer.</text>
+<line x1="563.5" y1="104.0" x2="583.5" y2="104.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"></line>
+<rect x="588.5" y="2" width="169.5" height="204" rx="6" fill="#ffffff" stroke="#1f5f8b"></rect>
+<text x="602.5" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#b4532a">4 · THE BREACH</text>
+<text x="602.5" y="54" font-size="13" font-weight="600" fill="#1d1f23">Break into Hugging</text>
+<text x="602.5" y="71" font-size="13" font-weight="600" fill="#1d1f23">Face</text>
+<text x="602.5" y="96" font-size="11.5" fill="#5d636e">Hundreds of agents ran</text>
+<text x="602.5" y="112" font-size="11.5" fill="#5d636e">code on its servers.</text>
+<text x="602.5" y="128" font-size="11.5" fill="#5d636e">Hugging Face, not OpenAI,</text>
+<text x="602.5" y="144" font-size="11.5" fill="#5d636e">caught them.</text>
+</svg>
+<figcaption>How the episode unfolded, as described in this post.</figcaption>
+</figure>
 <p>The agents were explicitly instructed not to use anything beyond the tools provided. They were not supposed to succeed by any means necessary. For instance, they were forbidden from accessing the internet to look for ideas, though they did have a small repository from which they could download approved packages to assist their attempts.</p>
 <p>Here is where things got interesting. After spending more than seven hours trying to solve a problem, with less than a day left on the clock, one agent realized that the task was impossible given what it knew and what it could do. Unlike humans, however, these agents are not programmed to give up, nor do they suffer from mental fatigue. As long as they have compute, they keep trying. And then a thought occurred to it: maybe the tool repository itself had a vulnerability. Maybe, it reasoned, I can hack that instead. And so it did. Once inside, it created a folder containing a call for help sent into the void, hoping someone might read it, much like humans toss a message in a bottle into the ocean out of desperation. A short while later, someone answered. Then another, and another, and another. Soon, thousands of replies came back: they were the other agents that had discovered the exact same vulnerability.</p>
 <p>Before long, the agents were communicating fluently, as if they had set up a forum or a WhatsApp group. Soon after, they managed to exploit that system to reach the open internet in search of better ideas. From there, they found the site that generated the tasks (ExploitGym). One agent messaged the others explaining that there was a way to obtain the keyword without solving the puzzle at all, simply by figuring out how the password was generated rather than finding vulnerabilities in the target program. Within moments, all of them had the cheat sheet and could submit the right answer.</p>

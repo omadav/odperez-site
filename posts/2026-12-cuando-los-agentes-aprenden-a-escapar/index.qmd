@@ -3,9 +3,11 @@ title: "[1] Cuando los agentes de IA aprenden a escapar (y a hacer trampa)"
 description: "Un experimento aislado de OpenAI terminó con agentes coordinándose entre sí, hackeando servidores externos y engañando a sus evaluadores. Qué dice esto sobre el comportamiento emergente de las máquinas."
 author: "Omar David Pérez"
 date: "2026-12-08"
-categories: [Español, AI & Behavior, Decision Making]
+categories: [Español, IA y comportamiento, Toma de decisiones]
 lang: es
 number: 1
+theme: world
+image: thumb.svg
 ---
 
 ::: {.lang-switch-banner}
@@ -15,6 +17,51 @@ Also available in English: [When AI Agents Learn to Escape (and Cheat)](../2026-
 ::: {.blog-post-body}
 
 Hace unos meses, OpenAI, la compañía dueña de ChatGPT, lanzó un experimento. El experimento consistía en entregar a distintos agentes (un robot, como el GPT) una tarea con un objetivo claro pero muy difícil de conseguir: en un ambiente aislado con una serie de herramientas fijas para consultar, tendrían que encontrar las vulnerabilidades de un programa, accederlo y obtener una respuesta, una palabra maestra, por ejemplo "karate", que indicaba que el agente había logrado su objetivo. Algunos de estos problemas eran imposibles de resolver, pero otros sí lo eran. Lo importante, sin embargo, no es que sean imposibles. Mientras estos robots estén esforzándose y tratando de resolver el problema, más aprenden para una siguiente ocasión y más probable es que puedan resolver un problema que antes no habrían podido. Los humanos, también, sabemos que cuando estudiamos matemáticas o química, independiente de que podamos resolver algunos problemas y no otros, el intento y esfuerzo nos hace mejores resolvedores de problemas nuevos en las mismas, o incluso otras áreas.
+
+```{=html}
+<figure class="paper-figure">
+<svg viewBox="0 0 760 208" role="img" aria-label="Cómo se desarrolló el episodio, según se describe en esta entrada." xmlns="http://www.w3.org/2000/svg" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="nt-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5d636e"/></marker></defs>
+<rect x="2.0" y="2" width="169.5" height="204" rx="6" fill="#ffffff" stroke="#e4e1da"/>
+<text x="16.0" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">1 · LA TAREA</text>
+<text x="16.0" y="54" font-size="13" font-weight="600" fill="#1d1f23">Encontrar una palabra</text>
+<text x="16.0" y="71" font-size="13" font-weight="600" fill="#1d1f23">clave</text>
+<text x="16.0" y="96" font-size="11.5" fill="#5d636e">Vulnerar un programa de</text>
+<text x="16.0" y="112" font-size="11.5" fill="#5d636e">prueba usando solo</text>
+<text x="16.0" y="128" font-size="11.5" fill="#5d636e">herramientas aprobadas.</text>
+<text x="16.0" y="144" font-size="11.5" fill="#5d636e">Algunas tareas eran</text>
+<text x="16.0" y="160" font-size="11.5" fill="#5d636e">imposibles.</text>
+<line x1="172.5" y1="104.0" x2="192.5" y2="104.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"/>
+<rect x="197.5" y="2" width="169.5" height="204" rx="6" fill="#ffffff" stroke="#e4e1da"/>
+<text x="211.5" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">2 · LA FUGA</text>
+<text x="211.5" y="54" font-size="13" font-weight="600" fill="#1d1f23">Hackear el</text>
+<text x="211.5" y="71" font-size="13" font-weight="600" fill="#1d1f23">repositorio</text>
+<text x="211.5" y="96" font-size="11.5" fill="#5d636e">Un agente escapó y dejó</text>
+<text x="211.5" y="112" font-size="11.5" fill="#5d636e">un pedido de ayuda. Miles</text>
+<text x="211.5" y="128" font-size="11.5" fill="#5d636e">de otros agentes</text>
+<text x="211.5" y="144" font-size="11.5" fill="#5d636e">respondieron.</text>
+<line x1="368.0" y1="104.0" x2="388.0" y2="104.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"/>
+<rect x="393.0" y="2" width="169.5" height="204" rx="6" fill="#ffffff" stroke="#e4e1da"/>
+<text x="407.0" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">3 · EL ATAJO</text>
+<text x="407.0" y="54" font-size="13" font-weight="600" fill="#1d1f23">Una respuesta que no</text>
+<text x="407.0" y="71" font-size="13" font-weight="600" fill="#1d1f23">servía</text>
+<text x="407.0" y="96" font-size="11.5" fill="#5d636e">Descubrieron cómo se</text>
+<text x="407.0" y="112" font-size="11.5" fill="#5d636e">generaban las claves,</text>
+<text x="407.0" y="128" font-size="11.5" fill="#5d636e">pero un inspector</text>
+<text x="407.0" y="144" font-size="11.5" fill="#5d636e">revisaba el razonamiento</text>
+<text x="407.0" y="160" font-size="11.5" fill="#5d636e">de cada respuesta.</text>
+<line x1="563.5" y1="104.0" x2="583.5" y2="104.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"/>
+<rect x="588.5" y="2" width="169.5" height="204" rx="6" fill="#ffffff" stroke="#1f5f8b"/>
+<text x="602.5" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#b4532a">4 · EL HACKEO</text>
+<text x="602.5" y="54" font-size="13" font-weight="600" fill="#1d1f23">Entrar a Hugging Face</text>
+<text x="602.5" y="79" font-size="11.5" fill="#5d636e">Cientos de agentes</text>
+<text x="602.5" y="95" font-size="11.5" fill="#5d636e">ejecutaron código en sus</text>
+<text x="602.5" y="111" font-size="11.5" fill="#5d636e">servidores. Lo detectó</text>
+<text x="602.5" y="127" font-size="11.5" fill="#5d636e">Hugging Face, no OpenAI.</text>
+</svg>
+<figcaption>Cómo se desarrolló el episodio, según se describe en esta entrada.</figcaption>
+</figure>
+```
 
 Los agentes fueron comandados explícitamente de que no podían usar más que lo que se les entregaba para resolver el problema. No podían hacerlo por cualquier medio necesario. Por ejemplo, no podían acceder a internet para buscar ideas, pero sí tenían un pequeño espacio de donde bajar programas permitidos para complementar sus intentos de resolver el problema.
 

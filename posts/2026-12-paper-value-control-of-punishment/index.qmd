@@ -6,6 +6,8 @@ date: "2026-12-10"
 categories: [English, Paper notes, Actions & Habits]
 lang: en
 number: 4
+theme: control
+image: thumb.svg
 ---
 
 ::: {.lang-switch-banner}

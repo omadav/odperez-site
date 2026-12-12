@@ -6,6 +6,8 @@ date: "2026-12-11"
 categories: [English, Paper notes, Learning theory, Methods]
 lang: en
 number: 22
+theme: learn
+image: thumb.svg
 ---
 
 ::: {.lang-switch-banner}

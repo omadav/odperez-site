@@ -6,6 +6,8 @@ date: "2026-12-11"
 categories: [Español, Notas de artículos, Teoría del aprendizaje, Atención]
 lang: es
 number: 11
+theme: learn
+image: thumb.svg
 ---
 
 ::: {.lang-switch-banner}

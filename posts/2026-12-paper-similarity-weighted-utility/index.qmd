@@ -6,6 +6,8 @@ date: "2026-12-11"
 categories: [English, Paper notes, Choice modeling, Theory]
 lang: en
 number: 25
+theme: world
+image: thumb.svg
 ---
 
 ::: {.lang-switch-banner}

@@ -6,6 +6,8 @@ date: "2026-12-11"
 categories: [English, Paper notes, Methods, Attention, Choice modeling]
 lang: en
 number: 19
+theme: control
+image: thumb.svg
 ---
 
 ::: {.lang-switch-banner}

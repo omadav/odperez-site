@@ -6,6 +6,8 @@ date: "2026-12-11"
 categories: [Español, Notas de artículos, Aprendizaje pavloviano]
 lang: es
 number: 18
+theme: learn
+image: thumb.svg
 ---
 
 ::: {.lang-switch-banner}

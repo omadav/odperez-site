@@ -11,10 +11,12 @@ listing:
   page-size: 10
   sort-ui: false
   filter-ui: true
-  fields: [number, date, title, author, description, categories]
+  fields: [number, theme, image, date, title, author, description, categories]
   date-format: "D [de] MMMM [de] YYYY"
 ---
 
+{{< include ../assets/_rmap-es.qmd >}}
+
 ::: {.blog-intro}
-Las entradas están numeradas en el orden en que se publicaron. Para buscar por tema, revisa el [Índice](toc.qmd).
+Las entradas están numeradas en el orden en que se publicaron. La mayoría incluye un diagrama del estudio. Para buscar por tema o por año, revisa el [Índice](toc.qmd).
 :::

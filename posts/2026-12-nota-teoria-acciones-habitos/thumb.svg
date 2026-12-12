@@ -1,0 +1,38 @@
+<svg viewBox="0 0 760 300" role="img" aria-label="Dos sistemas, correlación de tasas y contigüidad, se suman en una fuerza de respuesta total" xmlns="http://www.w3.org/2000/svg" font-family="Inter, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="arr3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5d636e"/></marker>
+  </defs>
+  <style>
+    .ph{font-size:12px;font-weight:600;letter-spacing:.05em}
+    .t{font-size:12.5px;fill:#1d1f23}
+    .m{font-size:11.5px;fill:#5d636e}
+    .q{font-size:13px;fill:#1d1f23;font-style:italic}
+    .box{fill:#ffffff;stroke:#e4e1da}
+    .ln{stroke:#5d636e;stroke-width:1.2;fill:none}
+  </style>
+  <!-- Goal-directed system -->
+  <rect class="box" x="4" y="10" width="330" height="130" rx="6" style="stroke:#1f5f8b"/>
+  <text class="ph" x="20" y="34" fill="#1f5f8b">SISTEMA DIRIGIDO A METAS · CORRELACIÓN DE TASAS</text>
+  <text class="q" x="20" y="62">"Si actúo más, ¿obtengo más?"</text>
+  <text class="m" x="20" y="88">Registra cómo la tasa de la acción y la tasa</text>
+  <text class="m" x="20" y="104">de la consecuencia suben y bajan juntas en la</text>
+  <text class="m" x="20" y="120">experiencia reciente. Sabe qué causa la acción.</text>
+  <!-- Habit system -->
+  <rect class="box" x="4" y="160" width="330" height="130" rx="6" style="stroke:#b4532a"/>
+  <text class="ph" x="20" y="184" fill="#b4532a">SISTEMA DE HÁBITOS · CONTIGÜIDAD</text>
+  <text class="q" x="20" y="212">"A esa respuesta le siguió una recompensa."</text>
+  <text class="m" x="20" y="238">Fortalece una respuesta cada vez que una</text>
+  <text class="m" x="20" y="254">recompensa la sigue de cerca (error de predicción).</text>
+  <text class="m" x="20" y="270">No representa la consecuencia en sí.</text>
+  <!-- Sum -->
+  <line class="ln" x1="338" y1="75" x2="420" y2="140" marker-end="url(#arr3)"/>
+  <line class="ln" x1="338" y1="225" x2="420" y2="162" marker-end="url(#arr3)"/>
+  <circle cx="440" cy="150" r="20" fill="#e8f0f6" stroke="#1f5f8b"/>
+  <text x="440" y="157" text-anchor="middle" font-size="20" fill="#1f5f8b">+</text>
+  <line class="ln" x1="462" y1="150" x2="520" y2="150" marker-end="url(#arr3)"/>
+  <rect class="box" x="526" y="100" width="230" height="100" rx="6"/>
+  <text class="t" x="542" y="128" font-weight="600">Fuerza de respuesta total</text>
+  <text class="m" x="542" y="150">Ambos aportes se suman.</text>
+  <text class="m" x="542" y="166">Su balance determina cuán</text>
+  <text class="m" x="542" y="182">flexible es la conducta.</text>
+</svg>

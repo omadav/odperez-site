@@ -631,3 +631,71 @@ h2 + .media-item { border-top: 0; }
 .blog-toc a:hover, .colada-related a:hover { text-decoration: underline; }
 .quarto-listing .pagination .page-item.active .page-link { background: var(--accent); border-color: var(--accent); }
 .quarto-listing .pagination .page-link { color: var(--accent); border-color: var(--line); }
+
+/* ---- Blog: theme colours, numbered cards with figures, research map, timeline ---- */
+.colada-item, .blog-toc h2, .rmap-list-col { --tc: var(--accent); }
+.colada-item.theme-learn { --tc: #2f7d6d; }
+.colada-item.theme-control { --tc: #1f5f8b; }
+.colada-item.theme-world { --tc: #b4532a; }
+
+.colada-item { position: relative; padding: 1.6rem 0 1.5rem; }
+.colada-head { display: flex; gap: 0.85rem; align-items: flex-start; }
+.colada-num {
+  flex: 0 0 auto; display: inline-flex; align-items: center; justify-content: center;
+  width: 2.3rem; height: 2.3rem; margin-top: 0.05rem; border-radius: 50%;
+  background: var(--tc); color: #fff !important; text-decoration: none !important;
+  font-family: var(--sans); font-size: 0.88rem; font-weight: 600; letter-spacing: -0.01em;
+}
+.colada-headtext { min-width: 0; }
+.colada-title a:hover { color: var(--tc); }
+.colada-figure {
+  display: block; margin: 0.9rem 0 0.85rem; padding: 0.7rem;
+  background: #f4f2ed; border-radius: 10px; border-left: 3px solid var(--tc);
+  transition: background 0.15s ease, transform 0.15s ease;
+}
+.colada-figure:hover { background: #eeebe4; transform: translateY(-1px); }
+.colada-figure img { display: block; width: 100%; height: auto; max-height: 300px; object-fit: contain; object-position: left center; }
+.colada-foot { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 1rem; }
+.colada-more { color: var(--tc); }
+.colada-tags { display: inline-flex; flex-wrap: wrap; gap: 0.35rem; }
+.colada-tag {
+  font-family: var(--sans); font-size: 0.72rem; font-weight: 500; color: var(--muted);
+  background: #f1efea; border-radius: 999px; padding: 0.12rem 0.55rem;
+}
+
+/* Research map */
+figure.rmap, figure.timeline { margin: 0.5rem 0 1.75rem; padding: 1.2rem 1.2rem 0.9rem; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; }
+figure.rmap svg, figure.timeline svg { display: block; width: 100%; height: auto; overflow: visible; }
+figure.rmap figcaption, figure.timeline figcaption { font-family: var(--sans); font-size: 0.8rem; color: var(--subtle); line-height: 1.5; margin-top: 0.8rem; }
+.rm-link { opacity: 0.32; transition: opacity 0.15s ease; }
+.rm-node rect, .rm-node text, .rm-node circle { transition: opacity 0.15s ease; }
+.rm-node:hover rect { fill: #f7f5f0; }
+.rm-focus .rm-link { opacity: 0.06; }
+.rm-focus .rm-link.on { opacity: 0.85; }
+.rm-focus .rm-node:not(.on) { opacity: 0.35; }
+.rmap-list { display: none; }
+@media (max-width: 640px) {
+  figure.rmap svg { display: none; }
+  .rmap-list { display: grid; gap: 1rem; }
+  .rmap-list-head { font-family: var(--sans); font-size: 0.72rem; font-weight: 600; letter-spacing: 0.07em; text-transform: uppercase; color: var(--tc); margin: 0 0 0.4rem; }
+  .rmap-list a {
+    display: inline-flex; gap: 0.4rem; align-items: center; margin: 0 0.35rem 0.4rem 0; padding: 0.25rem 0.7rem;
+    border: 1px solid var(--tc); border-radius: 999px; font-family: var(--sans); font-size: 0.82rem; color: var(--text); text-decoration: none;
+  }
+  .rmap-list a span { color: var(--tc); font-weight: 600; }
+  .colada-num { width: 2rem; height: 2rem; font-size: 0.8rem; }
+  .colada-figure { padding: 0.45rem; }
+}
+
+/* Timeline */
+.tl-dot circle { transition: transform 0.15s ease; transform-box: fill-box; transform-origin: center; }
+.tl-dot:hover circle { transform: scale(1.18); }
+.viz-legend { display: flex; flex-wrap: wrap; gap: 0.4rem 1.1rem; margin-top: 0.6rem; font-family: var(--sans); font-size: 0.78rem; color: var(--muted); }
+.viz-legend span::before { content: ""; display: inline-block; width: 0.65rem; height: 0.65rem; border-radius: 50%; background: var(--tc); margin-right: 0.4rem; vertical-align: -0.05rem; }
+
+/* Table of contents: coloured topic headings */
+.blog-toc h2 { display: flex; align-items: center; gap: 0.5rem; scroll-margin-top: 5rem; }
+.blog-toc h2::before { content: ""; width: 0.6rem; height: 0.6rem; border-radius: 50%; background: var(--tc); flex: 0 0 auto; }
+.blog-toc h2 .anchorjs-link { order: 3; }
+.rm-node, .rm-node:hover, .tl-dot, .tl-dot:hover { text-decoration: none !important; }
+figure.rmap svg a text, figure.timeline svg a text { text-decoration: none; }

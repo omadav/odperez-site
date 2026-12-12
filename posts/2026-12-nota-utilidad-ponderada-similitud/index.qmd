@@ -6,6 +6,8 @@ date: "2026-12-11"
 categories: [Español, Notas de artículos, Modelos de elección, Teoría]
 lang: es
 number: 25
+theme: world
+image: thumb.svg
 ---
 
 ::: {.lang-switch-banner}

@@ -7,10 +7,10 @@ listing:
   exclude:
     categories: "Español"
   sort: "number desc"
-  type: default
+  template: assets/post-list-en.ejs
   max-items: 3
-  fields: [date, title, description, categories, reading-time]
-  date-format: "MMM D, YYYY"
+  fields: [number, theme, image, date, title, author, description, categories]
+  date-format: "MMMM D, YYYY"
 ---
 
 ::: {.intro}

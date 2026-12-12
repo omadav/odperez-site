@@ -6,6 +6,8 @@ date: "2026-12-10"
 categories: [English, Paper notes, Actions & Habits, Neuroscience]
 lang: en
 number: 3
+theme: control
+image: thumb.svg
 ---
 
 ::: {.lang-switch-banner}

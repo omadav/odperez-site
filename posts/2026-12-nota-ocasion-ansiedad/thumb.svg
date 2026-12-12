@@ -1,0 +1,24 @@
+<svg viewBox="0 0 760 176" role="img" aria-label="Esquema del diseño y los hallazgos." xmlns="http://www.w3.org/2000/svg" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="nt-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5d636e"/></marker></defs>
+<rect x="2.0" y="2" width="234.7" height="172" rx="6" fill="#ffffff" stroke="#e4e1da"/>
+<text x="16.0" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#b4532a">CONDICIONAMIENTO DE MIEDO</text>
+<text x="16.0" y="54" font-size="13" font-weight="600" fill="#1d1f23">Las claves predicen una</text>
+<text x="16.0" y="71" font-size="13" font-weight="600" fill="#1d1f23">descarga eléctrica</text>
+<text x="16.0" y="96" font-size="11.5" fill="#5d636e">Discriminaciones de rasgo positivo</text>
+<text x="16.0" y="112" font-size="11.5" fill="#5d636e">y negativo.</text>
+<line x1="237.7" y1="88.0" x2="257.7" y2="88.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"/>
+<rect x="262.7" y="2" width="234.7" height="172" rx="6" fill="#ffffff" stroke="#e4e1da"/>
+<text x="276.7" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">CONDICIONAMIENTO APETITIVO</text>
+<text x="276.7" y="54" font-size="13" font-weight="600" fill="#1d1f23">Las claves predicen una</text>
+<text x="276.7" y="71" font-size="13" font-weight="600" fill="#1d1f23">recompensa monetaria</text>
+<text x="276.7" y="96" font-size="11.5" fill="#5d636e">La misma lógica con dinero en vez</text>
+<text x="276.7" y="112" font-size="11.5" fill="#5d636e">de descargas.</text>
+<line x1="498.3" y1="88.0" x2="518.3" y2="88.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"/>
+<rect x="523.3" y="2" width="234.7" height="172" rx="6" fill="#ffffff" stroke="#1f5f8b"/>
+<text x="537.3" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">RASGOS</text>
+<text x="537.3" y="54" font-size="13" font-weight="600" fill="#1d1f23">La ansiedad y la depresión</text>
+<text x="537.3" y="71" font-size="13" font-weight="600" fill="#1d1f23">moldean las expectativas</text>
+<text x="537.3" y="96" font-size="11.5" fill="#5d636e">Más miedo ante compuestos con</text>
+<text x="537.3" y="112" font-size="11.5" fill="#5d636e">ansiedad; menores expectativas de</text>
+<text x="537.3" y="128" font-size="11.5" fill="#5d636e">recompensa con depresión.</text>
+</svg>

@@ -1,0 +1,25 @@
+<svg viewBox="0 0 760 192" role="img" aria-label="The two systems applied to avoidance." xmlns="http://www.w3.org/2000/svg" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="nt-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5d636e"/></marker></defs>
+<rect x="2.0" y="2" width="234.7" height="188" rx="6" fill="#ffffff" stroke="#e4e1da"/>
+<text x="16.0" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">GOAL-DIRECTED SYSTEM</text>
+<text x="16.0" y="54" font-size="13" font-weight="600" fill="#1d1f23">"Does responding more mean</text>
+<text x="16.0" y="71" font-size="13" font-weight="600" fill="#1d1f23">fewer bad events?"</text>
+<text x="16.0" y="96" font-size="11.5" fill="#5d636e">Tracks how the rate of aversive</text>
+<text x="16.0" y="112" font-size="11.5" fill="#5d636e">events falls as the response rate</text>
+<text x="16.0" y="128" font-size="11.5" fill="#5d636e">rises.</text>
+<line x1="237.7" y1="96.0" x2="257.7" y2="96.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"/>
+<rect x="262.7" y="2" width="234.7" height="188" rx="6" fill="#ffffff" stroke="#e4e1da"/>
+<text x="276.7" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#b4532a">HABIT SYSTEM</text>
+<text x="276.7" y="54" font-size="13" font-weight="600" fill="#1d1f23">Safety signals reinforce the</text>
+<text x="276.7" y="71" font-size="13" font-weight="600" fill="#1d1f23">response</text>
+<text x="276.7" y="96" font-size="11.5" fill="#5d636e">Feedback from each response is</text>
+<text x="276.7" y="112" font-size="11.5" fill="#5d636e">never followed by danger, so it</text>
+<text x="276.7" y="128" font-size="11.5" fill="#5d636e">becomes a safety signal that</text>
+<text x="276.7" y="144" font-size="11.5" fill="#5d636e">strengthens the habit.</text>
+<line x1="498.3" y1="96.0" x2="518.3" y2="96.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"/>
+<rect x="523.3" y="2" width="234.7" height="188" rx="6" fill="#ffffff" stroke="#1f5f8b"/>
+<text x="537.3" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">TOGETHER</text>
+<text x="537.3" y="54" font-size="13" font-weight="600" fill="#1d1f23">Avoidance behavior</text>
+<text x="537.3" y="79" font-size="11.5" fill="#5d636e">The two outputs summate, as in</text>
+<text x="537.3" y="95" font-size="11.5" fill="#5d636e">rewarded behavior.</text>
+</svg>

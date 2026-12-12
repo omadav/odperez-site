@@ -11,10 +11,12 @@ listing:
   sort-ui: false
   filter-ui: true
   feed: true
-  fields: [number, date, title, author, description, categories]
+  fields: [number, theme, image, date, title, author, description, categories]
   date-format: "MMMM D, YYYY"
 ---
 
+{{< include assets/_rmap-en.qmd >}}
+
 ::: {.blog-intro}
-Posts are numbered in the order they were published. To browse by topic, see the [Table of Contents](toc.qmd).
+Posts are numbered in the order they were published. Most come with a diagram of the study. To browse by topic or by year, see the [Table of Contents](toc.qmd).
 :::

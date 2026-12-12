@@ -3,9 +3,11 @@ title: "[24] ¿Quién ayuda a los jugadores a mantenerse autoexcluidos? El papel
 description: "Nota sobre Pérez, Arenas, Sanclemente y Sharman (2026), documento de trabajo. En Chile, salir de la autoexclusión requiere el consentimiento de un patrocinador; tener a un familiar cercano como patrocinador se asocia con exclusiones mucho más largas."
 author: "Omar David Pérez"
 date: "2026-12-11"
-categories: [Español, Notas de artículos, Políticas conductuales, Juego]
+categories: [Español, Notas de artículos, Políticas públicas, Juego y apuestas]
 lang: es
 number: 24
+theme: world
+image: thumb.svg
 ---
 
 ::: {.lang-switch-banner}

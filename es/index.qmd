@@ -8,10 +8,10 @@ listing:
   include:
     categories: "Español"
   sort: "number desc"
-  type: default
+  template: ../assets/post-list-es.ejs
   max-items: 3
-  fields: [date, title, description, categories, reading-time]
-  date-format: "D MMM YYYY"
+  fields: [number, theme, image, date, title, author, description, categories]
+  date-format: "D [de] MMMM [de] YYYY"
 ---
 
 

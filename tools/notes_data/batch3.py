@@ -186,7 +186,7 @@ dict(
     en=dict(
         title='Who helps gamblers stay excluded? The role of family in Chile\'s self-exclusion system',
         desc="Paper note on Pérez, Arenas, Sanclemente & Sharman (2026), working paper. In Chile, leaving self-exclusion requires a sponsor's consent; having a close family member as sponsor is associated with much longer exclusions.",
-        cats=['Behavioral policy', 'Gambling'],
+        cats=['Public policy', 'Gambling'],
         sig="Self-exclusion lets people ban themselves from casinos. In most countries, leaving the program is the gambler's own decision; in Chile, it requires the consent of a sponsor nominated by the participant. Using the national registry, we found that people whose sponsor was a close family member stayed excluded roughly twice as long, and that switching to a family sponsor was followed by a lower chance of leaving.",
         caption='Schematic of the self-exclusion process and main findings.',
         sections=[
@@ -209,7 +209,7 @@ The sponsor appears to work as a **social commitment device**. The results point
     es=dict(
         title='¿Quién ayuda a los jugadores a mantenerse autoexcluidos? El papel de la familia en el sistema chileno',
         desc='Nota sobre Pérez, Arenas, Sanclemente y Sharman (2026), documento de trabajo. En Chile, salir de la autoexclusión requiere el consentimiento de un patrocinador; tener a un familiar cercano como patrocinador se asocia con exclusiones mucho más largas.',
-        cats=['Políticas conductuales', 'Juego'],
+        cats=['Políticas públicas', 'Juego y apuestas'],
         sig='La autoexclusión permite a las personas prohibirse a sí mismas el ingreso a los casinos. En la mayoría de los países, salir del programa es decisión del propio jugador; en Chile, requiere el consentimiento de un patrocinador nominado por el participante. Usando el registro nacional, encontramos que las personas cuyo patrocinador era un familiar cercano permanecían excluidas aproximadamente el doble de tiempo, y que cambiar a un patrocinador familiar era seguido por una menor probabilidad de salir.',
         caption='Esquema del proceso de autoexclusión y los hallazgos principales.',
         sections=[

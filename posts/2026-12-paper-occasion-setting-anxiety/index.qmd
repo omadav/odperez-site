@@ -6,6 +6,8 @@ date: "2026-12-11"
 categories: [English, Paper notes, Pavlovian learning, Mental health]
 lang: en
 number: 6
+theme: learn
+image: thumb.svg
 ---
 
 ::: {.lang-switch-banner}

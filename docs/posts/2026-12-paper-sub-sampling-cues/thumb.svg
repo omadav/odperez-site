@@ -1,0 +1,23 @@
+<svg viewBox="0 0 760 160" role="img" aria-label="Schematic of the sub-sampling idea." xmlns="http://www.w3.org/2000/svg" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="nt-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5d636e"/></marker></defs>
+<rect x="2.0" y="2" width="234.7" height="156" rx="6" fill="#ffffff" stroke="#e4e1da"/>
+<text x="16.0" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">SUMMATION</text>
+<text x="16.0" y="54" font-size="13" font-weight="600" fill="#1d1f23">A predicts, B predicts, AB</text>
+<text x="16.0" y="71" font-size="13" font-weight="600" fill="#1d1f23">predicts more</text>
+<text x="16.0" y="96" font-size="11.5" fill="#5d636e">Robust in humans, even with similar</text>
+<text x="16.0" y="112" font-size="11.5" fill="#5d636e">cues.</text>
+<line x1="237.7" y1="80.0" x2="257.7" y2="80.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"/>
+<rect x="262.7" y="2" width="234.7" height="156" rx="6" fill="#ffffff" stroke="#e4e1da"/>
+<text x="276.7" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#b4532a">MANIPULATION</text>
+<text x="276.7" y="54" font-size="13" font-weight="600" fill="#1d1f23">Add similar, partially</text>
+<text x="276.7" y="71" font-size="13" font-weight="600" fill="#1d1f23">reinforced cues</text>
+<text x="276.7" y="96" font-size="11.5" fill="#5d636e">Added to the summands in training</text>
+<text x="276.7" y="112" font-size="11.5" fill="#5d636e">and at test.</text>
+<line x1="498.3" y1="80.0" x2="518.3" y2="80.0" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"/>
+<rect x="523.3" y="2" width="234.7" height="156" rx="6" fill="#ffffff" stroke="#1f5f8b"/>
+<text x="537.3" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">SUB-SAMPLING</text>
+<text x="537.3" y="54" font-size="13" font-weight="600" fill="#1d1f23">Only the most salient cue is</text>
+<text x="537.3" y="71" font-size="13" font-weight="600" fill="#1d1f23">sampled</text>
+<text x="537.3" y="96" font-size="11.5" fill="#5d636e">Summation disappears without</text>
+<text x="537.3" y="112" font-size="11.5" fill="#5d636e">assuming configural processing.</text>
+</svg>

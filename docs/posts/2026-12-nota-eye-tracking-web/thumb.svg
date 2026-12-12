@@ -1,0 +1,34 @@
+<svg viewBox="0 0 760 193" role="img" aria-label="Esquema de la comparación y el resultado principal." xmlns="http://www.w3.org/2000/svg" font-family="Inter, Helvetica, Arial, sans-serif">
+<defs><marker id="nt-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5d636e"/></marker></defs>
+<rect x="2.0" y="2" width="169.5" height="189" rx="6" fill="#ffffff" stroke="#e4e1da"/>
+<text x="16.0" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">LABORATORIO</text>
+<text x="16.0" y="54" font-size="13" font-weight="600" fill="#1d1f23">Equipo EyeLink</text>
+<text x="16.0" y="79" font-size="11.5" fill="#5d636e">Infrarrojo, de grado de</text>
+<text x="16.0" y="95" font-size="11.5" fill="#5d636e">investigación, en el</text>
+<text x="16.0" y="111" font-size="11.5" fill="#5d636e">laboratorio.</text>
+<line x1="172.5" y1="96.5" x2="192.5" y2="96.5" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"/>
+<rect x="197.5" y="2" width="169.5" height="189" rx="6" fill="#ffffff" stroke="#e4e1da"/>
+<text x="211.5" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">WEB</text>
+<text x="211.5" y="54" font-size="13" font-weight="600" fill="#1d1f23">WebGazer con cámara</text>
+<text x="211.5" y="71" font-size="13" font-weight="600" fill="#1d1f23">web</text>
+<text x="211.5" y="96" font-size="11.5" fill="#5d636e">Mirada estimada en el</text>
+<text x="211.5" y="112" font-size="11.5" fill="#5d636e">navegador con una cámara</text>
+<text x="211.5" y="128" font-size="11.5" fill="#5d636e">común.</text>
+<line x1="368.0" y1="96.5" x2="388.0" y2="96.5" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"/>
+<rect x="393.0" y="2" width="169.5" height="189" rx="6" fill="#ffffff" stroke="#e4e1da"/>
+<text x="407.0" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#b4532a">COMPARAR</text>
+<text x="407.0" y="54" font-size="13" font-weight="600" fill="#1d1f23">Mismas elecciones,</text>
+<text x="407.0" y="71" font-size="13" font-weight="600" fill="#1d1f23">varios tamaños de</text>
+<text x="407.0" y="88" font-size="13" font-weight="600" fill="#1d1f23">pantalla</text>
+<text x="407.0" y="113" font-size="11.5" fill="#5d636e">Patrones de mirada y</text>
+<text x="407.0" y="129" font-size="11.5" fill="#5d636e">parámetros de modelos de</text>
+<text x="407.0" y="145" font-size="11.5" fill="#5d636e">elección de cada sistema.</text>
+<line x1="563.5" y1="96.5" x2="583.5" y2="96.5" stroke="#5d636e" stroke-width="1.2" marker-end="url(#nt-arr)"/>
+<rect x="588.5" y="2" width="169.5" height="189" rx="6" fill="#ffffff" stroke="#1f5f8b"/>
+<text x="602.5" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#1f5f8b">RESULTADO</text>
+<text x="602.5" y="54" font-size="13" font-weight="600" fill="#1d1f23">Bien en pantallas</text>
+<text x="602.5" y="71" font-size="13" font-weight="600" fill="#1d1f23">grandes y simples</text>
+<text x="602.5" y="96" font-size="11.5" fill="#5d636e">Menos confiable en</text>
+<text x="602.5" y="112" font-size="11.5" fill="#5d636e">pantallas pequeñas y</text>
+<text x="602.5" y="128" font-size="11.5" fill="#5d636e">elecciones complejas.</text>
+</svg>

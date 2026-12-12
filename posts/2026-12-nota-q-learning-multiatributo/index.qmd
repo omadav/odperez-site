@@ -6,6 +6,8 @@ date: "2026-12-11"
 categories: [Español, Notas de artículos, Modelos de elección, Aprendizaje por refuerzo, Transporte]
 lang: es
 number: 23
+theme: world
+image: thumb.svg
 ---
 
 ::: {.lang-switch-banner}

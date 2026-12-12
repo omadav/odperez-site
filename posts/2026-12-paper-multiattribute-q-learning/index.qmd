@@ -6,6 +6,8 @@ date: "2026-12-11"
 categories: [English, Paper notes, Choice modeling, Reinforcement learning, Transport]
 lang: en
 number: 23
+theme: world
+image: thumb.svg
 ---
 
 ::: {.lang-switch-banner}

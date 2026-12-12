@@ -6,6 +6,8 @@ date: "2026-12-11"
 categories: [English, Paper notes, Gambling, Public policy]
 lang: en
 number: 15
+theme: world
+image: thumb.svg
 ---
 
 ::: {.lang-switch-banner}

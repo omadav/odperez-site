@@ -6,6 +6,8 @@ date: "2026-12-11"
 categories: [Español, Notas de artículos, Teoría del aprendizaje, Métodos]
 lang: es
 number: 22
+theme: learn
+image: thumb.svg
 ---
 
 ::: {.lang-switch-banner}
