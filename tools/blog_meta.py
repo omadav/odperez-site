@@ -60,11 +60,14 @@ def write_front_matter(p, number):
 # ---------------------------------------------------------------- topics and themes
 # Three themes, drawn as the columns of the research map (left to right).
 THEMES = [
-    ('learn', 'How we learn', 'Cómo aprendemos', '#5cc0a3'),
-    ('control', 'How behavior is controlled', 'Cómo se controla la conducta', '#6cb0e0'),
-    ('world', 'Where it matters', 'Dónde importa', '#e8915f'),
+    ('learn', 'How we learn', 'Cómo aprendemos', '#2f7d6d'),
+    ('control', 'How behavior is controlled', 'Cómo se controla la conducta', '#1f5f8b'),
+    ('world', 'Where it matters', 'Dónde importa', '#b4532a'),
 ]
+# SVG attributes use the light palette (styles.css recolours them in dark mode);
+# inline HTML styles use CSS variables so they follow the light/dark toggle.
 COLOR = {t[0]: t[3] for t in THEMES}
+CVAR = {t[0]: f'var(--th-{t[0]})' for t in THEMES}
 # Topics shown on the map: English category, theme, Spanish label, short description (en, es).
 TOPICS = [
     ('Pavlovian learning', 'learn', 'Aprendizaje pavloviano', 'Cues, contexts and occasion setting', 'Claves, contextos y establecedores de la ocasión'),
@@ -118,8 +121,8 @@ def first_svg(text):
     return m.group(0) if m else None
 
 
-# The site is dark; figures inside posts are written with the light palette and recoloured
-# by styles.css, but thumbnails are <img> files, so they are recoloured here.
+# Figures are written with the light palette; styles.css recolours inline SVGs in dark mode.
+# Thumbnails are <img> files that CSS can't reach, so each gets a dark twin (thumb-dark.svg).
 DARK = {'#fbfaf7': '#111418', '#ffffff': '#181c22', '#1d1f23': '#e6e8eb', '#5d636e': '#a3aab4', '#8a8f98': '#7b838e', '#e4e1da': '#2a3038', '#d6d2c9': '#2a3038', '#1f5f8b': '#6cb0e0', '#174a6d': '#8fc4ea', '#e8f0f6': '#1c2a36', '#2f7d6d': '#5cc0a3', '#b4532a': '#e8915f', '#f4f2ed': '#1d2229', '#eeebe4': '#232932', '#f1efea': '#222831', '#f7f5f0': '#20262e'}
 
 
@@ -204,7 +207,7 @@ def research_map(en_posts, lang):
     # small screens: a plain list of the same topics
     lst = ['<div class="rmap-list">']
     for th, en_l, es_l, col in THEMES:
-        lst.append(f'<div class="rmap-list-col" style="--tc:{col}"><p class="rmap-list-head">{esc(es_l if es else en_l)}</p>')
+        lst.append(f'<div class="rmap-list-col" style="--tc:{CVAR[th]}"><p class="rmap-list-head">{esc(es_l if es else en_l)}</p>')
         for t in cols[th]:
             lst.append(f'<a href="toc.html#{anchor(t[0])}">{esc(t[2] if es else t[0])} <span>{counts[t[0]]}</span></a>')
         lst.append('</div>')
@@ -257,7 +260,7 @@ def timeline(posts, lang):
                      f'<circle cx="{cx:.1f}" cy="{cy:.1f}" r="{R}" fill="{col}"/>'
                      f'<text x="{cx:.1f}" y="{cy + 3.6:.1f}" text-anchor="middle" font-size="10" font-weight="600" fill="#ffffff">{p["number"]}</text></a>')
     o.append('</svg>')
-    legend = ''.join(f'<span style="--tc:{c}">{esc(e if es else n)}</span>' for _, n, e, c in THEMES)
+    legend = ''.join(f'<span style="--tc:{CVAR[k]}">{esc(e if es else n)}</span>' for k, n, e, c in THEMES)
     cap = ('Cada círculo es un artículo comentado en el blog, ubicado según su año de publicación; el número es el de la '
            'entrada. Haz clic en un círculo para leerla.') if es else (
            'Each circle is a paper discussed on this blog, placed by its year of publication; the number is the post '
@@ -353,7 +356,7 @@ def toc_page(posts, lang):
                '{{< include ../assets/_timeline-es.qmd >}}\n\n')
     out = [head, viz, '## ' + ('Posts by topic' if lang == 'en' else 'Entradas por tema') + ' {.unnumbered}\n\n::: {.blog-toc}\n']
     for cat in sorted(groups, key=lambda c: c.lower()):
-        col = COLOR[TOPIC[CAT_EN.get(cat, cat)][1]] if CAT_EN.get(cat, cat) in TOPIC else '#8a8f98'
+        col = CVAR[TOPIC[CAT_EN.get(cat, cat)][1]] if CAT_EN.get(cat, cat) in TOPIC else 'var(--subtle)'
         out.append(f'\n## {cat} {{#{anchor(cat)} style="--tc:{col}"}}\n\n')
         for p in sorted(groups[cat], key=lambda p: p['number']):
             out.append(f"- [\\[{p['number']}\\] {p['title']}]({prefix}{p['slug']}/index.html)\n")
@@ -390,8 +393,10 @@ def main():
             svg = first_svg(p['text'])
             p['thumb'] = bool(svg)
             if svg:
-                write_if_changed(os.path.join(os.path.dirname(p['path']), 'thumb.svg'),
-                                 dark(svg).replace('Inter, Helvetica', 'IBM Plex Sans, Helvetica') + '\n')
+                svg = svg.replace('Inter, Helvetica', 'IBM Plex Sans, Helvetica')
+                d = os.path.dirname(p['path'])
+                write_if_changed(os.path.join(d, 'thumb.svg'), svg + '\n')
+                write_if_changed(os.path.join(d, 'thumb-dark.svg'), dark(svg) + '\n')
             write_front_matter(p, p['number'])
             index.append(dict(slug=p['slug'], lang=p['lang'], number=p['number'], title=p['title'],
                               cats=[c for c in p['cats'] if c not in SKIP_CATS]))
@@ -403,11 +408,11 @@ def main():
             open(target, 'w', encoding='utf-8').write(page)
     en_posts = [p for p in posts if p['lang'] == 'en']
     for lang in ('en', 'es'):
-        write_if_changed(os.path.join(ROOT, 'assets', f'_rmap-{lang}.qmd'), dark(research_map(en_posts, lang)))
+        write_if_changed(os.path.join(ROOT, 'assets', f'_rmap-{lang}.qmd'), research_map(en_posts, lang))
         write_if_changed(os.path.join(ROOT, 'assets', f'_cloud-{lang}.qmd'),
-                         dark(word_cloud([p for p in posts if p['lang'] == lang], lang)))
+                         word_cloud([p for p in posts if p['lang'] == lang], lang))
         write_if_changed(os.path.join(ROOT, 'assets', f'_timeline-{lang}.qmd'),
-                         dark(timeline([p for p in posts if p['lang'] == lang], lang)))
+                         timeline([p for p in posts if p['lang'] == lang], lang))
     print(f'blog_meta: {len(keys)} numbered posts ({len(new)} new)')
 
 

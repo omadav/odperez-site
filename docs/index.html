@@ -41,10 +41,12 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-0a6b7249c26820e032cb0bd839ff02b1.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-0a6b7249c26820e032cb0bd839ff02b1.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-dca4aef7fcbde9a3a00318f1a74fea85.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-714f54cdf38a35fa129736a9d6eee44d.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-95d9f2f98f54c5882c1a3fdbe921cc7e.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -139,7 +141,167 @@ window.Quarto = {
 <link rel="stylesheet" href="styles.css">
 </head>
 
-<body class="nav-fixed fullcontent quarto-light">
+<body class="nav-fixed fullcontent quarto-dark"><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+      // Hack to workaround the fact that safari doesn't
+      // properly recolor the scrollbar when toggling (#1455)
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        window.scrollTo(0, 1);
+        setTimeout(() => {
+          window.scrollTo(0, 0);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = true;
+    const darkModeDefault = authorPrefersDark;
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
@@ -199,6 +361,7 @@ window.Quarto = {
 </ul>
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
+  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode"><i class="bi"></i></a>
 </div>
       </div> <!-- /container-fluid -->
     </nav>
@@ -210,6 +373,7 @@ window.Quarto = {
     
 <!-- main -->
 <main class="content" id="quarto-document-content"><header id="title-block-header" class="quarto-title-block"></header>
+
 
 
 
@@ -309,7 +473,7 @@ Behavior Research Methods, 57(12), 339
 <h2 class="anchored" data-anchor-id="latest-from-the-blog">Latest from the blog</h2>
 <div id="listing-latest-posts" class="quarto-listing quarto-listing-container-custom">
 <div class="colada-list list">
-<article class="colada-item theme-world" data-index="0" data-categories="RW5nbGlzaCUyQ1BhcGVyJTIwbm90ZXMlMkNDaG9pY2UlMjBtb2RlbGluZyUyQ1RoZW9yeQ==" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797101363005" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="518">
+<article class="colada-item theme-world" data-index="0" data-categories="RW5nbGlzaCUyQ1BhcGVyJTIwbm90ZXMlMkNDaG9pY2UlMjBtb2RlbGluZyUyQ1RoZW9yeQ==" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797119380366" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="518">
 <div class="colada-head">
 <a class="colada-num" href="./posts/2026-12-paper-similarity-weighted-utility/index.html" aria-hidden="true" tabindex="-1">25</a>
 <div class="colada-headtext">
@@ -321,7 +485,7 @@ Posted on <span class="listing-date">December 11, 2026</span> by <span class="li
 </p>
 </div>
 </div>
-<a class="colada-figure" href="./posts/2026-12-paper-similarity-weighted-utility/index.html" tabindex="-1"><img src="./posts/2026-12-paper-similarity-weighted-utility/thumb.svg" alt="" loading="lazy"></a>
+<a class="colada-figure" href="./posts/2026-12-paper-similarity-weighted-utility/index.html" tabindex="-1"><img class="img-light" src="./posts/2026-12-paper-similarity-weighted-utility/thumb.svg" alt="" loading="lazy"><img class="img-dark" src="./posts/2026-12-paper-similarity-weighted-utility/thumb-dark.svg" alt="" loading="lazy"></a>
 <p class="colada-excerpt listing-description">
 Paper note on Pérez (2026), Zenodo. The Similarity-Weighted Utility model brings stimulus generalization into random utility theory and explains attraction, compromise and similarity effects, plus new predictions.
 </p>
@@ -329,7 +493,7 @@ Paper note on Pérez (2026), Zenodo. The Similarity-Weighted Utility model bring
 <p><a class="colada-more" href="./posts/2026-12-paper-similarity-weighted-utility/index.html">Read more →</a> <span class="colada-tags"><span class="colada-tag">Choice modeling</span><span class="colada-tag">Theory</span></span></p>
 </div>
 </article>
-<article class="colada-item theme-world" data-index="1" data-categories="RW5nbGlzaCUyQ1BhcGVyJTIwbm90ZXMlMkNQdWJsaWMlMjBwb2xpY3klMkNHYW1ibGluZw==" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797101362989" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="4" data-listing-word-count-sort="627">
+<article class="colada-item theme-world" data-index="1" data-categories="RW5nbGlzaCUyQ1BhcGVyJTIwbm90ZXMlMkNQdWJsaWMlMjBwb2xpY3klMkNHYW1ibGluZw==" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797119380345" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="4" data-listing-word-count-sort="627">
 <div class="colada-head">
 <a class="colada-num" href="./posts/2026-12-paper-self-exclusion-sponsors/index.html" aria-hidden="true" tabindex="-1">24</a>
 <div class="colada-headtext">
@@ -341,7 +505,7 @@ Posted on <span class="listing-date">December 11, 2026</span> by <span class="li
 </p>
 </div>
 </div>
-<a class="colada-figure" href="./posts/2026-12-paper-self-exclusion-sponsors/index.html" tabindex="-1"><img src="./posts/2026-12-paper-self-exclusion-sponsors/thumb.svg" alt="" loading="lazy"></a>
+<a class="colada-figure" href="./posts/2026-12-paper-self-exclusion-sponsors/index.html" tabindex="-1"><img class="img-light" src="./posts/2026-12-paper-self-exclusion-sponsors/thumb.svg" alt="" loading="lazy"><img class="img-dark" src="./posts/2026-12-paper-self-exclusion-sponsors/thumb-dark.svg" alt="" loading="lazy"></a>
 <p class="colada-excerpt listing-description">
 Paper note on Pérez, Arenas, Sanclemente &amp; Sharman (2026), working paper. In Chile, leaving self-exclusion requires a sponsor’s consent; having a close family member as sponsor is associated with much longer exclusions.
 </p>
@@ -349,7 +513,7 @@ Paper note on Pérez, Arenas, Sanclemente &amp; Sharman (2026), working paper. I
 <p><a class="colada-more" href="./posts/2026-12-paper-self-exclusion-sponsors/index.html">Read more →</a> <span class="colada-tags"><span class="colada-tag">Public policy</span><span class="colada-tag">Gambling</span></span></p>
 </div>
 </article>
-<article class="colada-item theme-world" data-index="2" data-categories="RW5nbGlzaCUyQ1BhcGVyJTIwbm90ZXMlMkNDaG9pY2UlMjBtb2RlbGluZyUyQ1JlaW5mb3JjZW1lbnQlMjBsZWFybmluZyUyQ1RyYW5zcG9ydA==" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797101363001" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="492">
+<article class="colada-item theme-world" data-index="2" data-categories="RW5nbGlzaCUyQ1BhcGVyJTIwbm90ZXMlMkNDaG9pY2UlMjBtb2RlbGluZyUyQ1JlaW5mb3JjZW1lbnQlMjBsZWFybmluZyUyQ1RyYW5zcG9ydA==" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797119380361" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="492">
 <div class="colada-head">
 <a class="colada-num" href="./posts/2026-12-paper-multiattribute-q-learning/index.html" aria-hidden="true" tabindex="-1">23</a>
 <div class="colada-headtext">
@@ -361,7 +525,7 @@ Posted on <span class="listing-date">December 11, 2026</span> by <span class="li
 </p>
 </div>
 </div>
-<a class="colada-figure" href="./posts/2026-12-paper-multiattribute-q-learning/index.html" tabindex="-1"><img src="./posts/2026-12-paper-multiattribute-q-learning/thumb.svg" alt="" loading="lazy"></a>
+<a class="colada-figure" href="./posts/2026-12-paper-multiattribute-q-learning/index.html" tabindex="-1"><img class="img-light" src="./posts/2026-12-paper-multiattribute-q-learning/thumb.svg" alt="" loading="lazy"><img class="img-dark" src="./posts/2026-12-paper-multiattribute-q-learning/thumb-dark.svg" alt="" loading="lazy"></a>
 <p class="colada-excerpt listing-description">
 Paper note on Henríquez-Jara, Balbontín &amp; Pérez (2026), SSRN. We extend Q-learning so that rewards have several attributes valued by subjective tastes, and test it in a route choice experiment.
 </p>
@@ -383,6 +547,19 @@ Paper note on Henríquez-Jara, Balbontín &amp; Pérez (2026), SSRN. We extend Q
 <a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a></main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const a = window.document.createElement('a');
+      a.classList.add('top-right');
+      a.classList.add('quarto-color-scheme-toggle');
+      a.href = "";
+      a.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      a.appendChild(i);
+      window.document.body.appendChild(a);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
     const icon = "";
     const anchorJS = new window.AnchorJS();
     anchorJS.options = {

@@ -54,8 +54,8 @@ website:
 format:
   html:
     theme:
-      - cosmo
-      - custom.scss
+      dark: [cosmo, custom.scss]
+      light: [cosmo, custom-light.scss]
     css: styles.css
     toc: false
     grid:

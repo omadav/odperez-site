@@ -41,10 +41,12 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-0a6b7249c26820e032cb0bd839ff02b1.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-0a6b7249c26820e032cb0bd839ff02b1.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-dca4aef7fcbde9a3a00318f1a74fea85.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-714f54cdf38a35fa129736a9d6eee44d.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-95d9f2f98f54c5882c1a3fdbe921cc7e.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -140,7 +142,167 @@ window.Quarto = {
 <link rel="stylesheet" href="styles.css">
 <link rel="alternate" type="application/rss+xml" title="Omar D. Pérez" href="blog.xml" data-external="1"></head>
 
-<body class="nav-fixed fullcontent quarto-light">
+<body class="nav-fixed fullcontent quarto-dark"><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+      // Hack to workaround the fact that safari doesn't
+      // properly recolor the scrollbar when toggling (#1455)
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        window.scrollTo(0, 1);
+        setTimeout(() => {
+          window.scrollTo(0, 0);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = true;
+    const darkModeDefault = authorPrefersDark;
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
@@ -200,6 +362,7 @@ window.Quarto = {
 </ul>
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
+  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode"><i class="bi"></i></a>
 </div>
       </div> <!-- /container-fluid -->
     </nav>
@@ -211,6 +374,7 @@ window.Quarto = {
     
 <!-- main -->
 <main class="content" id="quarto-document-content">
+
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
@@ -234,93 +398,93 @@ window.Quarto = {
 
 <figure class="wcloud figure">
 <svg viewbox="24 3 734 435" role="img" xmlns="http://www.w3.org/2000/svg" font-family="Inter, Helvetica, Arial, sans-serif" letter-spacing="-0.01em" aria-label="Word cloud of the blog">
-<text x="380.0" y="220.0" text-anchor="middle" dominant-baseline="central" font-size="50.0" font-weight="700" fill="#5cc0a3" style="--d:0ms"><title>learning: 86 mentions</title>learning</text>
-<text x="384.8" y="271.8" text-anchor="middle" dominant-baseline="central" font-size="49.6" font-weight="700" fill="#6cb0e0" style="--d:35ms"><title>habits: 84 mentions</title>habits</text>
-<text x="362.5" y="169.5" text-anchor="middle" dominant-baseline="central" font-size="47.0" font-weight="700" fill="#6cb0e0" style="--d:70ms"><title>actions: 73 mentions</title>actions</text>
-<text x="342.4" y="119.8" text-anchor="middle" dominant-baseline="central" font-size="46.3" font-weight="700" fill="#5cc0a3" style="--d:105ms"><title>rewards: 70 mentions</title>rewards</text>
-<text x="409.2" y="319.4" text-anchor="middle" dominant-baseline="central" font-size="40.4" font-weight="700" fill="#6cb0e0" style="--d:140ms"><title>goal-directed: 48 mentions</title>goal-directed</text>
-<text x="531.5" y="166.7" text-anchor="middle" dominant-baseline="central" font-size="39.8" font-weight="700" fill="#e8915f" style="--d:175ms"><title>choice: 46 mentions</title>choice</text>
-<text x="204.4" y="266.6" text-anchor="middle" dominant-baseline="central" font-size="38.6" font-weight="700" fill="#5cc0a3" style="--d:210ms"><title>outcomes: 42 mentions</title>outcomes</text>
-<text x="393.7" y="360.5" text-anchor="middle" dominant-baseline="central" font-size="38.2" font-weight="700" fill="#5cc0a3" style="--d:245ms"><title>computational models: 41 mentions</title>computational models</text>
-<text x="199.7" y="226.7" text-anchor="middle" dominant-baseline="central" font-size="35.5" font-weight="700" fill="#6cb0e0" style="--d:280ms"><title>theory: 33 mentions</title>theory</text>
-<text x="577.8" y="269.2" text-anchor="middle" dominant-baseline="central" font-size="35.2" font-weight="700" fill="#5cc0a3" style="--d:315ms"><title>prediction: 32 mentions</title>prediction</text>
-<text x="597.6" y="207.5" text-anchor="middle" dominant-baseline="central" font-size="34.4" font-weight="700" fill="#6cb0e0" style="--d:350ms"><title>repetition: 30 mentions</title>repetition</text>
-<text x="217.4" y="188.2" text-anchor="middle" dominant-baseline="central" font-size="33.3" font-weight="600" fill="#5cc0a3" style="--d:385ms"><title>cues: 27 mentions</title>cues</text>
-<text x="326.6" y="78.6" text-anchor="middle" dominant-baseline="central" font-size="32.5" font-weight="600" fill="#5cc0a3" style="--d:420ms"><title>occasion setting: 25 mentions</title>occasion setting</text>
-<text x="507.2" y="124.7" text-anchor="middle" dominant-baseline="central" font-size="31.2" font-weight="600" fill="#6cb0e0" style="--d:455ms"><title>control: 22 mentions</title>control</text>
-<text x="151.0" y="154.0" text-anchor="middle" dominant-baseline="central" font-size="30.3" font-weight="600" fill="#e8915f" style="--d:490ms"><title>AI agents: 20 mentions</title>AI agents</text>
-<text x="620.2" y="138.9" text-anchor="middle" dominant-baseline="central" font-size="30.3" font-weight="600" fill="#6cb0e0" transform="rotate(-90 620.2 138.9)" style="--d:525ms"><title>value: 20 mentions</title>value</text>
-<text x="95.6" y="255.8" text-anchor="middle" dominant-baseline="central" font-size="27.3" font-weight="600" fill="#e8915f" transform="rotate(-90 95.6 255.8)" style="--d:560ms"><title>similarity: 14 mentions</title>similarity</text>
-<text x="182.2" y="309.3" text-anchor="middle" dominant-baseline="central" font-size="26.8" font-weight="600" fill="#6cb0e0" style="--d:595ms"><title>attention: 13 mentions</title>attention</text>
-<text x="176.7" y="123.3" text-anchor="middle" dominant-baseline="central" font-size="26.8" font-weight="600" fill="#e8915f" style="--d:630ms"><title>gambling: 13 mentions</title>gambling</text>
-<text x="356.4" y="47.3" text-anchor="middle" dominant-baseline="central" font-size="26.8" font-weight="600" fill="#e8915f" style="--d:665ms"><title>public policy: 13 mentions</title>public policy</text>
-<text x="649.6" y="302.6" text-anchor="middle" dominant-baseline="central" font-size="26.8" font-weight="600" fill="#6cb0e0" style="--d:700ms"><title>punishment: 13 mentions</title>punishment</text>
-<text x="550.4" y="78.5" text-anchor="middle" dominant-baseline="central" font-size="26.8" font-weight="600" fill="#e8915f" style="--d:735ms"><title>transport: 13 mentions</title>transport</text>
-<text x="680.3" y="174.0" text-anchor="middle" dominant-baseline="central" font-size="26.2" font-weight="600" fill="#6cb0e0" style="--d:770ms"><title>brain: 12 mentions</title>brain</text>
-<text x="439.2" y="394.7" text-anchor="middle" dominant-baseline="central" font-size="26.2" font-weight="600" fill="#5cc0a3" style="--d:805ms"><title>causal beliefs: 12 mentions</title>causal beliefs</text>
-<text x="248.2" y="396.7" text-anchor="middle" dominant-baseline="central" font-size="25.6" font-weight="600" fill="#6cb0e0" style="--d:840ms"><title>devaluation: 11 mentions</title>devaluation</text>
-<text x="64.3" y="240.8" text-anchor="middle" dominant-baseline="central" font-size="25.6" font-weight="600" fill="#5cc0a3" transform="rotate(-90 64.3 240.8)" style="--d:875ms"><title>feedback: 11 mentions</title>feedback</text>
-<text x="692.9" y="146.7" text-anchor="middle" dominant-baseline="central" font-size="25.0" font-weight="600" fill="#e8915f" style="--d:910ms"><title>anxiety: 10 mentions</title>anxiety</text>
-<text x="540.2" y="45.1" text-anchor="middle" dominant-baseline="central" font-size="24.3" font-weight="600" fill="#5cc0a3" style="--d:945ms"><title>habituation: 9 mentions</title>habituation</text>
-<text x="306.7" y="19.9" text-anchor="middle" dominant-baseline="central" font-size="24.3" font-weight="600" fill="#6cb0e0" style="--d:980ms"><title>rate correlation: 9 mentions</title>rate correlation</text>
-<text x="638.5" y="238.1" text-anchor="middle" dominant-baseline="central" font-size="23.6" font-weight="600" fill="#6cb0e0" style="--d:1015ms"><title>avoidance: 8 mentions</title>avoidance</text>
-<text x="117.3" y="92.1" text-anchor="middle" dominant-baseline="central" font-size="23.6" font-weight="600" fill="#5cc0a3" style="--d:1050ms"><title>context: 8 mentions</title>context</text>
-<text x="654.2" y="333.9" text-anchor="middle" dominant-baseline="central" font-size="23.6" font-weight="600" fill="#5cc0a3" style="--d:1085ms"><title>delay: 8 mentions</title>delay</text>
-<text x="445.2" y="421.5" text-anchor="middle" dominant-baseline="central" font-size="23.6" font-weight="600" fill="#e8915f" style="--d:1120ms"><title>self-exclusion: 8 mentions</title>self-exclusion</text>
-<text x="96.4" y="352.6" text-anchor="middle" dominant-baseline="central" font-size="22.8" font-weight="600" fill="#5cc0a3" style="--d:1155ms"><title>experience: 7 mentions</title>experience</text>
-<text x="192.6" y="423.0" text-anchor="middle" dominant-baseline="central" font-size="22.8" font-weight="600" fill="#5cc0a3" style="--d:1190ms"><title>reinforcement learning: 7 mentions</title>reinforcement learning</text>
-<text x="694.1" y="121.3" text-anchor="middle" dominant-baseline="central" font-size="22.8" font-weight="600" fill="#e8915f" style="--d:1225ms"><title>utility: 7 mentions</title>utility</text>
-<text x="155.0" y="48.2" text-anchor="middle" dominant-baseline="central" font-size="21.2" font-weight="600" fill="#e8915f" style="--d:1260ms"><title>decision making: 5 mentions</title>decision making</text>
-<text x="491.2" y="21.3" text-anchor="middle" dominant-baseline="central" font-size="20.2" font-weight="600" fill="#5cc0a3" style="--d:1295ms"><title>Pavlovian: 4 mentions</title>Pavlovian</text>
-<text x="688.9" y="80.1" text-anchor="middle" dominant-baseline="central" font-size="20.2" font-weight="600" fill="#5cc0a3" style="--d:1330ms"><title>contingency: 4 mentions</title>contingency</text>
-<text x="38.0" y="239.4" text-anchor="middle" dominant-baseline="central" font-size="20.2" font-weight="600" fill="#6cb0e0" transform="rotate(-90 38.0 239.4)" style="--d:1365ms"><title>eye-tracking: 4 mentions</title>eye-tracking</text>
-<text x="634.6" y="394.6" text-anchor="middle" dominant-baseline="central" font-size="20.2" font-weight="600" fill="#5cc0a3" style="--d:1400ms"><title>generalization: 4 mentions</title>generalization</text>
-<text x="638.2" y="417.0" text-anchor="middle" dominant-baseline="central" font-size="19.1" font-weight="500" fill="#5cc0a3" style="--d:1435ms"><title>Rescorla-Wagner: 3 mentions</title>Rescorla-Wagner</text>
-<text x="686.7" y="359.4" text-anchor="middle" dominant-baseline="central" font-size="19.1" font-weight="500" fill="#e8915f" style="--d:1470ms"><title>exploration: 3 mentions</title>exploration</text>
-<text x="101.2" y="377.0" text-anchor="middle" dominant-baseline="central" font-size="17.8" font-weight="500" fill="#6cb0e0" style="--d:1505ms"><title>flexibility: 2 mentions</title>flexibility</text>
-<text x="632.6" y="20.5" text-anchor="middle" dominant-baseline="central" font-size="17.8" font-weight="500" fill="#5cc0a3" style="--d:1540ms"><title>prediction error: 2 mentions</title>prediction error</text>
+<text x="380.0" y="220.0" text-anchor="middle" dominant-baseline="central" font-size="50.0" font-weight="700" fill="#2f7d6d" style="--d:0ms"><title>learning: 86 mentions</title>learning</text>
+<text x="384.8" y="271.8" text-anchor="middle" dominant-baseline="central" font-size="49.6" font-weight="700" fill="#1f5f8b" style="--d:35ms"><title>habits: 84 mentions</title>habits</text>
+<text x="362.5" y="169.5" text-anchor="middle" dominant-baseline="central" font-size="47.0" font-weight="700" fill="#1f5f8b" style="--d:70ms"><title>actions: 73 mentions</title>actions</text>
+<text x="342.4" y="119.8" text-anchor="middle" dominant-baseline="central" font-size="46.3" font-weight="700" fill="#2f7d6d" style="--d:105ms"><title>rewards: 70 mentions</title>rewards</text>
+<text x="409.2" y="319.4" text-anchor="middle" dominant-baseline="central" font-size="40.4" font-weight="700" fill="#1f5f8b" style="--d:140ms"><title>goal-directed: 48 mentions</title>goal-directed</text>
+<text x="531.5" y="166.7" text-anchor="middle" dominant-baseline="central" font-size="39.8" font-weight="700" fill="#b4532a" style="--d:175ms"><title>choice: 46 mentions</title>choice</text>
+<text x="204.4" y="266.6" text-anchor="middle" dominant-baseline="central" font-size="38.6" font-weight="700" fill="#2f7d6d" style="--d:210ms"><title>outcomes: 42 mentions</title>outcomes</text>
+<text x="393.7" y="360.5" text-anchor="middle" dominant-baseline="central" font-size="38.2" font-weight="700" fill="#2f7d6d" style="--d:245ms"><title>computational models: 41 mentions</title>computational models</text>
+<text x="199.7" y="226.7" text-anchor="middle" dominant-baseline="central" font-size="35.5" font-weight="700" fill="#1f5f8b" style="--d:280ms"><title>theory: 33 mentions</title>theory</text>
+<text x="577.8" y="269.2" text-anchor="middle" dominant-baseline="central" font-size="35.2" font-weight="700" fill="#2f7d6d" style="--d:315ms"><title>prediction: 32 mentions</title>prediction</text>
+<text x="597.6" y="207.5" text-anchor="middle" dominant-baseline="central" font-size="34.4" font-weight="700" fill="#1f5f8b" style="--d:350ms"><title>repetition: 30 mentions</title>repetition</text>
+<text x="217.4" y="188.2" text-anchor="middle" dominant-baseline="central" font-size="33.3" font-weight="600" fill="#2f7d6d" style="--d:385ms"><title>cues: 27 mentions</title>cues</text>
+<text x="326.6" y="78.6" text-anchor="middle" dominant-baseline="central" font-size="32.5" font-weight="600" fill="#2f7d6d" style="--d:420ms"><title>occasion setting: 25 mentions</title>occasion setting</text>
+<text x="507.2" y="124.7" text-anchor="middle" dominant-baseline="central" font-size="31.2" font-weight="600" fill="#1f5f8b" style="--d:455ms"><title>control: 22 mentions</title>control</text>
+<text x="151.0" y="154.0" text-anchor="middle" dominant-baseline="central" font-size="30.3" font-weight="600" fill="#b4532a" style="--d:490ms"><title>AI agents: 20 mentions</title>AI agents</text>
+<text x="620.2" y="138.9" text-anchor="middle" dominant-baseline="central" font-size="30.3" font-weight="600" fill="#1f5f8b" transform="rotate(-90 620.2 138.9)" style="--d:525ms"><title>value: 20 mentions</title>value</text>
+<text x="95.6" y="255.8" text-anchor="middle" dominant-baseline="central" font-size="27.3" font-weight="600" fill="#b4532a" transform="rotate(-90 95.6 255.8)" style="--d:560ms"><title>similarity: 14 mentions</title>similarity</text>
+<text x="182.2" y="309.3" text-anchor="middle" dominant-baseline="central" font-size="26.8" font-weight="600" fill="#1f5f8b" style="--d:595ms"><title>attention: 13 mentions</title>attention</text>
+<text x="176.7" y="123.3" text-anchor="middle" dominant-baseline="central" font-size="26.8" font-weight="600" fill="#b4532a" style="--d:630ms"><title>gambling: 13 mentions</title>gambling</text>
+<text x="356.4" y="47.3" text-anchor="middle" dominant-baseline="central" font-size="26.8" font-weight="600" fill="#b4532a" style="--d:665ms"><title>public policy: 13 mentions</title>public policy</text>
+<text x="649.6" y="302.6" text-anchor="middle" dominant-baseline="central" font-size="26.8" font-weight="600" fill="#1f5f8b" style="--d:700ms"><title>punishment: 13 mentions</title>punishment</text>
+<text x="550.4" y="78.5" text-anchor="middle" dominant-baseline="central" font-size="26.8" font-weight="600" fill="#b4532a" style="--d:735ms"><title>transport: 13 mentions</title>transport</text>
+<text x="680.3" y="174.0" text-anchor="middle" dominant-baseline="central" font-size="26.2" font-weight="600" fill="#1f5f8b" style="--d:770ms"><title>brain: 12 mentions</title>brain</text>
+<text x="439.2" y="394.7" text-anchor="middle" dominant-baseline="central" font-size="26.2" font-weight="600" fill="#2f7d6d" style="--d:805ms"><title>causal beliefs: 12 mentions</title>causal beliefs</text>
+<text x="248.2" y="396.7" text-anchor="middle" dominant-baseline="central" font-size="25.6" font-weight="600" fill="#1f5f8b" style="--d:840ms"><title>devaluation: 11 mentions</title>devaluation</text>
+<text x="64.3" y="240.8" text-anchor="middle" dominant-baseline="central" font-size="25.6" font-weight="600" fill="#2f7d6d" transform="rotate(-90 64.3 240.8)" style="--d:875ms"><title>feedback: 11 mentions</title>feedback</text>
+<text x="692.9" y="146.7" text-anchor="middle" dominant-baseline="central" font-size="25.0" font-weight="600" fill="#b4532a" style="--d:910ms"><title>anxiety: 10 mentions</title>anxiety</text>
+<text x="540.2" y="45.1" text-anchor="middle" dominant-baseline="central" font-size="24.3" font-weight="600" fill="#2f7d6d" style="--d:945ms"><title>habituation: 9 mentions</title>habituation</text>
+<text x="306.7" y="19.9" text-anchor="middle" dominant-baseline="central" font-size="24.3" font-weight="600" fill="#1f5f8b" style="--d:980ms"><title>rate correlation: 9 mentions</title>rate correlation</text>
+<text x="638.5" y="238.1" text-anchor="middle" dominant-baseline="central" font-size="23.6" font-weight="600" fill="#1f5f8b" style="--d:1015ms"><title>avoidance: 8 mentions</title>avoidance</text>
+<text x="117.3" y="92.1" text-anchor="middle" dominant-baseline="central" font-size="23.6" font-weight="600" fill="#2f7d6d" style="--d:1050ms"><title>context: 8 mentions</title>context</text>
+<text x="654.2" y="333.9" text-anchor="middle" dominant-baseline="central" font-size="23.6" font-weight="600" fill="#2f7d6d" style="--d:1085ms"><title>delay: 8 mentions</title>delay</text>
+<text x="445.2" y="421.5" text-anchor="middle" dominant-baseline="central" font-size="23.6" font-weight="600" fill="#b4532a" style="--d:1120ms"><title>self-exclusion: 8 mentions</title>self-exclusion</text>
+<text x="96.4" y="352.6" text-anchor="middle" dominant-baseline="central" font-size="22.8" font-weight="600" fill="#2f7d6d" style="--d:1155ms"><title>experience: 7 mentions</title>experience</text>
+<text x="192.6" y="423.0" text-anchor="middle" dominant-baseline="central" font-size="22.8" font-weight="600" fill="#2f7d6d" style="--d:1190ms"><title>reinforcement learning: 7 mentions</title>reinforcement learning</text>
+<text x="694.1" y="121.3" text-anchor="middle" dominant-baseline="central" font-size="22.8" font-weight="600" fill="#b4532a" style="--d:1225ms"><title>utility: 7 mentions</title>utility</text>
+<text x="155.0" y="48.2" text-anchor="middle" dominant-baseline="central" font-size="21.2" font-weight="600" fill="#b4532a" style="--d:1260ms"><title>decision making: 5 mentions</title>decision making</text>
+<text x="491.2" y="21.3" text-anchor="middle" dominant-baseline="central" font-size="20.2" font-weight="600" fill="#2f7d6d" style="--d:1295ms"><title>Pavlovian: 4 mentions</title>Pavlovian</text>
+<text x="688.9" y="80.1" text-anchor="middle" dominant-baseline="central" font-size="20.2" font-weight="600" fill="#2f7d6d" style="--d:1330ms"><title>contingency: 4 mentions</title>contingency</text>
+<text x="38.0" y="239.4" text-anchor="middle" dominant-baseline="central" font-size="20.2" font-weight="600" fill="#1f5f8b" transform="rotate(-90 38.0 239.4)" style="--d:1365ms"><title>eye-tracking: 4 mentions</title>eye-tracking</text>
+<text x="634.6" y="394.6" text-anchor="middle" dominant-baseline="central" font-size="20.2" font-weight="600" fill="#2f7d6d" style="--d:1400ms"><title>generalization: 4 mentions</title>generalization</text>
+<text x="638.2" y="417.0" text-anchor="middle" dominant-baseline="central" font-size="19.1" font-weight="500" fill="#2f7d6d" style="--d:1435ms"><title>Rescorla-Wagner: 3 mentions</title>Rescorla-Wagner</text>
+<text x="686.7" y="359.4" text-anchor="middle" dominant-baseline="central" font-size="19.1" font-weight="500" fill="#b4532a" style="--d:1470ms"><title>exploration: 3 mentions</title>exploration</text>
+<text x="101.2" y="377.0" text-anchor="middle" dominant-baseline="central" font-size="17.8" font-weight="500" fill="#1f5f8b" style="--d:1505ms"><title>flexibility: 2 mentions</title>flexibility</text>
+<text x="632.6" y="20.5" text-anchor="middle" dominant-baseline="central" font-size="17.8" font-weight="500" fill="#2f7d6d" style="--d:1540ms"><title>prediction error: 2 mentions</title>prediction error</text>
 </svg>
 <figcaption>The terms that come up most often in the blog posts: the bigger the word, the more often it appears. Colours follow the three themes of the map.</figcaption>
 </figure>
 <figure class="rmap figure">
 <svg viewbox="0 0 760 326" role="img" xmlns="http://www.w3.org/2000/svg" font-family="Inter, Helvetica, Arial, sans-serif" aria-label="Map of the topics on this blog">
-<defs><marker id="rm-arr" viewbox="0 0 10 10" refx="9" refy="5" markerwidth="7" markerheight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#7b838e"></path></marker></defs>
-<text x="111.0" y="18" text-anchor="middle" font-size="11" font-weight="600" letter-spacing=".07em" fill="#5cc0a3">HOW WE LEARN</text>
-<line x1="20.0" y1="30" x2="202.0" y2="30" stroke="#5cc0a3" stroke-width="2.5" stroke-linecap="round"></line>
-<line x1="230.0" y1="30" x2="261.0" y2="30" stroke="#7b838e" stroke-width="1.2" marker-end="url(#rm-arr)"></line>
-<text x="380.0" y="18" text-anchor="middle" font-size="11" font-weight="600" letter-spacing=".07em" fill="#6cb0e0">HOW BEHAVIOR IS CONTROLLED</text>
-<line x1="289.0" y1="30" x2="471.0" y2="30" stroke="#6cb0e0" stroke-width="2.5" stroke-linecap="round"></line>
-<line x1="499.0" y1="30" x2="530.0" y2="30" stroke="#7b838e" stroke-width="1.2" marker-end="url(#rm-arr)"></line>
-<text x="649.0" y="18" text-anchor="middle" font-size="11" font-weight="600" letter-spacing=".07em" fill="#e8915f">WHERE IT MATTERS</text>
-<line x1="558.0" y1="30" x2="740.0" y2="30" stroke="#e8915f" stroke-width="2.5" stroke-linecap="round"></line>
+<defs><marker id="rm-arr" viewbox="0 0 10 10" refx="9" refy="5" markerwidth="7" markerheight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#8a8f98"></path></marker></defs>
+<text x="111.0" y="18" text-anchor="middle" font-size="11" font-weight="600" letter-spacing=".07em" fill="#2f7d6d">HOW WE LEARN</text>
+<line x1="20.0" y1="30" x2="202.0" y2="30" stroke="#2f7d6d" stroke-width="2.5" stroke-linecap="round"></line>
+<line x1="230.0" y1="30" x2="261.0" y2="30" stroke="#8a8f98" stroke-width="1.2" marker-end="url(#rm-arr)"></line>
+<text x="380.0" y="18" text-anchor="middle" font-size="11" font-weight="600" letter-spacing=".07em" fill="#1f5f8b">HOW BEHAVIOR IS CONTROLLED</text>
+<line x1="289.0" y1="30" x2="471.0" y2="30" stroke="#1f5f8b" stroke-width="2.5" stroke-linecap="round"></line>
+<line x1="499.0" y1="30" x2="530.0" y2="30" stroke="#8a8f98" stroke-width="1.2" marker-end="url(#rm-arr)"></line>
+<text x="649.0" y="18" text-anchor="middle" font-size="11" font-weight="600" letter-spacing=".07em" fill="#b4532a">WHERE IT MATTERS</text>
+<line x1="558.0" y1="30" x2="740.0" y2="30" stroke="#b4532a" stroke-width="2.5" stroke-linecap="round"></line>
 <g class="rm-links" fill="none">
-<path class="rm-link" data-a="causal-learning" data-b="actions-habits" d="M222.0,185.0 C245.5,185.0 245.5,119.0 269.0,119.0" stroke="#5cc0a3" stroke-width="1.4"><title>1</title></path>
-<path class="rm-link" data-a="actions-habits" data-b="transport" d="M491.0,119.0 C514.5,119.0 514.5,119.0 538.0,119.0" stroke="#6cb0e0" stroke-width="1.4"><title>1</title></path>
-<path class="rm-link" data-a="reinforcement-learning" data-b="choice-modeling" d="M222.0,229.0 C380.0,229.0 380.0,75.0 538.0,75.0" stroke="#5cc0a3" stroke-width="1.4"><title>1</title></path>
-<path class="rm-link" data-a="reinforcement-learning" data-b="transport" d="M222.0,229.0 C380.0,229.0 380.0,119.0 538.0,119.0" stroke="#5cc0a3" stroke-width="1.4"><title>1</title></path>
-<path class="rm-link" data-a="pavlovian-learning" data-b="mental-health" d="M222.0,97.0 C380.0,97.0 380.0,251.0 538.0,251.0" stroke="#5cc0a3" stroke-width="1.4"><title>1</title></path>
-<path class="rm-link" data-a="theory" data-b="choice-modeling" d="M491.0,207.0 C514.5,207.0 514.5,75.0 538.0,75.0" stroke="#6cb0e0" stroke-width="1.4"><title>1</title></path>
-<path class="rm-link" data-a="learning-theory" data-b="attention" d="M222.0,141.0 C245.5,141.0 245.5,163.0 269.0,163.0" stroke="#5cc0a3" stroke-width="1.4"><title>1</title></path>
-<path class="rm-link" data-a="actions-habits" data-b="choice-modeling" d="M491.0,119.0 C514.5,119.0 514.5,75.0 538.0,75.0" stroke="#6cb0e0" stroke-width="2.9"><title>2</title></path>
-<path class="rm-link" data-a="attention" data-b="choice-modeling" d="M491.0,163.0 C514.5,163.0 514.5,75.0 538.0,75.0" stroke="#6cb0e0" stroke-width="2.9"><title>2</title></path>
+<path class="rm-link" data-a="causal-learning" data-b="actions-habits" d="M222.0,185.0 C245.5,185.0 245.5,119.0 269.0,119.0" stroke="#2f7d6d" stroke-width="1.4"><title>1</title></path>
+<path class="rm-link" data-a="actions-habits" data-b="transport" d="M491.0,119.0 C514.5,119.0 514.5,119.0 538.0,119.0" stroke="#1f5f8b" stroke-width="1.4"><title>1</title></path>
+<path class="rm-link" data-a="reinforcement-learning" data-b="choice-modeling" d="M222.0,229.0 C380.0,229.0 380.0,75.0 538.0,75.0" stroke="#2f7d6d" stroke-width="1.4"><title>1</title></path>
+<path class="rm-link" data-a="reinforcement-learning" data-b="transport" d="M222.0,229.0 C380.0,229.0 380.0,119.0 538.0,119.0" stroke="#2f7d6d" stroke-width="1.4"><title>1</title></path>
+<path class="rm-link" data-a="pavlovian-learning" data-b="mental-health" d="M222.0,97.0 C380.0,97.0 380.0,251.0 538.0,251.0" stroke="#2f7d6d" stroke-width="1.4"><title>1</title></path>
+<path class="rm-link" data-a="theory" data-b="choice-modeling" d="M491.0,207.0 C514.5,207.0 514.5,75.0 538.0,75.0" stroke="#1f5f8b" stroke-width="1.4"><title>1</title></path>
+<path class="rm-link" data-a="learning-theory" data-b="attention" d="M222.0,141.0 C245.5,141.0 245.5,163.0 269.0,163.0" stroke="#2f7d6d" stroke-width="1.4"><title>1</title></path>
+<path class="rm-link" data-a="actions-habits" data-b="choice-modeling" d="M491.0,119.0 C514.5,119.0 514.5,75.0 538.0,75.0" stroke="#1f5f8b" stroke-width="2.9"><title>2</title></path>
+<path class="rm-link" data-a="attention" data-b="choice-modeling" d="M491.0,163.0 C514.5,163.0 514.5,75.0 538.0,75.0" stroke="#1f5f8b" stroke-width="2.9"><title>2</title></path>
 </g>
-<a class="rm-node" data-t="pavlovian-learning" href="toc.html#t-pavlovian-learning"><title>Pavlovian learning: Cues, contexts and occasion setting (3 posts)</title><rect x="0.0" y="80.0" width="222" height="34" rx="17" fill="#181c22" stroke="#5cc0a3" stroke-width="1.3"></rect><circle cx="17.0" cy="97.0" r="4.5" fill="#5cc0a3"></circle><text x="30.0" y="101.3" font-size="12.5" font-weight="600" fill="#e6e8eb">Pavlovian learning</text><text x="208.0" y="101.3" text-anchor="end" font-size="12" font-weight="600" fill="#5cc0a3">3</text></a>
-<a class="rm-node" data-t="learning-theory" href="toc.html#t-learning-theory"><title>Learning theory: Error-correction models and their limits (3 posts)</title><rect x="0.0" y="124.0" width="222" height="34" rx="17" fill="#181c22" stroke="#5cc0a3" stroke-width="1.3"></rect><circle cx="17.0" cy="141.0" r="4.5" fill="#5cc0a3"></circle><text x="30.0" y="145.3" font-size="12.5" font-weight="600" fill="#e6e8eb">Learning theory</text><text x="208.0" y="145.3" text-anchor="end" font-size="12" font-weight="600" fill="#5cc0a3">3</text></a>
-<a class="rm-node" data-t="causal-learning" href="toc.html#t-causal-learning"><title>Causal learning: What we believe our actions cause (1 post)</title><rect x="0.0" y="168.0" width="222" height="34" rx="17" fill="#181c22" stroke="#5cc0a3" stroke-width="1.3"></rect><circle cx="17.0" cy="185.0" r="4.5" fill="#5cc0a3"></circle><text x="30.0" y="189.3" font-size="12.5" font-weight="600" fill="#e6e8eb">Causal learning</text><text x="208.0" y="189.3" text-anchor="end" font-size="12" font-weight="600" fill="#5cc0a3">1</text></a>
-<a class="rm-node" data-t="reinforcement-learning" href="toc.html#t-reinforcement-learning"><title>Reinforcement learning: Learning values from rewards (1 post)</title><rect x="0.0" y="212.0" width="222" height="34" rx="17" fill="#181c22" stroke="#5cc0a3" stroke-width="1.3"></rect><circle cx="17.0" cy="229.0" r="4.5" fill="#5cc0a3"></circle><text x="30.0" y="233.3" font-size="12.5" font-weight="600" fill="#e6e8eb">Reinforcement learning</text><text x="208.0" y="233.3" text-anchor="end" font-size="12" font-weight="600" fill="#5cc0a3">1</text></a>
-<a class="rm-node" data-t="computational-modeling" href="toc.html#t-computational-modeling"><title>Computational modeling: Formal models of learning (1 post)</title><rect x="0.0" y="256.0" width="222" height="34" rx="17" fill="#181c22" stroke="#5cc0a3" stroke-width="1.3"></rect><circle cx="17.0" cy="273.0" r="4.5" fill="#5cc0a3"></circle><text x="30.0" y="277.3" font-size="12.5" font-weight="600" fill="#e6e8eb">Computational modeling</text><text x="208.0" y="277.3" text-anchor="end" font-size="12" font-weight="600" fill="#5cc0a3">1</text></a>
-<a class="rm-node" data-t="actions-habits" href="toc.html#t-actions-habits"><title>Actions &amp; Habits: Goal-directed control versus habits (13 posts)</title><rect x="269.0" y="102.0" width="222" height="34" rx="17" fill="#181c22" stroke="#6cb0e0" stroke-width="1.3"></rect><circle cx="286.0" cy="119.0" r="4.5" fill="#6cb0e0"></circle><text x="299.0" y="123.3" font-size="12.5" font-weight="600" fill="#e6e8eb">Actions &amp; Habits</text><text x="477.0" y="123.3" text-anchor="end" font-size="12" font-weight="600" fill="#6cb0e0">13</text></a>
-<a class="rm-node" data-t="attention" href="toc.html#t-attention"><title>Attention: What we look at, and what we ignore (3 posts)</title><rect x="269.0" y="146.0" width="222" height="34" rx="17" fill="#181c22" stroke="#6cb0e0" stroke-width="1.3"></rect><circle cx="286.0" cy="163.0" r="4.5" fill="#6cb0e0"></circle><text x="299.0" y="167.3" font-size="12.5" font-weight="600" fill="#e6e8eb">Attention</text><text x="477.0" y="167.3" text-anchor="end" font-size="12" font-weight="600" fill="#6cb0e0">3</text></a>
-<a class="rm-node" data-t="theory" href="toc.html#t-theory"><title>Theory: Formal theories of behavioral control (4 posts)</title><rect x="269.0" y="190.0" width="222" height="34" rx="17" fill="#181c22" stroke="#6cb0e0" stroke-width="1.3"></rect><circle cx="286.0" cy="207.0" r="4.5" fill="#6cb0e0"></circle><text x="299.0" y="211.3" font-size="12.5" font-weight="600" fill="#e6e8eb">Theory</text><text x="477.0" y="211.3" text-anchor="end" font-size="12" font-weight="600" fill="#6cb0e0">4</text></a>
-<a class="rm-node" data-t="neuroscience" href="toc.html#t-neuroscience"><title>Neuroscience: Habits and goals in the brain (1 post)</title><rect x="269.0" y="234.0" width="222" height="34" rx="17" fill="#181c22" stroke="#6cb0e0" stroke-width="1.3"></rect><circle cx="286.0" cy="251.0" r="4.5" fill="#6cb0e0"></circle><text x="299.0" y="255.3" font-size="12.5" font-weight="600" fill="#e6e8eb">Neuroscience</text><text x="477.0" y="255.3" text-anchor="end" font-size="12" font-weight="600" fill="#6cb0e0">1</text></a>
-<a class="rm-node" data-t="choice-modeling" href="toc.html#t-choice-modeling"><title>Choice modeling: Discrete choice, utility and heuristics (5 posts)</title><rect x="538.0" y="58.0" width="222" height="34" rx="17" fill="#181c22" stroke="#e8915f" stroke-width="1.3"></rect><circle cx="555.0" cy="75.0" r="4.5" fill="#e8915f"></circle><text x="568.0" y="79.3" font-size="12.5" font-weight="600" fill="#e6e8eb">Choice modeling</text><text x="746.0" y="79.3" text-anchor="end" font-size="12" font-weight="600" fill="#e8915f">5</text></a>
-<a class="rm-node" data-t="transport" href="toc.html#t-transport"><title>Transport: Habits in travel and mode choice (2 posts)</title><rect x="538.0" y="102.0" width="222" height="34" rx="17" fill="#181c22" stroke="#e8915f" stroke-width="1.3"></rect><circle cx="555.0" cy="119.0" r="4.5" fill="#e8915f"></circle><text x="568.0" y="123.3" font-size="12.5" font-weight="600" fill="#e6e8eb">Transport</text><text x="746.0" y="123.3" text-anchor="end" font-size="12" font-weight="600" fill="#e8915f">2</text></a>
-<a class="rm-node" data-t="gambling" href="toc.html#t-gambling"><title>Gambling: Self-exclusion and gambling persistence (2 posts)</title><rect x="538.0" y="146.0" width="222" height="34" rx="17" fill="#181c22" stroke="#e8915f" stroke-width="1.3"></rect><circle cx="555.0" cy="163.0" r="4.5" fill="#e8915f"></circle><text x="568.0" y="167.3" font-size="12.5" font-weight="600" fill="#e6e8eb">Gambling</text><text x="746.0" y="167.3" text-anchor="end" font-size="12" font-weight="600" fill="#e8915f">2</text></a>
-<a class="rm-node" data-t="public-policy" href="toc.html#t-public-policy"><title>Public policy: Evidence for regulation and design (2 posts)</title><rect x="538.0" y="190.0" width="222" height="34" rx="17" fill="#181c22" stroke="#e8915f" stroke-width="1.3"></rect><circle cx="555.0" cy="207.0" r="4.5" fill="#e8915f"></circle><text x="568.0" y="211.3" font-size="12.5" font-weight="600" fill="#e6e8eb">Public policy</text><text x="746.0" y="211.3" text-anchor="end" font-size="12" font-weight="600" fill="#e8915f">2</text></a>
-<a class="rm-node" data-t="mental-health" href="toc.html#t-mental-health"><title>Mental health: Learning processes in anxiety (1 post)</title><rect x="538.0" y="234.0" width="222" height="34" rx="17" fill="#181c22" stroke="#e8915f" stroke-width="1.3"></rect><circle cx="555.0" cy="251.0" r="4.5" fill="#e8915f"></circle><text x="568.0" y="255.3" font-size="12.5" font-weight="600" fill="#e6e8eb">Mental health</text><text x="746.0" y="255.3" text-anchor="end" font-size="12" font-weight="600" fill="#e8915f">1</text></a>
-<a class="rm-node" data-t="ai-behavior" href="toc.html#t-ai-behavior"><title>AI &amp; Behavior: What AI agents learn to do (1 post)</title><rect x="538.0" y="278.0" width="222" height="34" rx="17" fill="#181c22" stroke="#e8915f" stroke-width="1.3"></rect><circle cx="555.0" cy="295.0" r="4.5" fill="#e8915f"></circle><text x="568.0" y="299.3" font-size="12.5" font-weight="600" fill="#e6e8eb">AI &amp; Behavior</text><text x="746.0" y="299.3" text-anchor="end" font-size="12" font-weight="600" fill="#e8915f">1</text></a>
+<a class="rm-node" data-t="pavlovian-learning" href="toc.html#t-pavlovian-learning"><title>Pavlovian learning: Cues, contexts and occasion setting (3 posts)</title><rect x="0.0" y="80.0" width="222" height="34" rx="17" fill="#ffffff" stroke="#2f7d6d" stroke-width="1.3"></rect><circle cx="17.0" cy="97.0" r="4.5" fill="#2f7d6d"></circle><text x="30.0" y="101.3" font-size="12.5" font-weight="600" fill="#1d1f23">Pavlovian learning</text><text x="208.0" y="101.3" text-anchor="end" font-size="12" font-weight="600" fill="#2f7d6d">3</text></a>
+<a class="rm-node" data-t="learning-theory" href="toc.html#t-learning-theory"><title>Learning theory: Error-correction models and their limits (3 posts)</title><rect x="0.0" y="124.0" width="222" height="34" rx="17" fill="#ffffff" stroke="#2f7d6d" stroke-width="1.3"></rect><circle cx="17.0" cy="141.0" r="4.5" fill="#2f7d6d"></circle><text x="30.0" y="145.3" font-size="12.5" font-weight="600" fill="#1d1f23">Learning theory</text><text x="208.0" y="145.3" text-anchor="end" font-size="12" font-weight="600" fill="#2f7d6d">3</text></a>
+<a class="rm-node" data-t="causal-learning" href="toc.html#t-causal-learning"><title>Causal learning: What we believe our actions cause (1 post)</title><rect x="0.0" y="168.0" width="222" height="34" rx="17" fill="#ffffff" stroke="#2f7d6d" stroke-width="1.3"></rect><circle cx="17.0" cy="185.0" r="4.5" fill="#2f7d6d"></circle><text x="30.0" y="189.3" font-size="12.5" font-weight="600" fill="#1d1f23">Causal learning</text><text x="208.0" y="189.3" text-anchor="end" font-size="12" font-weight="600" fill="#2f7d6d">1</text></a>
+<a class="rm-node" data-t="reinforcement-learning" href="toc.html#t-reinforcement-learning"><title>Reinforcement learning: Learning values from rewards (1 post)</title><rect x="0.0" y="212.0" width="222" height="34" rx="17" fill="#ffffff" stroke="#2f7d6d" stroke-width="1.3"></rect><circle cx="17.0" cy="229.0" r="4.5" fill="#2f7d6d"></circle><text x="30.0" y="233.3" font-size="12.5" font-weight="600" fill="#1d1f23">Reinforcement learning</text><text x="208.0" y="233.3" text-anchor="end" font-size="12" font-weight="600" fill="#2f7d6d">1</text></a>
+<a class="rm-node" data-t="computational-modeling" href="toc.html#t-computational-modeling"><title>Computational modeling: Formal models of learning (1 post)</title><rect x="0.0" y="256.0" width="222" height="34" rx="17" fill="#ffffff" stroke="#2f7d6d" stroke-width="1.3"></rect><circle cx="17.0" cy="273.0" r="4.5" fill="#2f7d6d"></circle><text x="30.0" y="277.3" font-size="12.5" font-weight="600" fill="#1d1f23">Computational modeling</text><text x="208.0" y="277.3" text-anchor="end" font-size="12" font-weight="600" fill="#2f7d6d">1</text></a>
+<a class="rm-node" data-t="actions-habits" href="toc.html#t-actions-habits"><title>Actions &amp; Habits: Goal-directed control versus habits (13 posts)</title><rect x="269.0" y="102.0" width="222" height="34" rx="17" fill="#ffffff" stroke="#1f5f8b" stroke-width="1.3"></rect><circle cx="286.0" cy="119.0" r="4.5" fill="#1f5f8b"></circle><text x="299.0" y="123.3" font-size="12.5" font-weight="600" fill="#1d1f23">Actions &amp; Habits</text><text x="477.0" y="123.3" text-anchor="end" font-size="12" font-weight="600" fill="#1f5f8b">13</text></a>
+<a class="rm-node" data-t="attention" href="toc.html#t-attention"><title>Attention: What we look at, and what we ignore (3 posts)</title><rect x="269.0" y="146.0" width="222" height="34" rx="17" fill="#ffffff" stroke="#1f5f8b" stroke-width="1.3"></rect><circle cx="286.0" cy="163.0" r="4.5" fill="#1f5f8b"></circle><text x="299.0" y="167.3" font-size="12.5" font-weight="600" fill="#1d1f23">Attention</text><text x="477.0" y="167.3" text-anchor="end" font-size="12" font-weight="600" fill="#1f5f8b">3</text></a>
+<a class="rm-node" data-t="theory" href="toc.html#t-theory"><title>Theory: Formal theories of behavioral control (4 posts)</title><rect x="269.0" y="190.0" width="222" height="34" rx="17" fill="#ffffff" stroke="#1f5f8b" stroke-width="1.3"></rect><circle cx="286.0" cy="207.0" r="4.5" fill="#1f5f8b"></circle><text x="299.0" y="211.3" font-size="12.5" font-weight="600" fill="#1d1f23">Theory</text><text x="477.0" y="211.3" text-anchor="end" font-size="12" font-weight="600" fill="#1f5f8b">4</text></a>
+<a class="rm-node" data-t="neuroscience" href="toc.html#t-neuroscience"><title>Neuroscience: Habits and goals in the brain (1 post)</title><rect x="269.0" y="234.0" width="222" height="34" rx="17" fill="#ffffff" stroke="#1f5f8b" stroke-width="1.3"></rect><circle cx="286.0" cy="251.0" r="4.5" fill="#1f5f8b"></circle><text x="299.0" y="255.3" font-size="12.5" font-weight="600" fill="#1d1f23">Neuroscience</text><text x="477.0" y="255.3" text-anchor="end" font-size="12" font-weight="600" fill="#1f5f8b">1</text></a>
+<a class="rm-node" data-t="choice-modeling" href="toc.html#t-choice-modeling"><title>Choice modeling: Discrete choice, utility and heuristics (5 posts)</title><rect x="538.0" y="58.0" width="222" height="34" rx="17" fill="#ffffff" stroke="#b4532a" stroke-width="1.3"></rect><circle cx="555.0" cy="75.0" r="4.5" fill="#b4532a"></circle><text x="568.0" y="79.3" font-size="12.5" font-weight="600" fill="#1d1f23">Choice modeling</text><text x="746.0" y="79.3" text-anchor="end" font-size="12" font-weight="600" fill="#b4532a">5</text></a>
+<a class="rm-node" data-t="transport" href="toc.html#t-transport"><title>Transport: Habits in travel and mode choice (2 posts)</title><rect x="538.0" y="102.0" width="222" height="34" rx="17" fill="#ffffff" stroke="#b4532a" stroke-width="1.3"></rect><circle cx="555.0" cy="119.0" r="4.5" fill="#b4532a"></circle><text x="568.0" y="123.3" font-size="12.5" font-weight="600" fill="#1d1f23">Transport</text><text x="746.0" y="123.3" text-anchor="end" font-size="12" font-weight="600" fill="#b4532a">2</text></a>
+<a class="rm-node" data-t="gambling" href="toc.html#t-gambling"><title>Gambling: Self-exclusion and gambling persistence (2 posts)</title><rect x="538.0" y="146.0" width="222" height="34" rx="17" fill="#ffffff" stroke="#b4532a" stroke-width="1.3"></rect><circle cx="555.0" cy="163.0" r="4.5" fill="#b4532a"></circle><text x="568.0" y="167.3" font-size="12.5" font-weight="600" fill="#1d1f23">Gambling</text><text x="746.0" y="167.3" text-anchor="end" font-size="12" font-weight="600" fill="#b4532a">2</text></a>
+<a class="rm-node" data-t="public-policy" href="toc.html#t-public-policy"><title>Public policy: Evidence for regulation and design (2 posts)</title><rect x="538.0" y="190.0" width="222" height="34" rx="17" fill="#ffffff" stroke="#b4532a" stroke-width="1.3"></rect><circle cx="555.0" cy="207.0" r="4.5" fill="#b4532a"></circle><text x="568.0" y="211.3" font-size="12.5" font-weight="600" fill="#1d1f23">Public policy</text><text x="746.0" y="211.3" text-anchor="end" font-size="12" font-weight="600" fill="#b4532a">2</text></a>
+<a class="rm-node" data-t="mental-health" href="toc.html#t-mental-health"><title>Mental health: Learning processes in anxiety (1 post)</title><rect x="538.0" y="234.0" width="222" height="34" rx="17" fill="#ffffff" stroke="#b4532a" stroke-width="1.3"></rect><circle cx="555.0" cy="251.0" r="4.5" fill="#b4532a"></circle><text x="568.0" y="255.3" font-size="12.5" font-weight="600" fill="#1d1f23">Mental health</text><text x="746.0" y="255.3" text-anchor="end" font-size="12" font-weight="600" fill="#b4532a">1</text></a>
+<a class="rm-node" data-t="ai-behavior" href="toc.html#t-ai-behavior"><title>AI &amp; Behavior: What AI agents learn to do (1 post)</title><rect x="538.0" y="278.0" width="222" height="34" rx="17" fill="#ffffff" stroke="#b4532a" stroke-width="1.3"></rect><circle cx="555.0" cy="295.0" r="4.5" fill="#b4532a"></circle><text x="568.0" y="299.3" font-size="12.5" font-weight="600" fill="#1d1f23">AI &amp; Behavior</text><text x="746.0" y="299.3" text-anchor="end" font-size="12" font-weight="600" fill="#b4532a">1</text></a>
 </svg>
-<div class="rmap-list"><div class="rmap-list-col" style="--tc:#5cc0a3"><p class="rmap-list-head">How we learn</p><a href="toc.html#t-pavlovian-learning">Pavlovian learning <span>3</span></a><a href="toc.html#t-learning-theory">Learning theory <span>3</span></a><a href="toc.html#t-causal-learning">Causal learning <span>1</span></a><a href="toc.html#t-reinforcement-learning">Reinforcement learning <span>1</span></a><a href="toc.html#t-computational-modeling">Computational modeling <span>1</span></a></div><div class="rmap-list-col" style="--tc:#6cb0e0"><p class="rmap-list-head">How behavior is controlled</p><a href="toc.html#t-actions-habits">Actions &amp; Habits <span>13</span></a><a href="toc.html#t-attention">Attention <span>3</span></a><a href="toc.html#t-theory">Theory <span>4</span></a><a href="toc.html#t-neuroscience">Neuroscience <span>1</span></a></div><div class="rmap-list-col" style="--tc:#e8915f"><p class="rmap-list-head">Where it matters</p><a href="toc.html#t-choice-modeling">Choice modeling <span>5</span></a><a href="toc.html#t-transport">Transport <span>2</span></a><a href="toc.html#t-gambling">Gambling <span>2</span></a><a href="toc.html#t-public-policy">Public policy <span>2</span></a><a href="toc.html#t-mental-health">Mental health <span>1</span></a><a href="toc.html#t-ai-behavior">AI &amp; Behavior <span>1</span></a></div></div>
+<div class="rmap-list"><div class="rmap-list-col" style="--tc:var(--th-learn)"><p class="rmap-list-head">How we learn</p><a href="toc.html#t-pavlovian-learning">Pavlovian learning <span>3</span></a><a href="toc.html#t-learning-theory">Learning theory <span>3</span></a><a href="toc.html#t-causal-learning">Causal learning <span>1</span></a><a href="toc.html#t-reinforcement-learning">Reinforcement learning <span>1</span></a><a href="toc.html#t-computational-modeling">Computational modeling <span>1</span></a></div><div class="rmap-list-col" style="--tc:var(--th-control)"><p class="rmap-list-head">How behavior is controlled</p><a href="toc.html#t-actions-habits">Actions &amp; Habits <span>13</span></a><a href="toc.html#t-attention">Attention <span>3</span></a><a href="toc.html#t-theory">Theory <span>4</span></a><a href="toc.html#t-neuroscience">Neuroscience <span>1</span></a></div><div class="rmap-list-col" style="--tc:var(--th-world)"><p class="rmap-list-head">Where it matters</p><a href="toc.html#t-choice-modeling">Choice modeling <span>5</span></a><a href="toc.html#t-transport">Transport <span>2</span></a><a href="toc.html#t-gambling">Gambling <span>2</span></a><a href="toc.html#t-public-policy">Public policy <span>2</span></a><a href="toc.html#t-mental-health">Mental health <span>1</span></a><a href="toc.html#t-ai-behavior">AI &amp; Behavior <span>1</span></a></div></div>
 <figcaption>The topics on this blog, from basic learning to its applications. Lines join topics that appear together in a post (thicker lines, more posts). Hover over a topic to see its links, or click it to see its posts.</figcaption>
 </figure>
 <script>document.querySelectorAll(".rmap svg").forEach(function(s){s.querySelectorAll(".rm-node").forEach(function(n){var t=n.getAttribute("data-t");n.addEventListener("mouseenter",function(){s.classList.add("rm-focus");n.classList.add("on");s.querySelectorAll(".rm-link").forEach(function(l){var a=l.getAttribute("data-a"),b=l.getAttribute("data-b");if(a===t||b===t){l.classList.add("on");var m=s.querySelector('.rm-node[data-t="'+(a===t?b:a)+'"]');if(m)m.classList.add("on");}});});n.addEventListener("mouseleave",function(){s.classList.remove("rm-focus");s.querySelectorAll(".on").forEach(function(e){e.classList.remove("on");});});});});</script>
@@ -339,7 +503,7 @@ window.Quarto = {
     </div>
 </div>
 <div class="colada-list list">
-<article class="colada-item theme-world" data-index="0" data-categories="RW5nbGlzaCUyQ1BhcGVyJTIwbm90ZXMlMkNDaG9pY2UlMjBtb2RlbGluZyUyQ1RoZW9yeQ==" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797101363005" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="518">
+<article class="colada-item theme-world" data-index="0" data-categories="RW5nbGlzaCUyQ1BhcGVyJTIwbm90ZXMlMkNDaG9pY2UlMjBtb2RlbGluZyUyQ1RoZW9yeQ==" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797119380366" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="518">
 <div class="colada-head">
 <a class="colada-num" href="./posts/2026-12-paper-similarity-weighted-utility/index.html" aria-hidden="true" tabindex="-1">25</a>
 <div class="colada-headtext">
@@ -351,7 +515,7 @@ Posted on <span class="listing-date">December 11, 2026</span> by <span class="li
 </p>
 </div>
 </div>
-<a class="colada-figure" href="./posts/2026-12-paper-similarity-weighted-utility/index.html" tabindex="-1"><img src="./posts/2026-12-paper-similarity-weighted-utility/thumb.svg" alt="" loading="lazy"></a>
+<a class="colada-figure" href="./posts/2026-12-paper-similarity-weighted-utility/index.html" tabindex="-1"><img class="img-light" src="./posts/2026-12-paper-similarity-weighted-utility/thumb.svg" alt="" loading="lazy"><img class="img-dark" src="./posts/2026-12-paper-similarity-weighted-utility/thumb-dark.svg" alt="" loading="lazy"></a>
 <p class="colada-excerpt listing-description">
 Paper note on Pérez (2026), Zenodo. The Similarity-Weighted Utility model brings stimulus generalization into random utility theory and explains attraction, compromise and similarity effects, plus new predictions.
 </p>
@@ -359,7 +523,7 @@ Paper note on Pérez (2026), Zenodo. The Similarity-Weighted Utility model bring
 <p><a class="colada-more" href="./posts/2026-12-paper-similarity-weighted-utility/index.html">Read more →</a> <span class="colada-tags"><span class="colada-tag">Choice modeling</span><span class="colada-tag">Theory</span></span></p>
 </div>
 </article>
-<article class="colada-item theme-world" data-index="1" data-categories="RW5nbGlzaCUyQ1BhcGVyJTIwbm90ZXMlMkNQdWJsaWMlMjBwb2xpY3klMkNHYW1ibGluZw==" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797101362989" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="4" data-listing-word-count-sort="627">
+<article class="colada-item theme-world" data-index="1" data-categories="RW5nbGlzaCUyQ1BhcGVyJTIwbm90ZXMlMkNQdWJsaWMlMjBwb2xpY3klMkNHYW1ibGluZw==" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797119380345" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="4" data-listing-word-count-sort="627">
 <div class="colada-head">
 <a class="colada-num" href="./posts/2026-12-paper-self-exclusion-sponsors/index.html" aria-hidden="true" tabindex="-1">24</a>
 <div class="colada-headtext">
@@ -371,7 +535,7 @@ Posted on <span class="listing-date">December 11, 2026</span> by <span class="li
 </p>
 </div>
 </div>
-<a class="colada-figure" href="./posts/2026-12-paper-self-exclusion-sponsors/index.html" tabindex="-1"><img src="./posts/2026-12-paper-self-exclusion-sponsors/thumb.svg" alt="" loading="lazy"></a>
+<a class="colada-figure" href="./posts/2026-12-paper-self-exclusion-sponsors/index.html" tabindex="-1"><img class="img-light" src="./posts/2026-12-paper-self-exclusion-sponsors/thumb.svg" alt="" loading="lazy"><img class="img-dark" src="./posts/2026-12-paper-self-exclusion-sponsors/thumb-dark.svg" alt="" loading="lazy"></a>
 <p class="colada-excerpt listing-description">
 Paper note on Pérez, Arenas, Sanclemente &amp; Sharman (2026), working paper. In Chile, leaving self-exclusion requires a sponsor’s consent; having a close family member as sponsor is associated with much longer exclusions.
 </p>
@@ -379,7 +543,7 @@ Paper note on Pérez, Arenas, Sanclemente &amp; Sharman (2026), working paper. I
 <p><a class="colada-more" href="./posts/2026-12-paper-self-exclusion-sponsors/index.html">Read more →</a> <span class="colada-tags"><span class="colada-tag">Public policy</span><span class="colada-tag">Gambling</span></span></p>
 </div>
 </article>
-<article class="colada-item theme-world" data-index="2" data-categories="RW5nbGlzaCUyQ1BhcGVyJTIwbm90ZXMlMkNDaG9pY2UlMjBtb2RlbGluZyUyQ1JlaW5mb3JjZW1lbnQlMjBsZWFybmluZyUyQ1RyYW5zcG9ydA==" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797101363001" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="492">
+<article class="colada-item theme-world" data-index="2" data-categories="RW5nbGlzaCUyQ1BhcGVyJTIwbm90ZXMlMkNDaG9pY2UlMjBtb2RlbGluZyUyQ1JlaW5mb3JjZW1lbnQlMjBsZWFybmluZyUyQ1RyYW5zcG9ydA==" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797119380361" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="492">
 <div class="colada-head">
 <a class="colada-num" href="./posts/2026-12-paper-multiattribute-q-learning/index.html" aria-hidden="true" tabindex="-1">23</a>
 <div class="colada-headtext">
@@ -391,7 +555,7 @@ Posted on <span class="listing-date">December 11, 2026</span> by <span class="li
 </p>
 </div>
 </div>
-<a class="colada-figure" href="./posts/2026-12-paper-multiattribute-q-learning/index.html" tabindex="-1"><img src="./posts/2026-12-paper-multiattribute-q-learning/thumb.svg" alt="" loading="lazy"></a>
+<a class="colada-figure" href="./posts/2026-12-paper-multiattribute-q-learning/index.html" tabindex="-1"><img class="img-light" src="./posts/2026-12-paper-multiattribute-q-learning/thumb.svg" alt="" loading="lazy"><img class="img-dark" src="./posts/2026-12-paper-multiattribute-q-learning/thumb-dark.svg" alt="" loading="lazy"></a>
 <p class="colada-excerpt listing-description">
 Paper note on Henríquez-Jara, Balbontín &amp; Pérez (2026), SSRN. We extend Q-learning so that rewards have several attributes valued by subjective tastes, and test it in a route choice experiment.
 </p>
@@ -399,7 +563,7 @@ Paper note on Henríquez-Jara, Balbontín &amp; Pérez (2026), SSRN. We extend Q
 <p><a class="colada-more" href="./posts/2026-12-paper-multiattribute-q-learning/index.html">Read more →</a> <span class="colada-tags"><span class="colada-tag">Choice modeling</span><span class="colada-tag">Reinforcement learning</span><span class="colada-tag">Transport</span></span></p>
 </div>
 </article>
-<article class="colada-item theme-learn" data-index="3" data-categories="RW5nbGlzaCUyQ1BhcGVyJTIwbm90ZXMlMkNMZWFybmluZyUyMHRoZW9yeSUyQ01ldGhvZHM=" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797101362998" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="514">
+<article class="colada-item theme-learn" data-index="3" data-categories="RW5nbGlzaCUyQ1BhcGVyJTIwbm90ZXMlMkNMZWFybmluZyUyMHRoZW9yeSUyQ01ldGhvZHM=" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797119380355" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="514">
 <div class="colada-head">
 <a class="colada-num" href="./posts/2026-12-paper-habituation-heterogeneity/index.html" aria-hidden="true" tabindex="-1">22</a>
 <div class="colada-headtext">
@@ -411,7 +575,7 @@ Posted on <span class="listing-date">December 11, 2026</span> by <span class="li
 </p>
 </div>
 </div>
-<a class="colada-figure" href="./posts/2026-12-paper-habituation-heterogeneity/index.html" tabindex="-1"><img src="./posts/2026-12-paper-habituation-heterogeneity/thumb.svg" alt="" loading="lazy"></a>
+<a class="colada-figure" href="./posts/2026-12-paper-habituation-heterogeneity/index.html" tabindex="-1"><img class="img-light" src="./posts/2026-12-paper-habituation-heterogeneity/thumb.svg" alt="" loading="lazy"><img class="img-dark" src="./posts/2026-12-paper-habituation-heterogeneity/thumb-dark.svg" alt="" loading="lazy"></a>
 <p class="colada-excerpt listing-description">
 Paper note on Pérez, Cancino, Hermosilla, Soto &amp; Vogel (2026), bioRxiv. Fitting habituation curves person by person shows that the shape of the group average does not describe the typical individual.
 </p>
@@ -419,7 +583,7 @@ Paper note on Pérez, Cancino, Hermosilla, Soto &amp; Vogel (2026), bioRxiv. Fit
 <p><a class="colada-more" href="./posts/2026-12-paper-habituation-heterogeneity/index.html">Read more →</a> <span class="colada-tags"><span class="colada-tag">Learning theory</span><span class="colada-tag">Methods</span></span></p>
 </div>
 </article>
-<article class="colada-item theme-control" data-index="4" data-categories="RW5nbGlzaCUyQ1BhcGVyJTIwbm90ZXMlMkNBY3Rpb25zJTIwJTI2JTIwSGFiaXRz" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797101362998" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="597">
+<article class="colada-item theme-control" data-index="4" data-categories="RW5nbGlzaCUyQ1BhcGVyJTIwbm90ZXMlMkNBY3Rpb25zJTIwJTI2JTIwSGFiaXRz" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797119380356" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="597">
 <div class="colada-head">
 <a class="colada-num" href="./posts/2026-12-paper-contingency-interventions/index.html" aria-hidden="true" tabindex="-1">21</a>
 <div class="colada-headtext">
@@ -431,7 +595,7 @@ Posted on <span class="listing-date">December 11, 2026</span> by <span class="li
 </p>
 </div>
 </div>
-<a class="colada-figure" href="./posts/2026-12-paper-contingency-interventions/index.html" tabindex="-1"><img src="./posts/2026-12-paper-contingency-interventions/thumb.svg" alt="" loading="lazy"></a>
+<a class="colada-figure" href="./posts/2026-12-paper-contingency-interventions/index.html" tabindex="-1"><img class="img-light" src="./posts/2026-12-paper-contingency-interventions/thumb.svg" alt="" loading="lazy"><img class="img-dark" src="./posts/2026-12-paper-contingency-interventions/thumb-dark.svg" alt="" loading="lazy"></a>
 <p class="colada-excerpt listing-description">
 Paper note on Pérez, Oh, Dickinson, Arenas &amp; Merlo (2026), BMC Psychology. Extinction and non-contingent rewards reduced responding, but people kept acting with the goal in mind.
 </p>
@@ -439,7 +603,7 @@ Paper note on Pérez, Oh, Dickinson, Arenas &amp; Merlo (2026), BMC Psychology. 
 <p><a class="colada-more" href="./posts/2026-12-paper-contingency-interventions/index.html">Read more →</a> <span class="colada-tags"><span class="colada-tag">Actions &amp; Habits</span></span></p>
 </div>
 </article>
-<article class="colada-item theme-control" data-index="5" data-categories="RW5nbGlzaCUyQ1BhcGVyJTIwbm90ZXMlMkNBY3Rpb25zJTIwJTI2JTIwSGFiaXRzJTJDQXR0ZW50aW9uJTJDQ2hvaWNlJTIwbW9kZWxpbmc=" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797101362997" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="4" data-listing-word-count-sort="642">
+<article class="colada-item theme-control" data-index="5" data-categories="RW5nbGlzaCUyQ1BhcGVyJTIwbm90ZXMlMkNBY3Rpb25zJTIwJTI2JTIwSGFiaXRzJTJDQXR0ZW50aW9uJTJDQ2hvaWNlJTIwbW9kZWxpbmc=" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797119380353" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="4" data-listing-word-count-sort="642">
 <div class="colada-head">
 <a class="colada-num" href="./posts/2026-12-paper-attentional-habits-choice/index.html" aria-hidden="true" tabindex="-1">20</a>
 <div class="colada-headtext">
@@ -451,7 +615,7 @@ Posted on <span class="listing-date">December 11, 2026</span> by <span class="li
 </p>
 </div>
 </div>
-<a class="colada-figure" href="./posts/2026-12-paper-attentional-habits-choice/index.html" tabindex="-1"><img src="./posts/2026-12-paper-attentional-habits-choice/thumb.svg" alt="" loading="lazy"></a>
+<a class="colada-figure" href="./posts/2026-12-paper-attentional-habits-choice/index.html" tabindex="-1"><img class="img-light" src="./posts/2026-12-paper-attentional-habits-choice/thumb.svg" alt="" loading="lazy"><img class="img-dark" src="./posts/2026-12-paper-attentional-habits-choice/thumb-dark.svg" alt="" loading="lazy"></a>
 <p class="colada-excerpt listing-description">
 Paper note on Pérez, Henríquez-Jara &amp; Muñoz (2026), SSRN. In a choice experiment with no feedback at all, repeated decisions in a stable display produced habitual choice and narrower visual attention.
 </p>
@@ -459,7 +623,7 @@ Paper note on Pérez, Henríquez-Jara &amp; Muñoz (2026), SSRN. In a choice exp
 <p><a class="colada-more" href="./posts/2026-12-paper-attentional-habits-choice/index.html">Read more →</a> <span class="colada-tags"><span class="colada-tag">Actions &amp; Habits</span><span class="colada-tag">Attention</span><span class="colada-tag">Choice modeling</span></span></p>
 </div>
 </article>
-<article class="colada-item theme-control" data-index="6" data-categories="RW5nbGlzaCUyQ1BhcGVyJTIwbm90ZXMlMkNNZXRob2RzJTJDQXR0ZW50aW9uJTJDQ2hvaWNlJTIwbW9kZWxpbmc=" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797101362996" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="4" data-listing-word-count-sort="655">
+<article class="colada-item theme-control" data-index="6" data-categories="RW5nbGlzaCUyQ1BhcGVyJTIwbm90ZXMlMkNNZXRob2RzJTJDQXR0ZW50aW9uJTJDQ2hvaWNlJTIwbW9kZWxpbmc=" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797119380353" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="4" data-listing-word-count-sort="655">
 <div class="colada-head">
 <a class="colada-num" href="./posts/2026-12-paper-web-eye-tracking/index.html" aria-hidden="true" tabindex="-1">19</a>
 <div class="colada-headtext">
@@ -471,7 +635,7 @@ Posted on <span class="listing-date">December 11, 2026</span> by <span class="li
 </p>
 </div>
 </div>
-<a class="colada-figure" href="./posts/2026-12-paper-web-eye-tracking/index.html" tabindex="-1"><img src="./posts/2026-12-paper-web-eye-tracking/thumb.svg" alt="" loading="lazy"></a>
+<a class="colada-figure" href="./posts/2026-12-paper-web-eye-tracking/index.html" tabindex="-1"><img class="img-light" src="./posts/2026-12-paper-web-eye-tracking/thumb.svg" alt="" loading="lazy"><img class="img-dark" src="./posts/2026-12-paper-web-eye-tracking/thumb-dark.svg" alt="" loading="lazy"></a>
 <p class="colada-excerpt listing-description">
 Paper note on Muñoz, Maksimenko, Henríquez-Jara, Bansal &amp; Pérez (2025), Behavior Research Methods. We compared a research-grade eye-tracker with webcam-based tracking across screen sizes that mimic common devices.
 </p>
@@ -479,7 +643,7 @@ Paper note on Muñoz, Maksimenko, Henríquez-Jara, Bansal &amp; Pérez (2025), B
 <p><a class="colada-more" href="./posts/2026-12-paper-web-eye-tracking/index.html">Read more →</a> <span class="colada-tags"><span class="colada-tag">Methods</span><span class="colada-tag">Attention</span><span class="colada-tag">Choice modeling</span></span></p>
 </div>
 </article>
-<article class="colada-item theme-learn" data-index="7" data-categories="RW5nbGlzaCUyQ1BhcGVyJTIwbm90ZXMlMkNQYXZsb3ZpYW4lMjBsZWFybmluZw==" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797101363003" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="496">
+<article class="colada-item theme-learn" data-index="7" data-categories="RW5nbGlzaCUyQ1BhcGVyJTIwbm90ZXMlMkNQYXZsb3ZpYW4lMjBsZWFybmluZw==" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797119380363" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="496">
 <div class="colada-head">
 <a class="colada-num" href="./posts/2026-12-paper-occasion-setter-salience/index.html" aria-hidden="true" tabindex="-1">18</a>
 <div class="colada-headtext">
@@ -491,7 +655,7 @@ Posted on <span class="listing-date">December 11, 2026</span> by <span class="li
 </p>
 </div>
 </div>
-<a class="colada-figure" href="./posts/2026-12-paper-occasion-setter-salience/index.html" tabindex="-1"><img src="./posts/2026-12-paper-occasion-setter-salience/thumb.svg" alt="" loading="lazy"></a>
+<a class="colada-figure" href="./posts/2026-12-paper-occasion-setter-salience/index.html" tabindex="-1"><img class="img-light" src="./posts/2026-12-paper-occasion-setter-salience/thumb.svg" alt="" loading="lazy"><img class="img-dark" src="./posts/2026-12-paper-occasion-setter-salience/thumb-dark.svg" alt="" loading="lazy"></a>
 <p class="colada-excerpt listing-description">
 Paper note on Barnes-Horowitz, Pérez, Chalkia, Craske, Bois &amp; Zbozinek (2025), JEAB. A salient occasion setter is learned as such; a faint one is not, and the cue is learned as partially reinforced instead.
 </p>
@@ -499,7 +663,7 @@ Paper note on Barnes-Horowitz, Pérez, Chalkia, Craske, Bois &amp; Zbozinek (202
 <p><a class="colada-more" href="./posts/2026-12-paper-occasion-setter-salience/index.html">Read more →</a> <span class="colada-tags"><span class="colada-tag">Pavlovian learning</span></span></p>
 </div>
 </article>
-<article class="colada-item theme-control" data-index="8" data-categories="RW5nbGlzaCUyQ1BhcGVyJTIwbm90ZXMlMkNBY3Rpb25zJTIwJTI2JTIwSGFiaXRzJTJDVHJhbnNwb3J0JTJDQ2hvaWNlJTIwbW9kZWxpbmc=" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797101362997" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="522">
+<article class="colada-item theme-control" data-index="8" data-categories="RW5nbGlzaCUyQ1BhcGVyJTIwbm90ZXMlMkNBY3Rpb25zJTIwJTI2JTIwSGFiaXRzJTJDVHJhbnNwb3J0JTJDQ2hvaWNlJTIwbW9kZWxpbmc=" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797119380354" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="522">
 <div class="colada-head">
 <a class="colada-num" href="./posts/2026-12-paper-habits-transport/index.html" aria-hidden="true" tabindex="-1">17</a>
 <div class="colada-headtext">
@@ -511,7 +675,7 @@ Posted on <span class="listing-date">December 11, 2026</span> by <span class="li
 </p>
 </div>
 </div>
-<a class="colada-figure" href="./posts/2026-12-paper-habits-transport/index.html" tabindex="-1"><img src="./posts/2026-12-paper-habits-transport/thumb.svg" alt="" loading="lazy"></a>
+<a class="colada-figure" href="./posts/2026-12-paper-habits-transport/index.html" tabindex="-1"><img class="img-light" src="./posts/2026-12-paper-habits-transport/thumb.svg" alt="" loading="lazy"><img class="img-dark" src="./posts/2026-12-paper-habits-transport/thumb-dark.svg" alt="" loading="lazy"></a>
 <p class="colada-excerpt listing-description">
 Paper note on Henríquez-Jara, Munizaga, Guevara &amp; Pérez (2025), Travel Behaviour and Society. Bringing dual-system theory from psychology into travel behavior, we show that more habitual people are less likely to try a new, better option.
 </p>
@@ -519,7 +683,7 @@ Paper note on Henríquez-Jara, Munizaga, Guevara &amp; Pérez (2025), Travel Beh
 <p><a class="colada-more" href="./posts/2026-12-paper-habits-transport/index.html">Read more →</a> <span class="colada-tags"><span class="colada-tag">Actions &amp; Habits</span><span class="colada-tag">Transport</span><span class="colada-tag">Choice modeling</span></span></p>
 </div>
 </article>
-<article class="colada-item theme-control" data-index="9" data-categories="RW5nbGlzaCUyQ1BhcGVyJTIwbm90ZXMlMkNBY3Rpb25zJTIwJTI2JTIwSGFiaXRz" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797101363002" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="499">
+<article class="colada-item theme-control" data-index="9" data-categories="RW5nbGlzaCUyQ1BhcGVyJTIwbm90ZXMlMkNBY3Rpb25zJTIwJTI2JTIwSGFiaXRz" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797119380362" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="499">
 <div class="colada-head">
 <a class="colada-num" href="./posts/2026-12-paper-delayed-rewards/index.html" aria-hidden="true" tabindex="-1">16</a>
 <div class="colada-headtext">
@@ -531,7 +695,7 @@ Posted on <span class="listing-date">December 11, 2026</span> by <span class="li
 </p>
 </div>
 </div>
-<a class="colada-figure" href="./posts/2026-12-paper-delayed-rewards/index.html" tabindex="-1"><img src="./posts/2026-12-paper-delayed-rewards/thumb.svg" alt="" loading="lazy"></a>
+<a class="colada-figure" href="./posts/2026-12-paper-delayed-rewards/index.html" tabindex="-1"><img class="img-light" src="./posts/2026-12-paper-delayed-rewards/thumb.svg" alt="" loading="lazy"><img class="img-dark" src="./posts/2026-12-paper-delayed-rewards/thumb-dark.svg" alt="" loading="lazy"></a>
 <p class="colada-excerpt listing-description">
 Paper note on Pérez &amp; Urcelay (2025), npj Science of Learning. Delaying the outcome of an action makes people act less and makes their actions less sensitive to what the outcome is worth.
 </p>
@@ -539,7 +703,7 @@ Paper note on Pérez &amp; Urcelay (2025), npj Science of Learning. Delaying the
 <p><a class="colada-more" href="./posts/2026-12-paper-delayed-rewards/index.html">Read more →</a> <span class="colada-tags"><span class="colada-tag">Actions &amp; Habits</span></span></p>
 </div>
 </article>
-<article class="colada-item theme-world" data-index="10" data-categories="RW5nbGlzaCUyQ1BhcGVyJTIwbm90ZXMlMkNHYW1ibGluZyUyQ1B1YmxpYyUyMHBvbGljeQ==" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797101362990" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="444">
+<article class="colada-item theme-world" data-index="10" data-categories="RW5nbGlzaCUyQ1BhcGVyJTIwbm90ZXMlMkNHYW1ibGluZyUyQ1B1YmxpYyUyMHBvbGljeQ==" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797119380346" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="444">
 <div class="colada-head">
 <a class="colada-num" href="./posts/2026-12-paper-chile-offside/index.html" aria-hidden="true" tabindex="-1">15</a>
 <div class="colada-headtext">
@@ -551,7 +715,7 @@ Posted on <span class="listing-date">December 11, 2026</span> by <span class="li
 </p>
 </div>
 </div>
-<a class="colada-figure" href="./posts/2026-12-paper-chile-offside/index.html" tabindex="-1"><img src="./posts/2026-12-paper-chile-offside/thumb.svg" alt="" loading="lazy"></a>
+<a class="colada-figure" href="./posts/2026-12-paper-chile-offside/index.html" tabindex="-1"><img class="img-light" src="./posts/2026-12-paper-chile-offside/thumb.svg" alt="" loading="lazy"><img class="img-dark" src="./posts/2026-12-paper-chile-offside/thumb-dark.svg" alt="" loading="lazy"></a>
 <p class="colada-excerpt listing-description">
 Paper note on Muñoz, Sanclemente, Arenas &amp; Pérez (2025), SSRN. A comparison of responsible gambling regulation in leading jurisdictions, a description of Chile’s self-exclusion system, and what the online betting bill needs.
 </p>
@@ -559,7 +723,7 @@ Paper note on Muñoz, Sanclemente, Arenas &amp; Pérez (2025), SSRN. A compariso
 <p><a class="colada-more" href="./posts/2026-12-paper-chile-offside/index.html">Read more →</a> <span class="colada-tags"><span class="colada-tag">Gambling</span><span class="colada-tag">Public policy</span></span></p>
 </div>
 </article>
-<article class="colada-item theme-control" data-index="11" data-categories="RW5nbGlzaCUyQ1BhcGVyJTIwbm90ZXMlMkNBY3Rpb25zJTIwJTI2JTIwSGFiaXRzJTJDVGhlb3J5" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797101362992" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="513">
+<article class="colada-item theme-control" data-index="11" data-categories="RW5nbGlzaCUyQ1BhcGVyJTIwbm90ZXMlMkNBY3Rpb25zJTIwJTI2JTIwSGFiaXRzJTJDVGhlb3J5" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797119380347" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="513">
 <div class="colada-head">
 <a class="colada-num" href="./posts/2026-12-paper-rate-correlation-update/index.html" aria-hidden="true" tabindex="-1">14</a>
 <div class="colada-headtext">
@@ -571,7 +735,7 @@ Posted on <span class="listing-date">December 11, 2026</span> by <span class="li
 </p>
 </div>
 </div>
-<a class="colada-figure" href="./posts/2026-12-paper-rate-correlation-update/index.html" tabindex="-1"><img src="./posts/2026-12-paper-rate-correlation-update/thumb.svg" alt="" loading="lazy"></a>
+<a class="colada-figure" href="./posts/2026-12-paper-rate-correlation-update/index.html" tabindex="-1"><img class="img-light" src="./posts/2026-12-paper-rate-correlation-update/thumb.svg" alt="" loading="lazy"><img class="img-dark" src="./posts/2026-12-paper-rate-correlation-update/thumb-dark.svg" alt="" loading="lazy"></a>
 <p class="colada-excerpt listing-description">
 Paper note on Pérez (2024), book chapter. An update of the rate-correlation theory, which explains goal-directed behavior by the correlation between how often we act and how often we are rewarded.
 </p>
@@ -579,7 +743,7 @@ Paper note on Pérez (2024), book chapter. An update of the rate-correlation the
 <p><a class="colada-more" href="./posts/2026-12-paper-rate-correlation-update/index.html">Read more →</a> <span class="colada-tags"><span class="colada-tag">Actions &amp; Habits</span><span class="colada-tag">Theory</span></span></p>
 </div>
 </article>
-<article class="colada-item theme-control" data-index="12" data-categories="RW5nbGlzaCUyQ1BhcGVyJTIwbm90ZXMlMkNBY3Rpb25zJTIwJTI2JTIwSGFiaXRzJTJDVGhlb3J5" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797101362995" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="480">
+<article class="colada-item theme-control" data-index="12" data-categories="RW5nbGlzaCUyQ1BhcGVyJTIwbm90ZXMlMkNBY3Rpb25zJTIwJTI2JTIwSGFiaXRzJTJDVGhlb3J5" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797119380352" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="480">
 <div class="colada-head">
 <a class="colada-num" href="./posts/2026-12-paper-dual-system-avoidance/index.html" aria-hidden="true" tabindex="-1">13</a>
 <div class="colada-headtext">
@@ -591,7 +755,7 @@ Posted on <span class="listing-date">December 11, 2026</span> by <span class="li
 </p>
 </div>
 </div>
-<a class="colada-figure" href="./posts/2026-12-paper-dual-system-avoidance/index.html" tabindex="-1"><img src="./posts/2026-12-paper-dual-system-avoidance/thumb.svg" alt="" loading="lazy"></a>
+<a class="colada-figure" href="./posts/2026-12-paper-dual-system-avoidance/index.html" tabindex="-1"><img class="img-light" src="./posts/2026-12-paper-dual-system-avoidance/thumb.svg" alt="" loading="lazy"><img class="img-dark" src="./posts/2026-12-paper-dual-system-avoidance/thumb-dark.svg" alt="" loading="lazy"></a>
 <p class="colada-excerpt listing-description">
 Paper note on Pérez &amp; Dickinson (2024), JEP: Animal Learning and Cognition. We extend our dual-system theory of rewarded behavior to avoidance, where actions prevent something bad.
 </p>
@@ -599,7 +763,7 @@ Paper note on Pérez &amp; Dickinson (2024), JEP: Animal Learning and Cognition.
 <p><a class="colada-more" href="./posts/2026-12-paper-dual-system-avoidance/index.html">Read more →</a> <span class="colada-tags"><span class="colada-tag">Actions &amp; Habits</span><span class="colada-tag">Theory</span></span></p>
 </div>
 </article>
-<article class="colada-item theme-learn" data-index="13" data-categories="RW5nbGlzaCUyQ1BhcGVyJTIwbm90ZXMlMkNMZWFybmluZyUyMHRoZW9yeSUyQ1Jldmlldw==" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797101363003" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="555">
+<article class="colada-item theme-learn" data-index="13" data-categories="RW5nbGlzaCUyQ1BhcGVyJTIwbm90ZXMlMkNMZWFybmluZyUyMHRoZW9yeSUyQ1Jldmlldw==" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797119380362" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="555">
 <div class="colada-head">
 <a class="colada-num" href="./posts/2026-12-paper-rescorla-wagner/index.html" aria-hidden="true" tabindex="-1">12</a>
 <div class="colada-headtext">
@@ -611,7 +775,7 @@ Posted on <span class="listing-date">December 11, 2026</span> by <span class="li
 </p>
 </div>
 </div>
-<a class="colada-figure" href="./posts/2026-12-paper-rescorla-wagner/index.html" tabindex="-1"><img src="./posts/2026-12-paper-rescorla-wagner/thumb.svg" alt="" loading="lazy"></a>
+<a class="colada-figure" href="./posts/2026-12-paper-rescorla-wagner/index.html" tabindex="-1"><img class="img-light" src="./posts/2026-12-paper-rescorla-wagner/thumb.svg" alt="" loading="lazy"><img class="img-dark" src="./posts/2026-12-paper-rescorla-wagner/thumb-dark.svg" alt="" loading="lazy"></a>
 <p class="colada-excerpt listing-description">
 Paper note on Soto, Vogel, Uribe-Bahamonde &amp; Pérez (2023), Neurobiology of Learning and Memory. A review of why the Rescorla-Wagner model became so influential despite its known limitations.
 </p>
@@ -619,7 +783,7 @@ Paper note on Soto, Vogel, Uribe-Bahamonde &amp; Pérez (2023), Neurobiology of 
 <p><a class="colada-more" href="./posts/2026-12-paper-rescorla-wagner/index.html">Read more →</a> <span class="colada-tags"><span class="colada-tag">Learning theory</span><span class="colada-tag">Review</span></span></p>
 </div>
 </article>
-<article class="colada-item theme-learn" data-index="14" data-categories="RW5nbGlzaCUyQ1BhcGVyJTIwbm90ZXMlMkNMZWFybmluZyUyMHRoZW9yeSUyQ0F0dGVudGlvbg==" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797101363004" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="485">
+<article class="colada-item theme-learn" data-index="14" data-categories="RW5nbGlzaCUyQ1BhcGVyJTIwbm90ZXMlMkNMZWFybmluZyUyMHRoZW9yeSUyQ0F0dGVudGlvbg==" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797119380365" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="485">
 <div class="colada-head">
 <a class="colada-num" href="./posts/2026-12-paper-sub-sampling-cues/index.html" aria-hidden="true" tabindex="-1">11</a>
 <div class="colada-headtext">
@@ -631,7 +795,7 @@ Posted on <span class="listing-date">December 11, 2026</span> by <span class="li
 </p>
 </div>
 </div>
-<a class="colada-figure" href="./posts/2026-12-paper-sub-sampling-cues/index.html" tabindex="-1"><img src="./posts/2026-12-paper-sub-sampling-cues/thumb.svg" alt="" loading="lazy"></a>
+<a class="colada-figure" href="./posts/2026-12-paper-sub-sampling-cues/index.html" tabindex="-1"><img class="img-light" src="./posts/2026-12-paper-sub-sampling-cues/thumb.svg" alt="" loading="lazy"><img class="img-dark" src="./posts/2026-12-paper-sub-sampling-cues/thumb-dark.svg" alt="" loading="lazy"></a>
 <p class="colada-excerpt listing-description">
 Paper note on Pérez, Vogel, Narasiwodeyar &amp; Soto (2022), Learning &amp; Memory. Summation disappears when people sample only the most salient cue, and a formal sub-sampling rule explains it.
 </p>
@@ -639,7 +803,7 @@ Paper note on Pérez, Vogel, Narasiwodeyar &amp; Soto (2022), Learning &amp; Mem
 <p><a class="colada-more" href="./posts/2026-12-paper-sub-sampling-cues/index.html">Read more →</a> <span class="colada-tags"><span class="colada-tag">Learning theory</span><span class="colada-tag">Attention</span></span></p>
 </div>
 </article>
-<article class="colada-item theme-control" data-index="15" data-categories="RW5nbGlzaCUyQ1BhcGVyJTIwbm90ZXMlMkNBY3Rpb25zJTIwJTI2JTIwSGFiaXRz" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797101362999" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="491">
+<article class="colada-item theme-control" data-index="15" data-categories="RW5nbGlzaCUyQ1BhcGVyJTIwbm90ZXMlMkNBY3Rpb25zJTIwJTI2JTIwSGFiaXRz" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797119380357" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="491">
 <div class="colada-head">
 <a class="colada-num" href="./posts/2026-12-paper-multilab-training-duration/index.html" aria-hidden="true" tabindex="-1">10</a>
 <div class="colada-headtext">
@@ -651,7 +815,7 @@ Posted on <span class="listing-date">December 11, 2026</span> by <span class="li
 </p>
 </div>
 </div>
-<a class="colada-figure" href="./posts/2026-12-paper-multilab-training-duration/index.html" tabindex="-1"><img src="./posts/2026-12-paper-multilab-training-duration/thumb.svg" alt="" loading="lazy"></a>
+<a class="colada-figure" href="./posts/2026-12-paper-multilab-training-duration/index.html" tabindex="-1"><img class="img-light" src="./posts/2026-12-paper-multilab-training-duration/thumb.svg" alt="" loading="lazy"><img class="img-dark" src="./posts/2026-12-paper-multilab-training-duration/thumb-dark.svg" alt="" loading="lazy"></a>
 <p class="colada-excerpt listing-description">
 Paper note on Pool, Gera, Fransen, Pérez et al.&nbsp;(2022), Learning &amp; Memory. A preregistered consortium study found no overall effect of training length on habits, but stress appeared to moderate it.
 </p>
@@ -659,7 +823,7 @@ Paper note on Pool, Gera, Fransen, Pérez et al.&nbsp;(2022), Learning &amp; Mem
 <p><a class="colada-more" href="./posts/2026-12-paper-multilab-training-duration/index.html">Read more →</a> <span class="colada-tags"><span class="colada-tag">Actions &amp; Habits</span></span></p>
 </div>
 </article>
-<article class="colada-item theme-learn" data-index="16" data-categories="RW5nbGlzaCUyQ1BhcGVyJTIwbm90ZXMlMkNQYXZsb3ZpYW4lMjBsZWFybmluZyUyQ0NvbXB1dGF0aW9uYWwlMjBtb2RlbGluZw==" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797101363000" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="457">
+<article class="colada-item theme-learn" data-index="16" data-categories="RW5nbGlzaCUyQ1BhcGVyJTIwbm90ZXMlMkNQYXZsb3ZpYW4lMjBsZWFybmluZyUyQ0NvbXB1dGF0aW9uYWwlMjBtb2RlbGluZw==" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797119380359" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="457">
 <div class="colada-head">
 <a class="colada-num" href="./posts/2026-12-paper-higher-order-occasion-setting/index.html" aria-hidden="true" tabindex="-1">9</a>
 <div class="colada-headtext">
@@ -671,7 +835,7 @@ Posted on <span class="listing-date">December 11, 2026</span> by <span class="li
 </p>
 </div>
 </div>
-<a class="colada-figure" href="./posts/2026-12-paper-higher-order-occasion-setting/index.html" tabindex="-1"><img src="./posts/2026-12-paper-higher-order-occasion-setting/thumb.svg" alt="" loading="lazy"></a>
+<a class="colada-figure" href="./posts/2026-12-paper-higher-order-occasion-setting/index.html" tabindex="-1"><img class="img-light" src="./posts/2026-12-paper-higher-order-occasion-setting/thumb.svg" alt="" loading="lazy"><img class="img-dark" src="./posts/2026-12-paper-higher-order-occasion-setting/thumb-dark.svg" alt="" loading="lazy"></a>
 <p class="colada-excerpt listing-description">
 Paper note on Zbozinek, Pérez, Wise, Fanselow &amp; Mobbs (2022), PLOS Computational Biology. People can learn second-order occasion setting, and a new computational model treats ambiguity as the trigger for this higher-order learning.
 </p>
@@ -679,7 +843,7 @@ Paper note on Zbozinek, Pérez, Wise, Fanselow &amp; Mobbs (2022), PLOS Computat
 <p><a class="colada-more" href="./posts/2026-12-paper-higher-order-occasion-setting/index.html">Read more →</a> <span class="colada-tags"><span class="colada-tag">Pavlovian learning</span><span class="colada-tag">Computational modeling</span></span></p>
 </div>
 </article>
-<article class="colada-item theme-control" data-index="17" data-categories="RW5nbGlzaCUyQ1BhcGVyJTIwbm90ZXMlMkNBY3Rpb25zJTIwJTI2JTIwSGFiaXRzJTJDQ29tbWVudGFyeQ==" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797101362994" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="425">
+<article class="colada-item theme-control" data-index="17" data-categories="RW5nbGlzaCUyQ1BhcGVyJTIwbm90ZXMlMkNBY3Rpb25zJTIwJTI2JTIwSGFiaXRzJTJDQ29tbWVudGFyeQ==" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797119380351" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="425">
 <div class="colada-head">
 <a class="colada-num" href="./posts/2026-12-paper-copying-strategies/index.html" aria-hidden="true" tabindex="-1">8</a>
 <div class="colada-headtext">
@@ -691,7 +855,7 @@ Posted on <span class="listing-date">December 11, 2026</span> by <span class="li
 </p>
 </div>
 </div>
-<a class="colada-figure" href="./posts/2026-12-paper-copying-strategies/index.html" tabindex="-1"><img src="./posts/2026-12-paper-copying-strategies/thumb.svg" alt="" loading="lazy"></a>
+<a class="colada-figure" href="./posts/2026-12-paper-copying-strategies/index.html" tabindex="-1"><img class="img-light" src="./posts/2026-12-paper-copying-strategies/thumb.svg" alt="" loading="lazy"><img class="img-dark" src="./posts/2026-12-paper-copying-strategies/thumb-dark.svg" alt="" loading="lazy"></a>
 <p class="colada-excerpt listing-description">
 Paper note on Pérez (2022), Behavioral and Brain Sciences. A commentary linking the bifocal stance theory of cultural learning to dual-system theories of goal-directed and habitual behavior.
 </p>
@@ -699,7 +863,7 @@ Paper note on Pérez (2022), Behavioral and Brain Sciences. A commentary linking
 <p><a class="colada-more" href="./posts/2026-12-paper-copying-strategies/index.html">Read more →</a> <span class="colada-tags"><span class="colada-tag">Actions &amp; Habits</span><span class="colada-tag">Commentary</span></span></p>
 </div>
 </article>
-<article class="colada-item theme-control" data-index="18" data-categories="RW5nbGlzaCUyQ1BhcGVyJTIwbm90ZXMlMkNBY3Rpb25zJTIwJTI2JTIwSGFiaXRz" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797101362993" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="487">
+<article class="colada-item theme-control" data-index="18" data-categories="RW5nbGlzaCUyQ1BhcGVyJTIwbm90ZXMlMkNBY3Rpb25zJTIwJTI2JTIwSGFiaXRz" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797119380348" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="487">
 <div class="colada-head">
 <a class="colada-num" href="./posts/2026-12-paper-rate-correlation-humans/index.html" aria-hidden="true" tabindex="-1">7</a>
 <div class="colada-headtext">
@@ -711,7 +875,7 @@ Posted on <span class="listing-date">December 11, 2026</span> by <span class="li
 </p>
 </div>
 </div>
-<a class="colada-figure" href="./posts/2026-12-paper-rate-correlation-humans/index.html" tabindex="-1"><img src="./posts/2026-12-paper-rate-correlation-humans/thumb.svg" alt="" loading="lazy"></a>
+<a class="colada-figure" href="./posts/2026-12-paper-rate-correlation-humans/index.html" tabindex="-1"><img class="img-light" src="./posts/2026-12-paper-rate-correlation-humans/thumb.svg" alt="" loading="lazy"><img class="img-dark" src="./posts/2026-12-paper-rate-correlation-humans/thumb-dark.svg" alt="" loading="lazy"></a>
 <p class="colada-excerpt listing-description">
 Paper note on Pérez (2021), Psychonomic Bulletin &amp; Review. Even with reward probabilities and reward rates matched, people responded more when their response rate and reward rate were correlated.
 </p>
@@ -719,7 +883,7 @@ Paper note on Pérez (2021), Psychonomic Bulletin &amp; Review. Even with reward
 <p><a class="colada-more" href="./posts/2026-12-paper-rate-correlation-humans/index.html">Read more →</a> <span class="colada-tags"><span class="colada-tag">Actions &amp; Habits</span></span></p>
 </div>
 </article>
-<article class="colada-item theme-learn" data-index="19" data-categories="RW5nbGlzaCUyQ1BhcGVyJTIwbm90ZXMlMkNQYXZsb3ZpYW4lMjBsZWFybmluZyUyQ01lbnRhbCUyMGhlYWx0aA==" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797101362999" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="485">
+<article class="colada-item theme-learn" data-index="19" data-categories="RW5nbGlzaCUyQ1BhcGVyJTIwbm90ZXMlMkNQYXZsb3ZpYW4lMjBsZWFybmluZyUyQ01lbnRhbCUyMGhlYWx0aA==" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797119380358" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="485">
 <div class="colada-head">
 <a class="colada-num" href="./posts/2026-12-paper-occasion-setting-anxiety/index.html" aria-hidden="true" tabindex="-1">6</a>
 <div class="colada-headtext">
@@ -731,7 +895,7 @@ Posted on <span class="listing-date">December 11, 2026</span> by <span class="li
 </p>
 </div>
 </div>
-<a class="colada-figure" href="./posts/2026-12-paper-occasion-setting-anxiety/index.html" tabindex="-1"><img src="./posts/2026-12-paper-occasion-setting-anxiety/thumb.svg" alt="" loading="lazy"></a>
+<a class="colada-figure" href="./posts/2026-12-paper-occasion-setting-anxiety/index.html" tabindex="-1"><img class="img-light" src="./posts/2026-12-paper-occasion-setting-anxiety/thumb.svg" alt="" loading="lazy"><img class="img-dark" src="./posts/2026-12-paper-occasion-setting-anxiety/thumb-dark.svg" alt="" loading="lazy"></a>
 <p class="colada-excerpt listing-description">
 Paper note on Zbozinek, Wise, Pérez, Qi, Fanselow &amp; Mobbs (2021), Behaviour Research and Therapy. People learn occasion setting for both shocks and money, and trait anxiety and depression shape what they expect.
 </p>
@@ -739,7 +903,7 @@ Paper note on Zbozinek, Wise, Pérez, Qi, Fanselow &amp; Mobbs (2021), Behaviour
 <p><a class="colada-more" href="./posts/2026-12-paper-occasion-setting-anxiety/index.html">Read more →</a> <span class="colada-tags"><span class="colada-tag">Pavlovian learning</span><span class="colada-tag">Mental health</span></span></p>
 </div>
 </article>
-<article class="colada-item theme-control" data-index="20" data-categories="RW5nbGlzaCUyQ1BhcGVyJTIwbm90ZXMlMkNBY3Rpb25zJTIwJTI2JTIwSGFiaXRzJTJDQ2F1c2FsJTIwbGVhcm5pbmc=" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797101362993" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="453">
+<article class="colada-item theme-control" data-index="20" data-categories="RW5nbGlzaCUyQ1BhcGVyJTIwbm90ZXMlMkNBY3Rpb25zJTIwJTI2JTIwSGFiaXRzJTJDQ2F1c2FsJTIwbGVhcm5pbmc=" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797119380349" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="453">
 <div class="colada-head">
 <a class="colada-num" href="./posts/2026-12-paper-causal-beliefs-actions/index.html" aria-hidden="true" tabindex="-1">5</a>
 <div class="colada-headtext">
@@ -751,7 +915,7 @@ Posted on <span class="listing-date">December 11, 2026</span> by <span class="li
 </p>
 </div>
 </div>
-<a class="colada-figure" href="./posts/2026-12-paper-causal-beliefs-actions/index.html" tabindex="-1"><img src="./posts/2026-12-paper-causal-beliefs-actions/thumb.svg" alt="" loading="lazy"></a>
+<a class="colada-figure" href="./posts/2026-12-paper-causal-beliefs-actions/index.html" tabindex="-1"><img class="img-light" src="./posts/2026-12-paper-causal-beliefs-actions/thumb.svg" alt="" loading="lazy"><img class="img-dark" src="./posts/2026-12-paper-causal-beliefs-actions/thumb-dark.svg" alt="" loading="lazy"></a>
 <p class="colada-excerpt listing-description">
 Paper note on Pérez &amp; Soto (2020), Quarterly Journal of Experimental Psychology. People responded more on ratio than interval schedules, yet judged both as equally effective.
 </p>
@@ -771,7 +935,7 @@ Posted on <span class="listing-date">December 10, 2026</span> by <span class="li
 </p>
 </div>
 </div>
-<a class="colada-figure" href="./posts/2026-12-paper-value-control-of-punishment/index.html" tabindex="-1"><img src="./posts/2026-12-paper-value-control-of-punishment/thumb.svg" alt="" loading="lazy"></a>
+<a class="colada-figure" href="./posts/2026-12-paper-value-control-of-punishment/index.html" tabindex="-1"><img class="img-light" src="./posts/2026-12-paper-value-control-of-punishment/thumb.svg" alt="" loading="lazy"><img class="img-dark" src="./posts/2026-12-paper-value-control-of-punishment/thumb-dark.svg" alt="" loading="lazy"></a>
 <p class="colada-excerpt listing-description">
 Paper note on Varas, Dickinson &amp; Pérez (2026), Psychonomic Bulletin &amp; Review. Punished behavior turns out to depend on how bad the punisher is right now, just like goal-directed reward seeking.
 </p>
@@ -791,7 +955,7 @@ Posted on <span class="listing-date">December 10, 2026</span> by <span class="li
 </p>
 </div>
 </div>
-<a class="colada-figure" href="./posts/2026-12-paper-putamen-habits/index.html" tabindex="-1"><img src="./posts/2026-12-paper-putamen-habits/thumb.svg" alt="" loading="lazy"></a>
+<a class="colada-figure" href="./posts/2026-12-paper-putamen-habits/index.html" tabindex="-1"><img class="img-light" src="./posts/2026-12-paper-putamen-habits/thumb.svg" alt="" loading="lazy"><img class="img-dark" src="./posts/2026-12-paper-putamen-habits/thumb-dark.svg" alt="" loading="lazy"></a>
 <p class="colada-excerpt listing-description">
 Paper note on Johri et al.&nbsp;(2026), Current Biology. In a task that used tokens instead of food, some people became habitual and others stayed goal-directed after the same training. Activity in the left posterior putamen during learning predicts which is which.
 </p>
@@ -811,7 +975,7 @@ Posted on <span class="listing-date">December 10, 2026</span> by <span class="li
 </p>
 </div>
 </div>
-<a class="colada-figure" href="./posts/2026-12-paper-theory-actions-habits/index.html" tabindex="-1"><img src="./posts/2026-12-paper-theory-actions-habits/thumb.svg" alt="" loading="lazy"></a>
+<a class="colada-figure" href="./posts/2026-12-paper-theory-actions-habits/index.html" tabindex="-1"><img class="img-light" src="./posts/2026-12-paper-theory-actions-habits/thumb.svg" alt="" loading="lazy"><img class="img-dark" src="./posts/2026-12-paper-theory-actions-habits/thumb-dark.svg" alt="" loading="lazy"></a>
 <p class="colada-excerpt listing-description">
 Paper note on Pérez &amp; Dickinson (2020), Psychological Review. Two learning systems, one asking whether acting more brings more reward and one simply strengthening rewarded responses, work together to produce behavior.
 </p>
@@ -831,7 +995,7 @@ Posted on <span class="listing-date">December 8, 2026</span> by <span class="lis
 </p>
 </div>
 </div>
-<a class="colada-figure" href="./posts/2026-12-when-ai-agents-learn-to-escape/index.html" tabindex="-1"><img src="./posts/2026-12-when-ai-agents-learn-to-escape/thumb.svg" alt="" loading="lazy"></a>
+<a class="colada-figure" href="./posts/2026-12-when-ai-agents-learn-to-escape/index.html" tabindex="-1"><img class="img-light" src="./posts/2026-12-when-ai-agents-learn-to-escape/thumb.svg" alt="" loading="lazy"><img class="img-dark" src="./posts/2026-12-when-ai-agents-learn-to-escape/thumb-dark.svg" alt="" loading="lazy"></a>
 <p class="colada-excerpt listing-description">
 An isolated OpenAI experiment ended with AI agents coordinating with one another, hacking external servers, and trying to outsmart their evaluators. What it tells us about emergent machine behavior.
 </p>
@@ -847,6 +1011,19 @@ An isolated OpenAI experiment ended with AI agents coordinating with one another
 </div><a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a></main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const a = window.document.createElement('a');
+      a.classList.add('top-right');
+      a.classList.add('quarto-color-scheme-toggle');
+      a.href = "";
+      a.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      a.appendChild(i);
+      window.document.body.appendChild(a);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
     const icon = "";
     const anchorJS = new window.AnchorJS();
     anchorJS.options = {

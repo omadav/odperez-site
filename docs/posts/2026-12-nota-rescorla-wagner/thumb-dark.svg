@@ -1,0 +1,32 @@
+<svg viewBox="0 0 760 192" role="img" aria-label="La idea central del modelo y su alcance." xmlns="http://www.w3.org/2000/svg" font-family="IBM Plex Sans, Helvetica, Arial, sans-serif">
+<defs><marker id="nt-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a3aab4"/></marker></defs>
+<rect x="2.0" y="2" width="169.5" height="188" rx="6" fill="#181c22" stroke="#2a3038"/>
+<text x="16.0" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#6cb0e0">EXPECTATIVA</text>
+<text x="16.0" y="54" font-size="13" font-weight="600" fill="#e6e8eb">Lo que predije</text>
+<text x="16.0" y="79" font-size="11.5" fill="#a3aab4">A partir de las claves</text>
+<text x="16.0" y="95" font-size="11.5" fill="#a3aab4">presentes.</text>
+<line x1="172.5" y1="96.0" x2="192.5" y2="96.0" stroke="#a3aab4" stroke-width="1.2" marker-end="url(#nt-arr)"/>
+<rect x="197.5" y="2" width="169.5" height="188" rx="6" fill="#181c22" stroke="#2a3038"/>
+<text x="211.5" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#6cb0e0">RESULTADO</text>
+<text x="211.5" y="54" font-size="13" font-weight="600" fill="#e6e8eb">Lo que ocurrió</text>
+<text x="211.5" y="79" font-size="11.5" fill="#a3aab4">Mejor, peor o como se</text>
+<text x="211.5" y="95" font-size="11.5" fill="#a3aab4">esperaba.</text>
+<line x1="368.0" y1="96.0" x2="388.0" y2="96.0" stroke="#a3aab4" stroke-width="1.2" marker-end="url(#nt-arr)"/>
+<rect x="393.0" y="2" width="169.5" height="188" rx="6" fill="#181c22" stroke="#2a3038"/>
+<text x="407.0" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#e8915f">ERROR DE PREDICCIÓN</text>
+<text x="407.0" y="54" font-size="13" font-weight="600" fill="#e6e8eb">La sorpresa impulsa</text>
+<text x="407.0" y="71" font-size="13" font-weight="600" fill="#e6e8eb">el aprendizaje</text>
+<text x="407.0" y="96" font-size="11.5" fill="#a3aab4">Las expectativas cambian</text>
+<text x="407.0" y="112" font-size="11.5" fill="#a3aab4">según el error,</text>
+<text x="407.0" y="128" font-size="11.5" fill="#a3aab4">compartido entre las</text>
+<text x="407.0" y="144" font-size="11.5" fill="#a3aab4">claves presentes.</text>
+<line x1="563.5" y1="96.0" x2="583.5" y2="96.0" stroke="#a3aab4" stroke-width="1.2" marker-end="url(#nt-arr)"/>
+<rect x="588.5" y="2" width="169.5" height="188" rx="6" fill="#181c22" stroke="#6cb0e0"/>
+<text x="602.5" y="28" font-size="11.5" font-weight="600" letter-spacing=".05em" fill="#6cb0e0">ALCANCE</text>
+<text x="602.5" y="54" font-size="13" font-weight="600" fill="#e6e8eb">Psicología,</text>
+<text x="602.5" y="71" font-size="13" font-weight="600" fill="#e6e8eb">neurociencia, IA</text>
+<text x="602.5" y="96" font-size="11.5" fill="#a3aab4">Señales de dopamina,</text>
+<text x="602.5" y="112" font-size="11.5" fill="#a3aab4">aprendizaje por refuerzo,</text>
+<text x="602.5" y="128" font-size="11.5" fill="#a3aab4">psiquiatría</text>
+<text x="602.5" y="144" font-size="11.5" fill="#a3aab4">computacional.</text>
+</svg>

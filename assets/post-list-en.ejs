@@ -10,7 +10,7 @@ const cats = (item.categories || []).filter(c => !['English', 'Español', 'Paper
 <p class="colada-byline">Posted on <span class="listing-date"><%= item.date %></span> by <span class="listing-author"><%= Array.isArray(item.author) ? item.author.join(', ') : item.author %></span></p>
 </div>
 </div>
-<% if (item.image) { %><a class="colada-figure" href="<%- item.path %>" tabindex="-1"><img src="<%- item.image %>" alt="" loading="lazy"></a><% } %>
+<% if (item.image) { %><a class="colada-figure" href="<%- item.path %>" tabindex="-1"><img class="img-light" src="<%- item.image %>" alt="" loading="lazy"><img class="img-dark" src="<%- String(item.image).replace(/thumb\.svg$/, 'thumb-dark.svg') %>" alt="" loading="lazy"></a><% } %>
 <% if (item.description) { %><p class="colada-excerpt listing-description"><%= item.description %></p><% } %>
 <div class="colada-foot">
 <a class="colada-more" href="<%- item.path %>">Read more &rarr;</a>
