@@ -8,8 +8,8 @@ toc: false
 <div class="pub-controls">
   <div class="pub-filters" role="group" aria-label="Filter publications">
     <button class="pub-filter-btn active" type="button" data-filter="all">All (33)</button>
-    <button class="pub-filter-btn" type="button" data-filter="journal">Journal Articles (21)</button>
-    <button class="pub-filter-btn" type="button" data-filter="working">Working Papers &amp; Preprints (9)</button>
+    <button class="pub-filter-btn" type="button" data-filter="journal">Journal Articles (22)</button>
+    <button class="pub-filter-btn" type="button" data-filter="working">Working Papers &amp; Preprints (8)</button>
     <button class="pub-filter-btn" type="button" data-filter="chapter-commentary">Chapters &amp; Commentary (3)</button>
   </div>
   <input id="pub-search" class="pub-search" type="search" placeholder="Filter by title, author, journal, year..." aria-label="Search publications" />
@@ -84,7 +84,21 @@ toc: false
 <h2 class="pub-full-list">Full list</h2>
 <section class="pub-section" data-section="journal">
 <h2>Peer-Reviewed Journal Articles</h2>
-<div class="pub-item" data-cat="journal" data-search="2026 distributed activity in the human posterior putamen distinguishes goal-directed from habitual control johri, anisha and kluen, lisa and gera, rani and man, vincent and perez, omar and simon, jonathan p and ding, weilun and fransen, aniek and o&#x27;doherty, john p current biology journal article">
+<div class="pub-item" data-cat="journal" data-search="2026 what group averages hide: differences in human eyeblink habituation curves perez, omar d and cancino and hermosilla and soto, fabian a and vogel, edgar h learning and motivation in press journal article">
+  <span class="pub-year-badge">2026</span>
+  <span class="pub-type-badge">Journal Article</span>
+  <div class="pub-title">What group averages hide: differences in human eyeblink habituation curves</div>
+  <div class="pub-authors"><strong>Perez, O. D.</strong>, Cancino, N., Hermosilla, D., Soto, F. A., &amp; Vogel, E. H.</div>
+  <div class="pub-venue">Learning and Motivation (in press)</div>
+  <div class="pub-actions"><a class="pub-btn pub-note-btn" href="posts/2026-12-paper-habituation-heterogeneity/index.html">Why it matters</a><button class="pub-btn" type="button" onclick="toggleBib('bib-90')">BibTeX</button></div>
+  <pre id="bib-90" class="pub-bibtex">@article{perez2026eyeblink,
+  title={What group averages hide: differences in human eyeblink habituation curves},
+  author={Perez, Omar D and Cancino, N and Hermosilla, D and Soto, Fabian A and Vogel, Edgar H},
+  journal={Learning and Motivation},
+  note={In press},
+  year={2026}
+}</pre>
+</div><div class="pub-item" data-cat="journal" data-search="2026 distributed activity in the human posterior putamen distinguishes goal-directed from habitual control johri, anisha and kluen, lisa and gera, rani and man, vincent and perez, omar and simon, jonathan p and ding, weilun and fransen, aniek and o&#x27;doherty, john p current biology journal article">
   <span class="pub-year-badge">2026</span>
   <span class="pub-type-badge">Journal Article</span>
   <div class="pub-title">Distributed activity in the human posterior putamen distinguishes goal-directed from habitual control</div>
@@ -429,20 +443,7 @@ year = {2018}
 </div>
 </section><section class="pub-section" data-section="working">
 <h2>Working Papers & Preprints</h2>
-<div class="pub-item" data-cat="working" data-search="2026 what group averages conceal: functional heterogeneity in human eyeblink habituation perez, omar d and cancino and hermosilla and soto, fabian a and vogel, edgar h biorxiv working paper / preprint">
-  <span class="pub-year-badge">2026</span>
-  <span class="pub-type-badge">Working Paper / Preprint</span>
-  <div class="pub-title">What group averages conceal: functional heterogeneity in human eyeblink habituation</div>
-  <div class="pub-authors"><strong>Perez, O. D.</strong>, Cancino, N., Hermosilla, D., Soto, F. A., &amp; Vogel, E. H.</div>
-  <div class="pub-venue">bioRxiv</div>
-  <div class="pub-actions"><a class="pub-btn pub-note-btn" href="posts/2026-12-paper-habituation-heterogeneity/index.html">Why it matters</a><button class="pub-btn" type="button" onclick="toggleBib('bib-90')">BibTeX</button></div>
-  <pre id="bib-90" class="pub-bibtex">@article{perez2026eyeblink,
-  title={What group averages conceal: functional heterogeneity in human eyeblink habituation},
-  author={Perez, Omar D and Cancino, N and Hermosilla, D and Soto, Fabian A and Vogel, Edgar H},
-  journal={bioRxiv},
-  year={2026}
-}</pre>
-</div><div class="pub-item" data-cat="working" data-search="2026 interstimulus interval effects on the habituation of the human startle response becerra, sebastian a. and pinto, jorge a. and perez, omar david and aguilar, diego and vogel, edgar h working paper">
+<div class="pub-item" data-cat="working" data-search="2026 interstimulus interval effects on the habituation of the human startle response becerra, sebastian a. and pinto, jorge a. and perez, omar david and aguilar, diego and vogel, edgar h working paper">
   <span class="pub-year-badge">2026</span>
   <span class="pub-type-badge">Working Paper</span>
   <div class="pub-title">Interstimulus Interval Effects on the Habituation of the Human Startle Response</div>

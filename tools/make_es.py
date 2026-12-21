@@ -38,7 +38,7 @@ s = sub_all(s, [
     ('<h2 class="pub-full-list">Full list</h2>', '<h2 class="pub-full-list">Lista completa</h2>'),
     ('<h2>Peer-Reviewed Journal Articles</h2>', '<h2>Artículos en revistas con revisión de pares</h2>'),
     ('<h2>Working Papers & Preprints</h2>', '<h2>Documentos de trabajo y preprints</h2>'),
-    ('<h2>Book Chapters & Invited Commentary</h2>', '<h2>Capítulos de libro y comentarios invitados</h2>'),
+    ('<h2>Book Chapters & Invited Commentary</h2>', '<h2>Capítulos de libro y comentarios invitados</h2>'),    (' (in press)</div>', ' (en prensa)</div>'),
 ])
 s = s.replace('<div class="pub-venue">Working Paper</div>', '<div class="pub-venue">Documento de trabajo</div>')
 open('es/publications.qmd', 'w').write(s)

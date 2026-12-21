@@ -1,6 +1,6 @@
 ---
 title: "[22] El aprendiz promedio podría no existir: curvas individuales en la habituación"
-description: "Nota sobre Pérez, Cancino, Hermosilla, Soto y Vogel (2026), bioRxiv. Ajustar curvas de habituación persona por persona muestra que la forma del promedio grupal no describe al individuo típico."
+description: "Nota sobre Pérez, Cancino, Hermosilla, Soto y Vogel (2026), Learning and Motivation (en prensa). Ajustar curvas de habituación persona por persona muestra que la forma del promedio grupal no describe al individuo típico."
 author: "Omar David Pérez"
 date: "2026-12-11"
 categories: [Español, Notas de artículos, Teoría del aprendizaje, Métodos]
@@ -15,7 +15,7 @@ Also available in English: [The average learner may not exist: individual curves
 :::
 
 ::: {.paper-ref}
-**Pérez, O. D., Cancino, N., Hermosilla, D., Soto, F. A., & Vogel, E. H. (2026).** What group averages conceal: functional heterogeneity in human eyeblink habituation. *bioRxiv preprint*.
+**Pérez, O. D., Cancino, N., Hermosilla, D., Soto, F. A., & Vogel, E. H. (2026).** What group averages hide: differences in human eyeblink habituation curves. *Learning and Motivation (en prensa)*.
 :::
 
 ::: {.blog-post-body}

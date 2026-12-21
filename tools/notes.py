@@ -80,7 +80,7 @@ def post(note, lang):
         links.append(f"[{L['preprint']}]({note['preprint']})")
     if note.get('url') and not note.get('doi'):
         links.append(f"[{L['read']}]({note['url']})")
-    ref = f"**{note['authors']} ({note['year']}).** {note['title']}{'' if note['title'][-1] in '?!.' else '.'} *{note['venue']}*." + (
+    ref = f"**{note['authors']} ({note['year']}).** {note['title']}{'' if note['title'][-1] in '?!.' else '.'} *{note.get('venue_' + lang, note['venue'])}*." + (
         ' ' + ' · '.join(links) if links else '')
     parts = [
         '---',

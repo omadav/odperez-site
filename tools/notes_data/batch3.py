@@ -242,13 +242,13 @@ El patrocinador parece funcionar como un **mecanismo de compromiso social**. Los
 # ---------------------------------------------------------------------------
 dict(
     slug_en='2026-12-paper-habituation-heterogeneity', slug_es='2026-12-nota-heterogeneidad-habituacion',
-    match='What group averages conceal: functional heterogeneity in human eyeblink habituation',
+    match='What group averages hide: differences in human eyeblink habituation curves',
     authors='Pérez, O. D., Cancino, N., Hermosilla, D., Soto, F. A., & Vogel, E. H.', year=2026,
-    title='What group averages conceal: functional heterogeneity in human eyeblink habituation',
-    venue='bioRxiv preprint',
+    title='What group averages hide: differences in human eyeblink habituation curves',
+    venue='Learning and Motivation (in press)', venue_es='Learning and Motivation (en prensa)',
     en=dict(
         title='The average learner may not exist: individual curves in habituation',
-        desc='Paper note on Pérez, Cancino, Hermosilla, Soto & Vogel (2026), bioRxiv. Fitting habituation curves person by person shows that the shape of the group average does not describe the typical individual.',
+        desc='Paper note on Pérez, Cancino, Hermosilla, Soto & Vogel (2026), Learning and Motivation (in press). Fitting habituation curves person by person shows that the shape of the group average does not describe the typical individual.',
         cats=['Learning theory', 'Methods'],
         sig='Learning is often summarized by plotting a group\'s average response across trials, and the shape of that curve is used to draw theoretical and clinical conclusions. Using eyeblink habituation data from 157 people, we show that no single curve shape describes most individuals, and that the shape chosen for the group average differed from the most common individual shape in every group. Averaging itself can create a misleading curve.',
         caption='Why a group average can mislead.',
@@ -271,7 +271,7 @@ Group-averaged habituation curves should not be treated as direct descriptions o
         ]),
     es=dict(
         title='El aprendiz promedio podría no existir: curvas individuales en la habituación',
-        desc='Nota sobre Pérez, Cancino, Hermosilla, Soto y Vogel (2026), bioRxiv. Ajustar curvas de habituación persona por persona muestra que la forma del promedio grupal no describe al individuo típico.',
+        desc='Nota sobre Pérez, Cancino, Hermosilla, Soto y Vogel (2026), Learning and Motivation (en prensa). Ajustar curvas de habituación persona por persona muestra que la forma del promedio grupal no describe al individuo típico.',
         cats=['Teoría del aprendizaje', 'Métodos'],
         sig='El aprendizaje suele resumirse graficando la respuesta promedio de un grupo a lo largo de los ensayos, y la forma de esa curva se usa para sacar conclusiones teóricas y clínicas. Con datos de habituación del parpadeo de 157 personas mostramos que ninguna forma de curva describe a la mayoría de los individuos, y que la forma elegida para el promedio grupal difirió de la forma individual más común en todos los grupos. El promedio mismo puede crear una curva engañosa.',
         caption='Por qué un promedio grupal puede engañar.',
