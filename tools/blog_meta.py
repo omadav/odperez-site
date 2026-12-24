@@ -6,7 +6,7 @@
 - Writes `number: N` into each post's front matter (used to sort listings).
 - Writes toc.qmd and es/toc.qmd: posts grouped by topic, oldest first.
 - Writes tools/blog_index.json, used by postrender_lang.py for "Posts on similar topics".
-- Writes `theme:` (learn / control / world) and `image: thumb.svg` into each post's front matter;
+- Writes `topic-theme:` (learn / control / world) and `image: thumb.svg` into each post's front matter;
   thumb.svg is the post's first schematic figure, shown in the blog listings.
 - Writes assets/_cloud-{en,es}.qmd (word cloud of the terms in tools/cloud_terms.py),
   assets/_rmap-{en,es}.qmd (map of topics) and assets/_timeline-{en,es}.qmd (papers by
@@ -50,7 +50,9 @@ def write_front_matter(p, number):
     title = p['title'].replace('"', '\\"')
     fm = re.sub(r'^title:.*$', f'title: "[{number}] {title}"', fm, count=1, flags=re.M)
     fm = set_field(fm, 'number', number)
-    fm = set_field(fm, 'theme', p.get('theme'))
+    # not `theme:`, which Quarto reads as the page's Bootstrap theme
+    fm = set_field(fm, 'theme', None)
+    fm = set_field(fm, 'topic-theme', p.get('theme'))
     fm = set_field(fm, 'image', 'thumb.svg' if p.get('thumb') else None)
     new = p['text'].replace(p['fm'], fm, 1)
     if new != p['text']:
@@ -347,13 +349,15 @@ def toc_page(posts, lang):
                 'A post can appear under more than one topic."\n---\n\n')
         prefix = 'posts/'
         viz = ('{{< include assets/_rmap-en.qmd >}}\n\n## Papers by year {.unnumbered}\n\n'
-               '{{< include assets/_timeline-en.qmd >}}\n\n')
+               '{{< include assets/_timeline-en.qmd >}}\n\n## Terms that come up most {.unnumbered}\n\n'
+               '{{< include assets/_cloud-en.qmd >}}\n\n')
     else:
         head = ('---\ntitle: "Índice"\nsubtitle: "Todas las entradas del blog, agrupadas por tema. '
                 'Una entrada puede aparecer en más de un tema."\nlang: es\n---\n\n')
         prefix = '../posts/'
         viz = ('{{< include ../assets/_rmap-es.qmd >}}\n\n## Artículos por año {.unnumbered}\n\n'
-               '{{< include ../assets/_timeline-es.qmd >}}\n\n')
+               '{{< include ../assets/_timeline-es.qmd >}}\n\n## Los términos más frecuentes {.unnumbered}\n\n'
+               '{{< include ../assets/_cloud-es.qmd >}}\n\n')
     out = [head, viz, '## ' + ('Posts by topic' if lang == 'en' else 'Entradas por tema') + ' {.unnumbered}\n\n::: {.blog-toc}\n']
     for cat in sorted(groups, key=lambda c: c.lower()):
         col = CVAR[TOPIC[CAT_EN.get(cat, cat)][1]] if CAT_EN.get(cat, cat) in TOPIC else 'var(--subtle)'

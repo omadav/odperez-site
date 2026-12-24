@@ -43,10 +43,12 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-0a6b7249c26820e032cb0bd839ff02b1.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-714f54cdf38a35fa129736a9d6eee44d.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-95d9f2f98f54c5882c1a3fdbe921cc7e.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-48a6f47d2e3fb738e96d61d9eef93b47.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-8b2c6983a9f74416fa8b2525875a0973.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-48a6f47d2e3fb738e96d61d9eef93b47.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -84,9 +86,9 @@ ul.task-list li input[type="checkbox"] {
     }
 
     const options = {
-      valueNames: ['listing-number','listing-theme','listing-image','listing-date','listing-title','listing-author','listing-description','listing-categories',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-date-modified-sort'] },{ data: ['listing-file-modified-sort'] },{ data: ['listing-reading-time-sort'] },{ data: ['listing-word-count-sort'] }],
+      valueNames: ['listing-number','listing-image','listing-date','listing-title','listing-author','listing-description','listing-categories',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-date-modified-sort'] },{ data: ['listing-file-modified-sort'] },{ data: ['listing-reading-time-sort'] },{ data: ['listing-word-count-sort'] }],
       
-      searchColumns: ["listing-project","listing-website","listing-format","listing-engines","listing-language","listing-title","listing-description","listing-author","listing-date","listing-categories","listing-lang","listing-number","listing-theme","listing-image","listing-path","listing-outputHref","listing-date-modified","listing-filename","listing-file-modified","listing-reading-time","listing-word-count"],
+      searchColumns: ["listing-project","listing-website","listing-format","listing-engines","listing-language","listing-title","listing-description","listing-author","listing-date","listing-categories","listing-lang","listing-number","listing-image","listing-topic-theme","listing-path","listing-outputHref","listing-date-modified","listing-filename","listing-file-modified","listing-reading-time","listing-word-count"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
@@ -106,7 +108,7 @@ ul.task-list li input[type="checkbox"] {
 <style>html{ scroll-behavior: smooth; }</style>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&amp;family=IBM+Plex+Serif:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&amp;display=swap" rel="stylesheet">
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
   <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
@@ -141,7 +143,7 @@ window.Quarto = {
 <link rel="stylesheet" href="../styles.css">
 </head>
 
-<body class="nav-fixed fullcontent quarto-dark"><script id="quarto-html-before-body" type="application/javascript">
+<body class="nav-fixed fullcontent quarto-light"><script id="quarto-html-before-body" type="application/javascript">
     const toggleBodyColorMode = (bsSheetEl) => {
       const mode = bsSheetEl.getAttribute("data-mode");
       const bodyEl = window.document.querySelector("body");
@@ -283,8 +285,10 @@ window.Quarto = {
         changeGiscusTheme();
       }
     };
-    const authorPrefersDark = true;
+    const authorPrefersDark = false;
     const darkModeDefault = authorPrefersDark;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
     let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
     // Dark / light mode switch
     window.quartoToggleColorScheme = () => {
@@ -472,66 +476,48 @@ Behavior Research Methods, 57(12), 339
 <section id="lo-último-del-blog" class="level2">
 <h2 class="anchored" data-anchor-id="lo-último-del-blog">Lo último del blog</h2>
 <div id="listing-latest-posts" class="quarto-listing quarto-listing-container-custom">
-<div class="colada-list list">
-<article class="colada-item theme-world" data-index="0" data-categories="RXNwYSVDMyVCMW9sJTJDTm90YXMlMjBkZSUyMGFydCVDMyVBRGN1bG9zJTJDTW9kZWxvcyUyMGRlJTIwZWxlY2NpJUMzJUIzbiUyQ1Rlb3IlQzMlQURh" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797867414135" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="587">
-<div class="colada-head">
-<a class="colada-num" href="../posts/2026-12-nota-utilidad-ponderada-similitud/index.html" aria-hidden="true" tabindex="-1">25</a>
-<div class="colada-headtext">
-<h2 class="colada-title anchored">
-<a href="../posts/2026-12-nota-utilidad-ponderada-similitud/index.html" class="listing-title">Por qué agregar una opción cambia lo que preferimos: una lección del aprendizaje animal</a>
+<div class="plain-list list">
+<article class="plain-post" data-index="0" data-categories="RXNwYSVDMyVCMW9sJTJDTm90YXMlMjBkZSUyMGFydCVDMyVBRGN1bG9zJTJDTW9kZWxvcyUyMGRlJTIwZWxlY2NpJUMzJUIzbiUyQ1Rlb3IlQzMlQURh" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1798126779155" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="587">
+<h2 class="plain-title anchored">
+<a href="../posts/2026-12-nota-utilidad-ponderada-similitud/index.html" class="listing-title">[25] Por qué agregar una opción cambia lo que preferimos: una lección del aprendizaje animal</a>
 </h2>
-<p class="colada-byline">
-Publicado el <span class="listing-date">11 de diciembre de 2026</span> por <span class="listing-author">Omar David Pérez</span>
+<p class="plain-byline">
+Publicado por <span class="listing-author">Omar David Pérez</span> el <span class="listing-date">11 de diciembre de 2026</span>
 </p>
-</div>
-</div>
-<a class="colada-figure" href="../posts/2026-12-nota-utilidad-ponderada-similitud/index.html" tabindex="-1"><img class="img-light" src="../posts/2026-12-nota-utilidad-ponderada-similitud/thumb.svg" alt="" loading="lazy"><img class="img-dark" src="../posts/2026-12-nota-utilidad-ponderada-similitud/thumb-dark.svg" alt="" loading="lazy"></a>
-<p class="colada-excerpt listing-description">
+<p class="plain-excerpt listing-description">
 Nota sobre Pérez (2026), Zenodo. El modelo de Utilidad Ponderada por Similitud lleva la generalización de estímulos a la teoría de utilidad aleatoria y explica los efectos de atracción, compromiso y similitud, además de nuevas predicciones.
 </p>
-<div class="colada-foot">
-<p><a class="colada-more" href="../posts/2026-12-nota-utilidad-ponderada-similitud/index.html">Seguir leyendo →</a> <span class="colada-tags"><span class="colada-tag">Modelos de elección</span><span class="colada-tag">Teoría</span></span></p>
-</div>
-</article>
-<article class="colada-item theme-world" data-index="1" data-categories="RXNwYSVDMyVCMW9sJTJDTm90YXMlMjBkZSUyMGFydCVDMyVBRGN1bG9zJTJDUG9sJUMzJUFEdGljYXMlMjBwJUMzJUJBYmxpY2FzJTJDSnVlZ28lMjB5JTIwYXB1ZXN0YXM=" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797867414109" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="4" data-listing-word-count-sort="683">
-<div class="colada-head">
-<a class="colada-num" href="../posts/2026-12-nota-autoexclusion-patrocinadores/index.html" aria-hidden="true" tabindex="-1">24</a>
-<div class="colada-headtext">
-<h2 class="colada-title anchored">
-<a href="../posts/2026-12-nota-autoexclusion-patrocinadores/index.html" class="listing-title">¿Quién ayuda a los jugadores a mantenerse autoexcluidos? El papel de la familia en el sistema chileno</a>
-</h2>
-<p class="colada-byline">
-Publicado el <span class="listing-date">11 de diciembre de 2026</span> por <span class="listing-author">Omar David Pérez</span>
+<p class="plain-foot">
+<a class="plain-more" href="../posts/2026-12-nota-utilidad-ponderada-similitud/index.html">Seguir leyendo »</a><span class="plain-filed"> · Archivado en <span class="plain-cat">Modelos de elección</span>, <span class="plain-cat">Teoría</span></span>
 </p>
-</div>
-</div>
-<a class="colada-figure" href="../posts/2026-12-nota-autoexclusion-patrocinadores/index.html" tabindex="-1"><img class="img-light" src="../posts/2026-12-nota-autoexclusion-patrocinadores/thumb.svg" alt="" loading="lazy"><img class="img-dark" src="../posts/2026-12-nota-autoexclusion-patrocinadores/thumb-dark.svg" alt="" loading="lazy"></a>
-<p class="colada-excerpt listing-description">
+</article>
+<article class="plain-post" data-index="1" data-categories="RXNwYSVDMyVCMW9sJTJDTm90YXMlMjBkZSUyMGFydCVDMyVBRGN1bG9zJTJDUG9sJUMzJUFEdGljYXMlMjBwJUMzJUJBYmxpY2FzJTJDSnVlZ28lMjB5JTIwYXB1ZXN0YXM=" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1798126779142" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="4" data-listing-word-count-sort="683">
+<h2 class="plain-title anchored">
+<a href="../posts/2026-12-nota-autoexclusion-patrocinadores/index.html" class="listing-title">[24] ¿Quién ayuda a los jugadores a mantenerse autoexcluidos? El papel de la familia en el sistema chileno</a>
+</h2>
+<p class="plain-byline">
+Publicado por <span class="listing-author">Omar David Pérez</span> el <span class="listing-date">11 de diciembre de 2026</span>
+</p>
+<p class="plain-excerpt listing-description">
 Nota sobre Pérez, Arenas, Sanclemente y Sharman (2026), documento de trabajo. En Chile, salir de la autoexclusión requiere el consentimiento de un patrocinador; tener a un familiar cercano como patrocinador se asocia con exclusiones mucho más largas.
 </p>
-<div class="colada-foot">
-<p><a class="colada-more" href="../posts/2026-12-nota-autoexclusion-patrocinadores/index.html">Seguir leyendo →</a> <span class="colada-tags"><span class="colada-tag">Políticas públicas</span><span class="colada-tag">Juego y apuestas</span></span></p>
-</div>
-</article>
-<article class="colada-item theme-world" data-index="2" data-categories="RXNwYSVDMyVCMW9sJTJDTm90YXMlMjBkZSUyMGFydCVDMyVBRGN1bG9zJTJDTW9kZWxvcyUyMGRlJTIwZWxlY2NpJUMzJUIzbiUyQ0FwcmVuZGl6YWplJTIwcG9yJTIwcmVmdWVyem8lMkNUcmFuc3BvcnRl" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1797867414132" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="535">
-<div class="colada-head">
-<a class="colada-num" href="../posts/2026-12-nota-q-learning-multiatributo/index.html" aria-hidden="true" tabindex="-1">23</a>
-<div class="colada-headtext">
-<h2 class="colada-title anchored">
-<a href="../posts/2026-12-nota-q-learning-multiatributo/index.html" class="listing-title">Enseñar a un modelo de aprendizaje a valorar el tiempo y el costo de viaje</a>
-</h2>
-<p class="colada-byline">
-Publicado el <span class="listing-date">11 de diciembre de 2026</span> por <span class="listing-author">Omar David Pérez</span>
+<p class="plain-foot">
+<a class="plain-more" href="../posts/2026-12-nota-autoexclusion-patrocinadores/index.html">Seguir leyendo »</a><span class="plain-filed"> · Archivado en <span class="plain-cat">Políticas públicas</span>, <span class="plain-cat">Juego y apuestas</span></span>
 </p>
-</div>
-</div>
-<a class="colada-figure" href="../posts/2026-12-nota-q-learning-multiatributo/index.html" tabindex="-1"><img class="img-light" src="../posts/2026-12-nota-q-learning-multiatributo/thumb.svg" alt="" loading="lazy"><img class="img-dark" src="../posts/2026-12-nota-q-learning-multiatributo/thumb-dark.svg" alt="" loading="lazy"></a>
-<p class="colada-excerpt listing-description">
+</article>
+<article class="plain-post" data-index="2" data-categories="RXNwYSVDMyVCMW9sJTJDTm90YXMlMjBkZSUyMGFydCVDMyVBRGN1bG9zJTJDTW9kZWxvcyUyMGRlJTIwZWxlY2NpJUMzJUIzbiUyQ0FwcmVuZGl6YWplJTIwcG9yJTIwcmVmdWVyem8lMkNUcmFuc3BvcnRl" data-listing-date-sort="1796958000000" data-listing-file-modified-sort="1798126779152" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="535">
+<h2 class="plain-title anchored">
+<a href="../posts/2026-12-nota-q-learning-multiatributo/index.html" class="listing-title">[23] Enseñar a un modelo de aprendizaje a valorar el tiempo y el costo de viaje</a>
+</h2>
+<p class="plain-byline">
+Publicado por <span class="listing-author">Omar David Pérez</span> el <span class="listing-date">11 de diciembre de 2026</span>
+</p>
+<p class="plain-excerpt listing-description">
 Nota sobre Henríquez-Jara, Balbontín y Pérez (2026), SSRN. Extendemos Q-learning para que las recompensas tengan varios atributos valorados según gustos subjetivos, y lo ponemos a prueba en un experimento de elección de ruta.
 </p>
-<div class="colada-foot">
-<p><a class="colada-more" href="../posts/2026-12-nota-q-learning-multiatributo/index.html">Seguir leyendo →</a> <span class="colada-tags"><span class="colada-tag">Modelos de elección</span><span class="colada-tag">Aprendizaje por refuerzo</span><span class="colada-tag">Transporte</span></span></p>
-</div>
+<p class="plain-foot">
+<a class="plain-more" href="../posts/2026-12-nota-q-learning-multiatributo/index.html">Seguir leyendo »</a><span class="plain-filed"> · Archivado en <span class="plain-cat">Modelos de elección</span>, <span class="plain-cat">Aprendizaje por refuerzo</span>, <span class="plain-cat">Transporte</span></span>
+</p>
 </article>
 </div>
 <div class="listing-no-matching d-none">No hay resultados</div>

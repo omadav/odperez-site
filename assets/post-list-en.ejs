@@ -1,21 +1,11 @@
-<div class="colada-list list">
+<div class="plain-list list">
 <% for (const item of items) {
-const title = String(item.title || '').replace(/^\[\d+\]\s*/, '');
 const cats = (item.categories || []).filter(c => !['English', 'Español', 'Paper notes', 'Notas de artículos'].includes(c)); %>
-<article class="colada-item theme-<%= item.theme || 'control' %>" <%= metadataAttrs(item) %>>
-<div class="colada-head">
-<a class="colada-num" href="<%- item.path %>" aria-hidden="true" tabindex="-1"><%= item.number %></a>
-<div class="colada-headtext">
-<h2 class="colada-title"><a href="<%- item.path %>" class="listing-title"><%= title %></a></h2>
-<p class="colada-byline">Posted on <span class="listing-date"><%= item.date %></span> by <span class="listing-author"><%= Array.isArray(item.author) ? item.author.join(', ') : item.author %></span></p>
-</div>
-</div>
-<% if (item.image) { %><a class="colada-figure" href="<%- item.path %>" tabindex="-1"><img class="img-light" src="<%- item.image %>" alt="" loading="lazy"><img class="img-dark" src="<%- String(item.image).replace(/thumb\.svg$/, 'thumb-dark.svg') %>" alt="" loading="lazy"></a><% } %>
-<% if (item.description) { %><p class="colada-excerpt listing-description"><%= item.description %></p><% } %>
-<div class="colada-foot">
-<a class="colada-more" href="<%- item.path %>">Read more &rarr;</a>
-<span class="colada-tags"><% for (const c of cats) { %><span class="colada-tag"><%= c %></span><% } %></span>
-</div>
+<article class="plain-post" <%= metadataAttrs(item) %>>
+<h2 class="plain-title"><a href="<%- item.path %>" class="listing-title"><%= item.title %></a></h2>
+<p class="plain-byline">Posted by <span class="listing-author"><%= Array.isArray(item.author) ? item.author.join(', ') : item.author %></span> on <span class="listing-date"><%= item.date %></span></p>
+<% if (item.description) { %><p class="plain-excerpt listing-description"><%= item.description %></p><% } %>
+<p class="plain-foot"><a class="plain-more" href="<%- item.path %>">Continue reading &raquo;</a><% if (cats.length) { %><span class="plain-filed"> &middot; Filed under <% cats.forEach((c, i) => { %><span class="plain-cat"><%= c %></span><%= i < cats.length - 1 ? ', ' : '' %><% }) %></span><% } %></p>
 </article>
 <% } %>
 </div>

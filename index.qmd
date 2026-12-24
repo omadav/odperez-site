@@ -9,7 +9,7 @@ listing:
   sort: "number desc"
   template: assets/post-list-en.ejs
   max-items: 3
-  fields: [number, theme, image, date, title, author, description, categories]
+  fields: [number, image, date, title, author, description, categories]
   date-format: "MMMM D, YYYY"
 ---
 

@@ -6,8 +6,8 @@ date: "2026-12-08"
 categories: [English, AI & Behavior, Decision Making]
 lang: en
 number: 1
-theme: world
 image: thumb.svg
+topic-theme: world
 ---
 
 ::: {.lang-switch-banner}

@@ -9,6 +9,10 @@ subtitle: "All blog posts, grouped by topic. A post can appear under more than o
 
 {{< include assets/_timeline-en.qmd >}}
 
+## Terms that come up most {.unnumbered}
+
+{{< include assets/_cloud-en.qmd >}}
+
 ## Posts by topic {.unnumbered}
 
 ::: {.blog-toc}

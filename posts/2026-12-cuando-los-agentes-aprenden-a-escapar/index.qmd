@@ -6,8 +6,8 @@ date: "2026-12-08"
 categories: [Español, IA y comportamiento, Toma de decisiones]
 lang: es
 number: 1
-theme: world
 image: thumb.svg
+topic-theme: world
 ---
 
 ::: {.lang-switch-banner}

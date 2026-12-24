@@ -6,8 +6,8 @@ date: "2026-12-11"
 categories: [Español, Notas de artículos, Políticas públicas, Juego y apuestas]
 lang: es
 number: 24
-theme: world
 image: thumb.svg
+topic-theme: world
 ---
 
 ::: {.lang-switch-banner}

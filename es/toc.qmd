@@ -10,6 +10,10 @@ lang: es
 
 {{< include ../assets/_timeline-es.qmd >}}
 
+## Los términos más frecuentes {.unnumbered}
+
+{{< include ../assets/_cloud-es.qmd >}}
+
 ## Entradas por tema {.unnumbered}
 
 ::: {.blog-toc}

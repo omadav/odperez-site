@@ -6,8 +6,8 @@ date: "2026-12-10"
 categories: [Español, Notas de artículos, Acciones y hábitos]
 lang: es
 number: 4
-theme: control
 image: thumb.svg
+topic-theme: control
 ---
 
 ::: {.lang-switch-banner}
